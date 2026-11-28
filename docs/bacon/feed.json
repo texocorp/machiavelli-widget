@@ -1,5 +1,69 @@
 [
   {
+    "id": "dca82261956a",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3NyLWU5UGlmUVZQa0NmMmJZdkpNYUxPa0tkWlZ3OThjc2EzNlYyQlZQZGE3MkZSaU5VX05kbHdYZGg1MXFuUXRYOUE1VU1rcnA1UlNOazNCTU1kak5GTWhYaWVuaWN6U3ZQdV9xWF9BTURtQ0ZDdG1kR3ZfUlpGXzZfVlN5VTVNTlY1OGdB?oc=5\n政府広報は、起用の陰謀論YouTuberによる配信動画に対し、厚労大臣が医学的根拠なしと発言したという。\n「人間の知性はとめどなく膨らみ、立ち止まることも落ち着くこともできず、さらに先を求める。だが、それは空しい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム48",
+    "original": "Gliscit intellectus humanus, neque consistere aut acquiescere potis est, sed ulterius petit; at frustra.",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "政府広報が起用の陰謀論YouTuber配信の動画に厚労大臣「医学的根拠なし」（テレビ朝日系（ANN）） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3NyLWU5UGlmUVZQa0NmMmJZdkpNYUxPa0tkWlZ3OThjc2EzNlYyQlZQZGE3MkZSaU5VX05kbHdYZGg1MXFuUXRYOUE1VU1rcnA1UlNOazNCTU1kak5GTWhYaWVuaWN6U3ZQdV9xWF9BTURtQ0ZDdG1kR3ZfUlpGXzZfVlN5VTVNTlY1OGdB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama",
+      "experientia"
+    ],
+    "quote_id": "NO1.48",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-28T21:15:12.871231+00:00",
+    "publish_at": "2026-11-29T20:17:00+00:00",
+    "timestamp": "2026-11-29T20:17:00+00:00"
+  },
+  {
+    "id": "f6e5452214c9",
+    "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uOW5jcUNoVDM4VXRnSW9ZS1dEZkEzUUpjaElBQ1NlNm9fZjJ6aUpQa1lRYmZ2S0MzZHNQVW9jTEF6bjliMUpZOHNCcXM2THB6QXY1Q3F5VmxUSVhnV0RBZGdVMF91Z1BValRKSnBvcw?oc=5\n北陸新幹線延伸計画の残土処分について、自治体担当者が処理方法の全体像がないことに懸念を示しているという。\n「行き当たりばったりで、ただ自分の後を追うだけの経験は単なる手探りにすぎず、人を教えるよりも、むしろ途方に暮れさせる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム100",
+    "original": "Vaga enim Experientia et se tantum sequens (ut superius dictum est) mera palpatio est, et homines potius stupefacit quam informat.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 11,
+    "source": "Google News 風評・噂",
+    "source_title": "自治体担当者懸念・疑問「処理方法の全体像ない」「運搬10年、風評被害起こる」残土1000万立米の受け入れ先・処分方法未定／北陸新幹線延伸計画で第３回自治体説明会 - 京都民報Web",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uOW5jcUNoVDM4VXRnSW9ZS1dEZkEzUUpjaElBQ1NlNm9fZjJ6aUpQa1lRYmZ2S0MzZHNQVW9jTEF6bjliMUpZOHNCcXM2THB6QXY1Q3F5VmxUSVhnV0RBZGdVMF91Z1BValRKSnBvcw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "tribus"
+    ],
+    "quote_id": "NO1.100",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-28T21:10:38.471204+00:00",
+    "publish_at": "2026-11-29T17:17:00+00:00",
+    "timestamp": "2026-11-29T17:17:00+00:00"
+  },
+  {
+    "id": "074dedda0eec",
+    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KUnl5bUZTeFJRUFM5dVpsbXpHTDhWZU5teVFwNnFwX3hMc2dfeVlWRFpWOWQ0ZjVVeGROVWRZb0l2aER4TF9FRE9RT3FHbVBqUU1OU3JaVnAtaUc4UXk4dzR3ZGEwc1lORGNmQWt3?oc=5\nディープフェイク対策において欠けている最後の要素は、AIリテラシーであるという。\n「印刷術、火薬、羅針盤。この三つが、世界における事物の様相と状態を一変させた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "Artis nimirum Imprimendi, Pulveris Tormentarii, et Acus Nauticae. Haec enim tria rerum faciem et statum in orbe terrarum mutaverunt …",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "ディープフェイク対策に欠けている最後の要素、それはAIリテラシー - Unite.AI",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KUnl5bUZTeFJRUFM5dVpsbXpHTDhWZU5teVFwNnFwX3hMc2dfeVlWRFpWOWQ0ZjVVeGROVWRZb0l2aER4TF9FRE9RT3FHbVBqUU1OU3JaVnAtaUc4UXk4dzR3ZGEwc1lORGNmQWt3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "NO1.129a",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-28T20:59:02.880345+00:00",
+    "publish_at": "2026-11-29T14:17:00+00:00",
+    "timestamp": "2026-11-29T14:17:00+00:00"
+  },
+  {
     "id": "9760bd1a1793",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hX1liZEdfMk92R1ZOaWlSTzEzRnVCcGNaYjQ0aVlBWUViYTNHZksyYU1DeS1ab1lRMVhyT1AyRWN2UFRkbzIzYzN4MmotMFhPVEdRUkl1S0t3Nk1IaENv?oc=5\nSNS教育講演家が、錦糸町の雑貨店トラブルを例に挙げながら企業の炎上における盲点を語った。\n「反駁し論破するために読むな。信じ込み、鵜呑みにするためでもなく、話の種を見つけるためでもなく、量り、考えるために読め。」\n『随筆集』第50篇「学問について」",
     "original": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
@@ -749,69 +813,5 @@
     "generated_at": "2026-11-24T11:12:16.220952+00:00",
     "publish_at": "2026-11-25T05:17:00+00:00",
     "timestamp": "2026-11-25T05:17:00+00:00"
-  },
-  {
-    "id": "586ab610edb5",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FNGJlbVFiY1JwODA1RUlmT0ItYjZ0aVlIU0JiaFM3cmhVclZVQzljOGw4Q2IxSEFrT0loNHh6Y1B0a1VGVFJiSC1YR0I5Tnc?oc=5\n週刊女性PRIMEは「政府広報が起用の陰謀論YouTuber・ナオキマン『がんは深呼吸すれば治る』『抗がん剤の効果は2％以下』根拠不明発言、厚労相が明確に否定」と報じた。\n「反駁し論破するために読むな。信じ込み、鵜呑みにするためでもなく、話の種を見つけるためでもなく、量り、考えるために読め。」\n『随筆集』第50篇「学問について」",
-    "original": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "政府広報が起用の陰謀論YouTuber・ナオキマン「がんは深呼吸すれば治る」「抗がん剤の効果は2％以下」根拠不明発言、厚労相が明確に否定 - 週刊女性PRIME",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FNGJlbVFiY1JwODA1RUlmT0ItYjZ0aVlIU0JiaFM3cmhVclZVQzljOGw4Q2IxSEFrT0loNHh6Y1B0a1VGVFJiSC1YR0I5Tnc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fori",
-      "fama",
-      "experientia"
-    ],
-    "quote_id": "E50a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-24T11:06:13.642734+00:00",
-    "publish_at": "2026-11-25T02:17:00+00:00",
-    "timestamp": "2026-11-25T02:17:00+00:00"
-  },
-  {
-    "id": "b39401659999",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVYXM3SEt4cThGb0xoZWxoWDhqdnVqVjc4OUl0WEVCMTNfT2tzai1hRk1PRVgxMjRtTEJsRWV4dXVUMjVMbmd4RTZpd2ctNVdWcFhuRjlFTEg0WFBMeTFPUnQxSQ?oc=5\nInter BEE 2026の講演でディープフェイク対策として、検知AIと来歴情報の組み合わせ方について語られたという。\n「しるしの中で、果実から取るしるしほど確かで高貴なものはない。果実と生み出された成果こそが、学説の真実の保証人のようなものだからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム73",
-    "original": "Inter signa, nullum magis certum aut nobile est, quam quod ex fructibus. Fructus enim et opera inventa pro veritate philosophiarum velut sponsores et fidejussores sunt.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "ディープフェイク対策、検知AIと来歴情報をどう組み合わせるか Inter BEE 2026講演レポート - 株式会社インプレス",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVYXM3SEt4cThGb0xoZWxoWDhqdnVqVjc4OUl0WEVCMTNfT2tzai1hRk1PRVgxMjRtTEJsRWV4dXVUMjVMbmd4RTZpd2ctNVdWcFhuRjlFTEg0WFBMeTFPUnQxSQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "NO1.73",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-24T11:00:42.273458+00:00",
-    "publish_at": "2026-11-24T23:17:00+00:00",
-    "timestamp": "2026-11-24T23:17:00+00:00"
-  },
-  {
-    "id": "ed3d5fc12788",
-    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94cmZyZlRBSTlrbW5McjFxRFhQdGFvMVN5RUNvS2Q4RE9wcjNhbjJWbk9BOThrdmZiblgyeko4cFkyVFMwNG1UblVva0gyNGlVaXlWMUptMlJrcXhaV193ek1fZkFQbldEb2dDbTIwOWtHZHJM?oc=5\n株式会社EMOLVAは、政治SNS特有の3つの壁に対応する独自戦略を共有し、期間限定でプログラムを開始するという。\n「多く問う者は、多く学び、そして多く人を満足させる。」\n『随筆集』第32篇「談論について」",
-    "original": "… he that questioneth much, shall learn much, and content much …",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "株式会社EMOLVAが政治家・政党向けの「SNS活用・個別相談プログラム」を期間限定で開始｜公職選挙法・炎上リスクなど“政治SNS特有の3つの壁”に対応する独自戦略を共有 - Excite エキサイト",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94cmZyZlRBSTlrbW5McjFxRFhQdGFvMVN5RUNvS2Q4RE9wcjNhbjJWbk9BOThrdmZiblgyeko4cFkyVFMwNG1UblVva0gyNGlVaXlWMUptMlJrcXhaV193ek1fZkFQbldEb2dDbTIwOWtHZHJM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E32c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-24T02:14:20.484234+00:00",
-    "publish_at": "2026-11-24T20:17:00+00:00",
-    "timestamp": "2026-11-24T20:17:00+00:00"
   }
 ]
