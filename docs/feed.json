@@ -1,5 +1,90 @@
 [
   {
+    "id": "8da5bf542566",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQk9fS2RqaHZwQW5KZDJNTElHdDE2SzlONk9MaGxFbmdRelk1Q213RGNBc1Y5dmg1QThmdmYyUENLVnd1Zk9KY2VTYzVhb3pJWFA3aG1tdmwxLTQwZ0tlWGZaajl5aXg0MHdFeQ?oc=5\nロシアは最新鋭の原子力潜水艦ペルミを極東に配備し、初の極超音速弾を常備する態勢に入ったという。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "ロシア最新鋭原子力潜水艦ペルミ、極東に配備 初の極超音速弾常備 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQk9fS2RqaHZwQW5KZDJNTElHdDE2SzlONk9MaGxFbmdRelk1Q213RGNBc1Y5dmg1QThmdmYyUENLVnd1Zk9KY2VTYzVhb3pJWFA3aG1tdmwxLTQwZ0tlWGZaajl5aXg0MHdFeQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "economia"
+    ],
+    "quote_id": "P03c",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-29T18:37:50.935757+00:00",
+    "publish_at": "2026-11-30T18:17:00+00:00",
+    "timestamp": "2026-11-30T18:17:00+00:00"
+  },
+  {
+    "id": "29df6191540d",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUFVlZWhmY1UyNVRINHpwMXZTa0pjSUFwOGNmMUk0XzEwU3R0bV83S1FhS29NUnlONy1mZEVMWXp0Y3R3cUZZV182QmZ1eGZXaTQwTHFaUER5TkcyRkdELUpFQXpUSC0yWjhsOQ?oc=5\nウクライナがクリミア橋を完全に破壊する計画を立てていると英報道が伝えた。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "ウクライナ、クリミア橋の完全破壊計画 英報道 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUFVlZWhmY1UyNVRINHpwMXZTa0pjSUFwOGNmMUk0XzEwU3R0bV83S1FhS29NUnlONy1mZEVMWXp0Y3R3cUZZV182QmZ1eGZXaTQwTHFaUER5TkcyRkdELUpFQXpUSC0yWjhsOQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "D3.40",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-29T18:33:48.421811+00:00",
+    "publish_at": "2026-11-30T15:17:00+00:00",
+    "timestamp": "2026-11-30T15:17:00+00:00"
+  },
+  {
+    "id": "c130ed9723ae",
+    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nbWdsb1ptRVBaTFktQ0xxNHRJLUt1dkpTemlyZ2ExbEZmVG90UGdoT0JMS0hJMG9qWEVkVG5sYS1fNWMyZEk5STgwc0FKQWFpUnZ2SmNVU2E3VlhTZ2VKeUp6RQ?oc=5\n米空軍の中核システム『クラウドワン』が不正侵入を受け、被害の全容を把握するよう急いでいると報道された。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "米空軍の中核システム「クラウドワン」に不正侵入 被害の全容把握急ぐ―報道：時事ドットコム - 時事ドットコム",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nbWdsb1ptRVBaTFktQ0xxNHRJLUt1dkpTemlyZ2ExbEZmVG90UGdoT0JMS0hJMG9qWEVkVG5sYS1fNWMyZEk5STgwc0FKQWFpUnZ2SmNVU2E3VlhTZ2VKeUp6RQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore"
+    ],
+    "quote_id": "P19a",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-29T18:05:35.601948+00:00",
+    "publish_at": "2026-11-30T12:17:00+00:00",
+    "timestamp": "2026-11-30T12:17:00+00:00"
+  },
+  {
+    "id": "6373e982c753",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyRU1EU2tCWWRBZllSNDhURWV2dTRReHdud1ZTd2NVRm5nU2lXQTVpSHM5UENmY1VXOHdRbU9teGdrZ1pxdGxyX1ZaeXdHaGF6REU5OFJTdTRJX1BCVjRBSHpZSmszeTU4QU9EMk15S0h3V1FZRXZDWXpLUXIwTEU?oc=5\nウクライナは兵器国産化を進めており、世界各国でアメリカへの依存を脱する動きが広がっているという。\n「自らの力に拠らぬ権勢の名声ほど、脆く不安定なものはない。」\n『君主論 cap.XIII』",
+    "theme": "guerra",
+    "score": 22,
+    "source": "Google News 国際(World)",
+    "source_title": "兵器国産化を進めるウクライナ 世界各国に広がる「脱・アメリカ依存」膨らむ軍事費が教育・年金など内政予算を逼迫 大国依存から脱した国際秩序とは…（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyRU1EU2tCWWRBZllSNDhURWV2dTRReHdud1ZTd2NVRm5nU2lXQTVpSHM5UENmY1VXOHdRbU9teGdrZ1pxdGxyX1ZaeXdHaGF6REU5OFJTdTRJX1BCVjRBSHpZSmszeTU4QU9EMk15S0h3V1FZRXZDWXpLUXIwTEU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "imperi_declino",
+      "popolo_principe",
+      "armi_proprie"
+    ],
+    "quote_id": "P13c",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-29T17:51:22.647710+00:00",
+    "publish_at": "2026-11-30T09:17:00+00:00",
+    "timestamp": "2026-11-30T09:17:00+00:00"
+  },
+  {
     "id": "da2537f14caf",
     "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VGRWOTgwVkxkVnE5N0ZiVXBKbnR0ZkxpSFhTbGh4blNOU3hOaWN5YkppTU94Z3R5TTMzbEl3eFJ6NHIxN3dPLTU3WS1PQW5qQndfWG5wMVAwYm9CVktZc0lxMWdYOW5lTFh5aA?oc=5\nイランがスターリンクを利用し、3月の中東の米軍基地攻撃を行ったと米報道が伝えた。\n「君主たる者、やむを得ぬ場合を除き、他国を攻めるために己より強大な者と手を組んではならぬ。勝てば、汝はその者の虜囚となるからだ。」\n『君主論 cap.XXI』",
     "theme": "guerra",
@@ -674,84 +759,5 @@
     "generated_at": "2026-11-25T23:23:40.425238+00:00",
     "publish_at": "2026-11-26T03:17:00+00:00",
     "timestamp": "2026-11-26T03:17:00+00:00"
-  },
-  {
-    "id": "a3ca6fc0c708",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYjhzdFF6ZVZfTDRSYVBfREktenROVzZ3bU5EVTd6Z1A5MnZ2ZjNET1BWWS1EdUQ4SXZkLUF6a3czS3hnWEV6bEgxN1dCYjVUUW1SVWFGNjBiOWNKN1FzTlpMSUtYclM3MHBtRGQ3YTk2cGJKYllEb0E2ODZDQlU?oc=5\nロシアは英元首相が提案したウクライナへの外国部隊展開を拒否し、その提案に反発を示しているという。\n「君主たる者、やむを得ぬ場合を除き、他国を攻めるために己より強大な者と手を組んではならぬ。勝てば、汝はその者の虜囚となるからだ。」\n『君主論 cap.XXI』",
-    "theme": "guerra",
-    "score": 11,
-    "source": "Google News 国際(World)",
-    "source_title": "ロシア、ウクライナへの外国部隊展開拒否 英元首相の提案に反発（ロイター） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYjhzdFF6ZVZfTDRSYVBfREktenROVzZ3bU5EVTd6Z1A5MnZ2ZjNET1BWWS1EdUQ4SXZkLUF6a3czS3hnWEV6bEgxN1dCYjVUUW1SVWFGNjBiOWNKN1FzTlpMSUtYclM3MHBtRGQ3YTk2cGJKYllEb0E2ODZDQlU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "AD1",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-25T22:32:44.972761+00:00",
-    "publish_at": "2026-11-26T00:17:00+00:00",
-    "timestamp": "2026-11-26T00:17:00+00:00"
-  },
-  {
-    "id": "29b4036158d1",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51ZW5qVndXblhrWUluVU5ORHNXWW5vWkhNYktGVEcweEpRdkkxQXIyR1FRUVFSSEpNeFRsOHFwUTdmbjNkakhRekxQb0JzT1B5UHFCT2dvbGdpUFMzWll3YU50MjB0NHNpQjlWVUVYTGZSNEpwb1E?oc=5\n北朝鮮はスイス代表を呼び出し、平壌の拠点を閉鎖するよう要求したという。\n「賢慮ある君主は、信義を守ることが己に不利益となるとき、これを守ってはならぬし、守るべきでもない。」\n『君主論 cap.XVIII』",
-    "theme": "inganno_simulazione",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "北朝鮮がスイス代表呼び出し、平壌の拠点閉鎖要求 「制裁は敵対行為」 - 産経ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51ZW5qVndXblhrWUluVU5ORHNXWW5vWkhNYktGVEcweEpRdkkxQXIyR1FRUVFSSEpNeFRsOHFwUTdmbjNkakhRekxQb0JzT1B5UHFCT2dvbGdpUFMzWll3YU50MjB0NHNpQjlWVUVYTGZSNEpwb1E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione",
-      "economia",
-      "necessita"
-    ],
-    "quote_id": "IS2",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-25T13:23:31.270750+00:00",
-    "publish_at": "2026-11-25T21:17:00+00:00",
-    "timestamp": "2026-11-25T21:17:00+00:00"
-  },
-  {
-    "id": "66fd9ee9f66d",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoaEhwSUxDREhCWnNNYUlDeVhGcWhwWTlKTV90OWFLZElWNlRjUHhtLXpITVc4OF9YVy16bWI0ZXBlekwtVzFGYzlGZWcyR1lDd3dCTklQbVJLbG1KeXNkVlNNNXZWQmZGdk1WWkQ2WWZ0TDdGdlZOUnRFaHZ0NXc?oc=5\nイエメン軍は暫定首都アデンを制圧されないとし、フーシ派が約60キロまで接近した。\n「敵が是が非でも決戦を挑んでくるとき、指揮官はそれを避けることはできぬ。」\n『リウィウス論 III.10』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "イエメン軍、暫定首都アデンは「制圧されない」 フーシ派が約60キロまで接近も（ロイター） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoaEhwSUxDREhCWnNNYUlDeVhGcWhwWTlKTV90OWFLZElWNlRjUHhtLXpITVc4OF9YVy16bWI0ZXBlekwtVzFGYzlGZWcyR1lDd3dCTklQbVJLbG1KeXNkVlNNNXZWQmZGdk1WWkQ2WWZ0TDdGdlZOUnRFaHZ0NXc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D3.10",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-25T04:07:51.681621+00:00",
-    "publish_at": "2026-11-25T18:17:00+00:00",
-    "timestamp": "2026-11-25T18:17:00+00:00"
-  },
-  {
-    "id": "7ea1e0560ca5",
-    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uYW5GcVJtRjg4UG9KS3B5eDhQeGdyQks3ZEV0UDJrYjBFd2E4cEJRMi1JaXlGX0FmLUhHX01xZjlqSEhYZEdrZ2FBQ2FZUVdqbHIzWmc5QnJWN0o1dHEtbtIBZkFVX3lxTFBEZWM0NklBNlNEZ3dtX3FlaVBwRkJTbzNBOU1WY3FrXzl2bDJZcVhIWW9rUVVOU2VSNTBYT2N1WENza2xLVFFfbXVKSkkybW9WM3YtVExxN1J3ejI3UlJUM3VfNmhhUQ?oc=5\nウクライナでの戦争が拡大し、リビア海域でロシア艦船が攻撃されたことが分かった。\n「災いが国家の内に、あるいは国家に対して大きく育ってしまったなら、正面からぶつかるより、時間を稼いで凌ぐ方が賢明である。」\n『リウィウス論 I.33』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナでの戦争が拡大、リビア海域でのロシア艦船攻撃から分かること - BBC",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uYW5GcVJtRjg4UG9KS3B5eDhQeGdyQks3ZEV0UDJrYjBFd2E4cEJRMi1JaXlGX0FmLUhHX01xZjlqSEhYZEdrZ2FBQ2FZUVdqbHIzWmc5QnJWN0o1dHEtbtIBZkFVX3lxTFBEZWM0NklBNlNEZ3dtX3FlaVBwRkJTbzNBOU1WY3FrXzl2bDJZcVhIWW9rUVVOU2VSNTBYT2N1WENza2xLVFFfbXVKSkkybW9WM3YtVExxN1J3ejI3UlJUM3VfNmhhUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D1.33",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-24T17:56:33.397603+00:00",
-    "publish_at": "2026-11-25T15:17:00+00:00",
-    "timestamp": "2026-11-25T15:17:00+00:00"
   }
 ]
