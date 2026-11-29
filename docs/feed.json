@@ -1,5 +1,48 @@
 [
   {
+    "id": "da2537f14caf",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VGRWOTgwVkxkVnE5N0ZiVXBKbnR0ZkxpSFhTbGh4blNOU3hOaWN5YkppTU94Z3R5TTMzbEl3eFJ6NHIxN3dPLTU3WS1PQW5qQndfWG5wMVAwYm9CVktZc0lxMWdYOW5lTFh5aA?oc=5\nイランがスターリンクを利用し、3月の中東の米軍基地攻撃を行ったと米報道が伝えた。\n「君主たる者、やむを得ぬ場合を除き、他国を攻めるために己より強大な者と手を組んではならぬ。勝てば、汝はその者の虜囚となるからだ。」\n『君主論 cap.XXI』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 中東",
+    "source_title": "イランがスターリンク利用、3月の中東の米軍基地攻撃で 米報道 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VGRWOTgwVkxkVnE5N0ZiVXBKbnR0ZkxpSFhTbGh4blNOU3hOaWN5YkppTU94Z3R5TTMzbEl3eFJ6NHIxN3dPLTU3WS1PQW5qQndfWG5wMVAwYm9CVktZc0lxMWdYOW5lTFh5aA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "economia"
+    ],
+    "quote_id": "AD1",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-29T09:07:09.566373+00:00",
+    "publish_at": "2026-11-30T06:17:00+00:00",
+    "timestamp": "2026-11-30T06:17:00+00:00"
+  },
+  {
+    "id": "a5850ceeb303",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85eWYxZlRWejhGMERXU182ZV9KM2htQ0YxamdvLTNoNEcxcWdqOHc1ZkhiOWduOGQ3OUlyc3FaaFNleV9zNVhSX1gyRjRiOEI0bHJLZjFxZ2VyZ18xUHhrQk93NHJJUmt2emxuaA?oc=5\n米国防総省は空軍へのサイバー攻撃を受け、全てのシステムを維持する方針を明らかにしたという。\n「新旧を問わず、あらゆる国家の主たる土台は、良き法と良き軍備である。」\n『君主論 cap.XII』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 国際(World)",
+    "source_title": "米国防総省「全てのシステム維持」 空軍へのサイバー攻撃受け - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85eWYxZlRWejhGMERXU182ZV9KM2htQ0YxamdvLTNoNEcxcWdqOHc1ZkhiOWduOGQ3OUlyc3FaaFNleV9zNVhSX1gyRjRiOEI0bHJLZjFxZ2VyZ18xUHhrQk93NHJJUmt2emxuaA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "economia",
+      "armi_proprie"
+    ],
+    "quote_id": "P12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-29T09:02:26.216916+00:00",
+    "publish_at": "2026-11-30T03:17:00+00:00",
+    "timestamp": "2026-11-30T03:17:00+00:00"
+  },
+  {
     "id": "27362dcb6383",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfOTRvOW55bkRualpGU29rREdNYWF3SXhlajNDOVpPRzRKVE1ocW9BNnJSYzJ1X05HY0h3NDJLY1liLXA0ODF2Y0JtXzdYMlZmVFRIRGpiSDZxZ0hhbjV3VG0tU3JGUnVaOGRsWnYzVkE2SlJTQnZscU9wRjBNS00?oc=5\nウクライナがロシア船を攻撃し、その船は北朝鮮からの武器輸送を行っていた。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
     "theme": "guerra",
@@ -710,46 +753,5 @@
     "generated_at": "2026-11-24T17:56:33.397603+00:00",
     "publish_at": "2026-11-25T15:17:00+00:00",
     "timestamp": "2026-11-25T15:17:00+00:00"
-  },
-  {
-    "id": "26c9f6374ff4",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KWjR5dmNyUUo1V1B4NmRLdFFNWWdWdWhkOWV0OFJaUFFPLVhnSHNiZy1zVXhJdWRCNEJKVTEzWE92Nlg0dlVCUFZOVGp1YzQ4TW5WQURZeVZ5RGlBMkZrakI2cV9peEZsS2hNQ1ZmN3lqaXF6VGxoa2NVRWJxZWc?oc=5\nウクライナがロシア艦船をドローンで攻撃したことは、動画や衛星画像から明らかになっているという。\n「尋常な手段では決して得られぬものも、勢いと大胆さによってしばしば得られる。」\n『リウィウス論 III.44』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナがロシア艦船をドローン攻撃、動画や衛星画像で分かること（BBC News） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KWjR5dmNyUUo1V1B4NmRLdFFNWWdWdWhkOWV0OFJaUFFPLVhnSHNiZy1zVXhJdWRCNEJKVTEzWE92Nlg0dlVCUFZOVGp1YzQ4TW5WQURZeVZ5RGlBMkZrakI2cV9peEZsS2hNQ1ZmN3lqaXF6VGxoa2NVRWJxZWc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia"
-    ],
-    "quote_id": "D3.44",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-24T17:48:22.730890+00:00",
-    "publish_at": "2026-11-25T12:17:00+00:00",
-    "timestamp": "2026-11-25T12:17:00+00:00"
-  },
-  {
-    "id": "a78b194dc55b",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkE2WkZGN014SzlMQk1VSjloQ3BNblphVzJzWGZuUG1NczlKbndwdU1PUnBwNnczREhGYXEyWFVSWllCLXN3TVk1QnoyX1lacnFmcjBMbXhPN3VpVGE3ZHJFMFAtSEM5anVoNGpLeUNwWVpRVEpsbEpDNG5tNTZWUHF0Wm9mUk0?oc=5\nイランの外務省報道官は、米国による海上封鎖に対し『あらゆる手段』で対抗すると表明した。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
-    "theme": "guerra",
-    "score": 22,
-    "source": "Google News 国際(World)",
-    "source_title": "イラン、「あらゆる手段」で米海上封鎖に対抗＝外務省報道官 | ロイター - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkE2WkZGN014SzlMQk1VSjloQ3BNblphVzJzWGZuUG1NczlKbndwdU1PUnBwNnczREhGYXEyWFVSWllCLXN3TVk1QnoyX1lacnFmcjBMbXhPN3VpVGE3ZHJFMFAtSEM5anVoNGpLeUNwWVpRVEpsbEpDNG5tNTZWUHF0Wm9mUk0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D3.40",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-24T17:43:00.861599+00:00",
-    "publish_at": "2026-11-25T09:17:00+00:00",
-    "timestamp": "2026-11-25T09:17:00+00:00"
   }
 ]
