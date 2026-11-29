@@ -1,5 +1,41 @@
 [
   {
+    "id": "d47c03a1c3a8",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ta3JHUjl5YUlQN1daRW5PWHB1Rkp0TDlHbEV2TURJZkpxWW5icE1jbkVkUmxPaE9CbXg0empoa184VG9DMHRYZE85S3BfQ2hEakIwMjIzMGhYN0RiOFB1YzZrS2dzLUZ1TkVDbW1hRUFDSHJHbmJVYkx5SVBGNHc?oc=5\n『残業代はAからもらえ』と言うようになり、50代の所属長が部下を職場で孤立させたという。\n「人は自分を賃貸しする。その能力は自分のためではなく、仕える相手のためにある。」\n『エセー III.10「自分の意志を節約することについて」』",
+    "theme": "soi",
+    "score": 4,
+    "source": "Google News 検索 職場",
+    "source_title": "「残業代はＡからもらえ」部下を職場で孤立させるパワハラ 50代所属長を減給処分（福島テレビ） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ta3JHUjl5YUlQN1daRW5PWHB1Rkp0TDlHbEV2TURJZkpxWW5icE1jbkVkUmxPaE9CbXg0empoa184VG9DMHRYZE85S3BfQ2hEakIwMjIzMGhYN0RiOFB1YzZrS2dzLUZ1TkVDbW1hRUFDSHJHbmJVYkx5SVBGNHc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "III.10c",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-29T02:13:38.398792+00:00",
+    "publish_at": "2026-11-30T01:17:00+00:00",
+    "timestamp": "2026-11-30T01:17:00+00:00"
+  },
+  {
+    "id": "17b226a9c104",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BRjl0alAyT1EwTW5iOGZadVlWeUdRWU5wMnYwN0tUdGNObElQWUNDOXhLUXRZYmFNUWxmRDZFVmVMTEYtcVpzZ3pBODRwUUZMVFpwOVJ5eDhIYzZPZjB5eU8yOWk1RE4wLU1rMHdva0hSeXNWTUppcjh2UmFHaWc?oc=5\nドラマ『救命病棟24時』で江口洋介が演じる進藤は、祖母の延命治療をするか選択を迫られるという。\n「我々は死を案じて生をかき乱し、生を案じて死をかき乱す。」\n『エセー III.12「人相について」』",
+    "theme": "medecine",
+    "score": 6,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "江口洋介“進藤”、祖母の延命治療をするか選択を迫られる杏花“畦地”に言葉を掛ける＜救命病棟24時＞（WEBザテレビジョン） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BRjl0alAyT1EwTW5iOGZadVlWeUdRWU5wMnYwN0tUdGNObElQWUNDOXhLUXRZYmFNUWxmRDZFVmVMTEYtcVpzZ3pBODRwUUZMVFpwOVJ5eDhIYzZPZjB5eU8yOWk1RE4wLU1rMHdva0hSeXNWTUppcjh2UmFHaWc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine"
+    ],
+    "quote_id": "III.12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-29T02:07:58.396331+00:00",
+    "publish_at": "2026-11-29T22:17:00+00:00",
+    "timestamp": "2026-11-29T22:17:00+00:00"
+  },
+  {
     "id": "774498b0389e",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zMEhreVdNQzYyQ2NQWUF2VE5GRmotWm5CaDZnYjkxd2swcVhWWTA2MTUtQmdFRmhsd2U4dVlONmtRZWMxU0J5c2x2VjlEVGplZTFfS0RZbXRBUGtjTWpPYnIwNjc0LVFZbl9OcFdZNU4yTUExNWduNnVvWTJEUnM?oc=5\n常盤動物園協会は駐車場の使用料として120万円を受け取ったまま未処理で保管しており、私的流用は確認されていないという。\n「市長とモンテーニュとは、いつもはっきり分かたれた二人であった。」\n『エセー III.10「自分の意志を節約することについて」』",
     "theme": "autrui",
@@ -674,44 +710,5 @@
     "generated_at": "2026-11-24T11:20:07.168127+00:00",
     "publish_at": "2026-11-25T10:17:00+00:00",
     "timestamp": "2026-11-25T10:17:00+00:00"
-  },
-  {
-    "id": "3e93a674b5e8",
-    "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5ZjRXdk4zMWRfdVJReDJoTVhMTVM1VWJnTktONjdfSU5mS3ROM1RjRDJMZ29jUURSdDlCdHUzbm9tWm8wSEpMVWpYeGRPTGIzT190T2tUVE9XcXdQQkdmU082bERXRFdqVFdmQzBwTdIBb0FVX3lxTFB5ZjRXdk4zMWRfdVJReDJoTVhMTVM1VWJnTktONjdfSU5mS3ROM1RjRDJMZ29jUURSdDlCdHUzbm9tWm8wSEpMVWpYeGRPTGIzT190T2tUVE9XcXdQQkdmU082bERXRFdqVFdmQzBwTQ?oc=5\n『犯罪捜査官』を名乗った42歳の無職の男に、少年宅侵入で実刑判決が出たという。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "「犯罪捜査官」を名乗った42歳無職の男に“拘禁刑8か月”の実刑判決…「ネット私刑」で晒された少年宅に侵入した“身勝手な理由” - Infoseek",
-    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5ZjRXdk4zMWRfdVJReDJoTVhMTVM1VWJnTktONjdfSU5mS3ROM1RjRDJMZ29jUURSdDlCdHUzbm9tWm8wSEpMVWpYeGRPTGIzT190T2tUVE9XcXdQQkdmU082bERXRFdqVFdmQzBwTdIBb0FVX3lxTFB5ZjRXdk4zMWRfdVJReDJoTVhMTVM1VWJnTktONjdfSU5mS3ROM1RjRDJMZ29jUURSdDlCdHUzbm9tWm8wSEpMVWpYeGRPTGIzT190T2tUVE9XcXdQQkdmU082bERXRFdqVFdmQzBwTQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "opinion"
-    ],
-    "quote_id": "II.11b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-24T11:08:16.829945+00:00",
-    "publish_at": "2026-11-25T07:17:00+00:00",
-    "timestamp": "2026-11-25T07:17:00+00:00"
-  },
-  {
-    "id": "0bbd49a200af",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOajdnU29DSVNscXc4Z00tNzZBMHhlZjZCSTByMkhGeGt4aEtUUG0weUxkSDctRjFGd2F4YXVwV3NKeGJRRFM3RGo1bVNsV21ZUTBQcVNQUEh3dFNmc05GekhJVVZGemhGdGlkM0diME94UUptVDFqOUp2d3ZoZklsZ0UwS1p6bVk?oc=5\n安平町で常識を覆す新しい学校がみらいを作り出す独自の仕掛けを見せているという。\n「そこから何を学ぶべきか。二つの説のどちらが正しいかに心を煩わすには及ばぬ、ということではないか。千年後に第三の説が現れて、先の二つを覆さぬと誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
-    "theme": "savoir",
-    "score": 8,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "教育でみらいを作る安平町 常識を覆す“新しい学校” 移住者呼び込む独自の仕掛けとは - 日テレNEWS NNN",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOajdnU29DSVNscXc4Z00tNzZBMHhlZjZCSTByMkhGeGt4aEtUUG0weUxkSDctRjFGd2F4YXVwV3NKeGJRRFM3RGo1bVNsV21ZUTBQcVNQUEh3dFNmc05GekhJVVZGemhGdGlkM0diME94UUptVDFqOUp2d3ZoZklsZ0UwS1p6bVk?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "coutume",
-      "nouveaute"
-    ],
-    "quote_id": "II.12f",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-24T11:03:48.561499+00:00",
-    "publish_at": "2026-11-25T04:17:00+00:00",
-    "timestamp": "2026-11-25T04:17:00+00:00"
   }
 ]
