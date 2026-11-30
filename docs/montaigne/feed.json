@@ -1,5 +1,43 @@
 [
   {
+    "id": "9686e922d561",
+    "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43b24zQ2hVVC05T21yLUhNX0E2X2RGS3pxSjZJZzB4XzJ0Wl9XZ28zZjB2empJbU03dzRLUzljRE1yQ0NKUU03VmJWY0M?oc=5\n将来、孤独な老後を迎える人の特徴やワースト1が明らかになったという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
+    "theme": "soi",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "将来、「孤独な老後を迎える」人の特徴・ワースト1 | 夢をかなえる 勉強の地図 - ダイヤモンド・オンライン",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43b24zQ2hVVC05T21yLUhNX0E2X2RGS3pxSjZJZzB4XzJ0Wl9XZ28zZjB2empJbU03dzRLUzljRE1yQ0NKUU03VmJWY0M?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "I.3",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T01:34:08.473646+00:00",
+    "publish_at": "2026-12-01T01:17:00+00:00",
+    "timestamp": "2026-12-01T01:17:00+00:00"
+  },
+  {
+    "id": "354e73f999cf",
+    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wRlJxeEdiUFE4dGpVclppWDBGNTJHT1dGTXdldkoySUN3V3ctMlcxNkNScTlmT1hzdDJreEdsSTRncXBrcGR6UFJyY0Ziei1mUGVFTUFmakpPb09rck5oTWQtRFNKdw?oc=5\nいじめや暴力行為が過去最多となり、教育業界では生成AIに関する指針の改訂が進むという。\n「人間の理性は、両刃の危険な剣である。」\n『エセー II.17「うぬぼれについて」』",
+    "theme": "cruaute",
+    "score": 13,
+    "source": "Google News 検索 教育",
+    "source_title": "いじめ・暴力行為が過去最多、生成AI指針の改訂へ…教育業界ニュースまとめ読み - リセマム",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wRlJxeEdiUFE4dGpVclppWDBGNTJHT1dGTXdldkoySUN3V3ctMlcxNkNScTlmT1hzdDJreEdsSTRncXBrcGR6UFJyY0Ziei1mUGVFTUFmakpPb09rck5oTWQtRFNKdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "savoir",
+      "presomption"
+    ],
+    "quote_id": "II.17d",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T01:29:49.673903+00:00",
+    "publish_at": "2026-11-30T22:17:00+00:00",
+    "timestamp": "2026-11-30T22:17:00+00:00"
+  },
+  {
     "id": "de549cdaafeb",
     "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGOGRRTmFmcXpWeVNwUkZrOVZDWlEwR1FLYjl2bGJXX2ZZamk3akhwZDlieVRBaHZEcWtvckNYaFlKLTMyRE5hend4alpadTloSzRfVldmbjgzUQ?oc=5\n知的障害者スポーツ大会のコーチとして選手のサポートをする忠鉢真樹さんは、偏見なくしたいと願っているという。\n「世界は探究の学校にすぎない。的を射止めた者ではなく、最も見事な走りを見せた者が勝つのだ。」\n『エセー III.8「談論の術について」』",
     "theme": "inconstance",
@@ -663,41 +701,5 @@
     "generated_at": "2026-11-25T15:45:32.125433+00:00",
     "publish_at": "2026-11-26T10:17:00+00:00",
     "timestamp": "2026-11-26T10:17:00+00:00"
-  },
-  {
-    "id": "0bf022cec6c6",
-    "text": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rTVF6Vnp2S0otNlJkRFczS00xdGtUYTZ4S1BJSURwUmNwcUFmUlRpbElCS0V5UnpWdHdzd2dXUUFHejBQcUJPbF9YS1NLRUVleEZrTFg4Y0lVRHhwYzFJNURjVzVHcWdCS204REtOb1F2Z2NpQTMxYlVKRQ?oc=5\n無臭元工業が東北大と共同研究を開始し、下水道管路の延命保全を行うという。\n「死をあらかじめ思うことは、自由をあらかじめ思うことである。死ぬことを学んだ者は、隷従することを忘れたのだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "savoir",
-    "score": 8,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "無臭元工業 下水道管路の延命保全へ 東北大と共同研究を開始 - 環境新聞オンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rTVF6Vnp2S0otNlJkRFczS00xdGtUYTZ4S1BJSURwUmNwcUFmUlRpbElCS0V5UnpWdHdzd2dXUUFHejBQcUJPbF9YS1NLRUVleEZrTFg4Y0lVRHhwYzFJNURjVzVHcWdCS204REtOb1F2Z2NpQTMxYlVKRQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "I.20b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-25T15:41:45.441576+00:00",
-    "publish_at": "2026-11-26T07:17:00+00:00",
-    "timestamp": "2026-11-26T07:17:00+00:00"
-  },
-  {
-    "id": "41a6b0d5df48",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BQnNYYzNnTkxlTnBfdG9TeTAxRkRCb0FRQkxyRXd5dVlCeUtmenVNUlhDSGlvaHlvS0h6VkJ6TWlTZm1ZOUlTdmlTNkhUVEotdW1wSDhYV0p2TDhjT25qTF9wWm1ZVVBydzNwbFYyOWlJMWpIYTBjZExjR2NTTUU?oc=5\n目黒蓮が挑んだ孤独な戦いを報じ、SHOGUN2の真田広之がハリウッドと日本の仲間と名作を通じて築いた絆について触れた。\n「人間ほど人づきあいを損ない、しかも人づきあいを求めるものはない。前者はその悪徳により、後者はその本性による。」\n『エセー I.39「孤独について」』",
-    "theme": "soi",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "目黒蓮が挑んだ孤独な戦い!『SHOGUN2』真田広之がハリウッド、そして日本の仲間と名作を通じて築いた絆（双葉社 THE CHANGE） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BQnNYYzNnTkxlTnBfdG9TeTAxRkRCb0FRQkxyRXd5dVlCeUtmenVNUlhDSGlvaHlvS0h6VkJ6TWlTZm1ZOUlTdmlTNkhUVEotdW1wSDhYV0p2TDhjT25qTF9wWm1ZVVBydzNwbFYyOWlJMWpIYTBjZExjR2NTTUU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "I.39c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-25T04:36:21.460275+00:00",
-    "publish_at": "2026-11-26T04:17:00+00:00",
-    "timestamp": "2026-11-26T04:17:00+00:00"
   }
 ]
