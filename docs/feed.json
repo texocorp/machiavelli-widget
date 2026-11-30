@@ -1,5 +1,84 @@
 [
   {
+    "id": "5653334c4ca8",
+    "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4MWxyZzJsMnE3anBESjZjeWxkeFpZQmRIMjlTb2JpYzViQ3A2QTBScGRBNUVQU0M2UlhuZGQ1OGk2R3dNZTUwMUZqQ0JIMm5hSklvYWVMd29HdV9jOWFMU3RHaWo5RFVSWEEwdHEyOA?oc=5\nウクライナ軍はロシアの合成ゴム工場を攻撃したと表明し、ミサイル用固体推進剤の関連施設に手をつけたという。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ウクライナ軍、ロシアの合成ゴム工場を攻撃と表明 ミサイル用固体推進剤の関連施設 - NOVAIST",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4MWxyZzJsMnE3anBESjZjeWxkeFpZQmRIMjlTb2JpYzViQ3A2QTBScGRBNUVQU0M2UlhuZGQ1OGk2R3dNZTUwMUZqQ0JIMm5hSklvYWVMd29HdV9jOWFMU3RHaWo5RFVSWEEwdHEyOA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "FV2",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T08:55:05.075798+00:00",
+    "publish_at": "2026-12-01T06:17:00+00:00",
+    "timestamp": "2026-12-01T06:17:00+00:00"
+  },
+  {
+    "id": "609fe7dcd886",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmekx2M3I2T1Z2UnNpQUtXLVZLclFsZ2VBVkpUR2YzLUZVVEFnaUdsdmx4amZBVEpYVzlXWmpLMTNGV0F3MUNvcEd3bmNZdmEtaHJBLS1qYU5teHY0elhxck9memR3UU1NOWJMaVFBTS01N2c0Rld5SzhGNkktYnM?oc=5\nロシアがウクライナから連れ去った子どもは3万8000人を超え、再教育や軍事訓練の対象となっていることが報告書で示された。\n「力ずくでさせられた約束は、守るべきものではない。」\n『リウィウス論 III.42』",
+    "theme": "alleanze_dipendenza",
+    "score": 14,
+    "source": "Google News 国際(World)",
+    "source_title": "ロシアがウクライナから連れ去った子どもは3万8000人超、再教育や軍事訓練の対象と報告書（CNN.co.jp） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmekx2M3I2T1Z2UnNpQUtXLVZLclFsZ2VBVkpUR2YzLUZVVEFnaUdsdmx4amZBVEpYVzlXWmpLMTNGV0F3MUNvcEd3bmNZdmEtaHJBLS1qYU5teHY0elhxck9memR3UU1NOWJMaVFBTS01N2c0Rld5SzhGNkktYnM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D3.42",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T08:40:49.448849+00:00",
+    "publish_at": "2026-12-01T03:17:00+00:00",
+    "timestamp": "2026-12-01T03:17:00+00:00"
+  },
+  {
+    "id": "7bcf7d9e2077",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EUk14dXBjV2JYOG9xdjczVVpoRHpqVkNrWTRvSFpjZjFsM3V5TGxCTVZOYkgyY0Z1WXc4Wjl3ZE5GWi1aZGNQWTZ1VFJoQU9IcnBBMjEzd1hjLWV3SDNVNXFCM2o1ZElOdzM4OTdOR0FDSVRydm1ScHBLcUFVZDg?oc=5\nイランは、米・イスラエルによる攻撃を受けた核施設の査察を受け入れることに条件をつけ、ＩＡＥＡに非難を求めているという。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 国際(World)",
+    "source_title": "イラン、米・イスラエルに攻撃された核施設の査察受け入れに条件…ＩＡＥＡに「非難」要求（読売新聞オンライン） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EUk14dXBjV2JYOG9xdjczVVpoRHpqVkNrWTRvSFpjZjFsM3V5TGxCTVZOYkgyY0Z1WXc4Wjl3ZE5GWi1aZGNQWTZ1VFJoQU9IcnBBMjEzd1hjLWV3SDNVNXFCM2o1ZElOdzM4OTdOR0FDSVRydm1ScHBLcUFVZDg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore"
+    ],
+    "quote_id": "D2.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T08:37:35.945013+00:00",
+    "publish_at": "2026-12-01T00:17:00+00:00",
+    "timestamp": "2026-12-01T00:17:00+00:00"
+  },
+  {
+    "id": "6dc0e3997dd0",
+    "text": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWRtUUtvLXpBd0hHZVJMMkNUd2FaeDMyNW84WWU1cTZuYVFLY0F5UjAzSWVtOWkwbTBLdk9sTE94V2pLMlA2VEVBTXdKTDU1c0cyUUdOVERVTi1SZVBSQ0xVd3pvVlRtVXNoMzZubTNiX01zWGlteDZ6WmNVV2RZem5XeTVuQTBHaWJQSkFzM0prd9IBlwFBVV95cUxNcWYtY1ZvbXVNaEd5VFVGcHNxclZYTlJWRUthREZPWW9sYUF0NTQ5UEE1WnljMGRVTVJDR0FpWExNN0VSXzRLVVc0MzdJc2pROVRTbmZhTXJzeEl3dUNMeEYyZldtZlZmcTIxUmdpWjVjMjBwUzBzQ1lxU0VyeEI2OFoydk53Z0NmNlRCUVNFLW4yT21BOXpn?oc=5\nパキスタン軍はサウジに部隊を派遣し、フーシ派による攻撃が続く状況での防衛強化を図っているという。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 国際(World)",
+    "source_title": "パキスタン軍、フーシ派の攻撃続くサウジに部隊派遣　防衛を強化 - ｄメニューニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWRtUUtvLXpBd0hHZVJMMkNUd2FaeDMyNW84WWU1cTZuYVFLY0F5UjAzSWVtOWkwbTBLdk9sTE94V2pLMlA2VEVBTXdKTDU1c0cyUUdOVERVTi1SZVBSQ0xVd3pvVlRtVXNoMzZubTNiX01zWGlteDZ6WmNVV2RZem5XeTVuQTBHaWJQSkFzM0prd9IBlwFBVV95cUxNcWYtY1ZvbXVNaEd5VFVGcHNxclZYTlJWRUthREZPWW9sYUF0NTQ5UEE1WnljMGRVTVJDR0FpWExNN0VSXzRLVVc0MzdJc2pROVRTbmZhTXJzeEl3dUNMeEYyZldtZlZmcTIxUmdpWjVjMjBwUzBzQ1lxU0VyeEI2OFoydk53Z0NmNlRCUVNFLW4yT21BOXpn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "AG6",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T08:32:56.496405+00:00",
+    "publish_at": "2026-11-30T21:17:00+00:00",
+    "timestamp": "2026-11-30T21:17:00+00:00"
+  },
+  {
     "id": "8da5bf542566",
     "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQk9fS2RqaHZwQW5KZDJNTElHdDE2SzlONk9MaGxFbmdRelk1Q213RGNBc1Y5dmg1QThmdmYyUENLVnd1Zk9KY2VTYzVhb3pJWFA3aG1tdmwxLTQwZ0tlWGZaajl5aXg0MHdFeQ?oc=5\nロシアは最新鋭の原子力潜水艦ペルミを極東に配備し、初の極超音速弾を常備する態勢に入ったという。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
     "theme": "guerra",
@@ -682,82 +761,5 @@
     "generated_at": "2026-11-26T05:57:52.621591+00:00",
     "publish_at": "2026-11-26T15:17:00+00:00",
     "timestamp": "2026-11-26T15:17:00+00:00"
-  },
-  {
-    "id": "fb9a8fe227b8",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03TEVMS1NKOTV2OHg5Rkt1SHo1eHFWWEVUWldPYlo0U3hXZFlTdVRQM2c5cEo3Vnd6WnZ1UDRjS19lNm9sMFRadVh4b2pUcXRCVHdNVkx1NUk4WlFnaFln?oc=5\n中国海警局の船2隻が沖縄の尖閣諸島沖で日本の領海に侵入した。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "沖縄 中国海警局の船2隻が尖閣諸島沖で日本の領海に侵入 - NHKニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03TEVMS1NKOTV2OHg5Rkt1SHo1eHFWWEVUWldPYlo0U3hXZFlTdVRQM2c5cEo3Vnd6WnZ1UDRjS19lNm9sMFRadVh4b2pUcXRCVHdNVkx1NUk4WlFnaFln?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "P03c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T05:46:32.005078+00:00",
-    "publish_at": "2026-11-26T12:17:00+00:00",
-    "timestamp": "2026-11-26T12:17:00+00:00"
-  },
-  {
-    "id": "f09a95036345",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aSWRWSkJ2cENLTHJUV0FmSmpGWHZfZjFldmJjclRxZ3E2bExQX1g2U1dEaU5lUGxsVWY1N3hVRkRQaUR5UVVLZHdid1JrYzU5bk5LUE1HVQ?oc=5\nロシアにはサイバー攻撃から流出した資料がBBCで報道され、ウクライナ侵攻で約50万人の死者が出たことが発覚した。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナ侵攻によりロシアは50万人近くの死者 サイバー攻撃から流出したロシア連邦統計局の資料で発覚 BBCが報道 - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aSWRWSkJ2cENLTHJUV0FmSmpGWHZfZjFldmJjclRxZ3E2bExQX1g2U1dEaU5lUGxsVWY1N3hVRkRQaUR5UVVLZHdid1JrYzU5bk5LUE1HVQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "P19a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T05:29:26.388257+00:00",
-    "publish_at": "2026-11-26T09:17:00+00:00",
-    "timestamp": "2026-11-26T09:17:00+00:00"
-  },
-  {
-    "id": "08eba57fc002",
-    "text": "https://www.aljazeera.com/news/2026/11/25/nigerias-tinubu-pledges-to-bring-peace-to-insurgency-hit-northeast-region?traffic_source=rss\nニジェールのティンブー大統領は、反乱に悩む国境地域へ平和をもたらすことを誓っているという。\n「外が安定していれば、陰謀に乱されぬ限り、内も常に安定しているものだ。」\n『君主論 cap.XIX』",
-    "theme": "guerra",
-    "score": 6,
-    "source": "Al Jazeera",
-    "source_title": "Nigeria’s Tinubu pledges to bring peace to rebellion-hit border region",
-    "source_title_ja": "ニジェールのティンブー大統領、反乱に悩む国境地域への平和をもたらすことを誓う",
-    "source_url": "https://www.aljazeera.com/news/2026/11/25/nigerias-tinubu-pledges-to-bring-peace-to-insurgency-hit-northeast-region?traffic_source=rss",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "P19b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T00:05:57.804165+00:00",
-    "publish_at": "2026-11-26T06:17:00+00:00",
-    "timestamp": "2026-11-26T06:17:00+00:00"
-  },
-  {
-    "id": "8db97c4087d0",
-    "text": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EMkFDaGE0TG9MLUEtTDRKUjZmcXJRZFVtWlhvdUFrSUhJMy1YUzlQa0I0SURYdW8tQWxTN2NwSFJaU2VydXlnVWxwalRrU3E2bXFRWmIyaXdEczdPazdCbFlsam5Qb2R1SU5QVV9GLTd5SXZZOGp4dUtwQ3hRUdIBgwFBVV95cUxPNi1ZcTF4NHdoZjlXYVJYMU9GWGJ3UjhBa3NET3lvaGVqRHZHXzBwV2xtMkNabFJKckRJNE9UcDF5TVB4d25Ta2QtZVFZT0htQzhwR0tjTEYwWF9QU0MxUm0wQVd3YnR2WDNMbWY0TmdCa0JhSmNQbW9kTUtGUS1xcHI0SQ?oc=5\nウクライナ軍はロシア主要空軍基地を攻撃し、5機の軍用機が損傷したと表明したという。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナ軍、ロシア主要空軍基地を攻撃　軍用機5機損傷と表明 - ｄメニューニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EMkFDaGE0TG9MLUEtTDRKUjZmcXJRZFVtWlhvdUFrSUhJMy1YUzlQa0I0SURYdW8tQWxTN2NwSFJaU2VydXlnVWxwalRrU3E2bXFRWmIyaXdEczdPazdCbFlsam5Qb2R1SU5QVV9GLTd5SXZZOGp4dUtwQ3hRUdIBgwFBVV95cUxPNi1ZcTF4NHdoZjlXYVJYMU9GWGJ3UjhBa3NET3lvaGVqRHZHXzBwV2xtMkNabFJKckRJNE9UcDF5TVB4d25Ta2QtZVFZT0htQzhwR0tjTEYwWF9QU0MxUm0wQVd3YnR2WDNMbWY0TmdCa0JhSmNQbW9kTUtGUS1xcHI0SQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "AP2",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-25T23:23:40.425238+00:00",
-    "publish_at": "2026-11-26T03:17:00+00:00",
-    "timestamp": "2026-11-26T03:17:00+00:00"
   }
 ]
