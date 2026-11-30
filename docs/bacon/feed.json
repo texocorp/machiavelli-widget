@@ -1,5 +1,47 @@
 [
   {
+    "id": "13c61bf95951",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84M2NfeG1YQlVPdWVnWE94Ty0xdlo0Ukx0NGRzSkoxcDRuVzBkVURzX0tYQllOZTdJRXRod1Z3S0tEdTlreHVMMHZuOHc0ZDVRRFg0dw?oc=5\n政府広報は『陰謀論』への入り口となるリスクを抱えているという。\n「迷信の主人は民衆であり、あらゆる迷信において、賢者が愚者に従う。」\n『随筆集』第17篇「迷信について」",
+    "original": "The master of superstition, is the people; and in all superstition, wise men follow fools …",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 8,
+    "source": "Google News 偽情報・言説",
+    "source_title": "政府広報が「陰謀論」への入り口になるリスク - Nippon.com",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84M2NfeG1YQlVPdWVnWE94Ty0xdlo0Ukx0NGRzSkoxcDRuVzBkVURzX0tYQllOZTdJRXRod1Z3S0tEdTlreHVMMHZuOHc0ZDVRRFg0dw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E17b",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T13:21:13.761502+00:00",
+    "publish_at": "2026-12-01T08:17:00+00:00",
+    "timestamp": "2026-12-01T08:17:00+00:00"
+  },
+  {
+    "id": "bbf9ff590dbb",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YYTcyQWw1TlR1YlQwV1hBem45ajQ0RGtSMUQwQnNqeklJYm9Geng2NW9xV3dXWDBpZ0ptaWk4UGVQbXZGeHlkc2FWMi11OWxaNGpvYVdOVzd5X3VUWGFIQ2hCRV9jODA?oc=5\n政府が根拠のない医療情報を過去に発信していたとされる陰謀論を唱えるユーチューバーを起用した。\n「必要なだけのことを知り、それでもなお自分は十分には知っていないと考えるほうが、十分に知っていると考えながら、必要なことを何一つ知らないよりもよい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム126",
+    "original": "Atque melius est scire quantum opus sit, et tamen nos non penitus scire putare, quam penitus scire nos putare, et tamen nil eorum quae opus est scire.",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "政府起用「陰謀論」ユーチューバー 根拠不明の医療情報、過去に発信 - 朝日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YYTcyQWw1TlR1YlQwV1hBem45ajQ0RGtSMUQwQnNqeklJYm9Geng2NW9xV3dXWDBpZ0ptaWk4UGVQbXZGeHlkc2FWMi11OWxaNGpvYVdOVzd5X3VUWGFIQ2hCRV9jODA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "experientia"
+    ],
+    "quote_id": "NO1.126",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T12:06:03.302908+00:00",
+    "publish_at": "2026-12-01T05:17:00+00:00",
+    "timestamp": "2026-12-01T05:17:00+00:00"
+  },
+  {
     "id": "a908f7941b12",
     "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XekkxSFdCVDY5UkVxMVJxYVRmQ3FpZ25VMmFZMUxlTU96T2RvOE1lS0xTa1FmU043UV9TWFRhN21GWGZoNk9zbGVZRnJ3aW91VjYwV29STllGV0RCTk5nMU1leVYtYlZE?oc=5\n毎日新聞は「高市内閣支持41％ 不支持は45％で逆転 毎日新聞世論調査」と報じた。\n「政治の事柄においては、よい方への変化でさえ、混乱を招くゆえに疑われる。政治は論証にではなく、権威と同意と評判と意見とに拠って立つからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム90",
     "original": "Verum in rebus civilibus mutatio etiam in melius suspecta est ob perturbationem; cum civilia authoritate, consensu, fama, et opinione, non demonstratione, nitantur.",
@@ -742,68 +784,5 @@
     "generated_at": "2026-11-26T00:51:32.987641+00:00",
     "publish_at": "2026-11-26T20:17:00+00:00",
     "timestamp": "2026-11-26T20:17:00+00:00"
-  },
-  {
-    "id": "f023eecf4567",
-    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sYkh1MllrVmNtdHNKSTZ2dTBYUGxkMVl1b0RKX0IyN1p5RHZWNDRYRk5IQmZ2dllPd0tsWlNVT1FBcGNjdFNubFVVQmJRaGJnS1UtWUdXXzQ?oc=5\n沖縄八重山日報は「抗議船２隻、届出なく『運航実態の把握困難』 参考人招致で沖縄運輸部 辺野古特別委」と報じた。\n「必要なだけのことを知り、それでもなお自分は十分には知っていないと考えるほうが、十分に知っていると考えながら、必要なことを何一つ知らないよりもよい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム126",
-    "original": "Atque melius est scire quantum opus sit, et tamen nos non penitus scire putare, quam penitus scire nos putare, et tamen nil eorum quae opus est scire.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 14,
-    "source": "Google News 国内",
-    "source_title": "抗議船２隻、届出なく「運航実態の把握困難」 参考人招致で沖縄運輸部 辺野古特別委 - 沖縄八重山日報",
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sYkh1MllrVmNtdHNKSTZ2dTBYUGxkMVl1b0RKX0IyN1p5RHZWNDRYRk5IQmZ2dllPd0tsWlNVT1FBcGNjdFNubFVVQmJRaGJnS1UtWUdXXzQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "tribus"
-    ],
-    "quote_id": "NO1.126",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T00:34:51.578295+00:00",
-    "publish_at": "2026-11-26T17:17:00+00:00",
-    "timestamp": "2026-11-26T17:17:00+00:00"
-  },
-  {
-    "id": "6afdb570950a",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUQ1NFZmpkT19Yc08yQjJYaUNVUWNzbUJ3clEwZUhPYWppRnZJZHd1SllkakxONFBTVnB5YkJqTlBKUUVKZXZUNm9pNzJhcVZ4c1lTVHBnY2JtOEduaE1N?oc=5\n千葉テレビ放送株式会社は「『陰謀論系』起用で大炎上の政府広報動画が街中で配信開始 日刊ゲンダイ記者も都内の駅で確認」と報じた。\n「言葉はまさしく知性に暴力を加え、すべてをかき乱し、人々を空しく果てしない論争と作り話へと導く。」\n『ノヴム・オルガヌム』第1巻 アフォリズム43",
-    "original": "Sed verba plane vim faciunt intellectui, et omnia turbant; et homines ad inanes et innumeras controversias et commenta deducunt.",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "「陰謀論系」起用で大炎上の政府広報動画が街中で配信開始 日刊ゲンダイ記者も都内の駅で確認 - 千葉テレビ放送株式会社",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUQ1NFZmpkT19Yc08yQjJYaUNVUWNzbUJ3clEwZUhPYWppRnZJZHd1SllkakxONFBTVnB5YkJqTlBKUUVKZXZUNm9pNzJhcVZ4c1lTVHBnY2JtOEduaE1N?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "NO1.43b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-25T16:41:24.189149+00:00",
-    "publish_at": "2026-11-26T14:17:00+00:00",
-    "timestamp": "2026-11-26T14:17:00+00:00"
-  },
-  {
-    "id": "d8040920a3ff",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16TzJUMnZnMWlOOWZoYXhSUWlBNXNRUmxzT3BKVzhxLWZRNzdYUDR5LXNhVU9fbFNzYl9JaVNOaE5xbkdfUlFwcjJCbEhCdk5uaERr?oc=5\n仲岡しゅん弁護士は、トランスジェンダー差別を伴う『本当か考えて』という偽情報がSNSで広がる深刻な現状について講演したという。\n「政治の学のすべてを見渡しても、この風評という主題ほど論じられることが少なく、しかも論じるに値するところはない。」\n『随筆集』断章「風評について」",
-    "original": "There is not, in all the politics, a place less handled and more worthy to be handled, than this of fame.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "トランスジェンダー差別投稿「本当か考えて」 SNSで広がる偽情報…深刻な現状 仲岡しゅん弁護士が講演 - 東京新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16TzJUMnZnMWlOOWZoYXhSUWlBNXNRUmxzT3BKVzhxLWZRNzdYUDR5LXNhVU9fbFNzYl9JaVNOaE5xbkdfUlFwcjJCbEhCdk5uaERr?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "E59c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-25T16:32:35.651324+00:00",
-    "publish_at": "2026-11-26T11:17:00+00:00",
-    "timestamp": "2026-11-26T11:17:00+00:00"
   }
 ]
