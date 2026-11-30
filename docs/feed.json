@@ -1,5 +1,104 @@
 [
   {
+    "id": "40f5de78a2ed",
+    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVm1CQ3VuV3c5UnBrTEhYSTJWUE4xNXQ3VUhNWE5yb3BhZFF0enV3UTNfWkZiWlFJN01kR1RhX3hPSE02R1RkMEd3OVo2Vml3c1pqWm9sWmxJWmt6QjZ1QlZ0QjhDRkVWSXZuY1pLcnhQVXpDUDdkeFBLRDlUNlAwMkZZTXc2Zw?oc=5\nゼレンスキー氏がリビアでのロシア艦攻撃について欧州同盟国と調整しなかった。\n「真に強い国家や君主は、友誼を金で買わず、力量と武力の評判によって得る。」\n『リウィウス論 II.30』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "リビアでのロシア艦攻撃、欧州同盟国と調整せず＝ゼレンスキー氏 - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVm1CQ3VuV3c5UnBrTEhYSTJWUE4xNXQ3VUhNWE5yb3BhZFF0enV3UTNfWkZiWlFJN01kR1RhX3hPSE02R1RkMEd3OVo2Vml3c1pqWm9sWmxJWmt6QjZ1QlZ0QjhDRkVWSXZuY1pLcnhQVXpDUDdkeFBLRDlUNlAwMkZZTXc2Zw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "D2.30",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T23:17:01.888833+00:00",
+    "publish_at": "2026-12-01T21:17:00+00:00",
+    "timestamp": "2026-12-01T21:17:00+00:00"
+  },
+  {
+    "id": "f3d89fae1fe3",
+    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16TE82LTl6VGE5ZVl1dWI4MW1EX08tX3NNOHphZWp2aXRPQ2xyYk55elBBbEpLd05NOUF0aHpuY19ja1RNV21iN2J0Rjl5MUZ3amRNeTVkNklNdw?oc=5\nロシアが北朝鮮からの軍事支援の一時停止という主張を一蹴した。\n「運命にすべてを預ける君主は、運命が変われば滅びる。」\n『君主論 cap.XXV』",
+    "theme": "alleanze_dipendenza",
+    "score": 10,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "北朝鮮から軍事支援一時停止？ ロシアがウクライナ主張を一蹴 - 聯合ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16TE82LTl6VGE5ZVl1dWI4MW1EX08tX3NNOHphZWp2aXRPQ2xyYk55elBBbEpLd05NOUF0aHpuY19ja1RNV21iN2J0Rjl5MUZ3amRNeTVkNklNdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "P25b",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T23:12:46.952915+00:00",
+    "publish_at": "2026-12-01T18:17:00+00:00",
+    "timestamp": "2026-12-01T18:17:00+00:00"
+  },
+  {
+    "id": "508e2aaf25b0",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50aE56blZZcGd0dkVGcUxVZkhIZnFCTTZIQlpvci1HRnRGY2szZVJNREFIbkhhS0lPMzRQeXBDNkpibENVb216YnlyZWlGTl9fWTlCWF9QR0lwd2pHQWZvOTMxMXcwY2ZaalFlVzVidS04Q09kUU9ad2h6dDJZVGM?oc=5\nトランプ氏が新政権に対して攻撃を支持しないかどうか、対イラン問題について語った。\n「優れた指揮官は、必要に迫られるか好機に招かれぬ限り、決して決戦に臨まぬ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "新政権まで攻撃支持せずか 対イランでトランプ氏（共同通信） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50aE56blZZcGd0dkVGcUxVZkhIZnFCTTZIQlpvci1HRnRGY2szZVJNREFIbkhhS0lPMzRQeXBDNkpibENVb216YnlyZWlGTl9fWTlCWF9QR0lwd2pHQWZvOTMxMXcwY2ZaalFlVzVidS04Q09kUU9ad2h6dDJZVGM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia"
+    ],
+    "quote_id": "AG11",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T23:03:23.207134+00:00",
+    "publish_at": "2026-12-01T15:17:00+00:00",
+    "timestamp": "2026-12-01T15:17:00+00:00"
+  },
+  {
+    "id": "593b9f21ea4c",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wLWlCYmNYOThhenprMGNneUN5SDN1YW5TUjJ6bzFCM2FSMVhhMHZhMEt1UnBpVGpEcFVWUEtoMGdWdVItbERUa2tBdjROZGo1MnFYelBzTTZ1U0tBNTRrS0dR?oc=5\n米軍がイラン革命防衛隊の無人艇を攻撃し、同艇はホルムズ海峡への機雷設置を行う前に破壊された。\n「戦において、好機を見抜き、それをつかむことほど役立つものはない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 検索 中東",
+    "source_title": "イラン革命防衛隊の無人艇、米軍が攻撃…ホルムズ海峡に機雷設置する前に破壊と説明 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wLWlCYmNYOThhenprMGNneUN5SDN1YW5TUjJ6bzFCM2FSMVhhMHZhMEt1UnBpVGpEcFVWUEtoMGdWdVItbERUa2tBdjROZGo1MnFYelBzTTZ1U0tBNTRrS0dR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "AG4",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T22:44:08.038123+00:00",
+    "publish_at": "2026-12-01T12:17:00+00:00",
+    "timestamp": "2026-12-01T12:17:00+00:00"
+  },
+  {
+    "id": "469b7f27508e",
+    "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EUW5FU3VxNnJnQXNhN1ZLTTR2dTZvZEFSZTFGSFNFald5b1dMWFBhVk1EcUN1THQ0Q1Q3cVBDNTNEaG9Cbnp6T0VB?oc=5\nロシア海軍の最新ステルス艦に対し刺客が突入して撃沈する瞬間を捉えた映像が公開されているという。\n「敵が是が非でも決戦を挑んでくるとき、指揮官はそれを避けることはできぬ。」\n『リウィウス論 III.10』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 国際(World)",
+    "source_title": "ロシア海軍の最新ステルス艦が「大爆発」 真横から「刺客」が突入し撃沈する瞬間を捉えた映像が公開（1/2 ページ） - 乗りものニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EUW5FU3VxNnJnQXNhN1ZLTTR2dTZvZEFSZTFGSFNFald5b1dMWFBhVk1EcUN1THQ0Q1Q3cVBDNTNEaG9Cbnp6T0VB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "D3.10",
+    "quote_choice": "llm",
+    "generated_at": "2026-11-30T22:39:21.247723+00:00",
+    "publish_at": "2026-12-01T09:17:00+00:00",
+    "timestamp": "2026-12-01T09:17:00+00:00"
+  },
+  {
     "id": "5653334c4ca8",
     "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4MWxyZzJsMnE3anBESjZjeWxkeFpZQmRIMjlTb2JpYzViQ3A2QTBScGRBNUVQU0M2UlhuZGQ1OGk2R3dNZTUwMUZqQ0JIMm5hSklvYWVMd29HdV9jOWFMU3RHaWo5RFVSWEEwdHEyOA?oc=5\nウクライナ軍はロシアの合成ゴム工場を攻撃したと表明し、ミサイル用固体推進剤の関連施設に手をつけたという。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
     "theme": "guerra",
@@ -664,102 +763,5 @@
     "generated_at": "2026-11-26T16:10:30.245101+00:00",
     "publish_at": "2026-11-27T06:17:00+00:00",
     "timestamp": "2026-11-27T06:17:00+00:00"
-  },
-  {
-    "id": "eefb832e76c4",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0eEF2OFYyck9XaUdpblpiTUxlaUdfUDE4RndHVUQ0ZWEtTlhRQUhsUHJscnp3Wk9TRlhfa0M4T0JPTVZ4QzE3VEpyQzVKZVVRUmlTUTJBdjZCa2RpYnI3LTZn?oc=5\nウクライナは製油所攻撃を強化し、ロシアの製油能力半減やガソリン供給への影響がほぼ確実となった。\n「敵は剣よりも飢えによって打ち負かす方がよい。剣による勝利には、力量よりも運命の働きがはるかに大きいからである。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 18,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナが製油所攻撃強化、ロシアの製油能力半減か…ガソリン供給への影響「ほぼ確実」 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0eEF2OFYyck9XaUdpblpiTUxlaUdfUDE4RndHVUQ0ZWEtTlhRQUhsUHJscnp3Wk9TRlhfa0M4T0JPTVZ4QzE3VEpyQzVKZVVRUmlTUTJBdjZCa2RpYnI3LTZn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia"
-    ],
-    "quote_id": "AG2",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T15:14:02.912135+00:00",
-    "publish_at": "2026-11-27T03:17:00+00:00",
-    "timestamp": "2026-11-27T03:17:00+00:00"
-  },
-  {
-    "id": "0983d1fb264c",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVDhZNDRzcmdYbDlCZmZsTmRzNk9scjBDNzE1Y0RZYlpCVlgxQXlsNk94TU42ZHRjQy1MYXJPek85WWVTZ3JZWnFiOEZVUG9tNTlEYmNXRXU5ZVdqVGVaM2xkbzIyWFRya0xpM0hJdXROcWpENndPWWRORVRSOUthOHZzUW84QQ?oc=5\nロシアはウクライナ電力網を攻撃し、5州で停電やザポリージャ原発の電源喪失を引き起こしたという。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシアがウクライナ電力網攻撃、5州で停電 ザポリージャ原発も電源喪失 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVDhZNDRzcmdYbDlCZmZsTmRzNk9scjBDNzE1Y0RZYlpCVlgxQXlsNk94TU42ZHRjQy1MYXJPek85WWVTZ3JZWnFiOEZVUG9tNTlEYmNXRXU5ZVdqVGVaM2xkbzIyWFRya0xpM0hJdXROcWpENndPWWRORVRSOUthOHZzUW84QQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG3",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T06:34:15.629081+00:00",
-    "publish_at": "2026-11-27T00:17:00+00:00",
-    "timestamp": "2026-11-27T00:17:00+00:00"
-  },
-  {
-    "id": "7a063ede76b6",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3JNX1VqSlFQWGJlVi1oa0pQcWtuS3A0aVNKZ1JOQlpaYmF2VlI0OHJKb1kxeGZRUml5Zi13ZGdGY3RqTmM0a09SZEc2Y0pMTHhySkM3NHlXX0ZUZHRMTUZOLTBsLV9zNFZhZEdiQWFTSU5CcDd1RHJpMGhnSVZRQ29PWXEtQQ?oc=5\nロシアがキーウに弾道ミサイルを撃ち込み、商業施設などに被害をもたらしたという。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "キーウにロシアの弾道ミサイル攻撃、商業施設など被害 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3JNX1VqSlFQWGJlVi1oa0pQcWtuS3A0aVNKZ1JOQlpaYmF2VlI0OHJKb1kxeGZRUml5Zi13ZGdGY3RqTmM0a09SZEc2Y0pMTHhySkM3NHlXX0ZUZHRMTUZOLTBsLV9zNFZhZEdiQWFTSU5CcDd1RHJpMGhnSVZRQ29PWXEtQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D2.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T06:04:04.520981+00:00",
-    "publish_at": "2026-11-26T21:17:00+00:00",
-    "timestamp": "2026-11-26T21:17:00+00:00"
-  },
-  {
-    "id": "fbddbb620faf",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWkotX2dXQnpjYkhSY1owYWluamhxTmNNYUVweU92NmtKRlR2RmhGRE1KZXlXZk1xZUR5aHhmQ3FSM2F5WEZSbi1xMnI5R3ZYaHlta2p5dnI0ZDBJNUUyZVdqXzBaZHBOdDFSZVhocUpVM3E1TTktRzBRcERlbUdNUktkQVFzUQ?oc=5\nロシアは冬にウクライナからの無人機攻撃に警戒しており、副首相がこれを最優先課題として挙げているという。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシア、冬のウクライナ無人機攻撃に警戒 副首相「最優先課題」 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWkotX2dXQnpjYkhSY1owYWluamhxTmNNYUVweU92NmtKRlR2RmhGRE1KZXlXZk1xZUR5aHhmQ3FSM2F5WEZSbi1xMnI5R3ZYaHlta2p5dnI0ZDBJNUUyZVdqXzBaZHBOdDFSZVhocUpVM3E1TTktRzBRcERlbUdNUktkQVFzUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG6",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T06:00:21.958024+00:00",
-    "publish_at": "2026-11-26T18:17:00+00:00",
-    "timestamp": "2026-11-26T18:17:00+00:00"
-  },
-  {
-    "id": "673e1db47bf6",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ORGRHQ2ljUEVtYTVOeEdNWDJ1TzYwOVl0dGc4SnZKOC1tUEZpOUVJWmpXaHJGVHdlRVBaVENva0tjUGNIQm5jc0hPUzU1U180Q2ppalNYRkVfSUFKYjdUbUQ3SGd1b2xyLU81NGxaTnliTk4zWVE?oc=5\n金正恩氏は核開発を加速させ、敵への抑止や交渉材料にはせず、核弾頭などの施設内部写真を公開しているという。\n「人は、恐れられている者よりも、愛されている者を害することにためらいが少ない。」\n『君主論 cap.XVII』",
-    "theme": "paura_amore",
-    "score": 10,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "金正恩氏、核開発を加速 敵抑止、交渉材料とせず 核弾頭？など並ぶ施設内部の写真公開 - 産経ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ORGRHQ2ljUEVtYTVOeEdNWDJ1TzYwOVl0dGc4SnZKOC1tUEZpOUVJWmpXaHJGVHdlRVBaVENva0tjUGNIQm5jc0hPUzU1U180Q2ppalNYRkVfSUFKYjdUbUQ3SGd1b2xyLU81NGxaTnliTk4zWVE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "paura_amore",
-      "inganno_simulazione"
-    ],
-    "quote_id": "P17a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T05:57:52.621591+00:00",
-    "publish_at": "2026-11-26T15:17:00+00:00",
-    "timestamp": "2026-11-26T15:17:00+00:00"
   }
 ]
