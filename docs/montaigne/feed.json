@@ -1,5 +1,98 @@
 [
   {
+    "id": "3010522a1bce",
+    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lQks2dXRIUzRJQVhlOFlTTjRqa2dFaHdMNloxc2JaU2ctOWRvOW84Z1YwdWJqZWNENGtDUGQtZ3ZnNTZ1MDdQd1V0cDljd3JNaWpiOGln?oc=5\nネットいじめ対策において、その実効性を担保できるかどうかを問うているという。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "ネットいじめ対策 実効性を担保できるか - 佐賀新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lQks2dXRIUzRJQVhlOFlTTjRqa2dFaHdMNloxc2JaU2ctOWRvOW84Z1YwdWJqZWNENGtDUGQtZ3ZnNTZ1MDdQd1V0cDljd3JNaWpiOGln?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "opinion"
+    ],
+    "quote_id": "II.11",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T02:26:25.213514+00:00",
+    "publish_at": "2026-12-02T01:17:00+00:00",
+    "timestamp": "2026-12-02T01:17:00+00:00"
+  },
+  {
+    "id": "f4c0e9dc4cd6",
+    "text": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3IwRjQ1ODh0NnhZVEVJdVA5X1pVNVRmMzQ2ZmFoRFpvUi1yRTlfWUNCUGJkWnJlajlscXNKZ0UyZUc2S1AwckJRSlFMakZ1b3UxQVhvY0syc0RqQXpybTRKbFhKTEV4YmpST3ViYm1kck5Ock5fbDBOZ29mVGRQbS0yUElTYTFLanZNSkxBTGhOZWdBdlE?oc=5\nカペラはホスピタリティと先進医療を融合させ、バンコクに健康寿命を豊かにする最高級レジデンスが誕生したという。\n「健康へ導いてくれる道ならば、どんな道であれ、私にとって険しすぎることも高すぎることもない。」\n『エセー II.37「子が父に似ることについて」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "カペラのホスピタリティと先進医療が融合。バンコクに健康寿命を豊かにする最高級レジデンスが誕生 - RICHESSE（リシェス）",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3IwRjQ1ODh0NnhZVEVJdVA5X1pVNVRmMzQ2ZmFoRFpvUi1yRTlfWUNCUGJkWnJlajlscXNKZ0UyZUc2S1AwckJRSlFMakZ1b3UxQVhvY0syc0RqQXpybTRKbFhKTEV4YmpST3ViYm1kck5Ock5fbDBOZ29mVGRQbS0yUElTYTFLanZNSkxBTGhOZWdBdlE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "medecine"
+    ],
+    "quote_id": "II.37c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T02:23:07.828168+00:00",
+    "publish_at": "2026-12-01T22:17:00+00:00",
+    "timestamp": "2026-12-01T22:17:00+00:00"
+  },
+  {
+    "id": "874d74223c10",
+    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kNlJUdDlheTZpUFVDVWxNeFFUcEgzNEVZSzBsbUUtUW0zeFp2ZUtCcV9nSGpobGxPMWl4a2VITkFBLWZMUGdiblc2eXN5RFlKcU5uM21rZGpNMUtqc1o0b1JGd1pDNmg3dVl2RVhn?oc=5\nニセ警察官の詐欺電話で音声を得たが、『強制捜査』などの不安あおる言葉が流れたという。\n「もっともらしいことでも、絶対確実だと押しつけられると、私はそれが嫌いになる。」\n『エセー III.11「足の不自由な人々について」』",
+    "theme": "opinion",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "“ニセ警察官”詐欺電話の音声入手 「強制捜査」「380日勾留」など不安あおる言葉も 「警察から事前に電話すること絶対ない」 - au Webポータル",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kNlJUdDlheTZpUFVDVWxNeFFUcEgzNEVZSzBsbUUtUW0zeFp2ZUtCcV9nSGpobGxPMWl4a2VITkFBLWZMUGdiblc2eXN5RFlKcU5uM21rZGpNMUtqc1o0b1JGd1pDNmg3dVl2RVhn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "opinion",
+      "peur"
+    ],
+    "quote_id": "III.11d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T02:20:43.857919+00:00",
+    "publish_at": "2026-12-01T19:17:00+00:00",
+    "timestamp": "2026-12-01T19:17:00+00:00"
+  },
+  {
+    "id": "84b475212d5e",
+    "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9USmxQckctYlpITjVNYW9lMXZZTFRLb2ZsRzhsaFU3NjN3N3RmbEY0bGZjaDhFVjNiZnJVN3h5NGZ6cnpDUzVQYU1PWlVUY01GcDJ4dzJ1NFl5WU1KX01HTW1BUDJkWEhDT2hPT3o3TQ?oc=5\n福井の再審無罪で公表された証拠の誤りを把握していたのは、検察官６人だったという。\n「罪そのものより罪深い有罪判決を、私はいくつ見てきたことか。」\n『エセー III.13「経験について」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "証拠の誤り、検察官６人が把握 福井再審無罪、名古屋高検が公表 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9USmxQckctYlpITjVNYW9lMXZZTFRLb2ZsRzhsaFU3NjN3N3RmbEY0bGZjaDhFVjNiZnJVN3h5NGZ6cnpDUzVQYU1PWlVUY01GcDJ4dzJ1NFl5WU1KX01HTW1BUDJkWEhDT2hPT3o3TQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "III.13n",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T02:17:53.277279+00:00",
+    "publish_at": "2026-12-01T16:17:00+00:00",
+    "timestamp": "2026-12-01T16:17:00+00:00"
+  },
+  {
+    "id": "1845d3535228",
+    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04MThoOFlVMVo4eHZYTTFWVUUyNURfS2xOV2tQeVFTME9mM1pndkZJUU9UWlgzRXpKQUJCTjNNRW5QOUFUTEJZNHRFLXZTWE9IQ0ROVHFsaDR4RUNVMHlZdmNyM3Bzc2FDZmJYV2ZB?oc=5\n死刑制度について現実から考える際に、袴田巖さんの姉が語った。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "死刑制度を考える～現実から考える死刑～ 袴田巖さんの姉が語る - au Webポータル",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04MThoOFlVMVo4eHZYTTFWVUUyNURfS2xOV2tQeVFTME9mM1pndkZJUU9UWlgzRXpKQUJCTjNNRW5QOUFUTEJZNHRFLXZTWE9IQ0ROVHFsaDR4RUNVMHlZdmNyM3Bzc2FDZmJYV2ZB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "II.11b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T02:15:17.841382+00:00",
+    "publish_at": "2026-12-01T13:17:00+00:00",
+    "timestamp": "2026-12-01T13:17:00+00:00"
+  },
+  {
     "id": "541f2095c024",
     "text": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQbm9iMnRaWkw3SUhEcUp1Ymdnb3VUaWphbkxkV2hsQjdHd3kxakdfbDBCM2wwX1VqTkRVR0FpbHEtNVB4ZkNlLXpLQ1ZfYXJLamhkT3hRaHRxMHk2TlRvQ3NKZXBSVEItQU5PNjBoSmZZUnJDY0JLOXVZUTB0UzJHVnlwNThlaDV5QmNPVEI3MndyVkJqRHNtWnNLN2FjTjdmSUlOZ1dKWlcwMVRrVDU5QmUxOGp2UnE0V2VUQWplRjIxS0hiVmMxeFFERGROT3hYMERvSnQ0Rjd0LTl3Vk1uekJqUjRhanRWZE5RVkxhTVJoc2dxZ3NqeE1TbmJtb0hSU0YxN3ZNUFRhekE5eEhYcHozcDdYS2N6dTRrbjZFTS1zVmtlUVRPVV9HX3JNSG1IZUk0bGY2UXBjTF93cnJFblZlUHEzZUVrX1FaY0NFdlE5VlJuWlBELUtKUjF3NDZmQ2JET1N0c3NLS1dsUEZRT2tlbEFFdnAzTzJXOUMtWElsWHAxN0VKNTBpeXh6MmZsNGt4TnZ1U042M0U2dnBvUFRWdUtUb2ZtcDFZWEp3NGJwV1J1QlRRYTVoNVVhSDQ?oc=5\nドラマ『救命病棟24時』で延命治療を描いた第8話について、江口洋介が語る思いがあるという。\n「死をあらかじめ思うことは、自由をあらかじめ思うことである。死ぬことを学んだ者は、隷従することを忘れたのだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
     "theme": "medecine",
@@ -609,98 +702,5 @@
     "generated_at": "2026-11-26T19:51:30.765900+00:00",
     "publish_at": "2026-11-27T10:17:00+00:00",
     "timestamp": "2026-11-27T10:17:00+00:00"
-  },
-  {
-    "id": "597253ae7d33",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HcEp5LTRtNDk4R3FIZkJWTEtXR3hHSE1jLTlKeFdtcDNzYkxPWmIydHVVMk5waGxTeEdlbFZtcUJFSjYwRDF4NWlIRGJJVk1MQnU4Tk9UZzRIQXEyTDFBeVFVQlA4REZGSWtncQ?oc=5\n風疹ウイルスの『侵入口』を特定できたことで、母子間の感染経路の解明が期待されているという。\n「知りたいという欲望ほど、自然な欲望はない。」\n『エセー III.13「経験について」』",
-    "theme": "medecine",
-    "score": 4,
-    "source": "Google News 健康",
-    "source_title": "風疹ウイルスの「侵入口」を特定 母子感染経路解明に期待 - 日本経済新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HcEp5LTRtNDk4R3FIZkJWTEtXR3hHSE1jLTlKeFdtcDNzYkxPWmIydHVVMk5waGxTeEdlbFZtcUJFSjYwRDF4NWlIRGJJVk1MQnU4Tk9UZzRIQXEyTDFBeVFVQlA4REZGSWtncQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine"
-    ],
-    "quote_id": "III.13h",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T09:57:42.443316+00:00",
-    "publish_at": "2026-11-27T07:17:00+00:00",
-    "timestamp": "2026-11-27T07:17:00+00:00"
-  },
-  {
-    "id": "e7b784e6c3e2",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CeWlRRXZ5MFlNd2JnemliOTZ4SHVib0FBMFJMYlRZbFVWS0xEbUR1SWJoS3UwMVRjNlctVGxFNEFncEdNRXVMckNEZThUQmhiUDhCTHNSVHFYWHBDOW9B?oc=5\n宮城で発生したいじめ重大事態が昨年度に過去最多の70件となった。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
-    "theme": "cruaute",
-    "score": 5,
-    "source": "Google News 検索 教育",
-    "source_title": "宮城「いじめ重大事態」昨年度は過去最多の70件 - NHKニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CeWlRRXZ5MFlNd2JnemliOTZ4SHVib0FBMFJMYlRZbFVWS0xEbUR1SWJoS3UwMVRjNlctVGxFNEFncEdNRXVMckNEZThUQmhiUDhCTHNSVHFYWHBDOW9B?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute"
-    ],
-    "quote_id": "II.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T09:52:52.380632+00:00",
-    "publish_at": "2026-11-27T04:17:00+00:00",
-    "timestamp": "2026-11-27T04:17:00+00:00"
-  },
-  {
-    "id": "6a2dededc615",
-    "text": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG9KQjFMLVRhdWpjN25YZ05IZEhidEQ2OE5mY1BQSUNqcmpKck11REgwM1J6QXA1eG1OcnVzZms0RWsxSEtQOWFpRVp0aUtDeTlIakdzNnBHY054RlZhalFtSDZBSkFyLVVuZVN2bGlSMTF1aG1QT0IwN2YxaDJrcHVESjk1QzFXcmJaMGZteTducnVr0gGUAUFVX3lxTFBYb0pCMUwtVGF1amM3blhnTkhkSGJ0RDY4TmZjUFBJQ2pyakpyTXVESDAzUnpBcDV4bU5ydXNmazRFazFIS1A5YWlFWnRpS0N5OUhqR3M2cEdjTnhGVmFqUW1INkFKQXItVW5lU3ZsaVIxMXVobVBPQjA3ZjFoMmtwdURKOTVDMVdyYlowZm15N25ydWs?oc=5\n新薬の成功をきっかけに人事を刷新し、次期トップには研究や生産の専門家を据えたという。\n「医学は実例と経験によって形づくられる。私の意見もまた同じである。」\n『エセー II.37「子が父に似ることについて」』",
-    "theme": "medecine",
-    "score": 6,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "柳韓洋行、次期トップに研究・生産の専門家　新薬成功で人事刷新 - Chosunbiz",
-    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG9KQjFMLVRhdWpjN25YZ05IZEhidEQ2OE5mY1BQSUNqcmpKck11REgwM1J6QXA1eG1OcnVzZms0RWsxSEtQOWFpRVp0aUtDeTlIakdzNnBHY054RlZhalFtSDZBSkFyLVVuZVN2bGlSMTF1aG1QT0IwN2YxaDJrcHVESjk1QzFXcmJaMGZteTducnVr0gGUAUFVX3lxTFBYb0pCMUwtVGF1amM3blhnTkhkSGJ0RDY4TmZjUFBJQ2pyakpyTXVESDAzUnpBcDV4bU5ydXNmazRFazFIS1A5YWlFWnRpS0N5OUhqR3M2cEdjTnhGVmFqUW1INkFKQXItVW5lU3ZsaVIxMXVobVBPQjA3ZjFoMmtwdURKOTVDMVdyYlowZm15N25ydWs?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "savoir",
-      "nouveaute"
-    ],
-    "quote_id": "II.37b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T09:34:52.161821+00:00",
-    "publish_at": "2026-11-27T01:17:00+00:00",
-    "timestamp": "2026-11-27T01:17:00+00:00"
-  },
-  {
-    "id": "7151ea5c458a",
-    "text": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGhwN3pOZURmNFJUS2FXOFdsNWc2amlEcXV3bHd2dndfSVo1RXRNOUg0Vld3eTBaa09hMHdDcGJzNHRlRTBHQ2RsN0Nwa2lEQTk2R1RNNGJyUS0zVlJIei1ZcDUyS0JGZldwZUJDeWgtay0wYVZ6UTZJRUpWRUZ3emRNeGM5TU5RdzNsUHZLdUdHY01IVlBsc3VCdm5BRDhhbV9jdU5aaGdhNDdqVEJEb1Yzb2dVY1JwVFg1VDJWX2JiSVdmWi14aVp4cEY3OVdk?oc=5\n米誌の記事が元同級生を挙げて証言し、テイラー・スウィフトは実はいじめっ子だったのかと問うているという。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
-    "theme": "cruaute",
-    "score": 5,
-    "source": "Google News 検索 教育",
-    "source_title": "テイラー・スウィフト、実はいじめっ子だった？ 米誌の徹底批判記事で元同級生や業界関係者が証言 - ELLE",
-    "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGhwN3pOZURmNFJUS2FXOFdsNWc2amlEcXV3bHd2dndfSVo1RXRNOUg0Vld3eTBaa09hMHdDcGJzNHRlRTBHQ2RsN0Nwa2lEQTk2R1RNNGJyUS0zVlJIei1ZcDUyS0JGZldwZUJDeWgtay0wYVZ6UTZJRUpWRUZ3emRNeGM5TU5RdzNsUHZLdUdHY01IVlBsc3VCdm5BRDhhbV9jdU5aaGdhNDdqVEJEb1Yzb2dVY1JwVFg1VDJWX2JiSVdmWi14aVp4cEY3OVdk?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute"
-    ],
-    "quote_id": "II.11",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T00:39:04.887101+00:00",
-    "publish_at": "2026-11-26T22:17:00+00:00",
-    "timestamp": "2026-11-26T22:17:00+00:00"
-  },
-  {
-    "id": "a522f97185f7",
-    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ma3pKNTh4SHRPWHlhRm5MNERPM1g2RmNIRk5UZ2kyMGdlNE1PdHlzLWllMzNicEQ3WGZuQ3hlY1M2aGtFdG9Ed0loeE1jSlNH?oc=5\n終活で自分らしい最期を迎える準備をするには、希望のケアを家族と共有して記録を残すという。\n「死に方を知らなくとも、気にすることはない。その時になれば、自然がすっかり十分に教えてくれる。」\n『エセー III.12「人相について」』",
-    "theme": "mort",
-    "score": 6,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "自分らしい最期を迎える終活準備 １１月３０日は「人生会議の日」 希望のケア、家族と共有し記録を - 日本海新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ma3pKNTh4SHRPWHlhRm5MNERPM1g2RmNIRk5UZ2kyMGdlNE1PdHlzLWllMzNicEQ3WGZuQ3hlY1M2aGtFdG9Ed0loeE1jSlNH?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "soi"
-    ],
-    "quote_id": "III.12b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T00:35:23.559003+00:00",
-    "publish_at": "2026-11-26T19:17:00+00:00",
-    "timestamp": "2026-11-26T19:17:00+00:00"
   }
 ]
