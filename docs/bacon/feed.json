@@ -1,5 +1,130 @@
 [
   {
+    "id": "3490b386ab89",
+    "text": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nd195LU5OUTlyMWotM3ZTZmdNdXpzdVozRmhBTUJGejRKZW1OTVBGR2dZMURPbWtQUENGVmFfNjdrWU52c3o4Zg?oc=5\nemogramは「NHK朝ドラ『ブラッサム』（46）103年前のデマ、現代にも通じる恐怖」と報じた。\n「人間の知性は、ひとたび気に入ったもの(受け容れられ信じられているから、あるいは心地よいから)に、ほかのすべてを引き寄せ、それを支持し一致させようとする。」\n『ノヴム・オルガヌム』第1巻 アフォリズム46",
+    "original": "Intellectus humanus in iis quae semel placuerunt (aut quia recepta sunt et credita, aut quia delectant), alia etiam omnia trahit ad suffragationem et consensum cum illis …",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 8,
+    "source": "Google News 偽情報・言説",
+    "source_title": "NHK朝ドラ『ブラッサム』（46）103年前のデマ、現代にも通じる恐怖 - emogram",
+    "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nd195LU5OUTlyMWotM3ZTZmdNdXpzdVozRmhBTUJGejRKZW1OTVBGR2dZMURPbWtQUENGVmFfNjdrWU52c3o4Zg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio"
+    ],
+    "quote_id": "NO1.46a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T03:56:49.374662+00:00",
+    "publish_at": "2026-12-02T02:17:00+00:00",
+    "timestamp": "2026-12-02T02:17:00+00:00"
+  },
+  {
+    "id": "f97fb89995d3",
+    "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02U3JDMVIxU2liWjZ1QVhWQllsZ0VDS2c4eVRwWEg5aldxNllSOUdCM0g4UmEzY0g5am5xbmJkdzNBbEdrTGlQempTbll4ZHM4cjBPSEZxQUItT2QyTjJLUlhpZmd5c09aeXkteU0xVGY?oc=5\n信濃毎日新聞デジタルは「〈社説〉陰謀論系配信者 政府は広報起用をやめよ」と報じた。\n「国家に対する誹謗と放縦な言説が頻繁かつ公然と行われるとき、また同様に、国家に不利な偽りの知らせがしばしば飛び交い、性急に受け容れられるとき、それは騒乱の兆しの一つである。」\n『随筆集』第15篇「騒乱と動揺について」",
+    "original": "Libels and licentious discourses against the state, when they are frequent and open; and in like sort, false news often running up and down, to the disadvantage of the state, and hastily embraced; are amongst the signs of troubles.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 8,
+    "source": "Google News 偽情報・言説",
+    "source_title": "〈社説〉陰謀論系配信者 政府は広報起用をやめよ - 信濃毎日新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02U3JDMVIxU2liWjZ1QVhWQllsZ0VDS2c4eVRwWEg5aldxNllSOUdCM0g4UmEzY0g5am5xbmJkdzNBbEdrTGlQempTbll4ZHM4cjBPSEZxQUItT2QyTjJLUlhpZmd5c09aeXkteU0xVGY?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E15a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T03:32:22.950111+00:00",
+    "publish_at": "2026-12-01T23:17:00+00:00",
+    "timestamp": "2026-12-01T23:17:00+00:00"
+  },
+  {
+    "id": "d791367ad812",
+    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tM29xOGpuU2lMUkJsSHdHUEcwQmxydTFES1dLWHozemI1aHdwbDIyTTk4ZUo1YnpmMEhMOVVnU19keE9qcXd3UHo0UlB1UGdLRXA4S3BsRk4yU01xd0dEaE1Qb0dCVWoyN01PTkdMbV9FdnRN?oc=5\nAnthropic社がウェブ暗号ではなく格子数学を指摘した『RSA-2048解読』の噂は的外れだったという。\n「自然誌の中の多くの実験は、誤って信じられ受け入れられることがありうるが、それらは、原因と公理が見出されると、まもなく容易に消し去られ、退けられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム118",
+    "original": "… multa in historia naturali experimenta falso credi et recipi posse, quae paulo post a causis et axiomatibus inventis facile expunguntur et rejiciuntur.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News 風評・噂",
+    "source_title": "マスク氏の「RSA-2048解読」噂は的外れ Anthropic論文はウェブ暗号ではなく格子数学を指摘 - BigGo ファイナンス",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tM29xOGpuU2lMUkJsSHdHUEcwQmxydTFES1dLWHozemI1aHdwbDIyTTk4ZUo1YnpmMEhMOVVnU19keE9qcXd3UHo0UlB1UGdLRXA4S3BsRk4yU01xd0dEaE1Qb0dCVWoyN01PTkdMbV9FdnRN?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "studium"
+    ],
+    "quote_id": "NO1.118",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T02:53:10.632366+00:00",
+    "publish_at": "2026-12-01T20:17:00+00:00",
+    "timestamp": "2026-12-01T20:17:00+00:00"
+  },
+  {
+    "id": "261a23cef517",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlNFY2o3MmVuWGphUkR6elVIaXJXUTE3RU1KTHh2eGF4MmFFbW9KWU55eWdoLTZIeE5fZlNXU0p6bEE3MVJzcWN6TExPSEJGNGNxT1dvbElQR2VyY0xKanZsaUdkNzRNcmM3eVhuV2tRMzZfdWZUUDgxRDZlU0djV3FqSHpjMnhXRmkteUxB?oc=5\nニューズウィーク日本版は「女性や少女を標的にする性的ディープフェイク──パリス・ヒルトン」と報じた。\n「こうした形式ばかりの者たちが、表面を奥行きと嵩のある実体に見せかけるために、いかなる手管と遠眼鏡を用いるかを見るのは滑稽であり、判断力ある人にとっては風刺にうってつけである。」\n『随筆集』第26篇「賢く見えることについて」",
+    "original": "It is a ridiculous thing, and fit for a satire to persons of judgment, to see what shifts these formalists have, and what prospectives to make superficies to seem body, that hath depth and bulk.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "女性や少女を標的にする性的ディープフェイク──パリス・ヒルトン (ニューズウィーク日本版) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlNFY2o3MmVuWGphUkR6elVIaXJXUTE3RU1KTHh2eGF4MmFFbW9KWU55eWdoLTZIeE5fZlNXU0p6bEE3MVJzcWN6TExPSEJGNGNxT1dvbElQR2VyY0xKanZsaUdkNzRNcmM3eVhuV2tRMzZfdWZUUDgxRDZlU0djV3FqSHpjMnhXRmkteUxB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio"
+    ],
+    "quote_id": "E26",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T02:43:06.625881+00:00",
+    "publish_at": "2026-12-01T17:17:00+00:00",
+    "timestamp": "2026-12-01T17:17:00+00:00"
+  },
+  {
+    "id": "e84dca15f776",
+    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MMWlOSWI4cjhsZWp6cU4wekQzSTNHMnUtdVBtVU9LWDBpNERzVU85RXNVZTNyZ3ZHU0czWFp0a3l4Qlp3UjhOTXdSVHlhVDJlejJn?oc=5\n第12回DIA医療機器開発シンポジウムで、生成AIを組み込んだ医療機器の評価や承認申請に向けた医療データの活用について議論が行われた。\n「そして最後に、新奇なものは、退けはしないまでも、疑わしいものとして扱うこと。」\n『随筆集』第24篇「革新について」",
+    "original": "And lastly, that the novelty, though it be not rejected, yet be held for a suspect …",
+    "original_lang": "en",
+    "theme": "experientia",
+    "score": 13,
+    "source": "Google News AI・研究政策",
+    "source_title": "第12回DIA医療機器開発シンポジウム 生成AIを組み込んだ医療機器の評価と、承認申請に向けた医療データの活用で議論 - 薬事日報",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MMWlOSWI4cjhsZWp6cU4wekQzSTNHMnUtdVBtVU9LWDBpNERzVU85RXNVZTNyZ3ZHU0czWFp0a3l4Qlp3UjhOTXdSVHlhVDJlejJn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "experientia",
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "E24c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T02:24:17.417269+00:00",
+    "publish_at": "2026-12-01T14:17:00+00:00",
+    "timestamp": "2026-12-01T14:17:00+00:00"
+  },
+  {
+    "id": "a743cb1973fc",
+    "text": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzhRZjZMV2tWWVlGYWFoOFltY1VtYVhjOEo0OF84V2Y5akd6TlBfUHA5VHRZWFJrc0tuekxKaU1yTDV1RVdVal9xNllCd0VHLUZtSExwTXVlZkphYW05WjNiQlZoZy13MEt0b0l2dTZPbnZHdVVYTmZPTFVRenRtYTJuanBnX1JJR1l1OGlvUVZiUEE?oc=5\nLaodong.vnは「AI、ディープフェイクによる詐欺の手口に注意」と報じた。\n「狡猾な者が賢者として通用することほど、国家に害をなすものはない。」\n『随筆集』第22篇「狡猾について」",
+    "original": "… for that nothing doth more hurt in a state, than that cunning men pass for wise.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "AI、ディープフェイクによる詐欺の手口に注意 - Laodong.vn",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzhRZjZMV2tWWVlGYWFoOFltY1VtYVhjOEo0OF84V2Y5akd6TlBfUHA5VHRZWFJrc0tuekxKaU1yTDV1RVdVal9xNllCd0VHLUZtSExwTXVlZkphYW05WjNiQlZoZy13MEt0b0l2dTZPbnZHdVVYTmZPTFVRenRtYTJuanBnX1JJR1l1OGlvUVZiUEE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "E22a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T02:15:47.306770+00:00",
+    "publish_at": "2026-12-01T11:17:00+00:00",
+    "timestamp": "2026-12-01T11:17:00+00:00"
+  },
+  {
     "id": "13c61bf95951",
     "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84M2NfeG1YQlVPdWVnWE94Ty0xdlo0Ukx0NGRzSkoxcDRuVzBkVURzX0tYQllOZTdJRXRod1Z3S0tEdTlreHVMMHZuOHc0ZDVRRFg0dw?oc=5\n政府広報は『陰謀論』への入り口となるリスクを抱えているという。\n「迷信の主人は民衆であり、あらゆる迷信において、賢者が愚者に従う。」\n『随筆集』第17篇「迷信について」",
     "original": "The master of superstition, is the people; and in all superstition, wise men follow fools …",
@@ -675,114 +800,5 @@
     "generated_at": "2026-11-26T19:41:01.271109+00:00",
     "publish_at": "2026-11-27T11:17:00+00:00",
     "timestamp": "2026-11-27T11:17:00+00:00"
-  },
-  {
-    "id": "5e1dcda9006d",
-    "text": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQLUhPRk9MNkdfMHlKQ2JBSXZaQVo5SXNUbUN5MFNFcG1weFhEZmFZX1FyWC1wQkZKNmluQllLTEp5UnFmYWFqa2M5OWZnbzRVeXd6UWFZRm9zWlBFUTk1T3ZPMnRXbE9zVE56UEVBXzhFUURDQllDSnAwVGQxYnpIdHQ5Qm9JUHFLREtiQXJMdlVnNksyYlgzaXlneVBGcTdDaUVsbFRzUDNSMlJJRXpORHlMZl91ZzljX3hwa0E4cnNWSm50V0JvcHZkeG1FcXI2M251SjZqYkNFVUE4TExHc1NsTDJEcHV0ZUtseUJscVEwa0xKb01XOGxnd1NyYXpkZlpvTEk0V1M3eHRqdlJwdXhUTHgxbDhDLW5pbDc4RUMtd0Z1N0JXSzM3MXZKdjhfa1RaZTY3OHJsRjBWWTB0dVlHTUI1cE0zRmtJYUpKQlZJTGlYaWtFMF9PMHltd0NmdVRCWHk0MG81Zkp5TURsZDV0OVE2YU9tVHduMEpqRGF1NjRDM2NCNlpvckNtcElxbEFwVVdyZ3hUdWtUQlNJa1JzYTBlRzlxWTZYQUdDbDAtODVJeEFRcThJOTVPUTdHSjZaaGFJbWlvb0c5c19RRFFQTmRnQmpIaGRLZXNHVzFrWXR1Ry1Z?oc=5\n政府が陰謀論系ユーチューバーを起用した政府広報について、与野党やSNSから疑問の声が相次いでいるという。\n「国家に対する誹謗と放縦な言説が頻繁かつ公然と行われるとき、また同様に、国家に不利な偽りの知らせがしばしば飛び交い、性急に受け容れられるとき、それは騒乱の兆しの一つである。」\n『随筆集』第15篇「騒乱と動揺について」",
-    "original": "Libels and licentious discourses against the state, when they are frequent and open; and in like sort, false news often running up and down, to the disadvantage of the state, and hastily embraced; are amongst the signs of troubles.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "政府広報に陰謀論系ユーチューバー起用 与野党やSNSから疑問の声相次ぐ | スマートニュース - SmartNews",
-    "source_url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQLUhPRk9MNkdfMHlKQ2JBSXZaQVo5SXNUbUN5MFNFcG1weFhEZmFZX1FyWC1wQkZKNmluQllLTEp5UnFmYWFqa2M5OWZnbzRVeXd6UWFZRm9zWlBFUTk1T3ZPMnRXbE9zVE56UEVBXzhFUURDQllDSnAwVGQxYnpIdHQ5Qm9JUHFLREtiQXJMdlVnNksyYlgzaXlneVBGcTdDaUVsbFRzUDNSMlJJRXpORHlMZl91ZzljX3hwa0E4cnNWSm50V0JvcHZkeG1FcXI2M251SjZqYkNFVUE4TExHc1NsTDJEcHV0ZUtseUJscVEwa0xKb01XOGxnd1NyYXpkZlpvTEk0V1M3eHRqdlJwdXhUTHgxbDhDLW5pbDc4RUMtd0Z1N0JXSzM3MXZKdjhfa1RaZTY3OHJsRjBWWTB0dVlHTUI1cE0zRmtJYUpKQlZJTGlYaWtFMF9PMHltd0NmdVRCWHk0MG81Zkp5TURsZDV0OVE2YU9tVHduMEpqRGF1NjRDM2NCNlpvckNtcElxbEFwVVdyZ3hUdWtUQlNJa1JzYTBlRzlxWTZYQUdDbDAtODVJeEFRcThJOTVPUTdHSjZaaGFJbWlvb0c5c19RRFFQTmRnQmpIaGRLZXNHVzFrWXR1Ry1Z?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E15a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T10:02:28.791416+00:00",
-    "publish_at": "2026-11-27T08:17:00+00:00",
-    "timestamp": "2026-11-27T08:17:00+00:00"
-  },
-  {
-    "id": "7c84e1ae1c59",
-    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFWFJ0SGdiRFNDUGxyNTlkZ0ZpT3FrQmJnRGplUWhWa3NEY3ZKa2k4eDQ3Mm51cTRwM2JlSVE5Q0hhNEFPQmxsV2NiSU0xZ0lLdEE?oc=5\n日本ファクトチェックセンターが、AI（NotebookLM）が抽出した発言を確認せずに誤情報として掲載した。\n「人間は自然の下僕にして解釈者であり、自然の秩序について、事実によってであれ精神によってであれ観察しただけのことを為し、理解する。それ以上は知らず、為し得ない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム1",
-    "original": "Homo, naturae minister et interpres, tantum facit et intelligit quantum de naturae ordine re vel mente observaverit: nec amplius scit, aut potest.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 18,
-    "source": "Google News 偽情報・言説",
-    "source_title": "日本ファクトチェックセンターが誤情報、AI（NotebookLM）が抽出した発言を確認せず掲載 - CNET Japan",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFWFJ0SGdiRFNDUGxyNTlkZ0ZpT3FrQmJnRGplUWhWa3NEY3ZKa2k4eDQ3Mm51cTRwM2JlSVE5Q0hhNEFPQmxsV2NiSU0xZ0lLdEE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fori",
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "NO1.1",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T09:41:04.370485+00:00",
-    "publish_at": "2026-11-27T05:17:00+00:00",
-    "timestamp": "2026-11-27T05:17:00+00:00"
-  },
-  {
-    "id": "e283361f245a",
-    "text": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVowSmhNbl9IMUNVNHpsLWNEQmwxdHZfTFU2dzB6cDJidlV4MS1qZTB3TjRsRy1NdkNDc19kcXpwcjQ0RjU2Um8zSHlLMkUwMmlDcXhGTEpvdGRQdHlFUWFqQ0IxVmFNS2w2QlVOZmFQWWNSa2NNY184VEs2T3BiV19qQ3NtRFRQVGtkdkpqX3RoMkM4cXo2Qk9PSFlJQWpaRWp5WTRNcHJhR2drWG1oRFRpak82Zw?oc=5\n合同会社ロケットボーイズは「ファクトチェック機関が選挙期間中に誤情報を流してどうするのか―日本ファクトチェックセンター（JFC）のAIハルシネーション問題と問われる検証責任|セキュリティ対策Lab」と報じた。\n「学問におけるほとんどあらゆる禍の原因と根はただ一つ、人間の知性の力を誤って讃え持ち上げるあまり、知性の真の助けを求めないことにある。」\n『ノヴム・オルガヌム』第1巻 アフォリズム9",
-    "original": "Causa vero et radix fere omnium malorum in scientiis ea una est; quod dum mentis humanae vires falso miramur et extollimus, vera ejus auxilia non quaeramus.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 20,
-    "source": "Google News 偽情報・言説",
-    "source_title": "ファクトチェック機関が選挙期間中に誤情報を流してどうするのか―日本ファクトチェックセンター（JFC）のAIハルシネーション問題と問われる検証責任|セキュリティ対策Lab - 合同会社ロケットボーイズ",
-    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVowSmhNbl9IMUNVNHpsLWNEQmwxdHZfTFU2dzB6cDJidlV4MS1qZTB3TjRsRy1NdkNDc19kcXpwcjQ0RjU2Um8zSHlLMkUwMmlDcXhGTEpvdGRQdHlFUWFqQ0IxVmFNS2w2QlVOZmFQWWNSa2NNY184VEs2T3BiV19qQ3NtRFRQVGtkdkpqX3RoMkM4cXo2Qk9PSFlJQWpaRWp5WTRNcHJhR2drWG1oRFRpak82Zw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama",
-      "experientia",
-      "potentia"
-    ],
-    "quote_id": "NO1.9",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T09:35:20.976790+00:00",
-    "publish_at": "2026-11-27T02:17:00+00:00",
-    "timestamp": "2026-11-27T02:17:00+00:00"
-  },
-  {
-    "id": "6fcc031f0bd8",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jUUJBZTRhNlZTWlQ0OW9GZ3RrM0pRMkZmaWcwV0lRbEF6czEtNm5YcGJMTU9pclFJVVNjOVNqdEFkLUxDZjBlTDNsNmJiVXh6SnF1VEJn?oc=5\n佐賀新聞社はネット情報を検証すると発表し、選挙報道の指針を示したという。\n「自然誌の中の多くの実験は、誤って信じられ受け入れられることがありうるが、それらは、原因と公理が見出されると、まもなく容易に消し去られ、退けられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム118",
-    "original": "… multa in historia naturali experimenta falso credi et recipi posse, quae paulo post a causis et axiomatibus inventis facile expunguntur et rejiciuntur.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "ファクトチェック＞ネット情報、検証します 佐賀新聞社、選挙報道指針 | 行政・社会 | 佐賀県のニュース - 佐賀新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jUUJBZTRhNlZTWlQ0OW9GZ3RrM0pRMkZmaWcwV0lRbEF6czEtNm5YcGJMTU9pclFJVVNjOVNqdEFkLUxDZjBlTDNsNmJiVXh6SnF1VEJn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "experientia"
-    ],
-    "quote_id": "NO1.118",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T00:57:03.437507+00:00",
-    "publish_at": "2026-11-26T23:17:00+00:00",
-    "timestamp": "2026-11-26T23:17:00+00:00"
-  },
-  {
-    "id": "0c00f3b6d688",
-    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPeEpuTjFYajFDcG1XbERELXpNSWd6QUtUZEtWVjMxZ0ZGMlhTMjN1U054YTN2LWJrSEswQW1LSUdQNFc3aDdWMkJqaFpPVHk2UU83Qw?oc=5\n中日新聞Webは「陰謀論者の起用 偽情報対策に逆行する」と報じた。\n「第三に、そして最後に(これが最大の理由であるが)、数限りないそうした予言のほとんどすべてはまやかしであり、暇で狡猾な頭が出来事の後になってでっち上げ、こしらえたものにすぎない。」\n『随筆集』第35篇「予言について」",
-    "original": "The third and last (which is the great one) is, that almost all of them, being infinite in number, have been impostures, and by idle and crafty brains merely contrived and feigned, after the event past.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "陰謀論者の起用 偽情報対策に逆行する - 中日新聞Web",
-    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPeEpuTjFYajFDcG1XbERELXpNSWd6QUtUZEtWVjMxZ0ZGMlhTMjN1U054YTN2LWJrSEswQW1LSUdQNFc3aDdWMkJqaFpPVHk2UU83Qw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "superstitio"
-    ],
-    "quote_id": "E35c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T00:51:32.987641+00:00",
-    "publish_at": "2026-11-26T20:17:00+00:00",
-    "timestamp": "2026-11-26T20:17:00+00:00"
   }
 ]
