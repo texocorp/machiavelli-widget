@@ -1,5 +1,114 @@
 [
   {
+    "id": "b87ae8baecda",
+    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96QkkwN3Axc0NzSXJENFcxV1FTQnlfYTJpOUxyNUxNSGc4N29jaXhLclF4aHdtNXVDLTVrWVYxRnhVVkdsSkpCWHVFV2NLZVdqeWF5c1hLeW8yeHc?oc=5\n国は今、同調圧力という日本人の弱点を、日本経済復活の逆転の武器として推すという。\n「軽んじられた型がしばしば再び重んじられ、それがまたすぐに軽んじられるのは避けられない。同じ判断が十五年か二十年のうちに、異なるどころか正反対の意見を二つ三つと取る。信じがたいほどの移り気と軽はずみである。」\n『エセー I.49「古い慣習について」』",
+    "theme": "coutume",
+    "score": 0,
+    "source": "Google News 検索 慣習・同調",
+    "source_title": "「なぜ今、国はここまでNISAを推すのか？」日本人の弱点と思われていた〈同調圧力〉が日本経済復活の“逆転の武器”になるワケ - ゴールドオンライン",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96QkkwN3Axc0NzSXJENFcxV1FTQnlfYTJpOUxyNUxNSGc4N29jaXhLclF4aHdtNXVDLTVrWVYxRnhVVkdsSkpCWHVFV2NLZVdqeWF5c1hLeW8yeHc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "coutume"
+    ],
+    "quote_id": "I.49",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T19:40:05.504185+00:00",
+    "publish_at": "2026-12-02T19:17:00+00:00",
+    "timestamp": "2026-12-02T19:17:00+00:00"
+  },
+  {
+    "id": "b369dd5beaae",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWZBc0FuOFRHT051S2YtM0ZudW5XbDMwRDNvcFVCa1I2U3RfQVNGT0RnZ3VvQXRjbkJhUjZHcTFRNm9ndDZ2dXJ1YjlsenNuU3kxZzhxeFhBV2ozZWFENXpNTnJWbmhGbjRMYUZCdlJkZENINkVUTlJmYWxPeXZkVDZOc1lJLXBzdlpXTTNR?oc=5\n楽天創設1年目の田尾監督が、落合博満氏による忖度なしの毒舌に救われ、それがありがたかったと語った。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 検索 慣習・同調",
+    "source_title": "落合博満氏による忖度なしの“毒舌”に救われた 楽天創設1年目の田尾監督「あれはありがたかった」 (スポニチアネックス) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWZBc0FuOFRHT051S2YtM0ZudW5XbDMwRDNvcFVCa1I2U3RfQVNGT0RnZ3VvQXRjbkJhUjZHcTFRNm9ndDZ2dXJ1YjlsenNuU3kxZzhxeFhBV2ozZWFENXpNTnJWbmhGbjRMYUZCdlJkZENINkVUTlJmYWxPeXZkVDZOc1lJLXBzdlpXTTNR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "I.39b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T19:37:50.600048+00:00",
+    "publish_at": "2026-12-02T16:17:00+00:00",
+    "timestamp": "2026-12-02T16:17:00+00:00"
+  },
+  {
+    "id": "8af50f312dde",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ETUU1UUl6RlMyVElhNkQyVHBpcFZiNHdOc3JQOGhyVjdLVWoyQU0tVGNrdEJqYXctMFMyMGs0MHhUbFoxS3ZndTZzR0E2RGpTOEpUdFlaWXo5bDRmSjBr?oc=5\n長岡の花火大会でチケットの不正転売が行われ、罰金50万円が科されたという。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
+    "theme": "lois",
+    "score": 2,
+    "source": "Google News 検索 世相",
+    "source_title": "長岡の花火大会チケット不正転売で罰金50万円 - NHKニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ETUU1UUl6RlMyVElhNkQyVHBpcFZiNHdOc3JQOGhyVjdLVWoyQU0tVGNrdEJqYXctMFMyMGs0MHhUbFoxS3ZndTZzR0E2RGpTOEpUdFlaWXo5bDRmSjBr?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "profit"
+    ],
+    "quote_id": "II.15",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T19:36:26.803996+00:00",
+    "publish_at": "2026-12-02T13:17:00+00:00",
+    "timestamp": "2026-12-02T13:17:00+00:00"
+  },
+  {
+    "id": "a16a4e7339b9",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBONHNBQ1Q4a0ctSjdnZEY0d0laWmpWcVozTnZsbGpRWi1wY1Z0WlQzbURTNl9PSUNzS0tuZjd4OXZzeG9zREpoVENWXzZEaWhSWEZfenZmOVNXWkpmQU1OUXdRMUVOX0pmNnlEbW1QMXhRR28xd3QzeXFEcEhCRUU?oc=5\n脂肪肝対策の基本は医師が教えるように、薬に頼らない生活習慣を心がけるという。\n「習慣は第二の天性であり、天性に劣らず強い。」\n『エセー III.10「自分の意志を節約することについて」』",
+    "theme": "mort",
+    "score": 2,
+    "source": "Google News 健康",
+    "source_title": "医師が教える「肝機能の数値」を下げる生活習慣》脂肪肝対策の基本は「薬に頼らない」「バランスのいい食事や運動」 それでも陥りやすい落とし穴とは（女性セブンプラス - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBONHNBQ1Q4a0ctSjdnZEY0d0laWmpWcVozTnZsbGpRWi1wY1Z0WlQzbURTNl9PSUNzS0tuZjd4OXZzeG9zREpoVENWXzZEaWhSWEZfenZmOVNXWkpmQU1OUXdRMUVOX0pmNnlEbW1QMXhRR28xd3QzeXFEcEhCRUU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "medecine"
+    ],
+    "quote_id": "III.10d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T19:33:41.622515+00:00",
+    "publish_at": "2026-12-02T10:17:00+00:00",
+    "timestamp": "2026-12-02T10:17:00+00:00"
+  },
+  {
+    "id": "010adba91285",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IVXhiNldwYWdIWXFBdzdyNDFESEVWYXNVQ0x5NzVPWjdFUWR5MUpaSEJLZ0lxWmJhcjdodVhHcExTSk1LZUVzdHpSUVhlWjJINkJobkEyc2lzQkViLXNqUTdRR09HM2s?oc=5\n茨城大付属小が文科省に要請したのは、いじめを『保護者に言わないで』報告させるという。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "いじめ未報告「保護者に言わないで」 茨城大付属小、文科省に要請 - 朝日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IVXhiNldwYWdIWXFBdzdyNDFESEVWYXNVQ0x5NzVPWjdFUWR5MUpaSEJLZ0lxWmJhcjdodVhHcExTSk1LZUVzdHpSUVhlWjJINkJobkEyc2lzQkViLXNqUTdRR09HM2s?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute"
+    ],
+    "quote_id": "II.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T19:31:23.350143+00:00",
+    "publish_at": "2026-12-02T07:17:00+00:00",
+    "timestamp": "2026-12-02T07:17:00+00:00"
+  },
+  {
+    "id": "f5685b9a48dd",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93NlVTNEFiVElINy1USnBaWnVGd1B6SXdTU1NicTV5eGhfNXlvR0U2VG95TFNTZ1ozaGpWQkdxcFBGSWJrX285UXB3WFRXYW83Z21tVGp5UmFDN1ZDSHpjRzcxWDhCek9DM0VDeGRzRHZ1MG5CNDRlTkRoVHpXREk?oc=5\nリーダーが健康を損なったのは、行き過ぎた責任感によるものであり、孤独と孤立を招いたという。\n「人は徳を愛しすぎることもあり、正しい行いにおいて度を越すこともある。」\n『エセー I.30「節度について」』",
+    "theme": "medecine",
+    "score": 8,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "リーダーの健康を損なう「行き過ぎた責任感」、孤独と孤立を回避するには？ - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93NlVTNEFiVElINy1USnBaWnVGd1B6SXdTU1NicTV5eGhfNXlvR0U2VG95TFNTZ1ozaGpWQkdxcFBGSWJrX285UXB3WFRXYW83Z21tVGp5UmFDN1ZDSHpjRzcxWDhCek9DM0VDeGRzRHZ1MG5CNDRlTkRoVHpXREk?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "soi"
+    ],
+    "quote_id": "I.30a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-01T19:27:40.214820+00:00",
+    "publish_at": "2026-12-02T04:17:00+00:00",
+    "timestamp": "2026-12-02T04:17:00+00:00"
+  },
+  {
     "id": "3010522a1bce",
     "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lQks2dXRIUzRJQVhlOFlTTjRqa2dFaHdMNloxc2JaU2ctOWRvOW84Z1YwdWJqZWNENGtDUGQtZ3ZnNTZ1MDdQd1V0cDljd3JNaWpiOGln?oc=5\nネットいじめ対策において、その実効性を担保できるかどうかを問うているという。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
     "theme": "cruaute",
@@ -583,124 +692,5 @@
     "generated_at": "2026-11-27T12:28:51.210112+00:00",
     "publish_at": "2026-11-28T04:17:00+00:00",
     "timestamp": "2026-11-28T04:17:00+00:00"
-  },
-  {
-    "id": "d8c470569f34",
-    "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qbG41enZBZFhzWjRyUDlnd1hxbW5BSVFYQ0tUazBYUy03Tkd1TDZhZzBYWWNkRm83VjdNU2lDY2FXOU8zQkFGS3g2c0lGYjQxVXpuM240QUtFRFBVYllMRDMxa3Y3clM4eFE?oc=5\n刑事・少年司法研究センターがクラウドファンディングで講演会を開催し、そのテーマは冤罪と再審法改正である。\n「受け容れられてきた法を改めることに、それがどんな法であれ、揺り動かす害を上回るほどの明白な益があるかは、大いに疑わしい。」\n『エセー I.23「慣習について」』",
-    "theme": "lois",
-    "score": 14,
-    "source": "Google News 検索 裁き",
-    "source_title": "講演会「冤罪と再審法改正」開催 12月20日、刑事・少年司法研究センター（ERCJ） - クラウドファンディング - READYFOR",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qbG41enZBZFhzWjRyUDlnd1hxbW5BSVFYQ0tUazBYUy03Tkd1TDZhZzBYWWNkRm83VjdNU2lDY2FXOU8zQkFGS3g2c0lGYjQxVXpuM240QUtFRFBVYllMRDMxa3Y3clM4eFE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "savoir",
-      "nouveaute"
-    ],
-    "quote_id": "I.23c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T02:59:38.256291+00:00",
-    "publish_at": "2026-11-28T01:17:00+00:00",
-    "timestamp": "2026-11-28T01:17:00+00:00"
-  },
-  {
-    "id": "39f41d7649f6",
-    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3bEIwckgxTDlzTEU5NGplcTRrVWhZZGZ5SV9pY1ZfYVpTbUhJMjYwbS1jdS01Tjd3RUIyeXFwNjRXc21qRlE1d1NUN18wU0VJTndPSUwyZWxyZ3pEeGk1MDFhWkE?oc=5\n千葉大などの研究チームは、年齢による偏見や差別を受けた高齢者は要介護リスクが高いと発表した。\n「人はみな、自分の習慣にないものを野蛮と呼ぶ。」\n『エセー I.31「人食い人種について」』",
-    "theme": "medecine",
-    "score": 16,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "年齢による偏見や差別を受けた高齢者、要介護２以上や認知症のリスクが１・７倍に…千葉大など研究チーム - 読売新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3bEIwckgxTDlzTEU5NGplcTRrVWhZZGZ5SV9pY1ZfYVpTbUhJMjYwbS1jdS01Tjd3RUIyeXFwNjRXc21qRlE1d1NUN18wU0VJTndPSUwyZWxyZ3pEeGk1MDFhWkE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "savoir",
-      "autrui",
-      "soi"
-    ],
-    "quote_id": "I.31a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T02:54:39.689268+00:00",
-    "publish_at": "2026-11-27T22:17:00+00:00",
-    "timestamp": "2026-11-27T22:17:00+00:00"
-  },
-  {
-    "id": "ddabf0858557",
-    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zeGE3WUxuVmo2dldKZUlZWk9KWFpyb2R1YVdUVFF6TzJyLXVjLWlYa1Qtbk9leHRteTQ5b21kRVlNZDY3LVNWMl93cVlQOTU3?oc=5\n獨協大は、大学受験を1日2校可能にするために『イブニング入試』を新設したという。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
-    "theme": "savoir",
-    "score": 0,
-    "source": "Google News 検索 教育",
-    "source_title": "「大学受験、1日2校」が可能に 獨協大が「イブニング入試」を新設、その狙いとは - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zeGE3WUxuVmo2dldKZUlZWk9KWFpyb2R1YVdUVFF6TzJyLXVjLWlYa1Qtbk9leHRteTQ5b21kRVlNZDY3LVNWMl93cVlQOTU3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "I.26a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T20:38:05.600951+00:00",
-    "publish_at": "2026-11-27T19:17:00+00:00",
-    "timestamp": "2026-11-27T19:17:00+00:00"
-  },
-  {
-    "id": "240abe60a59a",
-    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XLWdWVngwSmFyd1loakpvcGpHejM3OU5TMnF6UlVhNzZ1V2tBeE9YQXVOeGduc0d1ZzFWMWRlb2FJbzBMU0xSb2pVVkY2Zm00OVcyNmtIRGhOWFZDdU9GenBYRWZVY3JqNTIzdVBiVFVfdXVX?oc=5\nAIチップ各社が価格未定の長期契約でメモリを買い占める競争を行い、SamsungやSKは供給枠を確保しようとしている。\n「私が何よりも恐れるのは、恐怖そのものである。」\n『エセー I.18「恐怖について」』",
-    "theme": "presomption",
-    "score": 4,
-    "source": "Google News 検索 世相",
-    "source_title": "AIチップ各社、価格未定の長期契約でメモリを「買い占め」…Samsung・SKの供給枠確保競争 - BigGo ファイナンス",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XLWdWVngwSmFyd1loakpvcGpHejM3OU5TMnF6UlVhNzZ1V2tBeE9YQXVOeGduc0d1ZzFWMWRlb2FJbzBMU0xSb2pVVkY2Zm00OVcyNmtIRGhOWFZDdU9GenBYRWZVY3JqNTIzdVBiVFVfdXVX?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "presomption",
-      "peur"
-    ],
-    "quote_id": "I.18",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T20:03:34.043328+00:00",
-    "publish_at": "2026-11-27T16:17:00+00:00",
-    "timestamp": "2026-11-27T16:17:00+00:00"
-  },
-  {
-    "id": "b8647f459ba6",
-    "text": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yQmEzT1VtM0kxOWhZdmY4REtZRi1rSmVKOTh1bU5BalNPUzZHeDlfZEx5bXZ3dlprcTVCQlUwNkRsOFlnVFVWQkh2X01tUkJaOVpmTXFoSlhjTzVUYWs0Q1pYMVc0eUFmRTVzTXQ5RWZIT1NCaHdOSVNfdw?oc=5\nAIが反論を受け、気候科学の正答を覆したが、これは科学者や専門家の代わりになるものではないとユネスコとUCLの報告で示された。\n「学問の手前にある、いろはの無知があり、学問の後に来る、博士の無知がある、と言ってもよさそうだ。後者は学問そのものが作り出し、生み出す無知である。」\n『エセー I.54「むなしい精緻さについて」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "“おべっか” ＡＩが反論受け気候科学の正答を覆す 「科学者・専門家の代わりにならず」 ユネスコ・ＵＣＬ報告 - 環境新聞オンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yQmEzT1VtM0kxOWhZdmY4REtZRi1rSmVKOTh1bU5BalNPUzZHeDlfZEx5bXZ3dlprcTVCQlUwNkRsOFlnVFVWQkh2X01tUkJaOVpmTXFoSlhjTzVUYWs0Q1pYMVc0eUFmRTVzTXQ5RWZIT1NCaHdOSVNfdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "presomption"
-    ],
-    "quote_id": "I.54",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T19:55:39.078855+00:00",
-    "publish_at": "2026-11-27T13:17:00+00:00",
-    "timestamp": "2026-11-27T13:17:00+00:00"
-  },
-  {
-    "id": "6c9870b368c6",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xRXJEZVQ2T2F5SUZrTnZDdm5SSzAxMXdVb20tT2tHaTJPNEFSblhnZHZsZEJJdjBuTG9ERmZ1S2ZMUjBLek1PV3I4WlVWQ1NoN2dsdW9ldi10TExDLWlyc3A0dncxMldfdzFac3FNM3FTMjN5b1JMV01LdmtNdVE?oc=5\n愛知の大学が開発し、高齢者の運転寿命を延ばすことで健康寿命に直結するという。\n「自然の流れに逆らって来るものは、どれも厭わしいかもしれない。だが自然に従って来るものは、いつも快いはずである。」\n『エセー III.13「経験について」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "高齢者の運転寿命を延ばせ 健康寿命に直結、愛知の大学が開発へ（毎日新聞） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xRXJEZVQ2T2F5SUZrTnZDdm5SSzAxMXdVb20tT2tHaTJPNEFSblhnZHZsZEJJdjBuTG9ERmZ1S2ZMUjBLek1PV3I4WlVWQ1NoN2dsdW9ldi10TExDLWlyc3A0dncxMldfdzFac3FNM3FTMjN5b1JMV01LdmtNdVE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine",
-      "savoir",
-      "presomption",
-      "soi"
-    ],
-    "quote_id": "III.13j",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-26T19:51:30.765900+00:00",
-    "publish_at": "2026-11-27T10:17:00+00:00",
-    "timestamp": "2026-11-27T10:17:00+00:00"
   }
 ]
