@@ -1,5 +1,138 @@
 [
   {
+    "id": "2979b1308ee4",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfT3VfYlFCd3FlaDg3MEpKS21Qa2ZxOVo0N0w2dzA1VVlnMmJmdHZqMURqNVN4Z3oyNnVkckxHT2Q3eWlHMExEYnkxd1FPdVlaZk9YNThGcXF4dXNRUlB5Q19TWHFldjZod0lVU2dUbEZWbUZaek1ScDRfVkx4T2s?oc=5\nSTARTO社は、仲介行為に対する法整備の必要性にも言及し、大規模なチケット不正転売事案で逮捕者が出る声明を発表した。\n「絶えず変わり続ける我々の行為と、固定されて動かぬ法との間には、ほとんど釣り合いがない。最も望ましい法とは、最も数が少なく、最も簡素で、一般的なものだ。」\n『エセー III.13「経験について」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 世相",
+    "source_title": "STARTO社が声明 大規模なチケット不正転売事案で逮捕者 総数は約1万8000枚「売上の総額は数億円」仲介行為に対する法整備の必要性にも言及（オリコン） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfT3VfYlFCd3FlaDg3MEpKS21Qa2ZxOVo0N0w2dzA1VVlnMmJmdHZqMURqNVN4Z3oyNnVkckxHT2Q3eWlHMExEYnkxd1FPdVlaZk9YNThGcXF4dXNRUlB5Q19TWHFldjZod0lVU2dUbEZWbUZaek1ScDRfVkx4T2s?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "profit"
+    ],
+    "quote_id": "III.13d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T16:49:02.359769+00:00",
+    "publish_at": "2026-12-03T16:17:00+00:00",
+    "timestamp": "2026-12-03T16:17:00+00:00"
+  },
+  {
+    "id": "8da354788e8d",
+    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fVlhGdXpld3JVMllmaTB1QnB1dXFNZGs2MmFFdHRUMDJHcGN1dlY4NjNNWmF4d1psR21jUHJiWS1UWFdaVzNFS3JaeXRLdThFVjJsODgzTVZKN1RCZlVjYXlPcTQ?oc=5\n大学入試の教科『情報』は、3年目の共通テストからどのように変わっていくのかという。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "大学入試の教科「情報」はどうなる？ 3年目の共通テストから展望する情報教育 - 朝日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fVlhGdXpld3JVMllmaTB1QnB1dXFNZGs2MmFFdHRUMDJHcGN1dlY4NjNNWmF4d1psR21jUHJiWS1UWFdaVzNFS3JaeXRLdThFVjJsODgzTVZKN1RCZlVjYXlPcTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "I.26a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T16:41:10.867454+00:00",
+    "publish_at": "2026-12-03T13:17:00+00:00",
+    "timestamp": "2026-12-03T13:17:00+00:00"
+  },
+  {
+    "id": "936d46bbcf44",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QMFlvOGFjWG5UY21oQ2lQbW1rSGNuTVJxWEgwZThLNjBfcjZjVnhONEJJRkExS1lGMkFOcXZHWURVeDFPQ3d5OFpfZG9OcVROX1ptTlhrRUVkbGhjVmFFVS02NGc2cXM?oc=5\n投資の神様であるウォーレン・バフェットが迎えた最期でも『終活』も周到だったという。\n「死に方を知らなくとも、気にすることはない。その時になれば、自然がすっかり十分に教えてくれる。」\n『エセー III.12「人相について」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "「終活」も周到だったウォーレン・バフェット 「投資の神様」が迎えた最期 - ニューズウィーク日本版",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QMFlvOGFjWG5UY21oQ2lQbW1rSGNuTVJxWEgwZThLNjBfcjZjVnhONEJJRkExS1lGMkFOcXZHWURVeDFPQ3d5OFpfZG9OcVROX1ptTlhrRUVkbGhjVmFFVS02NGc2cXM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort"
+    ],
+    "quote_id": "III.12b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T16:36:33.505317+00:00",
+    "publish_at": "2026-12-03T10:17:00+00:00",
+    "timestamp": "2026-12-03T10:17:00+00:00"
+  },
+  {
+    "id": "d96bc31de6e0",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54WFdBQ1Y2QkJnUkVBSENJVUhORkRXaWVUcTV1SDMzN2daWEN1Z0t1ZTdrN0lpU196XzQ1RWVqMnFiS0R3dDNfRTl6TUlZQ3ZxRk9DdElOdEFXWFh0LVdTSFJvVzJMMFFoZ3Z0VXhXNEV6eXM2WTMtblRfeFlWX1k?oc=5\n黒人差別発言をした西部劇スターの生前インタビューが問題視され、その空港の名前が変更された。\n「名と物とがある。名とは物を指し示す声であって、物の一部でも、その実体の一部でもない。」\n『エセー II.16「栄光について」』",
+    "theme": "autrui",
+    "score": 4,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "黒人差別発言で「ジョン・ウェイン空港」名称変更 西部劇スターの生前インタビュー問題視（産経新聞） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54WFdBQ1Y2QkJnUkVBSENJVUhORkRXaWVUcTV1SDMzN2daWEN1Z0t1ZTdrN0lpU196XzQ1RWVqMnFiS0R3dDNfRTl6TUlZQ3ZxRk9DdElOdEFXWFh0LVdTSFJvVzJMMFFoZ3Z0VXhXNEV6eXM2WTMtblRfeFlWX1k?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "autrui",
+      "inconstance"
+    ],
+    "quote_id": "II.16",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T16:29:55.801574+00:00",
+    "publish_at": "2026-12-03T07:17:00+00:00",
+    "timestamp": "2026-12-03T07:17:00+00:00"
+  },
+  {
+    "id": "a6406342d950",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPaW5KSGNiVzZfVUFfZGFsWG9WY1dXMGVMSDBNNUw0dnpiYXVfak9FS3pqU09EYlFXWG9rOWlEM0UtelhxLTJFVzF5S0lfWVFCVDhpSl9fU2Y2RFMxZkJjMGdEanE5N25aMGZDTnFsT3VXNmdhUnJGclhEWWxyYnM?oc=5\n渋谷のど真ん中でブレイクダンスを続ける外国人へのマナー違反に辟易し、逮捕を求める声があるという。\n「人はみな、自分の習慣にないものを野蛮と呼ぶ。」\n『エセー I.31「人食い人種について」』",
+    "theme": "lois",
+    "score": 6,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "「逮捕してよ」と警察の無対応にも疑問視…渋谷のど真ん中でブレイクダンスの外国人、止まぬマナー違反に辟易 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPaW5KSGNiVzZfVUFfZGFsWG9WY1dXMGVMSDBNNUw0dnpiYXVfak9FS3pqU09EYlFXWG9rOWlEM0UtelhxLTJFVzF5S0lfWVFCVDhpSl9fU2Y2RFMxZkJjMGdEanE5N25aMGZDTnFsT3VXNmdhUnJGclhEWWxyYnM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "autrui"
+    ],
+    "quote_id": "I.31a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T16:24:05.635805+00:00",
+    "publish_at": "2026-12-03T04:17:00+00:00",
+    "timestamp": "2026-12-03T04:17:00+00:00"
+  },
+  {
+    "id": "53fcb85950d5",
+    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYX2FzbGI0dXpDTVhkeFNJdEhMa2J3Uk5ZM0hYV0xUd1ozbldMaVkwX1RWNVdKR2FLR3VNaGx6THprbkFvSDM5R2pka0V6VFZlYmlyRjFn?oc=5\n慢性腎臓病やネフローゼ症候群など恐ろしい病気に取り組む腎臓の名医がいる病院を紹介しようという。\n「避けられぬものは、耐えることを学ばねばならぬ。」\n『エセー III.13「経験について」』",
+    "theme": "medecine",
+    "score": 10,
+    "source": "Google News 健康",
+    "source_title": "慢性腎臓病、ネフローゼ症候群、糸球体腎炎…実はコワい病気に取り組む「腎臓の名医」がいる病院を紹介しよう - 現代ビジネス",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYX2FzbGI0dXpDTVhkeFNJdEhMa2J3Uk5ZM0hYV0xUd1ozbldMaVkwX1RWNVdKR2FLR3VNaGx6THprbkFvSDM5R2pka0V6VFZlYmlyRjFn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "savoir",
+      "profit"
+    ],
+    "quote_id": "III.13m",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T16:18:24.703301+00:00",
+    "publish_at": "2026-12-03T01:17:00+00:00",
+    "timestamp": "2026-12-03T01:17:00+00:00"
+  },
+  {
+    "id": "9701a147a329",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52Xy1jT0kzR292c1pNX0JSVjgySnRnaDlaSllkSENlTHhGMTc3aDlPbjZzUmtUNlNwMUFkOWI1MF81Yk4tY3p2LUdoZEwxN1NXMzZxaDQ4VkR4dUIyamdFUVVtRVZiTHpjUFl4cjdKaTF6TlpDR29CWnZFX2hTd28?oc=5\nマンジャロ無許可販売の疑いで逮捕された七崎由紀乃容疑者について、関係者が『ホス狂い』という素顔を明かし、警察も介入した金銭トラブルがあった。\n「我々は皆つぎはぎでできている。その組み立てはまことに不定形でまちまちだから、どの切れ端も、どの瞬間も、それぞれ勝手に振る舞う。」\n『エセー II.1「我々の行為の一貫しなさについて」』",
+    "theme": "lois",
+    "score": 11,
+    "source": "Google News 国内",
+    "source_title": "「マスク越しでもわかる」強烈なにおい》マンジャロ無許可販売の疑いで逮捕の七崎由紀乃容疑者（40）関係者が明かした“ホス狂い”の素顔と警察も介入した金銭トラブル（NEWSポストセブン - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52Xy1jT0kzR292c1pNX0JSVjgySnRnaDlaSllkSENlTHhGMTc3aDlPbjZzUmtUNlNwMUFkOWI1MF81Yk4tY3p2LUdoZEwxN1NXMzZxaDQ4VkR4dUIyamdFUVVtRVZiTHpjUFl4cjdKaTF6TlpDR29CWnZFX2hTd28?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "medecine",
+      "profit"
+    ],
+    "quote_id": "II.1a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T16:12:59.454394+00:00",
+    "publish_at": "2026-12-02T22:17:00+00:00",
+    "timestamp": "2026-12-02T22:17:00+00:00"
+  },
+  {
     "id": "b87ae8baecda",
     "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96QkkwN3Axc0NzSXJENFcxV1FTQnlfYTJpOUxyNUxNSGc4N29jaXhLclF4aHdtNXVDLTVrWVYxRnhVVkdsSkpCWHVFV2NLZVdqeWF5c1hLeW8yeHc?oc=5\n国は今、同調圧力という日本人の弱点を、日本経済復活の逆転の武器として推すという。\n「軽んじられた型がしばしば再び重んじられ、それがまたすぐに軽んじられるのは避けられない。同じ判断が十五年か二十年のうちに、異なるどころか正反対の意見を二つ三つと取る。信じがたいほどの移り気と軽はずみである。」\n『エセー I.49「古い慣習について」』",
     "theme": "coutume",
@@ -562,135 +695,5 @@
     "generated_at": "2026-11-28T13:03:55.919262+00:00",
     "publish_at": "2026-11-29T01:17:00+00:00",
     "timestamp": "2026-11-29T01:17:00+00:00"
-  },
-  {
-    "id": "6375d234077f",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2M1d5alBpVlVKMlZmZk9Pem1pREpWTFMwazl3MjhZdldmTFlrR1k1RDRKZm9vRVlmV0VMUkZibGZGXzQzVkZrQm93b0JYVzdqMmZnYUVKT1pnWms0YlliU2U4MDRuZndveHRCUmlB?oc=5\nカスハラ対策義務化を受け、企業が怒鳴り声をAI変換や胸元カメラなど“新兵器”を繰り出すという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
-    "theme": "presomption",
-    "score": 4,
-    "source": "Google News 検索 職場",
-    "source_title": "カスハラ対策義務化で「怒鳴り声をAIで変換」「駅員に胸元カメラ」…企業が繰り出す“新兵器” - au Webポータル",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2M1d5alBpVlVKMlZmZk9Pem1pREpWTFMwazl3MjhZdldmTFlrR1k1RDRKZm9vRVlmV0VMUkZibGZGXzQzVkZrQm93b0JYVzdqMmZnYUVKT1pnWms0YlliU2U4MDRuZndveHRCUmlB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "presomption",
-      "profit"
-    ],
-    "quote_id": "III.8a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T22:19:43.910324+00:00",
-    "publish_at": "2026-11-28T22:17:00+00:00",
-    "timestamp": "2026-11-28T22:17:00+00:00"
-  },
-  {
-    "id": "52f09b3db83f",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbUIxb3NfX05sVC05YXV6RGdqNkFNT0pmSHF5ZmNtWm1WTTU4RU54Q1I2VVoyclNaY2FJa182ZHhVcGdJVW9MMl9kakpsNF9RTGdWQi1GUlJKUQ?oc=5\n終活や相続をテーマにした落語セミナーでは、『心にある大切な財産を遺言書に載せてほしい』と呼びかけているという。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "終活や相続をテーマに落語で学ぶセミナー 「心にある大切な財産を（遺言書）に載せてほしい」 - TBS NEWS DIG",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbUIxb3NfX05sVC05YXV6RGdqNkFNT0pmSHF5ZmNtWm1WTTU4RU54Q1I2VVoyclNaY2FJa182ZHhVcGdJVW9MMl9kakpsNF9RTGdWQi1GUlJKUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort"
-    ],
-    "quote_id": "I.20d",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T22:15:59.602273+00:00",
-    "publish_at": "2026-11-28T19:17:00+00:00",
-    "timestamp": "2026-11-28T19:17:00+00:00"
-  },
-  {
-    "id": "a6fb534201b0",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00em5fU3ZXS2xVaWVTYlVzWEZwMzdNYWZiVklfX2NkQjl0STd4SU9HVFN1dHRMVVQtM2lvQUdxd09xbFNyeUJNdWd4TWZPeXlkcWFzOFJ0blRsV3VadHVYTTNhQkxRV1E?oc=5\n人権団体は自治体や選管に働きかけ、時代の正体である差別禁止法を求めるという。\n「理性の規則に照らせば、彼らを野蛮と呼ぶこともできよう。だが我々に照らしてではない。我々はあらゆる種類の野蛮において彼らを凌いでいるのだから。」\n『エセー I.31「人食い人種について」』",
-    "theme": "autrui",
-    "score": 4,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "選挙ヘイト食い止めを 人権団体、自治体や選管に働きかけ 時代の正体 差別禁止法を求めて - カナロコ",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00em5fU3ZXS2xVaWVTYlVzWEZwMzdNYWZiVklfX2NkQjl0STd4SU9HVFN1dHRMVVQtM2lvQUdxd09xbFNyeUJNdWd4TWZPeXlkcWFzOFJ0blRsV3VadHVYTTNhQkxRV1E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "autrui"
-    ],
-    "quote_id": "I.31b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T22:10:42.505152+00:00",
-    "publish_at": "2026-11-28T16:17:00+00:00",
-    "timestamp": "2026-11-28T16:17:00+00:00"
-  },
-  {
-    "id": "7739ff3cd657",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlRDUXRBcDdaektzcHNjc1l5cTFEcVd3RnNxcEJRYWxralQ0QndQNTBGUWZkLVg4dlBwTVQtdkpTbGVNNkszbjJyUHlfS25teW9LQUxZa0VWdE9MY2swS3NDZ20zVGxpbVYtSUo1ZGV0alBRWEkwck4yU2JjaldZVXUyMUgwaVpYYjNlOC1R?oc=5\n全斗煥政権批判の横断幕やビラを掲げた男性が、42年ぶりに再審無罪となったという。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
-    "theme": "lois",
-    "score": 5,
-    "source": "Google News 検索 裁き",
-    "source_title": "全斗煥政権批判の横断幕・ビラ、60代男性が42年ぶり再審無罪 - 조선일보",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlRDUXRBcDdaektzcHNjc1l5cTFEcVd3RnNxcEJRYWxralQ0QndQNTBGUWZkLVg4dlBwTVQtdkpTbGVNNkszbjJyUHlfS25teW9LQUxZa0VWdE9MY2swS3NDZ20zVGxpbVYtSUo1ZGV0alBRWEkwck4yU2JjaldZVXUyMUgwaVpYYjNlOC1R?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "II.5",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T22:06:56.709070+00:00",
-    "publish_at": "2026-11-28T13:17:00+00:00",
-    "timestamp": "2026-11-28T13:17:00+00:00"
-  },
-  {
-    "id": "a138866ac292",
-    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tNVpZdlMwSmthQm11dGlaT3hidk5ZTktrd0V2NmJjWlhwSzRvVTFTdkNZUlR6bkk2WnlOazZza2JvNVNxNW93UmRNb08zenRqbVpWelJXc2I5UE5ibm1YQi1ldjNqS3BCU2xn?oc=5\n静岡市の移動販売車『うえたん号』が、第15回健康寿命をのばそうアワードで厚生労働大臣優秀賞を受賞したという。\n「あなたの生のたえまない営みは、死を築くことにほかならない。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 6,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "「第15回 健康寿命をのばそう！アワード（介護予防・高齢者生活支援分野）」で静岡市の移動販売車「うえたん号」が、厚生労働大臣優秀賞（企業部門）を受賞 - 時事ドットコム",
-    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tNVpZdlMwSmthQm11dGlaT3hidk5ZTktrd0V2NmJjWlhwSzRvVTFTdkNZUlR6bkk2WnlOazZza2JvNVNxNW93UmRNb08zenRqbVpWelJXc2I5UE5ibm1YQi1ldjNqS3BCU2xn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine",
-      "profit",
-      "soi"
-    ],
-    "quote_id": "I.20c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T12:33:45.440353+00:00",
-    "publish_at": "2026-11-28T10:17:00+00:00",
-    "timestamp": "2026-11-28T10:17:00+00:00"
-  },
-  {
-    "id": "fc13b2163fe0",
-    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jZFVHWWtjQVJWa3Z5VTU2S3llZ3pBcmNyeDk1TjQ1X181dHg0ZFBnTy1BTjRmaDZOMjRFaWNWbWZCM3k0TEpVV3dGS0x6b0NyVjMycnA2c0JkdTJEX0NzN2FGOF82dw?oc=5\n延命治療の中止時期について、臨終期から終末期への前倒しを８４％の人が賛同しているという。\n「だが私の考えでは、死はたしかに生の終わりではあっても、生の目的ではない。生の果て、その末端ではあっても、目指すところではない。」\n『エセー III.12「人相について」』",
-    "theme": "medecine",
-    "score": 6,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "延命治療の中止時期、臨終期から終末期への前倒しに８４％が賛同 - 동아일보",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jZFVHWWtjQVJWa3Z5VTU2S3llZ3pBcmNyeDk1TjQ1X181dHg0ZFBnTy1BTjRmaDZOMjRFaWNWbWZCM3k0TEpVV3dGS0x6b0NyVjMycnA2c0JkdTJEX0NzN2FGOF82dw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine"
-    ],
-    "quote_id": "III.12c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T12:31:27.196869+00:00",
-    "publish_at": "2026-11-28T07:17:00+00:00",
-    "timestamp": "2026-11-28T07:17:00+00:00"
-  },
-  {
-    "id": "9471ecb8c5fc",
-    "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRXzJvMmluUExOSGJHc0wxNnQzU2J4dmc2QUROajlWNUhuTGE1TGdyRXp5SWlWSzhFSWtqdFNZRW9hZ01tTTQ4QTZaRmF1T2JWQUpnQnhWbXVnVUpMMWFhT2dBbkhuWmtIMnc?oc=5\n山口県迷惑行為防止法条例違反の容疑で中国人が逮捕されたという。\n「法はしばしば愚か者によって作られる。さらにしばしば、平等を憎むあまり公正を欠く人々によって作られる。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 6,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "山口県迷惑行為防止法条例違反容疑で中国人逮捕/岩国署 - 山口新聞 電子版",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRXzJvMmluUExOSGJHc0wxNnQzU2J4dmc2QUROajlWNUhuTGE1TGdyRXp5SWlWSzhFSWtqdFNZRW9hZ01tTTQ4QTZaRmF1T2JWQUpnQnhWbXVnVUpMMWFhT2dBbkhuWmtIMnc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "III.13b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T12:28:51.210112+00:00",
-    "publish_at": "2026-11-28T04:17:00+00:00",
-    "timestamp": "2026-11-28T04:17:00+00:00"
   }
 ]
