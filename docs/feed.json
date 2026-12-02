@@ -1,5 +1,101 @@
 [
   {
+    "id": "2dd6871ede46",
+    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15MnB3WXFFWDViYnhvQzdPX1RhZ1BoWVZuQkJ2a2Z3UTYwaE1IT2NxZkpnbUxNbE1fMlV5a0JmeUczMkxnWXFXeVdmb05Ub28t?oc=5\nウクライナはバルト海への攻撃を行い、ロシアの船を標的として沿岸国に懸念を招いているという。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "バルト海攻撃に沿岸国懸念 ウクライナ、ロシア船を標的 - 日本海新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15MnB3WXFFWDViYnhvQzdPX1RhZ1BoWVZuQkJ2a2Z3UTYwaE1IT2NxZkpnbUxNbE1fMlV5a0JmeUczMkxnWXFXeVdmb05Ub28t?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG7",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T12:25:38.064585+00:00",
+    "publish_at": "2026-12-02T21:17:00+00:00",
+    "timestamp": "2026-12-02T21:17:00+00:00"
+  },
+  {
+    "id": "0ab21f45376f",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oSlFtcm0yZ3U4OU1KRUNMcEhNOU1fdEFodW1DREZ0SXFwalJwNkN0M3p0a2ltcFhKRjB0Ym1tN0VTdEJ1S05NVnpsc2FtQ2N0ek1tLTAtWQ?oc=5\nウクライナのキーウでロシア軍がイギリス大使公邸に攻撃をしかけ、在英ロシア臨時代理大使の召喚が決まったという。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ウクライナ・キーウでイギリス大使公邸にロシア軍の攻撃による破片命中 在英ロシア臨時代理大使を召喚へ - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oSlFtcm0yZ3U4OU1KRUNMcEhNOU1fdEFodW1DREZ0SXFwalJwNkN0M3p0a2ltcFhKRjB0Ym1tN0VTdEJ1S05NVnpsc2FtQ2N0ek1tLTAtWQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "ID2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T12:23:03.835337+00:00",
+    "publish_at": "2026-12-02T18:17:00+00:00",
+    "timestamp": "2026-12-02T18:17:00+00:00"
+  },
+  {
+    "id": "ab4f2fdeebaf",
+    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YWHgyLXE2Tl9ZMmh1Xy02SExEZFQzSVo4U2R6eTFlQUVPQS1DRi1VMFNOeDI2TmZBNS1vSFp4ektQTnNNdzVGV1Y4Q1J1aU9SN0Fz?oc=5\n防衛省は大学での軍事研究拠点整備を計画し、資金供給を拡大中という。\n「人は必要に迫られなければ、何ひとつ善きことを行わぬ。」\n『リウィウス論 I.3』",
+    "theme": "necessita",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "防衛省が大学に「軍事研究」拠点整備を計画…資金供給も拡大中 自制してきた大学側はなぜ「変節」 - 東京新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YWHgyLXE2Tl9ZMmh1Xy02SExEZFQzSVo4U2R6eTFlQUVPQS1DRi1VMFNOeDI2TmZBNS1vSFp4ektQTnNNdzVGV1Y4Q1J1aU9SN0Fz?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "D1.3b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T11:52:46.405536+00:00",
+    "publish_at": "2026-12-02T15:17:00+00:00",
+    "timestamp": "2026-12-02T15:17:00+00:00"
+  },
+  {
+    "id": "dbb827054326",
+    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWZlbFAxV0xoaXdtOHRETkJXbGVBRjJ6U1lvSVFpSTY1NWNEYXJjNi1ZckdIYjkyTXp0VnZod3ZQUFg3eXEtZlZoQ0FPcWVwQkJiNTd5eGVPbEVkMElmOUVEUi1jNUNQc1BubTRSTDczUGh5VWxYZ0RHWFpldmxQT0lQYXdOUFFkMkRWYg?oc=5\nロシアは軍事費を過去最高を更新し、戦勝のために国力を集中させるという方針だ。\n「世間で言われるのとは違い、金銭は戦争の要ではない。」\n『リウィウス論 II.10』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 国際(World)",
+    "source_title": "ロシアが27年の軍事費3割増、過去最高更新し歳出の35％に 「戦勝」へ国力集中 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWZlbFAxV0xoaXdtOHRETkJXbGVBRjJ6U1lvSVFpSTY1NWNEYXJjNi1ZckdIYjkyTXp0VnZod3ZQUFg3eXEtZlZoQ0FPcWVwQkJiNTd5eGVPbEVkMElmOUVEUi1jNUNQc1BubTRSTDczUGh5VWxYZ0RHWFpldmxQT0lQYXdOUFFkMkRWYg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "armi_proprie"
+    ],
+    "quote_id": "GU2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T11:04:55.571967+00:00",
+    "publish_at": "2026-12-02T12:17:00+00:00",
+    "timestamp": "2026-12-02T12:17:00+00:00"
+  },
+  {
+    "id": "47fe073a631e",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TSUg5SkI1YnVjb25IUnVIVThVY1JqRDdoNThtRDVEY2lqb2tlSHNHanJIcktPWFNFMzJfbE1oVjJmdFBOcll1b2pNRzNuTzFLOW9zY0l3dzlOU2k4LWZkLTFqWHd1ZVZ1?oc=5\nトランプ氏はイランとの合意が必要ないと述べ、海上封鎖の継続の方針を示したという。\n「賢慮ある君主は、信義を守ることが己に不利益となるとき、これを守ってはならぬし、守るべきでもない。」\n『君主論 cap.XVIII』",
+    "theme": "guerra",
+    "score": 18,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ氏「イランとの合意はもう必要ない」、海上封鎖継続へ - 毎日新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TSUg5SkI1YnVjb25IUnVIVThVY1JqRDdoNThtRDVEY2lqb2tlSHNHanJIcktPWFNFMzJfbE1oVjJmdFBOcll1b2pNRzNuTzFLOW9zY0l3dzlOU2k4LWZkLTFqWHd1ZVZ1?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "IS2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T10:57:12.246974+00:00",
+    "publish_at": "2026-12-02T10:57:12.246974+00:00",
+    "timestamp": "2026-12-02T10:57:12.246974+00:00"
+  },
+  {
     "id": "1a6ee9a7b48a",
     "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzcDBXdmJIM25PcUZqX3BQRG04TGNiblJzZUxtNC1lWVdSUURIbEM1MmJKeURjeTd5QUdaVFRZY2JtTWNYVEtzU2pR?oc=5\nロシア軍は巡航ミサイルで重要拠点を急襲し、強力な戦闘爆撃機が発着する飛行場を標的にしたという。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -571,183 +667,5 @@
     "generated_at": "2026-11-28T03:13:34.367519+00:00",
     "publish_at": "2026-11-28T21:17:00+00:00",
     "timestamp": "2026-11-28T21:17:00+00:00"
-  },
-  {
-    "id": "22a7c002a54d",
-    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXlrTVp1T3RMdEZFM0c5QjNWVGs2Z3ZzMU1ILVFkcU1zWjZ2Z1NscjhWd3dBRFhKejc1M1Q4eThkT28xX2dhTl9lSl80ejVlNllaM245Q2x5ZVU4RWlfOUtGbjktaTUzd2NBd1ZhYXNVeDJvUnVzMF9wRlFjQ2NsSDZxMmpqOE9OaDBYTw?oc=5\n米軍はイラン関係の船舶を攻撃して海上封鎖突破を防ぎ、今月で2度目の締め付け強化だ\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 検索 中東",
-    "source_title": "米軍がイラン関係船舶を攻撃、海上封鎖突破を阻止 今月に入り2度目、締め付け強化か - 産経ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXlrTVp1T3RMdEZFM0c5QjNWVGs2Z3ZzMU1ILVFkcU1zWjZ2Z1NscjhWd3dBRFhKejc1M1Q4eThkT28xX2dhTl9lSl80ejVlNllaM245Q2x5ZVU4RWlfOUtGbjktaTUzd2NBd1ZhYXNVeDJvUnVzMF9wRlFjQ2NsSDZxMmpqOE9OaDBYTw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "D1.46",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T02:15:25.157187+00:00",
-    "publish_at": "2026-11-28T18:17:00+00:00",
-    "timestamp": "2026-11-28T18:17:00+00:00"
-  },
-  {
-    "id": "98653fac4546",
-    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xckFsd3BqU2JpYXFscW1tWWQ4WHZfUm1tMmpPZ1R5MmxiTngyQU5kdWZmWk1CYjYwT2xUMVlrb3lCR2VIelJwX2hqWW55UTNJY3c0QXVUOWtINVBDWExNSTlwcG90WWxVV3g1RmdSQlJiZUNqVXgwYi1R?oc=5\n北朝鮮はロシアへの軍事支援を一時停止するかどうかを金総書記が決定し、ウクライナ情報機関が分析しているという。\n「援軍や傭兵の軍に頼る君主や国家が、いかに大きな危険を背負い込むことか。」\n『リウィウス論 II.20』",
-    "theme": "alleanze_dipendenza",
-    "score": 10,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "北朝鮮がロシア軍事支援一時停止か 金総書記が決定 ウクライナ情報機関が分析 - テレ朝NEWS",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xckFsd3BqU2JpYXFscW1tWWQ4WHZfUm1tMmpPZ1R5MmxiTngyQU5kdWZmWk1CYjYwT2xUMVlrb3lCR2VIelJwX2hqWW55UTNJY3c0QXVUOWtINVBDWExNSTlwcG90WWxVV3g1RmdSQlJiZUNqVXgwYi1R?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "consiglio"
-    ],
-    "quote_id": "D2.20",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T20:40:21.415139+00:00",
-    "publish_at": "2026-11-28T15:17:00+00:00",
-    "timestamp": "2026-11-28T15:17:00+00:00"
-  },
-  {
-    "id": "5c8e04acd07f",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WR3p6THBfeXAwSnJTUE05YlN2MGUyeDU3bm90d1dPVmtHbGdVWV9nNno1bENBMkhLVXB4VTJoZ2VNdE9LT1UxRkNnTnJGb1JXUHJUTHFOU0F5MnNhdFdoQmZCa3gzU09zWjRVLUhQR0pqT25vQW9SNzJWTGNoM3c?oc=5\nイランがクウェートに攻撃を加え、その結果として2人が死亡したと報道されているという。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 国際(World)",
-    "source_title": "イランがクウェート攻撃、2人死亡と報道（共同通信） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WR3p6THBfeXAwSnJTUE05YlN2MGUyeDU3bm90d1dPVmtHbGdVWV9nNno1bENBMkhLVXB4VTJoZ2VNdE9LT1UxRkNnTnJGb1JXUHJUTHFOU0F5MnNhdFdoQmZCa3gzU09zWjRVLUhQR0pqT25vQW9SNzJWTGNoM3c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "popolo_principe"
-    ],
-    "quote_id": "ID2",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T19:55:26.340744+00:00",
-    "publish_at": "2026-11-28T12:17:00+00:00",
-    "timestamp": "2026-11-28T12:17:00+00:00"
-  },
-  {
-    "id": "96269358958b",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZVjFaZENfazJOTDBsUWdGc3o5QlB5eWx5VmMtdWJGV3Bxc0lpMzZLWVVWNjNoaEl3NkpEZVJ6SzJJeWh4MGtoTC04M3pta2JmM0dB?oc=5\nガザでイスラエルは暗殺作戦を激化させ、停戦履行を迫られる米政権の要求にも応じないという。\n「約束を破るのに、もっともらしい口実に事欠いた君主などいない。」\n『君主論 cap.XVIII』",
-    "theme": "inganno_simulazione",
-    "score": 11,
-    "source": "Google News 検索 中東",
-    "source_title": "ガザでイスラエルの暗殺作戦が激化、停戦履行迫る米政権の要求にも応じず - CNN.co.jp",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZVjFaZENfazJOTDBsUWdGc3o5QlB5eWx5VmMtdWJGV3Bxc0lpMzZLWVVWNjNoaEl3NkpEZVJ6SzJJeWh4MGtoTC04M3pta2JmM0dB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione"
-    ],
-    "quote_id": "P18e",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T19:46:39.349018+00:00",
-    "publish_at": "2026-11-28T09:17:00+00:00",
-    "timestamp": "2026-11-28T09:17:00+00:00"
-  },
-  {
-    "id": "5c11393412f0",
-    "text": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85UXZzRUtINm10QUFsZ3NGYnFOUmdmbzgzNUZsMnpJOTNPTDJfejdUWDVYazZKU2drQzFsejRRcVFfZGdzZEFHOGctck02UDY1OWxSWFhnSFk4SkI3YXhUTFV5Mjlaa0N4OEJFQkRPX3NqR0ROMlVPeDRVdjNoZw?oc=5\n米軍が戦死者の集団埋葬訓練を実施し、同盟国の国防衛に対する覚悟が見えるかどうかについて議論されている。\n「他人の武具は、身から滑り落ちるか、重くのしかかるか、締めつけるかのいずれかである。」\n『君主論 cap.XIII』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 検索 安全保障",
-    "source_title": "COMMENTARY: コラム：米軍が戦死者の集団埋葬訓練実施、同盟国防衛の「覚悟」は見えるか - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85UXZzRUtINm10QUFsZ3NGYnFOUmdmbzgzNUZsMnpJOTNPTDJfejdUWDVYazZKU2drQzFsejRRcVFfZGdzZEFHOGctck02UDY1OWxSWFhnSFk4SkI3YXhUTFV5Mjlaa0N4OEJFQkRPX3NqR0ROMlVPeDRVdjNoZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "armi_proprie"
-    ],
-    "quote_id": "P13b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T08:57:05.760230+00:00",
-    "publish_at": "2026-11-28T06:17:00+00:00",
-    "timestamp": "2026-11-28T06:17:00+00:00"
-  },
-  {
-    "id": "e980328337de",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc0tGVjg0bVcxbEFKT0tvUVdYZmJhU0NMNmxua09jTTlvODM0Q2l5cmU5Nmp2WldNNkxBU19PMlN1NkJqRWM1dEhCcjR2V1B5Ti1BeTlabG1DUFo2RG96QkNrS1RkY3lkM0Zld3QyM3phY05uQ3VWUUZMeGRuOUU?oc=5\nウクライナは長距離攻撃を今年500件近く行い、アフリカ沖への戦火拡大も示しているという。\n「必要とする者にとって戦は正しく、武器のほかに望みなき者にとって武器は神聖である。」\n『君主論 cap.XXVI』",
-    "theme": "guerra",
-    "score": 21,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナの長距離攻撃、今年500件近くに アフリカ沖にも戦火拡大（ＡＦＰ＝時事） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc0tGVjg0bVcxbEFKT0tvUVdYZmJhU0NMNmxua09jTTlvODM0Q2l5cmU5Nmp2WldNNkxBU19PMlN1NkJqRWM1dEhCcjR2V1B5Ti1BeTlabG1DUFo2RG96QkNrS1RkY3lkM0Zld3QyM3phY05uQ3VWUUZMeGRuOUU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "P26",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T08:35:45.875668+00:00",
-    "publish_at": "2026-11-28T03:17:00+00:00",
-    "timestamp": "2026-11-28T03:17:00+00:00"
-  },
-  {
-    "id": "2419c851c7b5",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02bVRtRF91MVVOUDFCM09fQVFueTVQeXFTYnhRV3cwTDR0YkNtZmVYSG5tSTdXNzREVF93eU11UjhqNFY0ZG9MUEcxVTczdVJISnp3ZTgxMGUxYVM1dHN3?oc=5\nウクライナがロシアの製油所を攻撃し、10月以降に製油能力が30% 低下した可能性があるとした。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナがロシア製油所攻撃 10月以降製油能力30％低下か | NHKニュース | ウクライナ情勢、ロシア - NHKニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02bVRtRF91MVVOUDFCM09fQVFueTVQeXFTYnhRV3cwTDR0YkNtZmVYSG5tSTdXNzREVF93eU11UjhqNFY0ZG9MUEcxVTczdVJISnp3ZTgxMGUxYVM1dHN3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia"
-    ],
-    "quote_id": "AG13",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T01:31:22.587410+00:00",
-    "publish_at": "2026-11-28T00:17:00+00:00",
-    "timestamp": "2026-11-28T00:17:00+00:00"
-  },
-  {
-    "id": "717f7e25d0b7",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JQzVVcTQ2YmhVRG1seWdpR2JtVTlQRUJ0cXJDRVdvM0hIZlpsOTIydUV2NTlQY1dieVEyZDA1bWxtZ0VOdEFPdkJGZE1kSVdmcjd1Y0s4MEFDVjZwQlVQZkNoTQ?oc=5\nロシアはリビア沿岸で軍艦を撃沈され、ウクライナの攻撃範囲が拡大しているという。\n「秩序が整わず、ローマ人の力量に倣わぬ国家にとって、領土の獲得は栄達ではなく破滅のもととなる。」\n『リウィウス論 II.19』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "リビア沿岸でロシア軍艦撃沈 ウクライナ 攻撃範囲拡大か - テレ東BIZ",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JQzVVcTQ2YmhVRG1seWdpR2JtVTlQRUJ0cXJDRVdvM0hIZlpsOTIydUV2NTlQY1dieVEyZDA1bWxtZ0VOdEFPdkJGZE1kSVdmcjd1Y0s4MEFDVjZwQlVQZkNoTQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D2.19",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T01:25:07.737941+00:00",
-    "publish_at": "2026-11-27T21:17:00+00:00",
-    "timestamp": "2026-11-27T21:17:00+00:00"
-  },
-  {
-    "id": "d8fcd0b6516b",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaDNrRm1ENEhYQ1V6dk1qdXJibVBQNllCXzVhN2Y2TGphQVkxbTl1WGQxOWlRS0EycW56NG5PZ1UxZGJZRUE4cWp6YlhKU1FSbVl2UUFXUHJXNXRKMjVDVDNRMHpmRjMyVGpWeEo0Q0FnRHB3ajA3eUFyMkNlUWc0Rmk2UENoZw?oc=5\nトランプ氏は欧州全域での軍事攻撃を巡り、プーチン氏に自制を求めているという。\n「優れた指揮官は、必要に迫られるか好機に招かれぬ限り、決して決戦に臨まぬ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "トランプ氏、プーチン氏に自制求める 欧州全域での軍事攻撃巡り - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaDNrRm1ENEhYQ1V6dk1qdXJibVBQNllCXzVhN2Y2TGphQVkxbTl1WGQxOWlRS0EycW56NG5PZ1UxZGJZRUE4cWp6YlhKU1FSbVl2UUFXUHJXNXRKMjVDVDNRMHpmRjMyVGpWeEo0Q0FnRHB3ajA3eUFyMkNlUWc0Rmk2UENoZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG11",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T01:17:15.839290+00:00",
-    "publish_at": "2026-11-27T18:17:00+00:00",
-    "timestamp": "2026-11-27T18:17:00+00:00"
   }
 ]
