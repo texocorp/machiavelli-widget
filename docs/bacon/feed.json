@@ -1,5 +1,156 @@
 [
   {
+    "id": "acd1715dc9a1",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UdFlNWUJtQmZWZVJNRU1Ra0FqSkh3NTVQNVUxeVk4NGlRTVh1eFNiRXc1RmdaQUdTcnB4ay1xbVNMOExwX1VrenNEcWdoTDRkaTZ6Uw?oc=5\nCNNは「オックスフォード大が選んだ『今年の言葉』は『スロパガンダ』、AI生成の政治的誤情報」と報じた。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
+    "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "オックスフォード大が選んだ「今年の言葉」は「スロパガンダ」、AI生成の政治的誤情報 - CNN",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UdFlNWUJtQmZWZVJNRU1Ra0FqSkh3NTVQNVUxeVk4NGlRTVh1eFNiRXc1RmdaQUdTcnB4ay1xbVNMOExwX1VrenNEcWdoTDRkaTZ6Uw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fori",
+      "potentia"
+    ],
+    "quote_id": "E1b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T17:39:42.517575+00:00",
+    "publish_at": "2026-12-03T14:17:00+00:00",
+    "timestamp": "2026-12-03T14:17:00+00:00"
+  },
+  {
+    "id": "0b2f7633aa07",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wdW41Z0NscldRdU5HZmtTckw4a1FLTzNlRExfTUlrdWttdXVhWVlHbjRWZURhTWxtN2tNT0M5ZWVQSzgtQzZZc0Rka3dhS1BTTUNJRjB1TTBUSkhtczZtVkU1TjN1b0VWcDFoVlcxNy1kWFZRZ29XU004REs2QU0?oc=5\n木原官房長官が座る直前に『陰謀論系YouTuber！』というヤジが飛び交い、世論誘導や予算問題も議論の的となったという。\n「人間の本性には、概して賢者よりも愚者の部分が多い。それゆえ人の心の愚かな部分をとらえる能力こそ、最も強力なのである。」\n『随筆集』第12篇「大胆について」",
+    "original": "There is in human nature generally, more of the fool than of the wise; and therefore those faculties, by which the foolish part of men's minds is taken, are most potent.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "木原官房長官が座る直前に「陰謀論系YouTuber！」とヤジ 世論誘導や予算も論点に（ABEMA TIMES） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wdW41Z0NscldRdU5HZmtTckw4a1FLTzNlRExfTUlrdWttdXVhWVlHbjRWZURhTWxtN2tNT0M5ZWVQSzgtQzZZc0Rka3dhS1BTTUNJRjB1TTBUSkhtczZtVkU1TjN1b0VWcDFoVlcxNy1kWFZRZ29XU004REs2QU0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T17:28:40.338721+00:00",
+    "publish_at": "2026-12-03T11:17:00+00:00",
+    "timestamp": "2026-12-03T11:17:00+00:00"
+  },
+  {
+    "id": "fadcc41d89d8",
+    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkczOVd3cld1RWhkd2YwNU1LLW5aS3ZUSXVnMzNyTUd2WXUyZEMxREYySkhLWVRzcTZSYnRhcHJsdnB5aU9CRFpsMVZvNDZIaGxKbG5xSjdXZWJoVjM1dlhjRERnZmk1T3FRWUdMUXpaQWtTLURhaWNURDJNUjNlcWdqdUpXeHcxOU5RNg?oc=5\n立民の小西氏は政府広報への起用を『露骨な世論誘導』と批判し、木原長官が反論しているという。\n「風評の力は大きく、それが大きな役割を果たさなかった大事業はほとんどない。」\n『随筆集』断章「風評について」",
+    "original": "Fame is of that force, as there is scarcely any great action, wherein it hath not a great part …",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 13,
+    "source": "Google News 偽情報・言説",
+    "source_title": "「露骨な世論誘導」立民・小西氏、政府広報への陰謀論系配信者起用を批判 木原長官は反論 - 産経ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkczOVd3cld1RWhkd2YwNU1LLW5aS3ZUSXVnMzNyTUd2WXUyZEMxREYySkhLWVRzcTZSYnRhcHJsdnB5aU9CRFpsMVZvNDZIaGxKbG5xSjdXZWJoVjM1dlhjRERnZmk1T3FRWUdMUXpaQWtTLURhaWNURDJNUjNlcWdqdUpXeHcxOU5RNg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E59a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T17:03:41.986672+00:00",
+    "publish_at": "2026-12-03T08:17:00+00:00",
+    "timestamp": "2026-12-03T08:17:00+00:00"
+  },
+  {
+    "id": "da4769d463b7",
+    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zN25yVEowenBTTWp2cVFPamFmWV9hZmRjZmVKLUVUMUlXVXMwN2E2V3NJSkttcjFBOUZiT3RfRThFQWFyTFVrdGlqdGlpSFh3Y00wYjhpWmxicGlMXzNXSTZGaTg?oc=5\n岩屋毅議員がSNS対応に追いつかないと話したことで、選挙期間中のルール改正が話題になっているという。\n「それゆえ賢明な為政者はみな、行動や計画そのものに対するのと同じほど、風評にも目を光らせ、心を配るべきである。」\n『随筆集』断章「風評について」",
+    "original": "Therefore let all wise governors have as great a watch and care over fames, as they have of the actions and designs themselves.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 14,
+    "source": "Google News 偽情報・言説",
+    "source_title": "デマ拡散…岩屋毅議員「対応が追いつかない」 選挙期間中のSNSルールが来年3月改正、適用される新制度とは - TBS NEWS DIG",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zN25yVEowenBTTWp2cVFPamFmWV9hZmRjZmVKLUVUMUlXVXMwN2E2V3NJSkttcjFBOUZiT3RfRThFQWFyTFVrdGlqdGlpSFh3Y00wYjhpWmxicGlMXzNXSTZGaTg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama",
+      "novitas"
+    ],
+    "quote_id": "E59b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T16:52:06.164868+00:00",
+    "publish_at": "2026-12-03T05:17:00+00:00",
+    "timestamp": "2026-12-03T05:17:00+00:00"
+  },
+  {
+    "id": "e45041fc370c",
+    "text": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeHg5RHZwdW9lLXlkNzB4R2xyTXBtLXJzSDV3LTRDaVoyYlhlUzhESHVJSVMwVUNhMDEtVkkyN3BxQVpWWHBJR3RfY0xMRVB2Y1Q4ZEk2dGFFY0xGNjIzTlo3Q2ZiWEpVWDE4SUNrckVMSVktQ0VxWDZMVjlETVNNRm1GdmRqUWtqVnNtLU5PWWFINXpMTTdOVzhyRVBBYnFSRWtMSmwxOHlIWktDbmI3Y2FmMXhUZw?oc=5\nmotorsport.com 日本版｜モータースポーツ情報サイトは「AIデマじゃないの……！？ F1界にも衝撃を与えたマルク・マルケスMotoGP電撃引退。同郷アロンソも偽情報と勘違い」と報じた。\n「総じて、事物の本性を考察する者は誰でも、自分の知性を最も強く捉えて離さないものを、何であれ疑わしいものとみなすべきである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム58",
+    "original": "Generaliter autem pro suspecto habendum unicuique rerum naturam contemplanti quicquid intellectum suum potissimum capit et detinet …",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 偽情報・言説",
+    "source_title": "AIデマじゃないの……！？ F1界にも衝撃を与えたマルク・マルケスMotoGP電撃引退。同郷アロンソも偽情報と勘違い - motorsport.com 日本版｜モータースポーツ情報サイト",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeHg5RHZwdW9lLXlkNzB4R2xyTXBtLXJzSDV3LTRDaVoyYlhlUzhESHVJSVMwVUNhMDEtVkkyN3BxQVpWWHBJR3RfY0xMRVB2Y1Q4ZEk2dGFFY0xGNjIzTlo3Q2ZiWEpVWDE4SUNrckVMSVktQ0VxWDZMVjlETVNNRm1GdmRqUWtqVnNtLU5PWWFINXpMTTdOVzhyRVBBYnFSRWtMSmwxOHlIWktDbmI3Y2FmMXhUZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "superstitio",
+      "potentia"
+    ],
+    "quote_id": "NO1.58",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T16:36:21.473488+00:00",
+    "publish_at": "2026-12-03T02:17:00+00:00",
+    "timestamp": "2026-12-03T02:17:00+00:00"
+  },
+  {
+    "id": "cb819c616d06",
+    "text": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeXNiT0pPX0xYRE4tOGxRVWdQQzlxN1YxMGx5R3lFd0ZLdlNENWJNeFEtSlY1eEJsOGFZSkpvdDJjT2NPZm56UFVYbG1JcUc4ZklzaVFiZU50a0J1M0hqaGNiWV9tdFJDWmlKeEZJUkt6RnNWX3Q4YW1UaVF4OWhzZExDeFJOTTBtbWhpS0lyYzZtTXBZWFBDRGw5Y3ZobVJyODF3WXpWdkx1Qm9WRm1Na295NGE2SHVtaEZWX1ctbVU1aGdFZ0xscVlrS2g?oc=5\n宮城県知事が県内で再び土葬を検討するという誤情報が再拡散されているという。\n「人間の知性をすでに占拠し、そこに深く根を張ったイドラと誤った観念は、人の心を包囲して、真理への入口を狭く険しいものにする。」\n『ノヴム・オルガヌム』第1巻 アフォリズム38",
+    "original": "Idola et notiones falsae, quae intellectum humanum jam occuparunt atque in eo alte haerent, non solum mentes hominum ita obsident, ut veritati aditus difficilis pateat …",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 偽情報・言説",
+    "source_title": "宮城県知事が県内で再び土葬を検討？ 誤情報が再拡散 - 日本ファクトチェックセンター (JFC)",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeXNiT0pPX0xYRE4tOGxRVWdQQzlxN1YxMGx5R3lFd0ZLdlNENWJNeFEtSlY1eEJsOGFZSkpvdDJjT2NPZm56UFVYbG1JcUc4ZklzaVFiZU50a0J1M0hqaGNiWV9tdFJDWmlKeEZJUkt6RnNWX3Q4YW1UaVF4OWhzZExDeFJOTTBtbWhpS0lyYzZtTXBZWFBDRGw5Y3ZobVJyODF3WXpWdkx1Qm9WRm1Na295NGE2SHVtaEZWX1ctbVU1aGdFZ0xscVlrS2g?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "NO1.38",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T16:24:23.144806+00:00",
+    "publish_at": "2026-12-02T23:17:00+00:00",
+    "timestamp": "2026-12-02T23:17:00+00:00"
+  },
+  {
+    "id": "7e92dcfacf66",
+    "text": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDIteXQ4c3BmLTRSTWpmQ3FmTWFDZmU3UkdHekVNaEhWSlUyX0txYUNRckVuNHB3dTRzaDcyM2I5cVQ1VUVoZC11X01CMHVhS0tZX25FZ1FsWGdsUE5fSHRVMVBhVG1mWEhsWmgxa3VpelNON1VIX0V5N3pwX1c1bHlYTVNpTnNXNHZYVmI1MHlOUnNadjN5SG9jb2gzWnNDR253cEhB?oc=5\nAnthropicがAI暗号研究で情報公開のあり方に疑問の声が上がっているが、RSA-2048解読の噂は事実ではないという。\n「ところが学者たちは、まことに怠惰で安易にも、経験についての噂、いわばその風評やそよ風を、自説を打ち立て裏づけるために取り込み、しかもそれに正規の証言の重みを与えてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム98",
+    "original": "Sed contra homines docti (supini sane et faciles) rumores quosdam experientiae, et quasi famas et auras ejus, ad philosophiam suam vel constituendam vel confirmandam exceperunt, atque illis nihilominus pondus legitimi testimonii attribuerunt.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 17,
+    "source": "Google News 風評・噂",
+    "source_title": "AnthropicのAI暗号研究を巡り批判相次ぐ、RSA-2048解読の噂は事実ではなく 情報公開のあり方に疑問の声 - 合同会社ロケットボーイズ",
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDIteXQ4c3BmLTRSTWpmQ3FmTWFDZmU3UkdHekVNaEhWSlUyX0txYUNRckVuNHB3dTRzaDcyM2I5cVQ1VUVoZC11X01CMHVhS0tZX25FZ1FsWGdsUE5fSHRVMVBhVG1mWEhsWmgxa3VpelNON1VIX0V5N3pwX1c1bHlYTVNpTnNXNHZYVmI1MHlOUnNadjN5SG9jb2gzWnNDR253cEhB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "potentia",
+      "studium"
+    ],
+    "quote_id": "NO1.98",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-02T16:14:04.678973+00:00",
+    "publish_at": "2026-12-02T20:17:00+00:00",
+    "timestamp": "2026-12-02T20:17:00+00:00"
+  },
+  {
     "id": "ba0ff8b96728",
     "text": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdFA1VnNGVThmcHB0a1lHcDFMbzRDT1pJN0llT2NhRnNiVU9ieTFWUWZpUWZfVjk3cHMwRlpDYm5RbGt2WU14VGI2UVNJLUl2Sm9MS1JudmhVN0dMU2kyeDZfd1Etd05Eel9EZERwbm84cG9LbV9HcTBfVGZtUWRmSFpvZ2dvQ1hqUTlN0gGQAUFVX3lxTE9ZVDJDV1lUVHgtZmNNTGtKTVAzSVd0djZIS3piREtyQUFGbDcyZ2d6TDBzRFJkR2pEY0R6dFlvN0xUVUhOYnZTaVFtMVVrUDVlTWFhQTJHX3loVGstY0EwbGN5WTFocmFtNVVDRFppNmstdFg4WTVXZFRaT0dLdzVTLVh5VzM4UTVpUTdnQ3NKOQ?oc=5\nｄメニューニュースは「日本政府の安保広報に批判　陰謀論系配信者を起用」と報じた。\n「権威の悪徳は、主に四つである。遅延、腐敗、粗暴、そして流されやすさである。」\n『随筆集』第11篇「高い地位について」",
     "original": "The vices of authority are chiefly four: delays, corruption, roughness, and facility.",
@@ -627,156 +778,5 @@
     "generated_at": "2026-11-28T04:14:10.897215+00:00",
     "publish_at": "2026-11-29T02:17:00+00:00",
     "timestamp": "2026-11-29T02:17:00+00:00"
-  },
-  {
-    "id": "716f52f9d35a",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yZ2dqbmJNaTk5TDdVWFVFczVYWkNjc2xuc2ZMQkNCLWR0aDVYWGtrZ2Jqc0otMXAxLWhXSnJSMTF3YTlmLTd4WnhCckdQa3ZkeWVWYVNHNDgwOVlTdTVtYU1EMTYyakVJNDlEUXdZemdKUUY3YUw3WUVKSEZWRWM?oc=5\n移民・外国人政策をめぐる偽誤情報の4つのパターンが話題となっているという。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
-    "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "移民・外国人政策をめぐる偽誤情報の4つのパターン（日本ファクトチェックセンター） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yZ2dqbmJNaTk5TDdVWFVFczVYWkNjc2xuc2ZMQkNCLWR0aDVYWGtrZ2Jqc0otMXAxLWhXSnJSMTF3YTlmLTd4WnhCckdQa3ZkeWVWYVNHNDgwOVlTdTVtYU1EMTYyakVJNDlEUXdZemdKUUY3YUw3WUVKSEZWRWM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "E1b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T03:56:57.822828+00:00",
-    "publish_at": "2026-11-28T23:17:00+00:00",
-    "timestamp": "2026-11-28T23:17:00+00:00"
-  },
-  {
-    "id": "bc20a83331bf",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TUlAteG42RkFhT3ljdHpRYkhQWlVWbGdERWhQdE95V3RpREc2d21WZFRvVlNieGpRNElNaHQzVUhNd0RlZFlyRVE0VUJ5cWYzbTB1bEdUeThIaDA1T2FDbUlVSkdBaWs?oc=5\n官房長官は、陰謀論のユーチューバー起用について『世論誘導ではない』と発言したという。\n「知ることが少ないことほど、人に多くを疑わせるものはない。」\n『随筆集』第31篇「疑惑について」",
-    "original": "There is nothing makes a man suspect much, more than to know little …",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "官房長官「世論誘導ではない」 「陰謀論」のユーチューバー起用巡り - 朝日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TUlAteG42RkFhT3ljdHpRYkhQWlVWbGdERWhQdE95V3RpREc2d21WZFRvVlNieGpRNElNaHQzVUhNd0RlZFlyRVE0VUJ5cWYzbTB1bEdUeThIaDA1T2FDbUlVSkdBaWs?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E31b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T22:52:58.473510+00:00",
-    "publish_at": "2026-11-28T20:17:00+00:00",
-    "timestamp": "2026-11-28T20:17:00+00:00"
-  },
-  {
-    "id": "fa803046a68d",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oY19SdUFHVjVrNHRzcGh6Vk5nOHBRdjlsc2t2a3h5dFZJYjVybEgtdjYwa2xIR245SWc5UGJITkotU2p2LWktbEQ5emVxNnpSZnViUEZRdHZXaXFHTUkwVXN1RU1kS3VHNWlUZ1lnTnczNk5DNjVOTTJVZEtUTkU?oc=5\n『第一生命を名乗る』偽メールが拡散し、偽サイトや不正なアプリへの誘導も行われているという。\n「人間の本性には、概して賢者よりも愚者の部分が多い。それゆえ人の心の愚かな部分をとらえる能力こそ、最も強力なのである。」\n『随筆集』第12篇「大胆について」",
-    "original": "There is in human nature generally, more of the fool than of the wise; and therefore those faculties, by which the foolish part of men's minds is taken, are most potent.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "第一生命を名乗る偽メールが拡散 偽サイトや不正なアプリへの誘導も（日本ファクトチェックセンター） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oY19SdUFHVjVrNHRzcGh6Vk5nOHBRdjlsc2t2a3h5dFZJYjVybEgtdjYwa2xIR245SWc5UGJITkotU2p2LWktbEQ5emVxNnpSZnViUEZRdHZXaXFHTUkwVXN1RU1kS3VHNWlUZ1lnTnczNk5DNjVOTTJVZEtUTkU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "E12a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T22:31:24.327087+00:00",
-    "publish_at": "2026-11-28T17:17:00+00:00",
-    "timestamp": "2026-11-28T17:17:00+00:00"
-  },
-  {
-    "id": "dcd74074193d",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KUnl5bUZTeFJRUFM5dVpsbXpHTDhWZU5teVFwNnFwX3hMc2dfeVlWRFpWOWQ0ZjVVeGROVWRZb0l2aER4TF9FRE9RT3FHbVBqUU1OU3JaVnAtaUc4UXk4dzR3ZGEwc1lORGNmQWt3?oc=5\nディープフェイク対策に欠けているのが、AIリテラシーという層であるという。\n「素手も、放任された知性も、大したことはできない。事は道具と補助によって成し遂げられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム2",
-    "original": "Nec manus nuda, nec intellectus sibi permissus, multum valet; instrumentis et auxiliis res perficitur …",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "ディープフェイク対策に欠けているのは、AIリテラシーという層 - Unite.AI",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KUnl5bUZTeFJRUFM5dVpsbXpHTDhWZU5teVFwNnFwX3hMc2dfeVlWRFpWOWQ0ZjVVeGROVWRZb0l2aER4TF9FRE9RT3FHbVBqUU1OU3JaVnAtaUc4UXk4dzR3ZGEwc1lORGNmQWt3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "NO1.2",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T22:14:14.504443+00:00",
-    "publish_at": "2026-11-28T14:17:00+00:00",
-    "timestamp": "2026-11-28T14:17:00+00:00"
-  },
-  {
-    "id": "e5f4bcdcb5e1",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNEw5ODhKUWFNQVRqUzNPeFhOeXVjMVRzMjFxbDZ5V1FQdDVYRjl6Vm8tRW9sVFR4ZFR1a3pNTWhyLXF3NUdaaXZNUGFhSmotQnkzQThVcVYycmRob1A3aTU2czlUVmtqamZlRFZMZGJnLWtUbWJqQU9BckpzMTZ2LTMybVc2Y2xz?oc=5\nYahoo!ニュースは「AIを確認しないまま記事に…日本ファクトチェックセンターの誤情報は『インシデント』なのか #エキスパートトピ」と報じた。\n「まことに、肉体に香具師がいるように、政体にも香具師がいる。大きな治療を請け負い、二、三度の試みではおそらく運がよかったが、学問の根拠を欠くために長続きしない者たちである。」\n『随筆集』第12篇「大胆について」",
-    "original": "Surely, as there are mountebanks for the natural body, so are there mountebanks for the politic body; men that undertake great cures, and perhaps have been lucky, in two or three experiments, but want the grounds of science, and therefore cannot hold out.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 偽情報・言説",
-    "source_title": "AIを確認しないまま記事に…日本ファクトチェックセンターの誤情報は「インシデント」なのか #エキスパートトピ - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNEw5ODhKUWFNQVRqUzNPeFhOeXVjMVRzMjFxbDZ5V1FQdDVYRjl6Vm8tRW9sVFR4ZFR1a3pNTWhyLXF3NUdaaXZNUGFhSmotQnkzQThVcVYycmRob1A3aTU2czlUVmtqamZlRFZMZGJnLWtUbWJqQU9BckpzMTZ2LTMybVc2Y2xz?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "E12b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T12:53:26.972246+00:00",
-    "publish_at": "2026-11-28T11:17:00+00:00",
-    "timestamp": "2026-11-28T11:17:00+00:00"
-  },
-  {
-    "id": "9a29bbbbae03",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qOXYtdkw2UEFyWjU2UGE3eG5FWEdWdjBYSUlGQjNfMXpLb3pqU2c3cmpDa3QyS09oWm9iVTl2NG5WR0M3X3BQQU1rVkdkc21DNjJSYlBEb1dKUQ?oc=5\n日本ファクトチェックセンターがAIで抽出した実在しない発言を公開し、9項目の再発防止計画を発表したという。\n「隠し立ては、弱々しい策略、あるいは知恵にすぎない。いつ真実を語るべきかを知り、それを実行するには、強い知恵と強い心がいるからである。」\n『随筆集』第6篇「偽装と隠し立てについて」",
-    "original": "Dissimulation is but a faint kind of policy, or wisdom; for it asketh a strong wit, and a strong heart, to know when to tell truth, and to do it.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 18,
-    "source": "Google News 偽情報・言説",
-    "source_title": "画像・写真 | 日本ファクトチェックセンターが誤情報公開 AIで抽出した“実在しない発言”を掲載…9項目の再発防止計画 1枚目 - オリコンニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qOXYtdkw2UEFyWjU2UGE3eG5FWEdWdjBYSUlGQjNfMXpLb3pqU2c3cmpDa3QyS09oWm9iVTl2NG5WR0M3X3BQQU1rVkdkc21DNjJSYlBEb1dKUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fori",
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "E6",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T12:42:35.465340+00:00",
-    "publish_at": "2026-11-28T08:17:00+00:00",
-    "timestamp": "2026-11-28T08:17:00+00:00"
-  },
-  {
-    "id": "bae0e1af1e16",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02SUlUN1dDUkRaTnlqTmxSN2lWeFU2cFJuM3NFT0RLMDE4VDNKTWRlNXk3cEN4NnpVWHc1dlZBemN4eEFQanVTWGt1dVZuci14bmdWUlVzMzJUN1ZsMW5RV3ZsQQ?oc=5\nKADOKAWAの調査で、子どもの生成AI利用が思考力の低下や誤情報の発生につながる懸念があることが示された。\n「彼らは野心と気取りをもってそれを示し、仮面をかぶせたように形を整えて人々の前に出す。あたかもあらゆる点で完全で、完成に至っているかのように。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
-    "original": "Illi enim ea ambitione et affectatione eas proponunt, atque in eum modum efformatas ac veluti personatas in hominum conspectum producunt, ac si illae omni ex parte perfectae essent et ad exitum perductae.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 18,
-    "source": "Google News 偽情報・言説",
-    "source_title": "子どもの生成AI利用、思考力低下や誤情報に懸念 KADOKAWA調査 - 株式会社インプレス",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02SUlUN1dDUkRaTnlqTmxSN2lWeFU2cFJuM3NFT0RLMDE4VDNKTWRlNXk3cEN4NnpVWHc1dlZBemN4eEFQanVTWGt1dVZuci14bmdWUlVzMzJUN1ZsMW5RV3ZsQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia",
-      "tribus"
-    ],
-    "quote_id": "NO1.86a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-27T12:35:36.592782+00:00",
-    "publish_at": "2026-11-28T05:17:00+00:00",
-    "timestamp": "2026-11-28T05:17:00+00:00"
   }
 ]
