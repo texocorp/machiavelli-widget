@@ -1,5 +1,113 @@
 [
   {
+    "id": "21d34fc4759c",
+    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WMmxSYklBckhYd1pLR3BrMU9oVVJ1d1NuOGZsazRqalBtVmJOM1RGTFV3cjFEUjEwQW5aNm56ZGlXUk5ZeFFuWnpuNWF0Qy11c0N0Yk9R?oc=5\nKFB福島放送は「九大生が実験データ改ざんや盗用 コンテスト資料 AI使い写真を無断でイラストに」と報じた。\n「その区分の一つ一つが中身に乏しく、空の小箱のようであっても、世間の知性の前では、完全な学問の体裁と筋道を見せる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
+    "original": "Atque licet membra illa male impleta et veluti capsulae inanes sint; tamen apud intellectum vulgarem scientiae formam et rationem integrae prae se ferunt.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 研究不正・論文",
+    "source_title": "九大生が実験データ改ざんや盗用 コンテスト資料 AI使い写真を無断でイラストに - KFB福島放送",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WMmxSYklBckhYd1pLR3BrMU9oVVJ1d1NuOGZsazRqalBtVmJOM1RGTFV3cjFEUjEwQW5aNm56ZGlXUk5ZeFFuWnpuNWF0Qy11c0N0Yk9R?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "experientia",
+      "potentia"
+    ],
+    "quote_id": "NO1.86b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T19:55:30.538275+00:00",
+    "publish_at": "2026-12-04T05:17:00+00:00",
+    "timestamp": "2026-12-04T05:17:00+00:00"
+  },
+  {
+    "id": "369921e67005",
+    "text": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMFNSY2ZXSExMYllkeUVxNjNreGtMLUpXSFpkYk1uWHdqbnJfMHE4LS1yRy11TVQ1TGpxTE9nbldaak5Xa2pVM1BSQXFibDF6Nzd3TUtCQ05Uck9GRFR0WktkS2VFSjlEamo3RDlSWWJSckM0Y2h1eWt0UHZ5WlJSQ0NjTQ?oc=5\nEUはきょうから『ヌード化』アプリとAIの性的ディープフェイクを禁止する方針を示したという。\n「見せかけの迅速さは、仕事にとってありうる最も危険なものの一つである。」\n『随筆集』第25篇「迅速について」",
+    "original": "Affected dispatch is one of the most dangerous things to business that can be.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 生成AIの論争",
+    "source_title": "EU、きょうから「ヌード化」アプリとAIの性的ディープフェイクを禁止 - Pasquale Pillitteri",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMFNSY2ZXSExMYllkeUVxNjNreGtMLUpXSFpkYk1uWHdqbnJfMHE4LS1yRy11TVQ1TGpxTE9nbldaak5Xa2pVM1BSQXFibDF6Nzd3TUtCQ05Uck9GRFR0WktkS2VFSjlEamo3RDlSWWJSckM0Y2h1eWt0UHZ5WlJSQ0NjTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "E25a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T19:44:08.398157+00:00",
+    "publish_at": "2026-12-04T02:17:00+00:00",
+    "timestamp": "2026-12-04T02:17:00+00:00"
+  },
+  {
+    "id": "e17c4b60b402",
+    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OSnpYZjE2OXpnejlsYUVZRzNwWlFHMUlpd0FJdTFKUW5OeVA3M05XeE1tb0VtYU54V2tFVDFyMHJkcXRvbWMtb3NoUE1xTGpvUkd0VFBVakhUaXhDS3RlUjVJZTJZVGZLVGIyQm1wdzZmTlZnUV93?oc=5\n受け手は偽情報への免疫を身につけ、その手口や動機を知りながら拡散に備えるという。\n「反駁し論破するために読むな。信じ込み、鵜呑みにするためでもなく、話の種を見つけるためでもなく、量り、考えるために読め。」\n『随筆集』第50篇「学問について」",
+    "original": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "偽情報、受け手に「免疫」 手口や動機知り拡散備え - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OSnpYZjE2OXpnejlsYUVZRzNwWlFHMUlpd0FJdTFKUW5OeVA3M05XeE1tb0VtYU54V2tFVDFyMHJkcXRvbWMtb3NoUE1xTGpvUkd0VFBVakhUaXhDS3RlUjVJZTJZVGZLVGIyQm1wdzZmTlZnUV93?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "E50a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T19:26:53.822656+00:00",
+    "publish_at": "2026-12-03T23:17:00+00:00",
+    "timestamp": "2026-12-03T23:17:00+00:00"
+  },
+  {
+    "id": "d4bc9e0b9fd3",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fdFY5UDZ3MWl2RHp4cUpaQURYM1VoelNWcXlRQVlnUlNQNlFUWXU1VW5JbmdKa05vNXlXUExIS19FdmVmc2g0TUdtTm1TRTVJeW5XV2MxUGJlbm83NklXMGRn?oc=5\nBODYGUARDはAIを活用してSNS誹謗中傷対策を行う分析クラウドサービスであり、国内販売を開始したという。\n「素手も、放任された知性も、大したことはできない。事は道具と補助によって成し遂げられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム2",
+    "original": "Nec manus nuda, nec intellectus sibi permissus, multum valet; instrumentis et auxiliis res perficitur …",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 14,
+    "source": "Google News SNS・報道",
+    "source_title": "AIを活用したSNS誹謗中傷対策・分析クラウドサービス「BODYGUARD」の国内販売を開始 (2026年12月3日掲載) - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fdFY5UDZ3MWl2RHp4cUpaQURYM1VoelNWcXlRQVlnUlNQNlFUWXU1VW5JbmdKa05vNXlXUExIS19FdmVmc2g0TUdtTm1TRTVJeW5XV2MxUGJlbm83NklXMGRn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "experientia",
+      "potentia"
+    ],
+    "quote_id": "NO1.2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T18:56:56.680740+00:00",
+    "publish_at": "2026-12-03T20:17:00+00:00",
+    "timestamp": "2026-12-03T20:17:00+00:00"
+  },
+  {
+    "id": "b3ebcbbf2086",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnOFJnU2hmb09NMkNBNWxweWFsZkpUVUZ1ZTYza21ncC1HR2MxRm1nQml6S3FMNWFGc1g3Ui01SVNBTWI5LXJLTG9MWDFKYlBxanY4V1NTcHVJS0lwclViZDlyUUs3amh3?oc=5\nSeo MinsukさんらがFrontria AIの偽情報ハッカソンで優勝した。\n「しるしの中で、果実から取るしるしほど確かで高貴なものはない。果実と生み出された成果こそが、学説の真実の保証人のようなものだからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム73",
+    "original": "Inter signa, nullum magis certum aut nobile est, quam quod ex fructibus. Fructus enim et opera inventa pro veritate philosophiarum velut sponsores et fidejussores sunt.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 14,
+    "source": "Google News 偽情報・言説",
+    "source_title": "Seo MinsukさんらがFrontria AI・偽情報ハッカソンにて優勝 ｜明治大学 - Meiji NOW",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnOFJnU2hmb09NMkNBNWxweWFsZkpUVUZ1ZTYza21ncC1HR2MxRm1nQml6S3FMNWFGc1g3Ui01SVNBTWI5LXJLTG9MWDFKYlBxanY4V1NTcHVJS0lwclViZDlyUUs3amh3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia",
+      "studium"
+    ],
+    "quote_id": "NO1.73",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T18:34:17.655278+00:00",
+    "publish_at": "2026-12-03T18:34:17.655278+00:00",
+    "timestamp": "2026-12-03T18:34:17.655278+00:00"
+  },
+  {
     "id": "acd1715dc9a1",
     "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UdFlNWUJtQmZWZVJNRU1Ra0FqSkh3NTVQNVUxeVk4NGlRTVh1eFNiRXc1RmdaQUdTcnB4ay1xbVNMOExwX1VrenNEcWdoTDRkaTZ6Uw?oc=5\nCNNは「オックスフォード大が選んだ『今年の言葉』は『スロパガンダ』、AI生成の政治的誤情報」と報じた。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
     "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
@@ -608,175 +716,5 @@
     "generated_at": "2026-11-29T10:43:12.604208+00:00",
     "publish_at": "2026-11-30T02:17:00+00:00",
     "timestamp": "2026-11-30T02:17:00+00:00"
-  },
-  {
-    "id": "466a8e3c14fc",
-    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aWkhIVWRCbFpmX3Z6M1NDNjdpUFFoMUxERTBTbDRjNXA1bmZFS2FTSFh0NDcwblJfUFRKSFlSNXRkd09ld096R1Y3ZFBKUjVYdDl4Mk81UG5Jclkz?oc=5\n松井玲奈がSNSの誹謗中傷対策や偽・誤情報への対処法について杉浦太陽と学ぶという。\n「人間の知性は乾いた光ではなく、意志と感情が染み込んだものである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム49",
-    "original": "Intellectus humanus luminis sicci non est; sed recipit infusionem a voluntate et affectibus …",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "松井玲奈「静観しても『つらい』と思うことも…」杉浦太陽と学ぶSNSの誹謗中傷対策＆偽・誤情報への対処法 - マイナビニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aWkhIVWRCbFpmX3Z6M1NDNjdpUFFoMUxERTBTbDRjNXA1bmZFS2FTSFh0NDcwblJfUFRKSFlSNXRkd09ld096R1Y3ZFBKUjVYdDl4Mk81UG5Jclkz?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "NO1.49a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-29T10:37:26.242948+00:00",
-    "publish_at": "2026-11-29T23:17:00+00:00",
-    "timestamp": "2026-11-29T23:17:00+00:00"
-  },
-  {
-    "id": "dca82261956a",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3NyLWU5UGlmUVZQa0NmMmJZdkpNYUxPa0tkWlZ3OThjc2EzNlYyQlZQZGE3MkZSaU5VX05kbHdYZGg1MXFuUXRYOUE1VU1rcnA1UlNOazNCTU1kak5GTWhYaWVuaWN6U3ZQdV9xWF9BTURtQ0ZDdG1kR3ZfUlpGXzZfVlN5VTVNTlY1OGdB?oc=5\n政府広報は、起用の陰謀論YouTuberによる配信動画に対し、厚労大臣が医学的根拠なしと発言したという。\n「人間の知性はとめどなく膨らみ、立ち止まることも落ち着くこともできず、さらに先を求める。だが、それは空しい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム48",
-    "original": "Gliscit intellectus humanus, neque consistere aut acquiescere potis est, sed ulterius petit; at frustra.",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "政府広報が起用の陰謀論YouTuber配信の動画に厚労大臣「医学的根拠なし」（テレビ朝日系（ANN）） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3NyLWU5UGlmUVZQa0NmMmJZdkpNYUxPa0tkWlZ3OThjc2EzNlYyQlZQZGE3MkZSaU5VX05kbHdYZGg1MXFuUXRYOUE1VU1rcnA1UlNOazNCTU1kak5GTWhYaWVuaWN6U3ZQdV9xWF9BTURtQ0ZDdG1kR3ZfUlpGXzZfVlN5VTVNTlY1OGdB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama",
-      "experientia"
-    ],
-    "quote_id": "NO1.48",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T21:15:12.871231+00:00",
-    "publish_at": "2026-11-29T20:17:00+00:00",
-    "timestamp": "2026-11-29T20:17:00+00:00"
-  },
-  {
-    "id": "f6e5452214c9",
-    "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uOW5jcUNoVDM4VXRnSW9ZS1dEZkEzUUpjaElBQ1NlNm9fZjJ6aUpQa1lRYmZ2S0MzZHNQVW9jTEF6bjliMUpZOHNCcXM2THB6QXY1Q3F5VmxUSVhnV0RBZGdVMF91Z1BValRKSnBvcw?oc=5\n北陸新幹線延伸計画の残土処分について、自治体担当者が処理方法の全体像がないことに懸念を示しているという。\n「行き当たりばったりで、ただ自分の後を追うだけの経験は単なる手探りにすぎず、人を教えるよりも、むしろ途方に暮れさせる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム100",
-    "original": "Vaga enim Experientia et se tantum sequens (ut superius dictum est) mera palpatio est, et homines potius stupefacit quam informat.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 11,
-    "source": "Google News 風評・噂",
-    "source_title": "自治体担当者懸念・疑問「処理方法の全体像ない」「運搬10年、風評被害起こる」残土1000万立米の受け入れ先・処分方法未定／北陸新幹線延伸計画で第３回自治体説明会 - 京都民報Web",
-    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uOW5jcUNoVDM4VXRnSW9ZS1dEZkEzUUpjaElBQ1NlNm9fZjJ6aUpQa1lRYmZ2S0MzZHNQVW9jTEF6bjliMUpZOHNCcXM2THB6QXY1Q3F5VmxUSVhnV0RBZGdVMF91Z1BValRKSnBvcw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "tribus"
-    ],
-    "quote_id": "NO1.100",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T21:10:38.471204+00:00",
-    "publish_at": "2026-11-29T17:17:00+00:00",
-    "timestamp": "2026-11-29T17:17:00+00:00"
-  },
-  {
-    "id": "074dedda0eec",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KUnl5bUZTeFJRUFM5dVpsbXpHTDhWZU5teVFwNnFwX3hMc2dfeVlWRFpWOWQ0ZjVVeGROVWRZb0l2aER4TF9FRE9RT3FHbVBqUU1OU3JaVnAtaUc4UXk4dzR3ZGEwc1lORGNmQWt3?oc=5\nディープフェイク対策において欠けている最後の要素は、AIリテラシーであるという。\n「印刷術、火薬、羅針盤。この三つが、世界における事物の様相と状態を一変させた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
-    "original": "Artis nimirum Imprimendi, Pulveris Tormentarii, et Acus Nauticae. Haec enim tria rerum faciem et statum in orbe terrarum mutaverunt …",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "ディープフェイク対策に欠けている最後の要素、それはAIリテラシー - Unite.AI",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KUnl5bUZTeFJRUFM5dVpsbXpHTDhWZU5teVFwNnFwX3hMc2dfeVlWRFpWOWQ0ZjVVeGROVWRZb0l2aER4TF9FRE9RT3FHbVBqUU1OU3JaVnAtaUc4UXk4dzR3ZGEwc1lORGNmQWt3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "NO1.129a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T20:59:02.880345+00:00",
-    "publish_at": "2026-11-29T14:17:00+00:00",
-    "timestamp": "2026-11-29T14:17:00+00:00"
-  },
-  {
-    "id": "9760bd1a1793",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hX1liZEdfMk92R1ZOaWlSTzEzRnVCcGNaYjQ0aVlBWUViYTNHZksyYU1DeS1ab1lRMVhyT1AyRWN2UFRkbzIzYzN4MmotMFhPVEdRUkl1S0t3Nk1IaENv?oc=5\nSNS教育講演家が、錦糸町の雑貨店トラブルを例に挙げながら企業の炎上における盲点を語った。\n「反駁し論破するために読むな。信じ込み、鵜呑みにするためでもなく、話の種を見つけるためでもなく、量り、考えるために読め。」\n『随筆集』第50篇「学問について」",
-    "original": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News SNS・報道",
-    "source_title": "SNS教育講演家が語る企業炎上の盲点 錦糸町雑貨店トラブルから学ぶSNS時代の教訓 - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hX1liZEdfMk92R1ZOaWlSTzEzRnVCcGNaYjQ0aVlBWUViYTNHZksyYU1DeS1ab1lRMVhyT1AyRWN2UFRkbzIzYzN4MmotMFhPVEdRUkl1S0t3Nk1IaENv?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "studium"
-    ],
-    "quote_id": "E50a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T13:16:00.446536+00:00",
-    "publish_at": "2026-11-29T11:17:00+00:00",
-    "timestamp": "2026-11-29T11:17:00+00:00"
-  },
-  {
-    "id": "f26c17ce0e17",
-    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WczVBUldhUGRVQlRrZVQ3Nmlqa19pNUZRVEJJLXVqbWE2UGYyWktyd2lzS0hGS3loQXpDNXUyVFljb1A5MjRJaWFTYm9DOXV2djdpR1ZBYkNuMUE?oc=5\n宮城県の有識者会議がSNS上の偽情報や誤情報への対策について、その結論を『平時の備え』であると出した。\n「その区分の一つ一つが中身に乏しく、空の小箱のようであっても、世間の知性の前では、完全な学問の体裁と筋道を見せる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
-    "original": "Atque licet membra illa male impleta et veluti capsulae inanes sint; tamen apud intellectum vulgarem scientiae formam et rationem integrae prae se ferunt.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "SNSの偽・誤情報対策 宮城県の有識者会議が出した結論は「平時の備え」だった＜ニュース深掘り＞ - 河北新報オンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WczVBUldhUGRVQlRrZVQ3Nmlqa19pNUZRVEJJLXVqbWE2UGYyWktyd2lzS0hGS3loQXpDNXUyVFljb1A5MjRJaWFTYm9DOXV2djdpR1ZBYkNuMUE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama",
-      "theatri"
-    ],
-    "quote_id": "NO1.86b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T13:11:29.609131+00:00",
-    "publish_at": "2026-11-29T08:17:00+00:00",
-    "timestamp": "2026-11-29T08:17:00+00:00"
-  },
-  {
-    "id": "50e968b4bd8c",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IMjhSY214aUh6RHZxdzlVS0U5dlFzbzEwa0JZeUtrbzd2X21lVnZTX296LThTdUlEakVNU2p4UHMyVXUzUFZlWmtrUENIV25zbDlHczZGdEZBRk9zZzRnXzZ1S05MMkIxdlpSTDY1ZWhjV0NTcEpESHZvd2d4SEE?oc=5\n政府が安保広報の陰謀論ユーチューバーを起用したことに波紋を広げているという。\n「人間の知性は、その性質から、事物のうちに実際に見出す以上の秩序と均整を、たやすく想定してしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム45",
-    "original": "Intellectus humanus ex proprietate sua facile supponit majorem ordinem et aequalitatem in rebus, quam invenit …",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "安保広報の陰謀論ユーチューバー起用に波紋 与党批判も「意に介さない」政府に識者が警鐘（西日本新聞me） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IMjhSY214aUh6RHZxdzlVS0U5dlFzbzEwa0JZeUtrbzd2X21lVnZTX296LThTdUlEakVNU2p4UHMyVXUzUFZlWmtrUENIV25zbDlHczZGdEZBRk9zZzRnXzZ1S05MMkIxdlpSTDY1ZWhjV0NTcEpESHZvd2d4SEE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "NO1.45",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T13:05:31.169491+00:00",
-    "publish_at": "2026-11-29T05:17:00+00:00",
-    "timestamp": "2026-11-29T05:17:00+00:00"
-  },
-  {
-    "id": "4e9a47d18114",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6VDNzSHdwazJfNTk4Ui1LbndSbmoyZ0lUU2l3Y2xWQmVDVVFwQ1dCbnpqSEpINkw1WTdRbmxXeWxJeV96TDZNTm1CYzJmcDlwdEVXOXdJZFIwVVp3aEtFNnhxX0EyTDUwVWluUg?oc=5\n開発元が新作『配信少女ノ裏垢迷宮』を来年1月29日に発売することを発表しているという。\n「風評の力は大きく、それが大きな役割を果たさなかった大事業はほとんどない。」\n『随筆集』断章「風評について」",
-    "original": "Fame is of that force, as there is scarcely any great action, wherein it hath not a great part …",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News SNS・報道",
-    "source_title": "『魔法少女ノ魔女裁判』開発元による新作『配信少女ノ裏垢迷宮』来年1月29日発売へ。裏アカダンジョンで本音を暴いて“公開処刑”する、炎上ガールズバンドとSNSの闇 - AUTOMATON",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6VDNzSHdwazJfNTk4Ui1LbndSbmoyZ0lUU2l3Y2xWQmVDVVFwQ1dCbnpqSEpINkw1WTdRbmxXeWxJeV96TDZNTm1CYzJmcDlwdEVXOXdJZFIwVVp3aEtFNnhxX0EyTDUwVWluUg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "novitas"
-    ],
-    "quote_id": "E59a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T04:14:10.897215+00:00",
-    "publish_at": "2026-11-29T02:17:00+00:00",
-    "timestamp": "2026-11-29T02:17:00+00:00"
   }
 ]
