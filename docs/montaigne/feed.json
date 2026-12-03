@@ -1,5 +1,156 @@
 [
   {
+    "id": "4ab93367a537",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZRkNJT1A2Uk5jSmp2aTJ4WXNqNHpPYy1pTWozM2ZUa3ZvUDJOY3IxMnZ2TlFzZWdyZXc0NUZQT3FwTUVrOWdlVkN2SUxqNnA1cHVpVl9yUEc4cUdzUnFiNUFXZmNxTW15bTBVbE82NFJIbThGUlUwMDZzYkZ1OEU?oc=5\n京都府議会にカスハラ防止条例案が提出され、フリーランスや学生など働く全ての人を保護するが、罰則はつけないという。\n「法はしばしば愚か者によって作られる。さらにしばしば、平等を憎むあまり公正を欠く人々によって作られる。」\n『エセー III.13「経験について」』",
+    "theme": "lois",
+    "score": 2,
+    "source": "Google News 検索 職場",
+    "source_title": "カスハラ防止条例案を京都府議会に提出 フリーランスやインターンシップの学生など含めた「全ての働く人」が保護の対象 罰則なし - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZRkNJT1A2Uk5jSmp2aTJ4WXNqNHpPYy1pTWozM2ZUa3ZvUDJOY3IxMnZ2TlFzZWdyZXc0NUZQT3FwTUVrOWdlVkN2SUxqNnA1cHVpVl9yUEc4cUdzUnFiNUFXZmNxTW15bTBVbE82NFJIbThGUlUwMDZzYkZ1OEU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "III.13b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T19:01:03.825000+00:00",
+    "publish_at": "2026-12-04T16:17:00+00:00",
+    "timestamp": "2026-12-04T16:17:00+00:00"
+  },
+  {
+    "id": "fb306c10f98e",
+    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSZGJnU2pGMXdjWHdoM0tkUU1OaW1yZnZ6RGJNWmQxSjVPRTlLX1pWWjNDMUFwVk81VmE2MzRpdExhLWFWT0c0TFN3VQ?oc=5\n大分県警の可搬式オービス使用法について『これはヘイトを買って当然』とSNSで言われたという。\n「理性の規則に照らせば、彼らを野蛮と呼ぶこともできよう。だが我々に照らしてではない。我々はあらゆる種類の野蛮において彼らを凌いでいるのだから。」\n『エセー I.31「人食い人種について」』",
+    "theme": "opinion",
+    "score": 2,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "「これはヘイトを買って当然」大分県警の可搬式オービスの使用法、SNSで物議 「本来の使い方ではない」指摘も - 乗りものニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSZGJnU2pGMXdjWHdoM0tkUU1OaW1yZnZ6RGJNWmQxSjVPRTlLX1pWWjNDMUFwVk81VmE2MzRpdExhLWFWT0c0TFN3VQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "opinion",
+      "autrui"
+    ],
+    "quote_id": "I.31b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T18:56:26.298778+00:00",
+    "publish_at": "2026-12-04T13:17:00+00:00",
+    "timestamp": "2026-12-04T13:17:00+00:00"
+  },
+  {
+    "id": "165f178d459a",
+    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tRXk3SzR4RWJGbjFWMEVMZTdNOFpzV1JDeHFMUmphLVRLSEpWUTc3Qm1mUnlLQndCN3ZjWTg5cXVhLUZWOTRRTjhBempzVmU4?oc=5\n年収1千万円だった55歳会社員が休職し収入が減ったと、想定外でしたと言っている。\n「自分に理解できないものを軽んじるのは、愚かな無謀さを伴うばかりか、重大な結果を招く危険な大胆さである。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 学説・未知",
+    "source_title": "「想定外でした……」年収1千万円だった55歳会社員、休職後に収入減 教育費と住宅ローンが家計を圧迫 「人生の3大費用」を同時に抱える50代が少なくないワケ - AERA DIGITAL",
+    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tRXk3SzR4RWJGbjFWMEVMZTdNOFpzV1JDeHFMUmphLVRLSEpWUTc3Qm1mUnlLQndCN3ZjWTg5cXVhLUZWOTRRTjhBempzVmU4?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "presomption"
+    ],
+    "quote_id": "I.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T18:52:58.780435+00:00",
+    "publish_at": "2026-12-04T10:17:00+00:00",
+    "timestamp": "2026-12-04T10:17:00+00:00"
+  },
+  {
+    "id": "f5173a15fde0",
+    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yVkU0Y25Ienlwb2x3MjY3U2pBTzdBb09DdkVhQ3A1akNjYUJyNk8weGxlb2ZFSEFhZEFBUm1iV09oZXJXSG1WdWlybEQzdHVqRWc?oc=5\n終活クラブの現代ロックバンド化学は、ついに顔出しに踏み切り、剥き出しのポジティブさで聴かせたという。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "終活クラブ『現代ロックバンド化学』顔出しに踏み切ったバンドが剥き出しのポジティさを聴かせるメジャー4th EP - Mikiki by TOWER RECORDS",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yVkU0Y25Ienlwb2x3MjY3U2pBTzdBb09DdkVhQ3A1akNjYUJyNk8weGxlb2ZFSEFhZEFBUm1iV09oZXJXSG1WdWlybEQzdHVqRWc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort"
+    ],
+    "quote_id": "I.20d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T18:49:27.610402+00:00",
+    "publish_at": "2026-12-04T07:17:00+00:00",
+    "timestamp": "2026-12-04T07:17:00+00:00"
+  },
+  {
+    "id": "3e6f7b9e0bf2",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80clZPZExPakVHMzZHOGxUSld5OXM3Z1VfbU81UzRsaWdnaUZBWXBzMTZCc3VhUzkzellJb0Z4YnlybmtaVlllX1Jsc2U5WUZzTGtubGtodjhZZHZ3eWJzaFFGQk9FRFc3?oc=5\n冤罪を防ぐアミカス・ブリーフについて、フェリス女学院大名誉教授の馬橋憲男が語ったという。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "発言：冤罪防ぐアミカス・ブリーフ＝馬橋憲男 フェリス女学院大名誉教授 - 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80clZPZExPakVHMzZHOGxUSld5OXM3Z1VfbU81UzRsaWdnaUZBWXBzMTZCc3VhUzkzellJb0Z4YnlybmtaVlllX1Jsc2U5WUZzTGtubGtodjhZZHZ3eWJzaFFGQk9FRFc3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "vanite"
+    ],
+    "quote_id": "III.11a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T18:43:31.315305+00:00",
+    "publish_at": "2026-12-04T04:17:00+00:00",
+    "timestamp": "2026-12-04T04:17:00+00:00"
+  },
+  {
+    "id": "ea1b60bf0255",
+    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0FFZzZOQVBlRE5kSFE2TC1mMVdHeWpLR1M3MTVkbVk4clRBSngxM1A5NkNHeHFiSnI3dE5iX2l2akdlRWRQRmt3VG9tWFQ0Vnl1Y1o3eEpaM25sLTRXV0MteDA5ZDh0REFnMVQzM2UxMkU5bDI5X01OYklmdEtsa1RoNWVCYzA?oc=5\n大阪地検特捜部への『検察なめんなよ』という叫びは、裁判で取り調べを受けた男性が被害を受けてないと言っている。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "「検察なめんなよ」大阪地検特捜部の取り調べめぐる裁判 取り調べを受けた男性「検事から被害を受けたとは考えてない」 - 日テレNEWS NNN",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0FFZzZOQVBlRE5kSFE2TC1mMVdHeWpLR1M3MTVkbVk4clRBSngxM1A5NkNHeHFiSnI3dE5iX2l2akdlRWRQRmt3VG9tWFQ0Vnl1Y1o3eEpaM25sLTRXV0MteDA5ZDh0REFnMVQzM2UxMkU5bDI5X01OYklmdEtsa1RoNWVCYzA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "peur"
+    ],
+    "quote_id": "II.5",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T18:40:36.206623+00:00",
+    "publish_at": "2026-12-04T01:17:00+00:00",
+    "timestamp": "2026-12-04T01:17:00+00:00"
+  },
+  {
+    "id": "fe80659047c4",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wU2FmTkJUYUFiRURFLTViaHYyVjduY2d0Qmw4N0RkWkItVk4za0Q4eUlTS08wVFRwRWplWTFOLVZTVERxM0hkd09fSFJMdnM?oc=5\n宇城市のトラック放火事件で、差し戻し審は一転有罪となり、被告に懲役２年の判決が下ったという。\n「我々と我々自身との間には、我々と他人との間と同じほどの違いがある。」\n『エセー II.1「我々の行為の一貫しなさについて」』",
+    "theme": "lois",
+    "score": 8,
+    "source": "Google News 検索 世相",
+    "source_title": "宇城市のトラック放火事件 差し戻し審で一転有罪 被告に懲役２年 熊本地裁判決 - 熊本日日新聞社",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wU2FmTkJUYUFiRURFLTViaHYyVjduY2d0Qmw4N0RkWkItVk4za0Q4eUlTS08wVFRwRWplWTFOLVZTVERxM0hkd09fSFJMdnM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "inconstance"
+    ],
+    "quote_id": "II.1b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T18:21:10.225773+00:00",
+    "publish_at": "2026-12-03T22:17:00+00:00",
+    "timestamp": "2026-12-03T22:17:00+00:00"
+  },
+  {
+    "id": "5b71a7457ed0",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZTFFYTA1cWJpcTBwVWd0NVMzWE5oTVE5dWE0cHZlLXhQa1VDb3lhZWQ1TnJ0dnZVWU5iY2tvLUYzU2piYXFoZ0dWYmV1SmpqVl9weUllNThVUW1EeTIzVlduUXg5TVVTYzE3OXhqTFRrYkRVbmU1aDV1SmwxMlk?oc=5\nNASAは生物学AIを公開し、宇宙実験データを学び、有人探査への活用も期待されているという。\n「知りたいという欲望ほど、自然な欲望はない。」\n『エセー III.13「経験について」』",
+    "theme": "medecine",
+    "score": 14,
+    "source": "Google News 科学",
+    "source_title": "NASAが生物学AI「BridgeRNA」を公開 宇宙実験のデータも学習、医療研究や有人探査への活用に期待 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZTFFYTA1cWJpcTBwVWd0NVMzWE5oTVE5dWE0cHZlLXhQa1VDb3lhZWQ1TnJ0dnZVWU5iY2tvLUYzU2piYXFoZ0dWYmV1SmpqVl9weUllNThVUW1EeTIzVlduUXg5TVVTYzE3OXhqTFRrYkRVbmU1aDV1SmwxMlk?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "savoir",
+      "presomption"
+    ],
+    "quote_id": "III.13h",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T18:17:08.239933+00:00",
+    "publish_at": "2026-12-03T19:17:00+00:00",
+    "timestamp": "2026-12-03T19:17:00+00:00"
+  },
+  {
     "id": "2979b1308ee4",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfT3VfYlFCd3FlaDg3MEpKS21Qa2ZxOVo0N0w2dzA1VVlnMmJmdHZqMURqNVN4Z3oyNnVkckxHT2Q3eWlHMExEYnkxd1FPdVlaZk9YNThGcXF4dXNRUlB5Q19TWHFldjZod0lVU2dUbEZWbUZaek1ScDRfVkx4T2s?oc=5\nSTARTO社は、仲介行為に対する法整備の必要性にも言及し、大規模なチケット不正転売事案で逮捕者が出る声明を発表した。\n「絶えず変わり続ける我々の行為と、固定されて動かぬ法との間には、ほとんど釣り合いがない。最も望ましい法とは、最も数が少なく、最も簡素で、一般的なものだ。」\n『エセー III.13「経験について」』",
     "theme": "lois",
@@ -550,150 +701,5 @@
     "generated_at": "2026-11-29T02:13:38.398792+00:00",
     "publish_at": "2026-11-30T01:17:00+00:00",
     "timestamp": "2026-11-30T01:17:00+00:00"
-  },
-  {
-    "id": "17b226a9c104",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BRjl0alAyT1EwTW5iOGZadVlWeUdRWU5wMnYwN0tUdGNObElQWUNDOXhLUXRZYmFNUWxmRDZFVmVMTEYtcVpzZ3pBODRwUUZMVFpwOVJ5eDhIYzZPZjB5eU8yOWk1RE4wLU1rMHdva0hSeXNWTUppcjh2UmFHaWc?oc=5\nドラマ『救命病棟24時』で江口洋介が演じる進藤は、祖母の延命治療をするか選択を迫られるという。\n「我々は死を案じて生をかき乱し、生を案じて死をかき乱す。」\n『エセー III.12「人相について」』",
-    "theme": "medecine",
-    "score": 6,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "江口洋介“進藤”、祖母の延命治療をするか選択を迫られる杏花“畦地”に言葉を掛ける＜救命病棟24時＞（WEBザテレビジョン） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BRjl0alAyT1EwTW5iOGZadVlWeUdRWU5wMnYwN0tUdGNObElQWUNDOXhLUXRZYmFNUWxmRDZFVmVMTEYtcVpzZ3pBODRwUUZMVFpwOVJ5eDhIYzZPZjB5eU8yOWk1RE4wLU1rMHdva0hSeXNWTUppcjh2UmFHaWc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine"
-    ],
-    "quote_id": "III.12a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-29T02:07:58.396331+00:00",
-    "publish_at": "2026-11-29T22:17:00+00:00",
-    "timestamp": "2026-11-29T22:17:00+00:00"
-  },
-  {
-    "id": "774498b0389e",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zMEhreVdNQzYyQ2NQWUF2VE5GRmotWm5CaDZnYjkxd2swcVhWWTA2MTUtQmdFRmhsd2U4dVlONmtRZWMxU0J5c2x2VjlEVGplZTFfS0RZbXRBUGtjTWpPYnIwNjc0LVFZbl9OcFdZNU4yTUExNWduNnVvWTJEUnM?oc=5\n常盤動物園協会は駐車場の使用料として120万円を受け取ったまま未処理で保管しており、私的流用は確認されていないという。\n「市長とモンテーニュとは、いつもはっきり分かたれた二人であった。」\n『エセー III.10「自分の意志を節約することについて」』",
-    "theme": "autrui",
-    "score": 2,
-    "source": "Google News 検索 職場",
-    "source_title": "常盤動物園協会、駐車場料１２０万円を未処理で保管 私的流用は確認されず（宇部日報） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zMEhreVdNQzYyQ2NQWUF2VE5GRmotWm5CaDZnYjkxd2swcVhWWTA2MTUtQmdFRmhsd2U4dVlONmtRZWMxU0J5c2x2VjlEVGplZTFfS0RZbXRBUGtjTWpPYnIwNjc0LVFZbl9OcFdZNU4yTUExNWduNnVvWTJEUnM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "autrui"
-    ],
-    "quote_id": "III.10a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T21:00:44.582549+00:00",
-    "publish_at": "2026-11-29T19:17:00+00:00",
-    "timestamp": "2026-11-29T19:17:00+00:00"
-  },
-  {
-    "id": "dca3f50a8e2a",
-    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5\n脂肪肝は放置すると数年かけて肝硬変や肝がんへ進行し、そのリスクがあるという。\n「奇跡とは、自然の在り方によるのではなく、自然についての我々の無知によるものである。慣れは、我々の判断の目を眠らせる。」\n『エセー I.23「慣習について」』",
-    "theme": "mort",
-    "score": 8,
-    "source": "Google News 健康",
-    "source_title": "メディカル＝脂肪肝、放置で進行リスク　数年かけ肝硬変、肝がんに｜四国新聞WEB朝刊 - 四国新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LOGlfSlBLYUdrb0NwQkJoUGVsaTI0X0RTQlIwWkdBSGNId2NjTDZWUUdnV19iSmEzRE1pNEx0UnhueHNJT0kya1pWWm42TE5HNHFzVEdYRWFDTzI3UGRfYVlXV3h0em43YWNySGpxMzV0WGZOQkdV0gF8QVVfeXFMT1BYc3M1NW5aM3p0NHZOWmlZUjNuZDNOazRHbFlJSVEzYUo5N2pkZjFYLUZXSW1aVWl2TExFazJ2R200TjlPYlNpZ0N3b09NMWE2b0x5TkNSelRyVl9pZ0VhbHA5TTljSWY3aWNfQzBQSTNvY25GMi1kTThYbQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine"
-    ],
-    "quote_id": "I.23d",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T20:58:21.570444+00:00",
-    "publish_at": "2026-11-29T16:17:00+00:00",
-    "timestamp": "2026-11-29T16:17:00+00:00"
-  },
-  {
-    "id": "da7f354a5e10",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3X3hGOW9NalhMdUMtMVlHenRhN01jcGdsa3lUdGM5ZG1tVW5OcUdGcldGRUZnRC1rWGN0N1Vrb1l0NjUtckNPanlVV0tGU0g3M1U0?oc=5\nアフガニスタンから日本へ向けた旅では、地続きの『排外主義』が見えてきたという。\n「私はすべての人間を同胞と思い、フランス人を抱擁するようにポーランド人をも抱擁する。国民としての絆を、普遍的で共通の絆より後に置くのだ。」\n『エセー III.9「むなしさについて」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "アフガニスタンから日本に地続きの「排外主義」を追って見えてきたこと - クーリエ・ジャポン",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3X3hGOW9NalhMdUMtMVlHenRhN01jcGdsa3lUdGM5ZG1tVW5OcUdGcldGRUZnRC1rWGN0N1Vrb1l0NjUtckNPanlVV0tGU0g3M1U0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "III.9b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T13:27:41.848787+00:00",
-    "publish_at": "2026-11-29T13:17:00+00:00",
-    "timestamp": "2026-11-29T13:17:00+00:00"
-  },
-  {
-    "id": "3a0df3d39cf2",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0MF9jdXJrcDZLeHY5djFOZ2JJT3RndXg4Wi02cktwMjRzUTlKYkQtbEs3czNpOVF3WTdIOV9MR1ZqeG9Na1NyaGcxa2twZHdyQXJfa0luYw?oc=5\n藤井富山市長は前例踏襲からの脱却を訓示し、課長職以上には部下に声をかけるよう要請した。\n「まことに慣習とは、荒々しく、しかも裏切りに満ちた教師である。」\n『エセー I.23「慣習について」』",
-    "theme": "vanite",
-    "score": 0,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "「前例踏襲から脱却を」 人口水増し 藤井富山市長が訓示 課長職以上に要請「部下に声掛けて」 - 北國新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0MF9jdXJrcDZLeHY5djFOZ2JJT3RndXg4Wi02cktwMjRzUTlKYkQtbEs3czNpOVF3WTdIOV9MR1ZqeG9Na1NyaGcxa2twZHdyQXJfa0luYw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "vanite",
-      "coutume"
-    ],
-    "quote_id": "I.23a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T13:19:48.752463+00:00",
-    "publish_at": "2026-11-29T10:17:00+00:00",
-    "timestamp": "2026-11-29T10:17:00+00:00"
-  },
-  {
-    "id": "7a63c152fb0f",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTndHbHNlTnZRdjRuM1M0MXpucEw0Y280bm9CenpiVC1IY3QtSHJfaGQ4UGFhRHAtSTZuSjd5MFkzQk54OGY1MHlWU1hqb2xEcVVDN21UUXdEUFZ6cF9sVGppRTFlVHdiZVNnWTUwS1NNYW5CMEdnbnRzSFl5QlFPYjFpV3FoVFBu?oc=5\n水星探査機は軌道投入に成功したものの、想定外のスラスタ早期停止による軌道のズレが起きたという。\n「自分に理解できないものを軽んじるのは、愚かな無謀さを伴うばかりか、重大な結果を招く危険な大胆さである。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
-    "theme": "presomption",
-    "score": 0,
-    "source": "Google News 科学",
-    "source_title": "水星探査機ベピコロンボ軌道投入成功、想定外の「スラスタ早期停止」と軌道のズレの影響 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTndHbHNlTnZRdjRuM1M0MXpucEw0Y280bm9CenpiVC1IY3QtSHJfaGQ4UGFhRHAtSTZuSjd5MFkzQk54OGY1MHlWU1hqb2xEcVVDN21UUXdEUFZ6cF9sVGppRTFlVHdiZVNnWTUwS1NNYW5CMEdnbnRzSFl5QlFPYjFpV3FoVFBu?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "presomption"
-    ],
-    "quote_id": "I.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T13:13:44.724765+00:00",
-    "publish_at": "2026-11-29T07:17:00+00:00",
-    "timestamp": "2026-11-29T07:17:00+00:00"
-  },
-  {
-    "id": "425b96ab58a2",
-    "text": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXBxY2dlSWVzOGJ1Qnc3SGZ2V1p1d2t0NER3NkI3UVduLUIzOWVNV2lwSC01eG93NWlTMkotaXFkak9CbXVORmVQZTdfNFNYa2lEQkZuXzQwT0RLek1uOWo3dUxBN2UxNmVSdUJaSnBpdUk0Wm9LeXA5V1FWRjZIWjRja0N0bUkwaVY2UGxTWXl3OGVP0gGUAUFVX3lxTE9FcHFjZ2VJZXM4YnVCdzdIZnZXWnV3a3Q0RHc2QjdRV24tQjM5ZU1XaXBILTV4b3c1aVMySi1pcWRqT0JtdU5GZVBlN180U1hraURCRm5fNDBPREt6TW45ajd1TEE3ZTE2ZVJ1QlpKcGl1STRab0t5cDlXUVZGNkhaNGNrQ3RtSTBpVjZQbFNZeXc4ZU8?oc=5\n取り調べで見せる不気味な余裕から、ソ・ヒョンジンがユ・ヨンソク死亡事件の真犯人ではないか疑われているという。\n「もし嘘が真実と同じく一つの顔しか持たないなら、事はもっと楽であろう。嘘つきの言うことの反対を確かなものと受け取ればよいのだから。だが真実の裏側には十万の姿があり、果てしない広がりがある。」\n『エセー I.9「嘘つきについて」』",
-    "theme": "lois",
-    "score": 2,
-    "source": "Google News 検索 裁き",
-    "source_title": "「完璧な嘘」ソ・ヒョンジン、ユ・ヨンソク死亡事件の真犯人なのか…取り調べで見せる不気味な余裕 - ｄメニューニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXBxY2dlSWVzOGJ1Qnc3SGZ2V1p1d2t0NER3NkI3UVduLUIzOWVNV2lwSC01eG93NWlTMkotaXFkak9CbXVORmVQZTdfNFNYa2lEQkZuXzQwT0RLek1uOWo3dUxBN2UxNmVSdUJaSnBpdUk0Wm9LeXA5V1FWRjZIWjRja0N0bUkwaVY2UGxTWXl3OGVP0gGUAUFVX3lxTE9FcHFjZ2VJZXM4YnVCdzdIZnZXWnV3a3Q0RHc2QjdRV24tQjM5ZU1XaXBILTV4b3c1aVMySi1pcWRqT0JtdU5GZVBlN180U1hraURCRm5fNDBPREt6TW45ajd1TEE3ZTE2ZVJ1QlpKcGl1STRab0t5cDlXUVZGNkhaNGNrQ3RtSTBpVjZQbFNZeXc4ZU8?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "mort"
-    ],
-    "quote_id": "I.9",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T13:07:40.779163+00:00",
-    "publish_at": "2026-11-29T04:17:00+00:00",
-    "timestamp": "2026-11-29T04:17:00+00:00"
-  },
-  {
-    "id": "85c65a876d96",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vdEFiWklPMU5SNV8yNWhLbDFXV0ItZ3diR2gxS0U2cklGaklsX3BzTzA5SWF6aklyaHY0REVYUmRqT21PVWZXQV9KdDBoNzlfUW1jX2kxZUM1bW45WnRtVHFJX2hrRlpKSUhnLXJOSTRpcFQ5U2lLb2NfbWd3Z1k?oc=5\n検事が、仕事は供述を変えさせることだと衝撃の発言したという。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "「私の仕事はあなたの供述を変えさせること」検事の衝撃の発言 冤罪を経験した村木厚子さんが見た取り調べの現実（47NEWS） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vdEFiWklPMU5SNV8yNWhLbDFXV0ItZ3diR2gxS0U2cklGaklsX3BzTzA5SWF6aklyaHY0REVYUmRqT21PVWZXQV9KdDBoNzlfUW1jX2kxZUM1bW45WnRtVHFJX2hrRlpKSUhnLXJOSTRpcFQ5U2lLb2NfbWd3Z1k?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "III.11a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T13:03:55.919262+00:00",
-    "publish_at": "2026-11-29T01:17:00+00:00",
-    "timestamp": "2026-11-29T01:17:00+00:00"
   }
 ]
