@@ -1,5 +1,90 @@
 [
   {
+    "id": "6138a212c555",
+    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XLWFzYlZlQzhNRk9SQWFLZUtqX21pUnBmTWI3NVhaOEg0MGc0YnRYRndDdUdNZzAwOURuWFlzQmUwbFIzT3o2SkxmcThlaWNsVWpSSUFqVFcyMVB3VTlVdHoxdEdVbWF5ZHBmRlFxX3cxN3pu?oc=5\nハマスが攻撃前に『地震を起こすことになる』と警告し、それをイスラエル側に伝達したという証言が3年前の奇襲をめぐり出たが、ネタニヤフ首相は強く否定している。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 9,
+    "source": "Google News 検索 中東",
+    "source_title": "「地震を起こすことになる」攻撃前にハマスの警告をイスラエル側へ伝達 3年前の奇襲めぐり新証言 ネタニヤフ首相は強く否定も問われる責任 - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XLWFzYlZlQzhNRk9SQWFLZUtqX21pUnBmTWI3NVhaOEg0MGc0YnRYRndDdUdNZzAwOURuWFlzQmUwbFIzT3o2SkxmcThlaWNsVWpSSUFqVFcyMVB3VTlVdHoxdEdVbWF5ZHBmRlFxX3cxN3pu?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore"
+    ],
+    "quote_id": "AG3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T14:10:04.738309+00:00",
+    "publish_at": "2026-12-03T21:17:00+00:00",
+    "timestamp": "2026-12-03T21:17:00+00:00"
+  },
+  {
+    "id": "b5e0751b118d",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01aVo2UEs0Qi1tTHRJTC0tcWJrOGtQenFROWZiRmxndU9UWEhwN1c0RWFKRWFaTHVONXRLQkpGd2p2X3VQN29xbVNfQnVzWHJKOGVmUWpfSldndGFlMDNRLWx3?oc=5\nトランプ氏はヘグセス国防長官の後任人事を相談するかどうか、与野党からイラン軍事作戦の責任を問われているという。\n「君主の頭脳について最初に下される推量は、その周りにいる人間を見ることによってなされる。」\n『君主論 cap.XXII』",
+    "theme": "guerra",
+    "score": 9,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ氏、ヘグセス国防長官の後任人事を相談か…与野党から「イラン軍事作戦」責任問う声 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01aVo2UEs0Qi1tTHRJTC0tcWJrOGtQenFROWZiRmxndU9UWEhwN1c0RWFKRWFaTHVONXRLQkpGd2p2X3VQN29xbVNfQnVzWHJKOGVmUWpfSldndGFlMDNRLWx3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia",
+      "consiglio",
+      "armi_proprie"
+    ],
+    "quote_id": "P22",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T14:07:51.150743+00:00",
+    "publish_at": "2026-12-03T18:17:00+00:00",
+    "timestamp": "2026-12-03T18:17:00+00:00"
+  },
+  {
+    "id": "43fedb494b92",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03Njg4S2I4eFB5Nm5HdS1abnRYMU1BeUQ3azRyanRZTk1ZOTRVelFLNjlJXzFDaUh4dl9IeVBEOWxjcjZwUGJDQ1ZvblRvM2NwNmNCWXRsMkVtdEJSaWpsYW5BZ1F3NnZTeWhSZG44VGxhNERYbmFmRTcxdVllZk0?oc=5\nデンマーク首相は、フランス大統領と核抑止の意向表明書を署名する方針を示したという。\n「愛されるより恐れられる方が、はるかに安全である。両者を同時に得られぬのであれば。」\n『君主論 cap.XVII』",
+    "theme": "paura_amore",
+    "score": 10,
+    "source": "Google News 検索 安全保障",
+    "source_title": "デンマーク首相、仏大統領と核抑止の意向表明書に署名へ - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03Njg4S2I4eFB5Nm5HdS1abnRYMU1BeUQ3azRyanRZTk1ZOTRVelFLNjlJXzFDaUh4dl9IeVBEOWxjcjZwUGJDQ1ZvblRvM2NwNmNCWXRsMkVtdEJSaWpsYW5BZ1F3NnZTeWhSZG44VGxhNERYbmFmRTcxdVllZk0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "paura_amore"
+    ],
+    "quote_id": "PA1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T13:54:20.732657+00:00",
+    "publish_at": "2026-12-03T15:17:00+00:00",
+    "timestamp": "2026-12-03T15:17:00+00:00"
+  },
+  {
+    "id": "fa4c3f7d3c73",
+    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vZ0E1bE9HYjFzdGx4WmlQRlNBMzM2aGVzMlJQc2h2TWJ3dWs4YUtMay10amhjeFFIVkx1YkJ6bFZIUkh5RUZCczZodDFGTzQyOUJfblFBOGFGY2ZBdnFCc9IBZkFVX3lxTE5LeXdnalVieVduYi1EOURUNVdqRlBic0NqYmU0N05QaFp4dFdJVnUwcldFUVRHTXBXNEVZTWtvV3Q2Rm9RS2hDMjZxRDBnakxoUDVDaTdhS1cxSnNRZVdhZEthanFfZw?oc=5\nルビオ米国務長官はウクライナでの戦争が他国に波及する危険性を警告した。\n「追従から身を守るには、真実を語っても汝の機嫌を損ねぬと、人々に分からせるほかに道はない。」\n『君主論 cap.XXIII』",
+    "theme": "guerra",
+    "score": 15,
+    "source": "Google News 国際(World)",
+    "source_title": "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告 - BBC",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vZ0E1bE9HYjFzdGx4WmlQRlNBMzM2aGVzMlJQc2h2TWJ3dWs4YUtMay10amhjeFFIVkx1YkJ6bFZIUkh5RUZCczZodDFGTzQyOUJfblFBOGFGY2ZBdnFCc9IBZkFVX3lxTE5LeXdnalVieVduYi1EOURUNVdqRlBic0NqYmU0N05QaFp4dFdJVnUwcldFUVRHTXBXNEVZTWtvV3Q2Rm9RS2hDMjZxRDBnakxoUDVDaTdhS1cxSnNRZVdhZEthanFfZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "economia",
+      "consiglio"
+    ],
+    "quote_id": "P23a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-03T13:31:39.270990+00:00",
+    "publish_at": "2026-12-03T13:31:39.270990+00:00",
+    "timestamp": "2026-12-03T13:31:39.270990+00:00"
+  },
+  {
     "id": "2dd6871ede46",
     "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15MnB3WXFFWDViYnhvQzdPX1RhZ1BoWVZuQkJ2a2Z3UTYwaE1IT2NxZkpnbUxNbE1fMlV5a0JmeUczMkxnWXFXeVdmb05Ub28t?oc=5\nウクライナはバルト海への攻撃を行い、ロシアの船を標的として沿岸国に懸念を招いているという。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -589,83 +674,5 @@
     "generated_at": "2026-11-28T10:41:46.692925+00:00",
     "publish_at": "2026-11-29T09:17:00+00:00",
     "timestamp": "2026-11-29T09:17:00+00:00"
-  },
-  {
-    "id": "87428a5ed7ef",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUExCTFVuLTNCM1lHYTlXaWJ0NDlXZERMTG10cEMwaEVfT2F4VnE3dDdKT2s3bm9Xd01RaXVwdlYxamFwdU1yTEQyVDVhSjNNc2NHWWVHc3FPeEVKeXBXbmpyN0pRSFRtdFJMMUNrVm5vR1BHMDI1YzRZSjRaa0U?oc=5\n米軍はイラン港湾封鎖の突破を試みた船を攻撃し、それを航行不能にさせたという。\n「必要から戦う理由がなくなれば、人は野心のために戦う。」\n『リウィウス論 I.37』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 検索 中東",
-    "source_title": "米軍、イラン港湾封鎖の突破試みた船を攻撃 航行不能に（ＡＦＰ＝時事） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUExCTFVuLTNCM1lHYTlXaWJ0NDlXZERMTG10cEMwaEVfT2F4VnE3dDdKT2s3bm9Xd01RaXVwdlYxamFwdU1yTEQyVDVhSjNNc2NHWWVHc3FPeEVKeXBXbmpyN0pRSFRtdFJMMUNrVm5vR1BHMDI1YzRZSjRaa0U?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "D1.37b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T10:37:18.808777+00:00",
-    "publish_at": "2026-11-29T06:17:00+00:00",
-    "timestamp": "2026-11-29T06:17:00+00:00"
-  },
-  {
-    "id": "978935ab356d",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxekswQkdFeC1EcjVpeWZoM1VQUTN4S01fbW1JNktmVjY2MWZjWUVQcHd5ZVlrX0dueEdkQm9vZU1EZzlPY0FpbFB3UzlKVjVwMG05STVjVUcyYS1pR0laUmpCdi1NcXFtaDBXU1k0X01BMGYzSWJ0NnlxTTd3SlE?oc=5\n米軍が封鎖突破を試みた商船を航行不能にすると、イランはこれを打破すると表明しているという。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中東",
-    "source_title": "米軍、封鎖突破試みた商船を航行不能に イランは打破を表明 | ロイター - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxekswQkdFeC1EcjVpeWZoM1VQUTN4S01fbW1JNktmVjY2MWZjWUVQcHd5ZVlrX0dueEdkQm9vZU1EZzlPY0FpbFB3UzlKVjVwMG05STVjVUcyYS1pR0laUmpCdi1NcXFtaDBXU1k0X01BMGYzSWJ0NnlxTTd3SlE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "AG8",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T03:23:53.240190+00:00",
-    "publish_at": "2026-11-29T03:17:00+00:00",
-    "timestamp": "2026-11-29T03:17:00+00:00"
-  },
-  {
-    "id": "06901df81574",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96UTV3ZFhyX3RIaUxlMndoMURoNGhGbktwUmZENlhCQTJyQ1Yzb2NGVmhGQ09uME1NWTY3dWNKMEhWYVFQbEZjUVNadUdobkhUZG9BWHRBWHhlOGxOZkQ0d3Fn?oc=5\n米中央軍がイランから出港して海上封鎖を突破しようとした貨物船を攻撃し、その船を航行不能にした。\n「賢明な指揮官は、味方の兵には戦わざるを得ぬ必要を課し、敵の兵からはそれを取り除くべきである。」\n『リウィウス論 III.12』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中東",
-    "source_title": "米中央軍、イランから出港し「海上封鎖」を突破しようとした貨物船を攻撃…航行不能に - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96UTV3ZFhyX3RIaUxlMndoMURoNGhGbktwUmZENlhCQTJyQ1Yzb2NGVmhGQ09uME1NWTY3dWNKMEhWYVFQbEZjUVNadUdobkhUZG9BWHRBWHhlOGxOZkQ0d3Fn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D3.12",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T03:19:38.436026+00:00",
-    "publish_at": "2026-11-29T00:17:00+00:00",
-    "timestamp": "2026-11-29T00:17:00+00:00"
-  },
-  {
-    "id": "8576ee0f2bbe",
-    "text": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWWgzWFVSRjc1SVpxa1A5VW5uR0xlRy1mOFJ0RFVpS2tBamxhRUNMZHRwVTBmUHBYRUM5MVNqbHMyeWpsQ0paeGNpNGdqSElJQkpLeVpSZ3VrTTJoV3I4aHNSMDlxWktyYjZmaTZQYlZnQ2l4dk1FZDRNMF9kc2hrZWpTUmYzVW1pUjRyeHFoQ1ZkcHRGU1FoMFZFeV9DNk42enBkMnBaZkxPQUJVeFFTQlNheURJMlZXY1ZNTG90LVRMTlpoVWlveXJkZ0IxbmFjYmtvQUd30gHbAUFVX3lxTE13clFhWThoVk9XS0hNbmcwQnJvU0QxQXpJOWo2NWRvYllEazVkLS12OW5PWFpiQTMtXzVFdkFDaUxyZVBuZ0FWOGViWi1iY0dRcDZqNDJnNEliSzA4dFplb2tKLXlpTjEydm43QWNlbVRnSXVWN0h1M05ZaDJNZzZPLU9maTVYV1VWUEl6eWpSRzBlU2hCQmFwelViWXYtZEhQbGY3OTU4WG9yWUIxcXFxV25Pdmktb0lMTnVvTm9kMzlJREFVSXNOYTZiUVBZMDNjOWhyc1FScEU5TQ?oc=5\nメローニ首相は、ウクライナによるリビア沖でのロシア船舶への攻撃に対して苦言を呈しているという。\n「公に対してであれ私人に対してであれ、加えられた侮辱に報いぬことは、国家にとってかくも危険である。」\n『リウィウス論 II.28』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "メローニ伊首相、ウクライナによるリビア沖でのロシア船舶への攻撃に苦言 - ウクルインフォルム通信",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWWgzWFVSRjc1SVpxa1A5VW5uR0xlRy1mOFJ0RFVpS2tBamxhRUNMZHRwVTBmUHBYRUM5MVNqbHMyeWpsQ0paeGNpNGdqSElJQkpLeVpSZ3VrTTJoV3I4aHNSMDlxWktyYjZmaTZQYlZnQ2l4dk1FZDRNMF9kc2hrZWpTUmYzVW1pUjRyeHFoQ1ZkcHRGU1FoMFZFeV9DNk42enBkMnBaZkxPQUJVeFFTQlNheURJMlZXY1ZNTG90LVRMTlpoVWlveXJkZ0IxbmFjYmtvQUd30gHbAUFVX3lxTE13clFhWThoVk9XS0hNbmcwQnJvU0QxQXpJOWo2NWRvYllEazVkLS12OW5PWFpiQTMtXzVFdkFDaUxyZVBuZ0FWOGViWi1iY0dRcDZqNDJnNEliSzA4dFplb2tKLXlpTjEydm43QWNlbVRnSXVWN0h1M05ZaDJNZzZPLU9maTVYV1VWUEl6eWpSRzBlU2hCQmFwelViWXYtZEhQbGY3OTU4WG9yWUIxcXFxV25Pdmktb0lMTnVvTm9kMzlJREFVSXNOYTZiUVBZMDNjOWhyc1FScEU5TQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D2.28",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T03:13:34.367519+00:00",
-    "publish_at": "2026-11-28T21:17:00+00:00",
-    "timestamp": "2026-11-28T21:17:00+00:00"
   }
 ]
