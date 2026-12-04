@@ -1,5 +1,165 @@
 [
   {
+    "id": "fca6d9cff8da",
+    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa3dob1B1V2xDdEJzWFRFNXZqc2RiV085M3dQOXpEWkRhLWxfZ0x0UGpBbk9HRnFuWDdkcVFyWE9CYThsbmhzX0JIWTBjYTRfSXlrYzk3SWQxVTlMQjZwVWlBRndKV3BjX3Bxd0xtRWJtYmRRcldhQ1RqTGVUQngyRXAzcVlPZw?oc=5\nロシアがウクライナのエネルギー施設を3日間にわたって40回攻撃したとウクライナ閣僚が発表した。\n「秩序が整わず、ローマ人の力量に倣わぬ国家にとって、領土の獲得は栄達ではなく破滅のもととなる。」\n『リウィウス論 II.19』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシア、エネルギー施設に3日間で40回攻撃＝ウクライナ閣僚 - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa3dob1B1V2xDdEJzWFRFNXZqc2RiV085M3dQOXpEWkRhLWxfZ0x0UGpBbk9HRnFuWDdkcVFyWE9CYThsbmhzX0JIWTBjYTRfSXlrYzk3SWQxVTlMQjZwVWlBRndKV3BjX3Bxd0xtRWJtYmRRcldhQ1RqTGVUQngyRXAzcVlPZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia",
+      "consiglio"
+    ],
+    "quote_id": "D2.19",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T10:14:01.689987+00:00",
+    "publish_at": "2026-12-05T03:17:00+00:00",
+    "timestamp": "2026-12-05T03:17:00+00:00"
+  },
+  {
+    "id": "f1e5d78df02b",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51R1h4ZFBmMURLaE5TQmQ2anZ1blZtLW1PUVp1MzEwT3A4ZGF6LXBUcUhzaWFkQmZJU1pCQUhObjYtcWItZkE0T0NOUmFDeXRCdi1RN2tWQjBYV3QxSm1KYndsTTRrbVhZd2VXMlU0Z0VOT0Vuanc?oc=5\nロシア軍は自律型無人機による攻撃を続け、ウクライナの首都で3日連続の攻撃により20人が死亡したという。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシア軍の自律型無人機攻撃でウクライナの被害拡大か 3日連続の首都攻撃で20人死亡 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51R1h4ZFBmMURLaE5TQmQ2anZ1blZtLW1PUVp1MzEwT3A4ZGF6LXBUcUhzaWFkQmZJU1pCQUhObjYtcWItZkE0T0NOUmFDeXRCdi1RN2tWQjBYV3QxSm1KYndsTTRrbVhZd2VXMlU0Z0VOT0Vuanc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG8",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T10:06:00.446776+00:00",
+    "publish_at": "2026-12-05T00:17:00+00:00",
+    "timestamp": "2026-12-05T00:17:00+00:00"
+  },
+  {
+    "id": "ffbee0412682",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51S0hnXy1Lclo3MmtDd1BSV190bEV4VzNNbU8xZDVKNVZobktsbjF4Q1Q5clNqWVZmSVFWRTVvTEdnZzNLYWEteHR0M3Zib25TZk5OM0lCSQ?oc=5\nルビオ国務長官は、ロシアがウクライナ和平交渉に真剣ではないと語り、NATO各国との非公開会合でその実情を指摘したという。\n「物事の想像よりも、現実の真実を追う方が適切だと余は考えた。」\n『君主論 cap.XV』",
+    "theme": "inganno_simulazione",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ルビオ国務長官「ロシアはウクライナ和平交渉に真剣ではない」 NATO各国との非公開会合で - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51S0hnXy1Lclo3MmtDd1BSV190bEV4VzNNbU8xZDVKNVZobktsbjF4Q1Q5clNqWVZmSVFWRTVvTEdnZzNLYWEteHR0M3Zib25TZk5OM0lCSQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "inganno_simulazione",
+      "consiglio"
+    ],
+    "quote_id": "P15a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T09:58:12.085169+00:00",
+    "publish_at": "2026-12-04T21:17:00+00:00",
+    "timestamp": "2026-12-04T21:17:00+00:00"
+  },
+  {
+    "id": "b5730f505bdc",
+    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHA3V0cxNDhIbm5SSWpqelp3WXQ0b0dRVXNUZldINXpGVzh0UGFreVcxYm5HTndPblVfeTJzN1IwVVdHSlNkSDZKdzFka2hCcEZJNURPNXRSd3RCRUdSel9zcTNURk9WV1FLTE9fcnBTajg5N0sxMFVjelBxY2l1YTRlcTZLZw?oc=5\nウクライナは製油所への攻撃を再開したことでロシアでガソリン不足が再燃しているという。\n「必要とする者にとって戦は正しく、武器のほかに望みなき者にとって武器は神聖である。」\n『君主論 cap.XXVI』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシアでガソリン不足再燃、ウクライナによる製油所攻撃再開で - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHA3V0cxNDhIbm5SSWpqelp3WXQ0b0dRVXNUZldINXpGVzh0UGFreVcxYm5HTndPblVfeTJzN1IwVVdHSlNkSDZKdzFka2hCcEZJNURPNXRSd3RCRUdSel9zcTNURk9WV1FLTE9fcnBTajg5N0sxMFVjelBxY2l1YTRlcTZLZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia"
+    ],
+    "quote_id": "P26",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T09:40:41.595117+00:00",
+    "publish_at": "2026-12-04T18:17:00+00:00",
+    "timestamp": "2026-12-04T18:17:00+00:00"
+  },
+  {
+    "id": "4a9e054ce9ac",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckFYSFBDUWJUSTAzSVVTRVFwVzZaQl8zcmsxQXp1NWNUbWtBdE81WWdYa3BQWnZnazJuLWJVQ3VBaXZpb2U3dFdSUzlKalJ2cGo3eWRUX1ZnenVkRUtvN3R4X21nSG5NYm9kME91YTlIejlTRzVJRVV2ZHNKelZ5UlhCOThKQ2Zx?oc=5\n防衛装備庁は新艦対艦誘導弾のミサイル本体の新型開発を検討しており、取材に対して回答したという。\n「祖国は、恥辱をもってであれ栄光をもってであれ守らねばならぬ。いかなる仕方であれ、守られればそれでよい。」\n『リウィウス論 III.41』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "新艦対艦誘導弾、ミサイル本体の新型開発を検討 防衛装備庁が取材に回答（高橋浩祐） - エキスパート - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckFYSFBDUWJUSTAzSVVTRVFwVzZaQl8zcmsxQXp1NWNUbWtBdE81WWdYa3BQWnZnazJuLWJVQ3VBaXZpb2U3dFdSUzlKalJ2cGo3eWRUX1ZnenVkRUtvN3R4X21nSG5NYm9kME91YTlIejlTRzVJRVV2ZHNKelZ5UlhCOThKQ2Zx?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "NE1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T09:25:06.619926+00:00",
+    "publish_at": "2026-12-04T15:17:00+00:00",
+    "timestamp": "2026-12-04T15:17:00+00:00"
+  },
+  {
+    "id": "2f7694a3ff8c",
+    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mNkFPeWlnZ3BCbDZzTldCQjk0d3JFbjY4Z0t0Q18ydlVmS0Zjdlg3aWVYVUdQSE1PajhFNTVseDA5N2R1NXdpV0k3bnZud0tZMnVxc0pTYnJwLVVUdGRFd2hHSQ?oc=5\nトランプ氏が国防長官の交代を検討している可能性があり、後任候補としてCIA長官らが挙げられているとした。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ氏、国防長官交代検討か 後任候補にＣＩＡ長官ら―米報道 - 時事ドットコム",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mNkFPeWlnZ3BCbDZzTldCQjk0d3JFbjY4Z0t0Q18ydlVmS0Zjdlg3aWVYVUdQSE1PajhFNTVseDA5N2R1NXdpV0k3bnZud0tZMnVxc0pTYnJwLVVUdGRFd2hHSQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "consiglio",
+      "armi_proprie"
+    ],
+    "quote_id": "AG1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T09:09:31.961809+00:00",
+    "publish_at": "2026-12-04T12:17:00+00:00",
+    "timestamp": "2026-12-04T12:17:00+00:00"
+  },
+  {
+    "id": "820f4a09de7a",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05cjJvdlh3RTRWSC1TZEV2ZHlBNFhBWEFKUVJ2V0ktb3BxS2xUOHl5bXh0cEEwcUlZaUZYSVNQY2ptY25tNXRYNU5sTUFibnhaQTU5S1BoNFR3UVU1NWFVTDZxRDR4bnI1QmVHUw?oc=5\nアルメニア首相はプーチン氏と会談し、ロシアによる国境警備の撤収について合意したという。\n「大物の間では、新たな恩恵が古い恨みを忘れさせると信じる者は、思い違いをしている。」\n『君主論 cap.VII』",
+    "theme": "alleanze_dipendenza",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "アルメニア首相「ロシアが国境警備撤収へ」 プーチン氏と会談で合意 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05cjJvdlh3RTRWSC1TZEV2ZHlBNFhBWEFKUVJ2V0ktb3BxS2xUOHl5bXh0cEEwcUlZaUZYSVNQY2ptY25tNXRYNU5sTUFibnhaQTU5S1BoNFR3UVU1NWFVTDZxRDR4bnI1QmVHUw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "P07",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T09:04:11.510286+00:00",
+    "publish_at": "2026-12-04T09:17:00+00:00",
+    "timestamp": "2026-12-04T09:17:00+00:00"
+  },
+  {
+    "id": "8dcd0804974a",
+    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuUzU1SGJpMG1RLW9YeENRdjBzbFBjLWZOcHVtODJiajVoWlNWYUpMajk2NWFBSFFWUllQRWFrRjBQVFVRdW9tYmpiR0VMdFF3NG5YMTdUSXB3UXhN?oc=5\n中国軍の偵察・攻撃型無人機1機が与那国島と台湾の間を飛行した。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "中国軍偵察／攻撃型無人機1機が与那国島と台湾の間を飛行（12月3日、TB-001） - J ディフェンス ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuUzU1SGJpMG1RLW9YeENRdjBzbFBjLWZOcHVtODJiajVoWlNWYUpMajk2NWFBSFFWUllQRWFrRjBQVFVRdW9tYmpiR0VMdFF3NG5YMTdUSXB3UXhN?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D1.46",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T08:47:35.240841+00:00",
+    "publish_at": "2026-12-04T08:47:35.240841+00:00",
+    "timestamp": "2026-12-04T08:47:35.240841+00:00"
+  },
+  {
     "id": "6138a212c555",
     "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XLWFzYlZlQzhNRk9SQWFLZUtqX21pUnBmTWI3NVhaOEg0MGc0YnRYRndDdUdNZzAwOURuWFlzQmUwbFIzT3o2SkxmcThlaWNsVWpSSUFqVFcyMVB3VTlVdHoxdEdVbWF5ZHBmRlFxX3cxN3pu?oc=5\nハマスが攻撃前に『地震を起こすことになる』と警告し、それをイスラエル側に伝達したという証言が3年前の奇襲をめぐり出たが、ネタニヤフ首相は強く否定している。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -570,109 +730,5 @@
     "generated_at": "2026-11-29T01:04:15.271577+00:00",
     "publish_at": "2026-11-30T00:17:00+00:00",
     "timestamp": "2026-11-30T00:17:00+00:00"
-  },
-  {
-    "id": "f880be1b0dfa",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14STBiLXBGTk4ybU5sTnlOUkV1WGstWkFLTndLR09fME5ibXpScFo1ZmhsRHN5WlBTcS1Lby13UURSQ1g3NWM4X2htXy1QbkpCbHJmN1NYb0RCQko1MWhZaUg0SkJOS3QzX0tFZGhBMFpvSm05ay1zTWtiTFd4U3c?oc=5\n中国海警局の船が沖縄県石垣市の尖閣諸島沖に侵入し、その後領海を離れることになった。\n「尋常な手段では決して得られぬものも、勢いと大胆さによってしばしば得られる。」\n『リウィウス論 III.44』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "沖縄県石垣市の尖閣諸島沖に侵入した中国海警局の船２隻、領海を出る（読売新聞オンライン） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14STBiLXBGTk4ybU5sTnlOUkV1WGstWkFLTndLR09fME5ibXpScFo1ZmhsRHN5WlBTcS1Lby13UURSQ1g3NWM4X2htXy1QbkpCbHJmN1NYb0RCQko1MWhZaUg0SkJOS3QzX0tFZGhBMFpvSm05ay1zTWtiTFd4U3c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D3.44",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-29T00:58:11.730876+00:00",
-    "publish_at": "2026-11-29T21:17:00+00:00",
-    "timestamp": "2026-11-29T21:17:00+00:00"
-  },
-  {
-    "id": "7d04f08204b9",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tZFpEUzZIUkZYMVJQM0F6R25HWml5RFhaNWhsNEdtb09sR0VpWDVsaF9sMHM5T3NyaUN6U3dlUjFlaUV4TGprQlZqTmRhSU1HeUt4ZHdWSnUwdWltV0VKazdBT3U3QnZmS09xVE91elJ6MF9aclVPWUJsRUhaS2M?oc=5\nアメリカ空軍の基幹システムへのハッカー侵入で軍事情報流出の恐れがあり、政府機関へのサイバー攻撃が続いているという。\n「敵が大きな誤りを犯すのを見たら、その裏に罠が潜んでいると考えるべきである。」\n『リウィウス論 III.48』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 国際(World)",
-    "source_title": "アメリカ空軍の基幹システムにハッカー侵入 軍事情報流出の懸念 アメリカ政府機関へのサイバー攻撃相次ぐ - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tZFpEUzZIUkZYMVJQM0F6R25HWml5RFhaNWhsNEdtb09sR0VpWDVsaF9sMHM5T3NyaUN6U3dlUjFlaUV4TGprQlZqTmRhSU1HeUt4ZHdWSnUwdWltV0VKazdBT3U3QnZmS09xVE91elJ6MF9aclVPWUJsRUhaS2M?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "economia",
-      "armi_proprie"
-    ],
-    "quote_id": "D3.48",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-29T00:45:11.937232+00:00",
-    "publish_at": "2026-11-29T18:17:00+00:00",
-    "timestamp": "2026-11-29T18:17:00+00:00"
-  },
-  {
-    "id": "de2764b12433",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOWGRNSmhVRy01MWpRa0M3VjZwZ0pjQi1OUDdteTN5dTlhajY4bDhpM1hMRlFSZFVzdnBScF9wM3ZMRm9CZU5Nb1oyazVkb0FSM0dSWDVDcUV0NnlhYXBHUG1NaW80bURFeURXQg?oc=5\nウクライナは領外攻撃を実行し、ロシアの海上輸送網を寸断して戦線を拡大したという。\n「敵に読まれたと気づいたなら、策を変えよ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 20,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナ、ロシア海上輸送網寸断へ領外攻撃 もろ刃の戦線拡大 - 日本経済新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOWGRNSmhVRy01MWpRa0M3VjZwZ0pjQi1OUDdteTN5dTlhajY4bDhpM1hMRlFSZFVzdnBScF9wM3ZMRm9CZU5Nb1oyazVkb0FSM0dSWDVDcUV0NnlhYXBHUG1NaW80bURFeURXQg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione",
-      "economia"
-    ],
-    "quote_id": "AG9",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-29T00:38:54.396933+00:00",
-    "publish_at": "2026-11-29T15:17:00+00:00",
-    "timestamp": "2026-11-29T15:17:00+00:00"
-  },
-  {
-    "id": "89b7afa1e938",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNU1TWjhvdDBfaGd6b2dIMjduOEk4azF0MmQyMTJqSC1Qb1V6WFAyUmxLTjdGNlJFZUpCVlFHakk0Q3ZqWTdQTWJKUDlRendici11Z1BiOVFtTDRsSWIyWmk4LU5DSlRzVmxkbXhXd2NGeW5zMXFrUmtQVU1lMFNqV2laNGgzNE1R?oc=5\nロシア軍の極超音速ミサイルなど複数機が炎上し、インフラ攻撃などで脅威な相手となっている。\n「自由に慣れた都市の主となりながら、それを打ち砕かぬ者は、やがてその都市に打ち砕かれると覚悟せよ。」\n『君主論 cap.V』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 国際(World)",
-    "source_title": "ロシア軍基地の「極超音速ミサイル」運用機など複数機が炎上 インフラ攻撃などで脅威な相手 - carview!",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNU1TWjhvdDBfaGd6b2dIMjduOEk4azF0MmQyMTJqSC1Qb1V6WFAyUmxLTjdGNlJFZUpCVlFHakk0Q3ZqWTdQTWJKUDlRendici11Z1BiOVFtTDRsSWIyWmk4LU5DSlRzVmxkbXhXd2NGeW5zMXFrUmtQVU1lMFNqV2laNGgzNE1R?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "P05",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T19:03:21.579550+00:00",
-    "publish_at": "2026-11-29T12:17:00+00:00",
-    "timestamp": "2026-11-29T12:17:00+00:00"
-  },
-  {
-    "id": "51daac726707",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV0VNM0lZcDYtRnJ6MUtEX1owamk1MmtHbjk0WUN6eUFvNC16VS0tWXhtTl9JTFFlM0pEbGdyNzRhYmdLVWIxczZzeUkwOC1lOFJjNlUwTXFrVnZ0WlExLXVVNl9UWmhxeUpxSEd6UHJtRmkzeXc1YnhpbHVSMHd6c3NMaHN0d2c?oc=5\nトルコ、パキスタン、サウジが集団防衛同盟の拡大に関する原則に合意した。\n「祖国は、恥辱をもってであれ栄光をもってであれ守らねばならぬ。いかなる仕方であれ、守られればそれでよい。」\n『リウィウス論 III.41』",
-    "theme": "guerra",
-    "score": 13,
-    "source": "Google News 国際(World)",
-    "source_title": "トルコ・パキスタン・サウジ、集団防衛同盟拡大の原則合意 閣僚会合 | ロイター - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV0VNM0lZcDYtRnJ6MUtEX1owamk1MmtHbjk0WUN6eUFvNC16VS0tWXhtTl9JTFFlM0pEbGdyNzRhYmdLVWIxczZzeUkwOC1lOFJjNlUwTXFrVnZ0WlExLXVVNl9UWmhxeUpxSEd6UHJtRmkzeXc1YnhpbHVSMHd6c3NMaHN0d2c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "inganno_simulazione",
-      "consiglio"
-    ],
-    "quote_id": "NE1",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-28T10:41:46.692925+00:00",
-    "publish_at": "2026-11-29T09:17:00+00:00",
-    "timestamp": "2026-11-29T09:17:00+00:00"
   }
 ]
