@@ -1,5 +1,46 @@
 [
   {
+    "id": "b2b4adf88d10",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92enM3M3dBcWhFeEpPVW5GdFFwb2V0UmV4RFBrMWZQaFdpbU1JTVFnN1VmU1VOZTE3eWpGa3VlV1kyV09SczA4LTBsYlJ5WGhuaVVCdHhCa1N3Q0xzNURSRVNkQ1dwRTBTX2poeVNLdVh5WDVOV2J0TWIxamEwdHc?oc=5\nテレビ新広島は「ＢＰＯ（放送倫理・番組向上機構）とテレビ局の意見交換会 ＳＮＳ情報のファクトチェック求められる 広島」と報じた。\n「辛抱強く重々しく聞くことは、正義の本質的な一部である。しゃべりすぎる裁き手は、よく調律されたシンバルではない。」\n『随筆集』第56篇「裁判について」",
+    "original": "Patience and gravity of hearing, is an essential part of justice; and an overspeaking judge is no well-tuned cymbal.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "ＢＰＯ（放送倫理・番組向上機構）とテレビ局の意見交換会 ＳＮＳ情報のファクトチェック求められる 広島（テレビ新広島） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92enM3M3dBcWhFeEpPVW5GdFFwb2V0UmV4RFBrMWZQaFdpbU1JTVFnN1VmU1VOZTE3eWpGa3VlV1kyV09SczA4LTBsYlJ5WGhuaVVCdHhCa1N3Q0xzNURSRVNkQ1dwRTBTX2poeVNLdVh5WDVOV2J0TWIxamEwdHc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E56c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T19:20:11.083427+00:00",
+    "publish_at": "2026-12-05T17:17:00+00:00",
+    "timestamp": "2026-12-05T17:17:00+00:00"
+  },
+  {
+    "id": "d24a2621c966",
+    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10eGNtMDdTcWlTQTlLMlRCa3NjTEJUbGtiNXU5OXRtOEFLaUw3STJxeFRSdU9wZHF0Wm16eFhjNnllalFVZmNPdFlfZzhNS0prZlkwa0ZvaXZUU1ExS2VsNVRIRm14cmRtQjZZZWJ6T2gxYXltZm93?oc=5\n東大が実施した新型コロナワクチン調査では、誤情報を信じる人でも接種意向を示す人が６割いたという。\n「必要なだけのことを知り、それでもなお自分は十分には知っていないと考えるほうが、十分に知っていると考えながら、必要なことを何一つ知らないよりもよい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム126",
+    "original": "Atque melius est scire quantum opus sit, et tamen nos non penitus scire putare, quam penitus scire nos putare, et tamen nil eorum quae opus est scire.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 11,
+    "source": "Google News 偽情報・言説",
+    "source_title": "誤情報信じる人でも接種意向６割 新型コロナワクチンで東大調査 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10eGNtMDdTcWlTQTlLMlRCa3NjTEJUbGtiNXU5OXRtOEFLaUw3STJxeFRSdU9wZHF0Wm16eFhjNnllalFVZmNPdFlfZzhNS0prZlkwa0ZvaXZUU1ExS2VsNVRIRm14cmRtQjZZZWJ6T2gxYXltZm93?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "novitas"
+    ],
+    "quote_id": "NO1.126",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T19:15:51.783710+00:00",
+    "publish_at": "2026-12-05T14:17:00+00:00",
+    "timestamp": "2026-12-05T14:17:00+00:00"
+  },
+  {
     "id": "71fc17125660",
     "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54M0J6aTlQVnY2MEM5TnlPYkZESTVfdGdnbnJpa0c3cWRyb0NodWFVLXZzSmJjMEt1WC1DdnEzQU5nUWZCaG5MUHhDbmFtODZvN3Zfc3lIVFFCdFJTMXVIblY0d3NYcmwzSFM4SmIxaXlqWFdZ?oc=5\nポスト量子暗号の警鐘が鳴り、セキュリティ関連株やフィラデルフィア半導体指数が軒並み急騰したという。\n「印刷術、火薬、羅針盤。この三つが、世界における事物の様相と状態を一変させた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
     "original": "Artis nimirum Imprimendi, Pulveris Tormentarii, et Acus Nauticae. Haec enim tria rerum faciem et statum in orbe terrarum mutaverunt …",
@@ -756,47 +797,5 @@
     "generated_at": "2026-11-30T02:36:15.130651+00:00",
     "publish_at": "2026-12-01T02:17:00+00:00",
     "timestamp": "2026-12-01T02:17:00+00:00"
-  },
-  {
-    "id": "37238f94519c",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HQThjTzEteHFGalZxczJPVnlKaGdNOEdsaEQwQ0RMOHdFbzRrb210Rk9MMUJyYml5VEVzU0lWUVVLLVc3aXJMR0g4OUhTaE5jaEZVTkFLUEVfaEVKNUdOaGVOdHZBRWs4S3FOR0hPdGFtdF9IdUl6anMzaXh1TFU?oc=5\n元銀行員グラドルは、『私の写真をAI加工し性的な画像を生成拡散する行為』をおやめくださいと警鐘を鳴らしているという。\n「最後に、学問や技術が悪意や奢侈などへと堕落させられると異を唱える者がいても、それに心を動かされる必要はない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
-    "original": "Postremo, siquis depravationem scientiarum et artium ad malitiam et luxuriam et similia objecerit; id neminem moveat.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News 物議・警鐘",
-    "source_title": "元銀行員グラドルが警鐘「私の写真をAI加工し性的な画像を生成拡散する行為はおやめください」（日刊スポーツ） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HQThjTzEteHFGalZxczJPVnlKaGdNOEdsaEQwQ0RMOHdFbzRrb210Rk9MMUJyYml5VEVzU0lWUVVLLVc3aXJMR0g4OUhTaE5jaEZVTkFLUEVfaEVKNUdOaGVOdHZBRWs4S3FOR0hPdGFtdF9IdUl6anMzaXh1TFU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "NO1.129d",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T02:25:35.967162+00:00",
-    "publish_at": "2026-11-30T23:17:00+00:00",
-    "timestamp": "2026-11-30T23:17:00+00:00"
-  },
-  {
-    "id": "4b4f1dbd8b57",
-    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yMllvNnhYS3NCX3VxRmxLMHE0WGtndy1FcDhyUVFXd0pUUWRYTDM4VXM2UjEzSFAybWxKRlkwWkhVZkFZUmF4dU1aVQ?oc=5\n政府広報に『陰謀論系』を起用することについて疑問が持たれている。\n「迷信を避けることのうちにも迷信がある。かつて受け容れられていた迷信から最も遠ざかれば最善だと、人が考えるときである。」\n『随筆集』第17篇「迷信について」",
-    "original": "There is a superstition in avoiding superstition, when men think to do best, if they go furthest from the superstition, formerly received …",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "政府広報 「陰謀論系」起用は疑問だ - 47NEWS",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yMllvNnhYS3NCX3VxRmxLMHE0WGtndy1FcDhyUVFXd0pUUWRYTDM4VXM2UjEzSFAybWxKRlkwWkhVZkFZUmF4dU1aVQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E17c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T02:07:27.502621+00:00",
-    "publish_at": "2026-11-30T20:17:00+00:00",
-    "timestamp": "2026-11-30T20:17:00+00:00"
   }
 ]
