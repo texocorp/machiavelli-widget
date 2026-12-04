@@ -1,5 +1,60 @@
 [
   {
+    "id": "a86ee411ce00",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFaDZUcThlQzc4NUN0aTB2MjQtM1dsNXVYa0g5M0kwLVRPcGN3c1d1M1ROTG5SR3ZrNVdYdXhJVV9lN3U5eGZ1UlYtdTNnSVc2R0xOVVVBb2V3OVRhYUNlcE5RcWg2THpPQXJOMDVUazlGcUM1MlNYSTJzN3d5WTA?oc=5\n日本高野連は、昨夏の広陵の不祥事に関する苦情を繰り返す事例も踏まえ、カスハラ対策を宣言したという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
+    "theme": "vanite",
+    "score": 0,
+    "source": "Google News 検索 職場",
+    "source_title": "日本高野連がカスハラ対策を宣言 昨夏の広陵の不祥事めぐり苦情繰り返す事例も（デイリースポーツ） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFaDZUcThlQzc4NUN0aTB2MjQtM1dsNXVYa0g5M0kwLVRPcGN3c1d1M1ROTG5SR3ZrNVdYdXhJVV9lN3U5eGZ1UlYtdTNnSVc2R0xOVVVBb2V3OVRhYUNlcE5RcWg2THpPQXJOMDVUazlGcUM1MlNYSTJzN3d5WTA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "vanite"
+    ],
+    "quote_id": "III.8a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T19:28:25.973690+00:00",
+    "publish_at": "2026-12-05T19:17:00+00:00",
+    "timestamp": "2026-12-05T19:17:00+00:00"
+  },
+  {
+    "id": "66bfa41ae842",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90UHViX2Y0enBWcFhhSEJLaWZ4NUJpSmJ6QWJFd3E1RjlWY1RLTFg2S3oyczRMNDF2cGpSYjZZVmdTNjM0X29RWVFteEVJRUZwaXdiYg?oc=5\nAI時代において『PMはシステム開発者である』という常識が覆され、バックオフィスのプロジェクトマネジメント人材の育成が求められている。\n「そこから何を学ぶべきか。二つの説のどちらが正しいかに心を煩わすには及ばぬ、ということではないか。千年後に第三の説が現れて、先の二つを覆さぬと誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
+    "theme": "presomption",
+    "score": 4,
+    "source": "Google News 検索 学説・未知",
+    "source_title": "「PM＝システム開発」の常識を覆す、AI時代に求められる“バックオフィスのプロジェクトマネジメント人材”を育成 - ニコニコニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90UHViX2Y0enBWcFhhSEJLaWZ4NUJpSmJ6QWJFd3E1RjlWY1RLTFg2S3oyczRMNDF2cGpSYjZZVmdTNjM0X29RWVFteEVJRUZwaXdiYg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "presomption",
+      "coutume"
+    ],
+    "quote_id": "II.12f",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T19:15:43.401467+00:00",
+    "publish_at": "2026-12-05T16:17:00+00:00",
+    "timestamp": "2026-12-05T16:17:00+00:00"
+  },
+  {
+    "id": "f8ceb069324f",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzTThXM0t4dGZ3a010LUtqeDVma3JERUw4X0tYNUNlSWtSRS1jUFRRUzlINmRSQ01uMDBMLXlITUtoRlh5VUtRLUF0YUNmRHNsVDd1N0F3dDE4VHpCTG1WMEZ2c1h5SEhCeklSQktoQmE2TUlNMVFiRFpFUEh3WGM?oc=5\n救命病棟24時の第8話が大きな反響を呼んだのは、延命治療というすごく難しい問題を描いたからだという。\n「我々は死を案じて生をかき乱し、生を案じて死をかき乱す。」\n『エセー III.12「人相について」』",
+    "theme": "medecine",
+    "score": 6,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "救命病棟24時＞延命治療描いた第8話、反響相次ぐ 「最終回かと思うほどの神回」「すごく難しい問題」「考えさせられた」（ネタバレあり）（MANTANWEB） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzTThXM0t4dGZ3a010LUtqeDVma3JERUw4X0tYNUNlSWtSRS1jUFRRUzlINmRSQ01uMDBMLXlITUtoRlh5VUtRLUF0YUNmRHNsVDd1N0F3dDE4VHpCTG1WMEZ2c1h5SEhCeklSQktoQmE2TUlNMVFiRFpFUEh3WGM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine"
+    ],
+    "quote_id": "III.12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-04T19:09:33.671714+00:00",
+    "publish_at": "2026-12-05T13:17:00+00:00",
+    "timestamp": "2026-12-05T13:17:00+00:00"
+  },
+  {
     "id": "eeef8f6c4634",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FMVRqZFdUVWpQR0wyUUhvUUM2M3JISFRKX2VlalIycXJIOFhYdDdZVWo2ZDNGUUdRVkhvV0h3UGc2ZlBxaV9seFNya05PQm9ZRDdBV0lwWUNES3pzRVRsRFNEQWN4bEszQXFjQXNhZzlpaHNjTWUwODlTc19Zb1U?oc=5\n偏差値65超の一流大学出身選手が、実はすごく頭が良いとされ、オフには非情な通告があった。\n「誰がより多く知っているかではなく、誰がよりよく知っているかを問うべきであった。」\n『エセー I.25「衒学について」』",
     "theme": "savoir",
@@ -652,59 +707,5 @@
     "generated_at": "2026-11-30T11:42:31.070057+00:00",
     "publish_at": "2026-12-01T04:17:00+00:00",
     "timestamp": "2026-12-01T04:17:00+00:00"
-  },
-  {
-    "id": "9686e922d561",
-    "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43b24zQ2hVVC05T21yLUhNX0E2X2RGS3pxSjZJZzB4XzJ0Wl9XZ28zZjB2empJbU03dzRLUzljRE1yQ0NKUU03VmJWY0M?oc=5\n将来、孤独な老後を迎える人の特徴やワースト1が明らかになったという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
-    "theme": "soi",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "将来、「孤独な老後を迎える」人の特徴・ワースト1 | 夢をかなえる 勉強の地図 - ダイヤモンド・オンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43b24zQ2hVVC05T21yLUhNX0E2X2RGS3pxSjZJZzB4XzJ0Wl9XZ28zZjB2empJbU03dzRLUzljRE1yQ0NKUU03VmJWY0M?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "I.3",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T01:34:08.473646+00:00",
-    "publish_at": "2026-12-01T01:17:00+00:00",
-    "timestamp": "2026-12-01T01:17:00+00:00"
-  },
-  {
-    "id": "354e73f999cf",
-    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wRlJxeEdiUFE4dGpVclppWDBGNTJHT1dGTXdldkoySUN3V3ctMlcxNkNScTlmT1hzdDJreEdsSTRncXBrcGR6UFJyY0Ziei1mUGVFTUFmakpPb09rck5oTWQtRFNKdw?oc=5\nいじめや暴力行為が過去最多となり、教育業界では生成AIに関する指針の改訂が進むという。\n「人間の理性は、両刃の危険な剣である。」\n『エセー II.17「うぬぼれについて」』",
-    "theme": "cruaute",
-    "score": 13,
-    "source": "Google News 検索 教育",
-    "source_title": "いじめ・暴力行為が過去最多、生成AI指針の改訂へ…教育業界ニュースまとめ読み - リセマム",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wRlJxeEdiUFE4dGpVclppWDBGNTJHT1dGTXdldkoySUN3V3ctMlcxNkNScTlmT1hzdDJreEdsSTRncXBrcGR6UFJyY0Ziei1mUGVFTUFmakpPb09rck5oTWQtRFNKdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "savoir",
-      "presomption"
-    ],
-    "quote_id": "II.17d",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T01:29:49.673903+00:00",
-    "publish_at": "2026-11-30T22:17:00+00:00",
-    "timestamp": "2026-11-30T22:17:00+00:00"
-  },
-  {
-    "id": "de549cdaafeb",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGOGRRTmFmcXpWeVNwUkZrOVZDWlEwR1FLYjl2bGJXX2ZZamk3akhwZDlieVRBaHZEcWtvckNYaFlKLTMyRE5hend4alpadTloSzRfVldmbjgzUQ?oc=5\n知的障害者スポーツ大会のコーチとして選手のサポートをする忠鉢真樹さんは、偏見なくしたいと願っているという。\n「世界は探究の学校にすぎない。的を射止めた者ではなく、最も見事な走りを見せた者が勝つのだ。」\n『エセー III.8「談論の術について」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "インタビュー 興味深人＞忠鉢真樹さん 知的障害者スポーツ大会のコーチ 看護師経験生かし選手サポート 挑戦する姿見てもらい 偏見なくしたい - 北海道新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGOGRRTmFmcXpWeVNwUkZrOVZDWlEwR1FLYjl2bGJXX2ZZamk3akhwZDlieVRBaHZEcWtvckNYaFlKLTMyRE5hend4alpadTloSzRfVldmbjgzUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "III.8c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-29T19:23:29.760573+00:00",
-    "publish_at": "2026-11-30T19:17:00+00:00",
-    "timestamp": "2026-11-30T19:17:00+00:00"
   }
 ]
