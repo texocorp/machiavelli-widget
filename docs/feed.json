@@ -1,5 +1,47 @@
 [
   {
+    "id": "c77be54f692e",
+    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KOFZLZnlraV9ETjhLOS1lc2lnbWRveWJQSWJvYUtVT282THdFdTZRZ2lNZFhRdXZBMXA5Rk9LZDZVMTJkMlF1WDVHeEd2RHVTTWFiQ3hTR2dMckZ4ckxDZHJzQU5HNWUwclpaM0duR2RJNW9lN09VNjJR?oc=5\n『日本語』の怪文書が発端となり、ロシアは英仏首脳を非難して戦争準備の証拠であると主張している。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
+    "theme": "guerra",
+    "score": 9,
+    "source": "Google News 国際(World)",
+    "source_title": "“日本語”の怪文書が発端 ロシアが英仏首脳を非難 “戦争準備の証拠”と主張 - テレ朝NEWS",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KOFZLZnlraV9ETjhLOS1lc2lnbWRveWJQSWJvYUtVT282THdFdTZRZ2lNZFhRdXZBMXA5Rk9LZDZVMTJkMlF1WDVHeEd2RHVTTWFiQ3hTR2dMckZ4ckxDZHJzQU5HNWUwclpaM0duR2RJNW9lN09VNjJR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione",
+      "popolo_principe",
+      "economia"
+    ],
+    "quote_id": "D3.40",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T18:39:09.240531+00:00",
+    "publish_at": "2026-12-06T12:17:00+00:00",
+    "timestamp": "2026-12-06T12:17:00+00:00"
+  },
+  {
+    "id": "c739e85e69a6",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTA1VTBwTi11ZWllaW9FV01QLTIzZ0d4aklKbDZWVFZVTktzM1BhZHNPZnQ3bmNrU3l1YmdRUlk1NzJYUXltU082UGxGMHg4OU9PRC1RU0NYM1lsRjg0ejE2WS01Q2Rs?oc=5\n中東情勢においてホルムズ海峡で米軍の戦闘機が墜落し、イラン側は攻撃を否定した。\n「優れた指揮官は、必要に迫られるか好機に招かれぬ限り、決して決戦に臨まぬ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 中東",
+    "source_title": "中東情勢：ホルムズ海峡で米軍戦闘機墜落 イラン攻撃否定 - 毎日新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTA1VTBwTi11ZWllaW9FV01QLTIzZ0d4aklKbDZWVFZVTktzM1BhZHNPZnQ3bmNrU3l1YmdRUlk1NzJYUXltU082UGxGMHg4OU9PRC1RU0NYM1lsRjg0ejE2WS01Q2Rs?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "AG11",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T17:59:05.914779+00:00",
+    "publish_at": "2026-12-06T09:17:00+00:00",
+    "timestamp": "2026-12-06T09:17:00+00:00"
+  },
+  {
     "id": "525eba7d3e78",
     "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpdUtxcGhpZ1prTy1QWEtPWFV6SzhSUUE5OU9VbFphUW0yNG5GMWYwSGVmcENIdjhUZEU1RGRLYk9Wbk9RZk10TDhTY0lGQzRqamdqUVVqSQ?oc=5\n核兵器禁止条約の初の再検討会議が閉幕し、『核抑止は誤り』とする政治宣言が採択された。\n「人は、恐れられている者よりも、愛されている者を害することにためらいが少ない。」\n『君主論 cap.XVII』",
     "theme": "paura_amore",
@@ -682,64 +724,5 @@
     "generated_at": "2026-11-30T22:39:21.247723+00:00",
     "publish_at": "2026-12-01T09:17:00+00:00",
     "timestamp": "2026-12-01T09:17:00+00:00"
-  },
-  {
-    "id": "5653334c4ca8",
-    "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4MWxyZzJsMnE3anBESjZjeWxkeFpZQmRIMjlTb2JpYzViQ3A2QTBScGRBNUVQU0M2UlhuZGQ1OGk2R3dNZTUwMUZqQ0JIMm5hSklvYWVMd29HdV9jOWFMU3RHaWo5RFVSWEEwdHEyOA?oc=5\nウクライナ軍はロシアの合成ゴム工場を攻撃したと表明し、ミサイル用固体推進剤の関連施設に手をつけたという。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナ軍、ロシアの合成ゴム工場を攻撃と表明 ミサイル用固体推進剤の関連施設 - NOVAIST",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4MWxyZzJsMnE3anBESjZjeWxkeFpZQmRIMjlTb2JpYzViQ3A2QTBScGRBNUVQU0M2UlhuZGQ1OGk2R3dNZTUwMUZqQ0JIMm5hSklvYWVMd29HdV9jOWFMU3RHaWo5RFVSWEEwdHEyOA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "FV2",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T08:55:05.075798+00:00",
-    "publish_at": "2026-12-01T06:17:00+00:00",
-    "timestamp": "2026-12-01T06:17:00+00:00"
-  },
-  {
-    "id": "609fe7dcd886",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmekx2M3I2T1Z2UnNpQUtXLVZLclFsZ2VBVkpUR2YzLUZVVEFnaUdsdmx4amZBVEpYVzlXWmpLMTNGV0F3MUNvcEd3bmNZdmEtaHJBLS1qYU5teHY0elhxck9memR3UU1NOWJMaVFBTS01N2c0Rld5SzhGNkktYnM?oc=5\nロシアがウクライナから連れ去った子どもは3万8000人を超え、再教育や軍事訓練の対象となっていることが報告書で示された。\n「力ずくでさせられた約束は、守るべきものではない。」\n『リウィウス論 III.42』",
-    "theme": "alleanze_dipendenza",
-    "score": 14,
-    "source": "Google News 国際(World)",
-    "source_title": "ロシアがウクライナから連れ去った子どもは3万8000人超、再教育や軍事訓練の対象と報告書（CNN.co.jp） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmekx2M3I2T1Z2UnNpQUtXLVZLclFsZ2VBVkpUR2YzLUZVVEFnaUdsdmx4amZBVEpYVzlXWmpLMTNGV0F3MUNvcEd3bmNZdmEtaHJBLS1qYU5teHY0elhxck9memR3UU1NOWJMaVFBTS01N2c0Rld5SzhGNkktYnM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D3.42",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T08:40:49.448849+00:00",
-    "publish_at": "2026-12-01T03:17:00+00:00",
-    "timestamp": "2026-12-01T03:17:00+00:00"
-  },
-  {
-    "id": "7bcf7d9e2077",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EUk14dXBjV2JYOG9xdjczVVpoRHpqVkNrWTRvSFpjZjFsM3V5TGxCTVZOYkgyY0Z1WXc4Wjl3ZE5GWi1aZGNQWTZ1VFJoQU9IcnBBMjEzd1hjLWV3SDNVNXFCM2o1ZElOdzM4OTdOR0FDSVRydm1ScHBLcUFVZDg?oc=5\nイランは、米・イスラエルによる攻撃を受けた核施設の査察を受け入れることに条件をつけ、ＩＡＥＡに非難を求めているという。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 国際(World)",
-    "source_title": "イラン、米・イスラエルに攻撃された核施設の査察受け入れに条件…ＩＡＥＡに「非難」要求（読売新聞オンライン） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EUk14dXBjV2JYOG9xdjczVVpoRHpqVkNrWTRvSFpjZjFsM3V5TGxCTVZOYkgyY0Z1WXc4Wjl3ZE5GWi1aZGNQWTZ1VFJoQU9IcnBBMjEzd1hjLWV3SDNVNXFCM2o1ZElOdzM4OTdOR0FDSVRydm1ScHBLcUFVZDg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore"
-    ],
-    "quote_id": "D2.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T08:37:35.945013+00:00",
-    "publish_at": "2026-12-01T00:17:00+00:00",
-    "timestamp": "2026-12-01T00:17:00+00:00"
   }
 ]
