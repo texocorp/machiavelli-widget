@@ -1,5 +1,42 @@
 [
   {
+    "id": "cbe3f8dff025",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RMndkYkxLUzJMWXRPNGZtWWNCbkxVdlppdXZvR1BNUUxEeGdtYXVKRHRpb0k5WDNJRTZsVWdUMGRpaFF2eHhrTEszbWZEUk5icHJfR0VUYkdqMl9CaVc2Z0ZnWDJRZXlZSFR6Ym1YZ1BiYl9WYmVWcFBOc3hTXzQ?oc=5\n韓国の安山駅をムスリムが占拠しているという説は、実は『ＡＩ偽画像』によるものという。\n「人間の理性は、両刃の危険な剣である。」\n『エセー II.17「うぬぼれについて」』",
+    "theme": "presomption",
+    "score": 4,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "ムスリム数百人が韓国の安山駅を占拠？…ヘイトをあおる「ＡＩ偽画像」（ハンギョレ新聞） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RMndkYkxLUzJMWXRPNGZtWWNCbkxVdlppdXZvR1BNUUxEeGdtYXVKRHRpb0k5WDNJRTZsVWdUMGRpaFF2eHhrTEszbWZEUk5icHJfR0VUYkdqMl9CaVc2Z0ZnWDJRZXlZSFR6Ym1YZ1BiYl9WYmVWcFBOc3hTXzQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "presomption",
+      "autrui"
+    ],
+    "quote_id": "II.17d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T02:03:29.770781+00:00",
+    "publish_at": "2026-12-06T01:17:00+00:00",
+    "timestamp": "2026-12-06T01:17:00+00:00"
+  },
+  {
+    "id": "f1768b06b8a2",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zS3dvblpoUHlvMTU0LWtncEMwODBQaG42UmVVRk41aEJwQUdfR2QxQmZ0aXotemtaMGZvS01BbDlGcUNQYTBtaVE5OG1ybWN6LTNYLWs4Y0VLMnB3YWVBUF9zbldoOWJEcmR2ZVlORlJMbFNVSWQyZ3ZZTzZqZ0k?oc=5\n研究でわかった“ちょうどいい親”の接し方は、厳しすぎず甘すぎないバランスであるという。\n「我々の最大の悪徳は、ごく幼いころにその癖がつく。我々を主に統べているのは、乳母たちの手なのだと思う。」\n『エセー I.23「慣習について」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 科学",
+    "source_title": "子どもの「しつけ」は厳しくても甘すぎてもダメ！研究でわかった“ちょうどいい親”の接し方（ダイヤモンド・オンライン） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zS3dvblpoUHlvMTU0LWtncEMwODBQaG42UmVVRk41aEJwQUdfR2QxQmZ0aXotemtaMGZvS01BbDlGcUNQYTBtaVE5OG1ybWN6LTNYLWs4Y0VLMnB3YWVBUF9zbldoOWJEcmR2ZVlORlJMbFNVSWQyZ3ZZTzZqZ0k?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "I.23f",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T01:58:31.511116+00:00",
+    "publish_at": "2026-12-05T22:17:00+00:00",
+    "timestamp": "2026-12-05T22:17:00+00:00"
+  },
+  {
     "id": "a86ee411ce00",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFaDZUcThlQzc4NUN0aTB2MjQtM1dsNXVYa0g5M0kwLVRPcGN3c1d1M1ROTG5SR3ZrNVdYdXhJVV9lN3U5eGZ1UlYtdTNnSVc2R0xOVVVBb2V3OVRhYUNlcE5RcWg2THpPQXJOMDVUazlGcUM1MlNYSTJzN3d5WTA?oc=5\n日本高野連は、昨夏の広陵の不祥事に関する苦情を繰り返す事例も踏まえ、カスハラ対策を宣言したという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
     "theme": "vanite",
@@ -668,44 +705,5 @@
     "generated_at": "2026-11-30T11:53:56.531856+00:00",
     "publish_at": "2026-12-01T10:17:00+00:00",
     "timestamp": "2026-12-01T10:17:00+00:00"
-  },
-  {
-    "id": "5d2a48dac173",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1VjNzF3RUh0TTFLb2dfeG5UX0VERGFHcDhwN3FYUnJ4akxqQUphejUwQmJhMjJac2RLc2h2dzhRU2ZEdXEzcEZEbk01cXRIdkZDUFN5eHY3ZXg1UTFkbXBnVExsWjVUWmhpQXp4d0pvVXNkcm95a29jQ0w3QmZLLXNkaUVhX0E?oc=5\n路線バスが縮小され災害リスクが高まる中、交通網は『2つの孤立』に直面しているという。\n「人間ほど人づきあいを損ない、しかも人づきあいを求めるものはない。前者はその悪徳により、後者はその本性による。」\n『エセー I.39「孤独について」』",
-    "theme": "mort",
-    "score": 8,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "路線バス縮小と災害リスク 「２つの孤立」に直面する交通網（2026年11月30日掲載）｜UMK NEWS NNN - 日テレNEWS NNN",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1VjNzF3RUh0TTFLb2dfeG5UX0VERGFHcDhwN3FYUnJ4akxqQUphejUwQmJhMjJac2RLc2h2dzhRU2ZEdXEzcEZEbk01cXRIdkZDUFN5eHY3ZXg1UTFkbXBnVExsWjVUWmhpQXp4d0pvVXNkcm95a29jQ0w3QmZLLXNkaUVhX0E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "soi"
-    ],
-    "quote_id": "I.39c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T11:45:52.728231+00:00",
-    "publish_at": "2026-12-01T07:17:00+00:00",
-    "timestamp": "2026-12-01T07:17:00+00:00"
-  },
-  {
-    "id": "047e54e33583",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BUk5zZnAzbFNoaFpZcURVVkY5NENHTlBXb0t4djlQNVl1STNaa3p0WDNCS1NxSUJRNHFmNU1lQVA1NFllbWw1WDlhajFXd3Z5N080Y05jekVUSkd0TUN1R0I2NzFSRThYaGY3ZXNkUnNTdEtiaEE?oc=5\n研究者が検証組織を結成したのは、AIがインターネットの安全性を支える暗号技術を突破したとのうわさを食い止めるためだという。\n「一人の誤りがまず世間の誤りをつくり、次には世間の誤りが一人一人の誤りをつくる。」\n『エセー III.11「足の不自由な人々について」』",
-    "theme": "opinion",
-    "score": 8,
-    "source": "Google News 科学",
-    "source_title": "AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成 - GIGAZINE",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BUk5zZnAzbFNoaFpZcURVVkY5NENHTlBXb0t4djlQNVl1STNaa3p0WDNCS1NxSUJRNHFmNU1lQVA1NFllbWw1WDlhajFXd3Z5N080Y05jekVUSkd0TUN1R0I2NzFSRThYaGY3ZXNkUnNTdEtiaEE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "opinion",
-      "savoir",
-      "presomption"
-    ],
-    "quote_id": "III.11b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T11:42:31.070057+00:00",
-    "publish_at": "2026-12-01T04:17:00+00:00",
-    "timestamp": "2026-12-01T04:17:00+00:00"
   }
 ]
