@@ -1,5 +1,90 @@
 [
   {
+    "id": "36fa6c186d13",
+    "text": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JdnVhUktvb09mSmdCMWtpRVZXYnlLZnVWdkhYVnJwWlV1NXE0N2ZYOExCWDdTRndQNl9qTmxLT2wwMVgxdHk0ZjBOdGd5WXJURGdnN3I1MXdXck9KWk1KV18wMzkzakQ2eU56Rk9aVXROSy1CMnp1Um93bks?oc=5\n日テレNEWS NNNは「女子大学生になりすましSNSにウソの投稿…電子マネーだまし取ったか 27歳男逮捕（2026年12月5日掲載）」と報じた。\n「極端な自己愛者の性質とはこうしたもので、自分の卵を焼くためだけにでも、家に火をつけかねない。」\n『随筆集』第23篇「自分のための知恵について」",
+    "original": "It is the nature of extreme self-lovers, as they will set an house on fire, and it were but to roast their eggs …",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "女子大学生になりすましSNSにウソの投稿…電子マネーだまし取ったか 27歳男逮捕（2026年12月5日掲載） - 日テレNEWS NNN",
+    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JdnVhUktvb09mSmdCMWtpRVZXYnlLZnVWdkhYVnJwWlV1NXE0N2ZYOExCWDdTRndQNl9qTmxLT2wwMVgxdHk0ZjBOdGd5WXJURGdnN3I1MXdXck9KWk1KV18wMzkzakQ2eU56Rk9aVXROSy1CMnp1Um93bks?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama",
+      "studium"
+    ],
+    "quote_id": "E23",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T11:43:06.546659+00:00",
+    "publish_at": "2026-12-06T11:17:00+00:00",
+    "timestamp": "2026-12-06T11:17:00+00:00"
+  },
+  {
+    "id": "a978a94a4740",
+    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vdVZnQ1czZmZIUTVZSXpHdFFhR3JCeVprcE1qMjhWMHRLNGl0T180VlVJcTZYZGhLdGY5bDVlSzZzS0U4XzRvdUhFMWltZDNRenJzU3I4NW5uMU1kbGJHaVQwVnZISXhRTDAwNnlRSk9maW4yQzJR0gF_QVVfeXFMTy1NN1pTWlVJYXV3MEFNeEZlNVpjUFpRb0hzenJ1REMwWDJZUk00VEVmSkxLRzRwdWRHT0RQUHBkcXB3WHpEZ1J6bWlSbk5TanpHSkJFdFFyVGtHYXJCeVkyUFV0T3VFT2ktNlZOaERfWVdIenpTd1ZhdXpGRUg5Zw?oc=5\n日刊スポーツは「メッセンジャー黒田、SNSでのネタバレが炎上する背景『自慢したい感もあるから…』」と報じた。\n「自慢屋は、賢者には軽蔑され、愚者には感嘆され、取り巻きには偶像とされ、自らの大言壮語の奴隷となる。」\n『随筆集』第54篇「虚栄について」",
+    "original": "Glorious men are the scorn of wise men, the admiration of fools, the idols of parasites, and the slaves of their own vaunts.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "メッセンジャー黒田、SNSでのネタバレが炎上する背景「自慢したい感もあるから…」 - 日刊スポーツ",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vdVZnQ1czZmZIUTVZSXpHdFFhR3JCeVprcE1qMjhWMHRLNGl0T180VlVJcTZYZGhLdGY5bDVlSzZzS0U4XzRvdUhFMWltZDNRenJzU3I4NW5uMU1kbGJHaVQwVnZISXhRTDAwNnlRSk9maW4yQzJR0gF_QVVfeXFMTy1NN1pTWlVJYXV3MEFNeEZlNVpjUFpRb0hzenJ1REMwWDJZUk00VEVmSkxLRzRwdWRHT0RQUHBkcXB3WHpEZ1J6bWlSbk5TanpHSkJFdFFyVGtHYXJCeVkyUFV0T3VFT2ktNlZOaERfWVdIenpTd1ZhdXpGRUg5Zw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E54b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T11:26:10.443015+00:00",
+    "publish_at": "2026-12-06T08:17:00+00:00",
+    "timestamp": "2026-12-06T08:17:00+00:00"
+  },
+  {
+    "id": "7b775ff56982",
+    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TRzlNbC1SVDl4VE9kNklSbG9VSVpJQlR5WEF3U3JFMXRyOHFqWmtRR3hFZ3VlbVdyQzFfS1c2NWVzcDRXN3BpVF9yYkRSenZkb1NN?oc=5\n怒鳴られたママの愚痴がSNSで大炎上したことで、『誰しもいつ炎上してもおかしくない』と語られるという。\n「厳格さは恐れを生むが、粗暴さは憎しみを生む。」\n『随筆集』第11篇「高い地位について」",
+    "original": "Severity breedeth fear, but roughness breedeth hate.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "「ベビーカー畳めよバカ野郎！」怒鳴られたママの愚痴がSNSで大炎上 「誰しもいつ炎上してもおかしくない」作者が込めた思いとは - マイナビ子育て",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TRzlNbC1SVDl4VE9kNklSbG9VSVpJQlR5WEF3U3JFMXRyOHFqWmtRR3hFZ3VlbVdyQzFfS1c2NWVzcDRXN3BpVF9yYkRSenZkb1NN?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E11c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T11:14:21.957040+00:00",
+    "publish_at": "2026-12-06T05:17:00+00:00",
+    "timestamp": "2026-12-06T05:17:00+00:00"
+  },
+  {
+    "id": "39cab3ab69d2",
+    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxTmdUbUFXODFIS2h4bXBNOXFzWW1LQnktbjE3NUZKWWZwUEtYUE1ETkpadmx3X2QyWWVtZjVBYzEyMVVkVklrZ2Ztd3cycGhDTVhB?oc=5\n2026年を象徴する言葉として『スロパガンダ』が挙げられ、生成AIに対する懸念が示された。\n「人は、自分の理性が言葉を支配していると信じている。だが言葉のほうが、その力を逆に知性へと跳ね返すことも起こる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム59",
+    "original": "Credunt enim homines, rationem suam verbis imperare. Sed fit etiam ut verba vim suam super intellectum retorqueant et reflectant …",
+    "original_lang": "la",
+    "theme": "fori",
+    "score": 11,
+    "source": "Google News 生成AIの論争",
+    "source_title": "2026年を象徴する言葉は「スロパガンダ」 生成AIへの懸念（英オックスフォード大学） - カラパイア",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxTmdUbUFXODFIS2h4bXBNOXFzWW1LQnktbjE3NUZKWWZwUEtYUE1ETkpadmx3X2QyWWVtZjVBYzEyMVVkVklrZ2Ztd3cycGhDTVhB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fori",
+      "potentia",
+      "studium",
+      "tribus"
+    ],
+    "quote_id": "NO1.59b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T10:55:42.358980+00:00",
+    "publish_at": "2026-12-06T02:17:00+00:00",
+    "timestamp": "2026-12-06T02:17:00+00:00"
+  },
+  {
     "id": "18485efaad53",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZGYwRTdlQlVWT3dRNU9oVlZXX2U4eVlQWGxqeHFrS082aXFhYjZrbkROSE1uQ1pWQ0N4WTBNN1gxeXk4VGtDVUhLeXBlaWk4N2hRM3Bxdk1XNFN4QmhuY083WDR3OGJDTTA0UnVYMF9RUXVPQ3JhR0JKNG9aZlE?oc=5\nＢＰＯ放送人権委員会がＳＮＳや生成ＡＩなどについて議論を行なう意見交換会を開いたという。\n「人間の感覚が事物の尺度であるという主張は誤りである。むしろ感覚のものであれ心のものであれ、知覚はすべて人間に照らしてのものであって、宇宙に照らしてのものではない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム41",
     "original": "Falso enim asseritur, sensum humanum esse mensuram rerum; quin contra, omnes perceptiones, tam sensus quam mentis, sunt ex analogia hominis, non ex analogia universi.",
@@ -714,89 +799,5 @@
     "generated_at": "2026-12-01T02:53:10.632366+00:00",
     "publish_at": "2026-12-01T20:17:00+00:00",
     "timestamp": "2026-12-01T20:17:00+00:00"
-  },
-  {
-    "id": "261a23cef517",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlNFY2o3MmVuWGphUkR6elVIaXJXUTE3RU1KTHh2eGF4MmFFbW9KWU55eWdoLTZIeE5fZlNXU0p6bEE3MVJzcWN6TExPSEJGNGNxT1dvbElQR2VyY0xKanZsaUdkNzRNcmM3eVhuV2tRMzZfdWZUUDgxRDZlU0djV3FqSHpjMnhXRmkteUxB?oc=5\nニューズウィーク日本版は「女性や少女を標的にする性的ディープフェイク──パリス・ヒルトン」と報じた。\n「こうした形式ばかりの者たちが、表面を奥行きと嵩のある実体に見せかけるために、いかなる手管と遠眼鏡を用いるかを見るのは滑稽であり、判断力ある人にとっては風刺にうってつけである。」\n『随筆集』第26篇「賢く見えることについて」",
-    "original": "It is a ridiculous thing, and fit for a satire to persons of judgment, to see what shifts these formalists have, and what prospectives to make superficies to seem body, that hath depth and bulk.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "女性や少女を標的にする性的ディープフェイク──パリス・ヒルトン (ニューズウィーク日本版) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlNFY2o3MmVuWGphUkR6elVIaXJXUTE3RU1KTHh2eGF4MmFFbW9KWU55eWdoLTZIeE5fZlNXU0p6bEE3MVJzcWN6TExPSEJGNGNxT1dvbElQR2VyY0xKanZsaUdkNzRNcmM3eVhuV2tRMzZfdWZUUDgxRDZlU0djV3FqSHpjMnhXRmkteUxB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio"
-    ],
-    "quote_id": "E26",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T02:43:06.625881+00:00",
-    "publish_at": "2026-12-01T17:17:00+00:00",
-    "timestamp": "2026-12-01T17:17:00+00:00"
-  },
-  {
-    "id": "e84dca15f776",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MMWlOSWI4cjhsZWp6cU4wekQzSTNHMnUtdVBtVU9LWDBpNERzVU85RXNVZTNyZ3ZHU0czWFp0a3l4Qlp3UjhOTXdSVHlhVDJlejJn?oc=5\n第12回DIA医療機器開発シンポジウムで、生成AIを組み込んだ医療機器の評価や承認申請に向けた医療データの活用について議論が行われた。\n「そして最後に、新奇なものは、退けはしないまでも、疑わしいものとして扱うこと。」\n『随筆集』第24篇「革新について」",
-    "original": "And lastly, that the novelty, though it be not rejected, yet be held for a suspect …",
-    "original_lang": "en",
-    "theme": "experientia",
-    "score": 13,
-    "source": "Google News AI・研究政策",
-    "source_title": "第12回DIA医療機器開発シンポジウム 生成AIを組み込んだ医療機器の評価と、承認申請に向けた医療データの活用で議論 - 薬事日報",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MMWlOSWI4cjhsZWp6cU4wekQzSTNHMnUtdVBtVU9LWDBpNERzVU85RXNVZTNyZ3ZHU0czWFp0a3l4Qlp3UjhOTXdSVHlhVDJlejJn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "experientia",
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "E24c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T02:24:17.417269+00:00",
-    "publish_at": "2026-12-01T14:17:00+00:00",
-    "timestamp": "2026-12-01T14:17:00+00:00"
-  },
-  {
-    "id": "a743cb1973fc",
-    "text": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzhRZjZMV2tWWVlGYWFoOFltY1VtYVhjOEo0OF84V2Y5akd6TlBfUHA5VHRZWFJrc0tuekxKaU1yTDV1RVdVal9xNllCd0VHLUZtSExwTXVlZkphYW05WjNiQlZoZy13MEt0b0l2dTZPbnZHdVVYTmZPTFVRenRtYTJuanBnX1JJR1l1OGlvUVZiUEE?oc=5\nLaodong.vnは「AI、ディープフェイクによる詐欺の手口に注意」と報じた。\n「狡猾な者が賢者として通用することほど、国家に害をなすものはない。」\n『随筆集』第22篇「狡猾について」",
-    "original": "… for that nothing doth more hurt in a state, than that cunning men pass for wise.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "AI、ディープフェイクによる詐欺の手口に注意 - Laodong.vn",
-    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzhRZjZMV2tWWVlGYWFoOFltY1VtYVhjOEo0OF84V2Y5akd6TlBfUHA5VHRZWFJrc0tuekxKaU1yTDV1RVdVal9xNllCd0VHLUZtSExwTXVlZkphYW05WjNiQlZoZy13MEt0b0l2dTZPbnZHdVVYTmZPTFVRenRtYTJuanBnX1JJR1l1OGlvUVZiUEE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "E22a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T02:15:47.306770+00:00",
-    "publish_at": "2026-12-01T11:17:00+00:00",
-    "timestamp": "2026-12-01T11:17:00+00:00"
-  },
-  {
-    "id": "13c61bf95951",
-    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84M2NfeG1YQlVPdWVnWE94Ty0xdlo0Ukx0NGRzSkoxcDRuVzBkVURzX0tYQllOZTdJRXRod1Z3S0tEdTlreHVMMHZuOHc0ZDVRRFg0dw?oc=5\n政府広報は『陰謀論』への入り口となるリスクを抱えているという。\n「迷信の主人は民衆であり、あらゆる迷信において、賢者が愚者に従う。」\n『随筆集』第17篇「迷信について」",
-    "original": "The master of superstition, is the people; and in all superstition, wise men follow fools …",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 8,
-    "source": "Google News 偽情報・言説",
-    "source_title": "政府広報が「陰謀論」への入り口になるリスク - Nippon.com",
-    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84M2NfeG1YQlVPdWVnWE94Ty0xdlo0Ukx0NGRzSkoxcDRuVzBkVURzX0tYQllOZTdJRXRod1Z3S0tEdTlreHVMMHZuOHc0ZDVRRFg0dw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E17b",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T13:21:13.761502+00:00",
-    "publish_at": "2026-12-01T08:17:00+00:00",
-    "timestamp": "2026-12-01T08:17:00+00:00"
   }
 ]
