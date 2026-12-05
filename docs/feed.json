@@ -1,5 +1,47 @@
 [
   {
+    "id": "525eba7d3e78",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpdUtxcGhpZ1prTy1QWEtPWFV6SzhSUUE5OU9VbFphUW0yNG5GMWYwSGVmcENIdjhUZEU1RGRLYk9Wbk9RZk10TDhTY0lGQzRqamdqUVVqSQ?oc=5\n核兵器禁止条約の初の再検討会議が閉幕し、『核抑止は誤り』とする政治宣言が採択された。\n「人は、恐れられている者よりも、愛されている者を害することにためらいが少ない。」\n『君主論 cap.XVII』",
+    "theme": "paura_amore",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "核兵器禁止条約 初の再検討会議が閉幕 「核抑止は誤り」政治宣言を採択 - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpdUtxcGhpZ1prTy1QWEtPWFV6SzhSUUE5OU9VbFphUW0yNG5GMWYwSGVmcENIdjhUZEU1RGRLYk9Wbk9RZk10TDhTY0lGQzRqamdqUVVqSQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "paura_amore",
+      "alleanze_dipendenza",
+      "armi_proprie"
+    ],
+    "quote_id": "P17a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T10:43:25.542254+00:00",
+    "publish_at": "2026-12-06T06:17:00+00:00",
+    "timestamp": "2026-12-06T06:17:00+00:00"
+  },
+  {
+    "id": "8fce32db5dfc",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GVUpMQnVWbWlQUFV2Ym5VcG4wVFBQeXZQSzNidTNkb29BdUtJRkRhYzRXMHFwWHp1Z0wta1RBcUNtZm41QURxRXRvaXBkajNONDJBQV9aRTV3c09OalkzY01QRzZRMFU?oc=5\nかつて忠実な同盟国だったアルメニアは、プーチンの足元でのロシア離れを進め、欧州へと接近しようとしているという。\n「君主たる者、やむを得ぬ場合を除き、他国を攻めるために己より強大な者と手を組んではならぬ。勝てば、汝はその者の虜囚となるからだ。」\n『君主論 cap.XXI』",
+    "theme": "alleanze_dipendenza",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "プーチンの足元で進む盟友の「ロシア離れ」...かつての「忠実な同盟国」アルメニアも欧州に接近 - ニューズウィーク日本版",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GVUpMQnVWbWlQUFV2Ym5VcG4wVFBQeXZQSzNidTNkb29BdUtJRkRhYzRXMHFwWHp1Z0wta1RBcUNtZm41QURxRXRvaXBkajNONDJBQV9aRTV3c09OalkzY01QRzZRMFU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "AD1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T10:31:01.094153+00:00",
+    "publish_at": "2026-12-06T03:17:00+00:00",
+    "timestamp": "2026-12-06T03:17:00+00:00"
+  },
+  {
     "id": "aa269cf0ab4c",
     "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTNpSUhSenotR2dKUWpHbWlkLW9MREw5QzVsNjdrT2EtY0RaN01iTnRWdGczbTRIZk9XZTlzWVAtWmN2MlMzd2RKVXozUTdkUWVJNkRtT2R6VWYtWHNjT3Q2NmFJaTN5cDNucDFmcElldkZLWjdEY0ZoRmlPY3VheWxXRWFDZw?oc=5\nロシアがウクライナ首都キーウに弾道ミサイルを撃ち込み、連日攻撃が続いている。\n「災いが国家の内に、あるいは国家に対して大きく育ってしまったなら、正面からぶつかるより、時間を稼いで凌ぐ方が賢明である。」\n『リウィウス論 I.33』",
     "theme": "guerra",
@@ -699,67 +741,5 @@
     "generated_at": "2026-11-30T08:37:35.945013+00:00",
     "publish_at": "2026-12-01T00:17:00+00:00",
     "timestamp": "2026-12-01T00:17:00+00:00"
-  },
-  {
-    "id": "6dc0e3997dd0",
-    "text": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWRtUUtvLXpBd0hHZVJMMkNUd2FaeDMyNW84WWU1cTZuYVFLY0F5UjAzSWVtOWkwbTBLdk9sTE94V2pLMlA2VEVBTXdKTDU1c0cyUUdOVERVTi1SZVBSQ0xVd3pvVlRtVXNoMzZubTNiX01zWGlteDZ6WmNVV2RZem5XeTVuQTBHaWJQSkFzM0prd9IBlwFBVV95cUxNcWYtY1ZvbXVNaEd5VFVGcHNxclZYTlJWRUthREZPWW9sYUF0NTQ5UEE1WnljMGRVTVJDR0FpWExNN0VSXzRLVVc0MzdJc2pROVRTbmZhTXJzeEl3dUNMeEYyZldtZlZmcTIxUmdpWjVjMjBwUzBzQ1lxU0VyeEI2OFoydk53Z0NmNlRCUVNFLW4yT21BOXpn?oc=5\nパキスタン軍はサウジに部隊を派遣し、フーシ派による攻撃が続く状況での防衛強化を図っているという。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 国際(World)",
-    "source_title": "パキスタン軍、フーシ派の攻撃続くサウジに部隊派遣　防衛を強化 - ｄメニューニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWRtUUtvLXpBd0hHZVJMMkNUd2FaeDMyNW84WWU1cTZuYVFLY0F5UjAzSWVtOWkwbTBLdk9sTE94V2pLMlA2VEVBTXdKTDU1c0cyUUdOVERVTi1SZVBSQ0xVd3pvVlRtVXNoMzZubTNiX01zWGlteDZ6WmNVV2RZem5XeTVuQTBHaWJQSkFzM0prd9IBlwFBVV95cUxNcWYtY1ZvbXVNaEd5VFVGcHNxclZYTlJWRUthREZPWW9sYUF0NTQ5UEE1WnljMGRVTVJDR0FpWExNN0VSXzRLVVc0MzdJc2pROVRTbmZhTXJzeEl3dUNMeEYyZldtZlZmcTIxUmdpWjVjMjBwUzBzQ1lxU0VyeEI2OFoydk53Z0NmNlRCUVNFLW4yT21BOXpn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "AG6",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T08:32:56.496405+00:00",
-    "publish_at": "2026-11-30T21:17:00+00:00",
-    "timestamp": "2026-11-30T21:17:00+00:00"
-  },
-  {
-    "id": "8da5bf542566",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQk9fS2RqaHZwQW5KZDJNTElHdDE2SzlONk9MaGxFbmdRelk1Q213RGNBc1Y5dmg1QThmdmYyUENLVnd1Zk9KY2VTYzVhb3pJWFA3aG1tdmwxLTQwZ0tlWGZaajl5aXg0MHdFeQ?oc=5\nロシアは最新鋭の原子力潜水艦ペルミを極東に配備し、初の極超音速弾を常備する態勢に入ったという。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 国際(World)",
-    "source_title": "ロシア最新鋭原子力潜水艦ペルミ、極東に配備 初の極超音速弾常備 - 日本経済新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQk9fS2RqaHZwQW5KZDJNTElHdDE2SzlONk9MaGxFbmdRelk1Q213RGNBc1Y5dmg1QThmdmYyUENLVnd1Zk9KY2VTYzVhb3pJWFA3aG1tdmwxLTQwZ0tlWGZaajl5aXg0MHdFeQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "economia"
-    ],
-    "quote_id": "P03c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-29T18:37:50.935757+00:00",
-    "publish_at": "2026-11-30T18:17:00+00:00",
-    "timestamp": "2026-11-30T18:17:00+00:00"
-  },
-  {
-    "id": "29df6191540d",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUFVlZWhmY1UyNVRINHpwMXZTa0pjSUFwOGNmMUk0XzEwU3R0bV83S1FhS29NUnlONy1mZEVMWXp0Y3R3cUZZV182QmZ1eGZXaTQwTHFaUER5TkcyRkdELUpFQXpUSC0yWjhsOQ?oc=5\nウクライナがクリミア橋を完全に破壊する計画を立てていると英報道が伝えた。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナ、クリミア橋の完全破壊計画 英報道 - 日本経済新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUFVlZWhmY1UyNVRINHpwMXZTa0pjSUFwOGNmMUk0XzEwU3R0bV83S1FhS29NUnlONy1mZEVMWXp0Y3R3cUZZV182QmZ1eGZXaTQwTHFaUER5TkcyRkdELUpFQXpUSC0yWjhsOQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione",
-      "economia"
-    ],
-    "quote_id": "D3.40",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-29T18:33:48.421811+00:00",
-    "publish_at": "2026-11-30T15:17:00+00:00",
-    "timestamp": "2026-11-30T15:17:00+00:00"
   }
 ]
