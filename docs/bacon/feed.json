@@ -1,5 +1,47 @@
 [
   {
+    "id": "18485efaad53",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZGYwRTdlQlVWT3dRNU9oVlZXX2U4eVlQWGxqeHFrS082aXFhYjZrbkROSE1uQ1pWQ0N4WTBNN1gxeXk4VGtDVUhLeXBlaWk4N2hRM3Bxdk1XNFN4QmhuY083WDR3OGJDTTA0UnVYMF9RUXVPQ3JhR0JKNG9aZlE?oc=5\nＢＰＯ放送人権委員会がＳＮＳや生成ＡＩなどについて議論を行なう意見交換会を開いたという。\n「人間の感覚が事物の尺度であるという主張は誤りである。むしろ感覚のものであれ心のものであれ、知覚はすべて人間に照らしてのものであって、宇宙に照らしてのものではない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム41",
+    "original": "Falso enim asseritur, sensum humanum esse mensuram rerum; quin contra, omnes perceptiones, tam sensus quam mentis, sunt ex analogia hominis, non ex analogia universi.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 11,
+    "source": "Google News AI・研究政策",
+    "source_title": "ＳＮＳや生成ＡＩなどについて議論 ＢＰＯ放送人権委員会 意見交換会（yab山口朝日放送） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZGYwRTdlQlVWT3dRNU9oVlZXX2U4eVlQWGxqeHFrS082aXFhYjZrbkROSE1uQ1pWQ0N4WTBNN1gxeXk4VGtDVUhLeXBlaWk4N2hRM3Bxdk1XNFN4QmhuY083WDR3OGJDTTA0UnVYMF9RUXVPQ3JhR0JKNG9aZlE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "potentia"
+    ],
+    "quote_id": "NO1.41a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T02:02:09.821581+00:00",
+    "publish_at": "2026-12-05T23:17:00+00:00",
+    "timestamp": "2026-12-05T23:17:00+00:00"
+  },
+  {
+    "id": "0cb5adfb9598",
+    "text": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsdlhtR092SmxIbzg0UGJsenRGVUpDdzd1RmJfV0ZXajJHTlo5SjJfYnJ2NWxpdUZSS0s5bFVUWkpqQ00?oc=5\nオープンAIの科学者が、ビットコインの電子署名を脅かすような成果を得ていないという噂を否定した。\n「最も危険な不満とは、実際の痛みよりも恐れのほうが大きい不満である。」\n『随筆集』第15篇「騒乱と動揺について」",
+    "original": "… for they are the most dangerous discontentments, where the fear is greater than the feeling.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News 風評・噂",
+    "source_title": "オープンAI科学者、ビットコインの電子署名を脅かしうる成果は得ていないと噂を否定 - CoinPost",
+    "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsdlhtR092SmxIbzg0UGJsenRGVUpDdzd1RmJfV0ZXajJHTlo5SjJfYnJ2NWxpdUZSS0s5bFVUWkpqQ00?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "potentia"
+    ],
+    "quote_id": "E15c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T01:55:57.605754+00:00",
+    "publish_at": "2026-12-05T20:17:00+00:00",
+    "timestamp": "2026-12-05T20:17:00+00:00"
+  },
+  {
     "id": "b2b4adf88d10",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92enM3M3dBcWhFeEpPVW5GdFFwb2V0UmV4RFBrMWZQaFdpbU1JTVFnN1VmU1VOZTE3eWpGa3VlV1kyV09SczA4LTBsYlJ5WGhuaVVCdHhCa1N3Q0xzNURSRVNkQ1dwRTBTX2poeVNLdVh5WDVOV2J0TWIxamEwdHc?oc=5\nテレビ新広島は「ＢＰＯ（放送倫理・番組向上機構）とテレビ局の意見交換会 ＳＮＳ情報のファクトチェック求められる 広島」と報じた。\n「辛抱強く重々しく聞くことは、正義の本質的な一部である。しゃべりすぎる裁き手は、よく調律されたシンバルではない。」\n『随筆集』第56篇「裁判について」",
     "original": "Patience and gravity of hearing, is an essential part of justice; and an overspeaking judge is no well-tuned cymbal.",
@@ -756,46 +798,5 @@
     "generated_at": "2026-11-30T13:21:13.761502+00:00",
     "publish_at": "2026-12-01T08:17:00+00:00",
     "timestamp": "2026-12-01T08:17:00+00:00"
-  },
-  {
-    "id": "bbf9ff590dbb",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YYTcyQWw1TlR1YlQwV1hBem45ajQ0RGtSMUQwQnNqeklJYm9Geng2NW9xV3dXWDBpZ0ptaWk4UGVQbXZGeHlkc2FWMi11OWxaNGpvYVdOVzd5X3VUWGFIQ2hCRV9jODA?oc=5\n政府が根拠のない医療情報を過去に発信していたとされる陰謀論を唱えるユーチューバーを起用した。\n「必要なだけのことを知り、それでもなお自分は十分には知っていないと考えるほうが、十分に知っていると考えながら、必要なことを何一つ知らないよりもよい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム126",
-    "original": "Atque melius est scire quantum opus sit, et tamen nos non penitus scire putare, quam penitus scire nos putare, et tamen nil eorum quae opus est scire.",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "政府起用「陰謀論」ユーチューバー 根拠不明の医療情報、過去に発信 - 朝日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YYTcyQWw1TlR1YlQwV1hBem45ajQ0RGtSMUQwQnNqeklJYm9Geng2NW9xV3dXWDBpZ0ptaWk4UGVQbXZGeHlkc2FWMi11OWxaNGpvYVdOVzd5X3VUWGFIQ2hCRV9jODA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "experientia"
-    ],
-    "quote_id": "NO1.126",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T12:06:03.302908+00:00",
-    "publish_at": "2026-12-01T05:17:00+00:00",
-    "timestamp": "2026-12-01T05:17:00+00:00"
-  },
-  {
-    "id": "a908f7941b12",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XekkxSFdCVDY5UkVxMVJxYVRmQ3FpZ25VMmFZMUxlTU96T2RvOE1lS0xTa1FmU043UV9TWFRhN21GWGZoNk9zbGVZRnJ3aW91VjYwV29STllGV0RCTk5nMU1leVYtYlZE?oc=5\n毎日新聞は「高市内閣支持41％ 不支持は45％で逆転 毎日新聞世論調査」と報じた。\n「政治の事柄においては、よい方への変化でさえ、混乱を招くゆえに疑われる。政治は論証にではなく、権威と同意と評判と意見とに拠って立つからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム90",
-    "original": "Verum in rebus civilibus mutatio etiam in melius suspecta est ob perturbationem; cum civilia authoritate, consensu, fama, et opinione, non demonstratione, nitantur.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 9,
-    "source": "Google News 検索 国内政治",
-    "source_title": "高市内閣支持41％ 不支持は45％で逆転 毎日新聞世論調査 - 毎日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XekkxSFdCVDY5UkVxMVJxYVRmQ3FpZ25VMmFZMUxlTU96T2RvOE1lS0xTa1FmU043UV9TWFRhN21GWGZoNk9zbGVZRnJ3aW91VjYwV29STllGV0RCTk5nMU1leVYtYlZE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "NO1.90",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T02:36:15.130651+00:00",
-    "publish_at": "2026-12-01T02:17:00+00:00",
-    "timestamp": "2026-12-01T02:17:00+00:00"
   }
 ]
