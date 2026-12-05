@@ -1,5 +1,59 @@
 [
   {
+    "id": "2abc6e0bfb0b",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41ejdyZXhUT0pSUmlKUUhaOFpVbTJFV0dsclk3dFJwbWZZcjEzU1M2Wk4yeTNMaEw1ei1JWDRuUlRkUHFaMVRnemp4UHRFQjFRSVBudl9Bd0h0YlltVVo5elkzdWRuRElHMDBWbGI0X01sanB1bFdqNTF1WDlxMzg?oc=5\n『カナダ留学』も『リーダー経験』も嘘だった就活生は、入社後にPCを使えなかったという。\n「もし嘘が真実と同じく一つの顔しか持たないなら、事はもっと楽であろう。嘘つきの言うことの反対を確かなものと受け取ればよいのだから。だが真実の裏側には十万の姿があり、果てしない広がりがある。」\n『エセー I.9「嘘つきについて」』",
+    "theme": "presomption",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "AIで“ガクチカ”を盛った就活生の末路。「カナダ留学」も「リーダー経験」も嘘、入社後はPCも使えず（SPA!） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41ejdyZXhUT0pSUmlKUUhaOFpVbTJFV0dsclk3dFJwbWZZcjEzU1M2Wk4yeTNMaEw1ei1JWDRuUlRkUHFaMVRnemp4UHRFQjFRSVBudl9Bd0h0YlltVVo5elkzdWRuRElHMDBWbGI0X01sanB1bFdqNTF1WDlxMzg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "presomption"
+    ],
+    "quote_id": "I.9",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T19:28:36.122981+00:00",
+    "publish_at": "2026-12-06T19:17:00+00:00",
+    "timestamp": "2026-12-06T19:17:00+00:00"
+  },
+  {
+    "id": "fc6d6a6ccde5",
+    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16TmJ1RENtNjA2ZUNoLWxvYmtMMTl4YnZZcVZBRTdxZE1FR0JuQTJwWjh3Z3JOOF9xNEFaejJOOGhMZ3VuakRGS29PUQ?oc=5\n市民講演会で語られたように、終活は『健常期』から始め、財産整理などの備えを学ぶという。\n「死をあらかじめ思うことは、自由をあらかじめ思うことである。死ぬことを学んだ者は、隷従することを忘れたのだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "終活は「健常期」から 市民講演会、財産整理など備え学ぶ - 47NEWS",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16TmJ1RENtNjA2ZUNoLWxvYmtMMTl4YnZZcVZBRTdxZE1FR0JuQTJwWjh3Z3JOOF9xNEFaejJOOGhMZ3VuakRGS29PUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort"
+    ],
+    "quote_id": "I.20b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T19:26:18.090053+00:00",
+    "publish_at": "2026-12-06T16:17:00+00:00",
+    "timestamp": "2026-12-06T16:17:00+00:00"
+  },
+  {
+    "id": "0e5d3829d5bd",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ta3hFeEdfaHhGYW5sZXFHb1RBSE1nU2xHQzNiTTBHb2dEZGVzYjlzSmg2SHZDU0MwOUY1QWNvN0dlWmF0TGo1Skc1eE9IUk5QdHVFRWtEcVNZNllIY1RxRTE3NExIVFByaVBsZGxDVG91MlJmOUhhQ1lvR2xTamM?oc=5\n20代の3人に1人が職場で孤独を感じ、毎日出社しても心が満たされないという。\n「人間ほど人づきあいを損ない、しかも人づきあいを求めるものはない。前者はその悪徳により、後者はその本性による。」\n『エセー I.39「孤独について」』",
+    "theme": "soi",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "20代の3人に1人が「職場で孤独」。毎日出社しても、心が満たされないのはなぜ？（BUSINESS INSIDER JAPAN） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ta3hFeEdfaHhGYW5sZXFHb1RBSE1nU2xHQzNiTTBHb2dEZGVzYjlzSmg2SHZDU0MwOUY1QWNvN0dlWmF0TGo1Skc1eE9IUk5QdHVFRWtEcVNZNllIY1RxRTE3NExIVFByaVBsZGxDVG91MlJmOUhhQ1lvR2xTamM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "I.39c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T19:23:07.797999+00:00",
+    "publish_at": "2026-12-06T13:17:00+00:00",
+    "timestamp": "2026-12-06T13:17:00+00:00"
+  },
+  {
     "id": "a29ff6c76f21",
     "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hSXpmRmJuTWNRSTNuTWpKQkR4VEFsVFphQ3hQMHBWRXZmTWZlNk5WNU5NY1hsSWdtLXpKQ21QRkdwMDBfVW5wV0xTQUUwUktIQkFBWF9uTVlfejFvMjdqaU5FMWRpOWRrRndnSVBJMzI?oc=5\n東大発チームが月400万円の超高級リゾートからパセリまで健康寿命を延ばす若返りに挑んでいるという。\n「自然の流れに逆らって来るものは、どれも厭わしいかもしれない。だが自然に従って来るものは、いつも快いはずである。」\n『エセー III.13「経験について」』",
     "theme": "mort",
@@ -648,62 +702,5 @@
     "generated_at": "2026-12-01T19:27:40.214820+00:00",
     "publish_at": "2026-12-02T04:17:00+00:00",
     "timestamp": "2026-12-02T04:17:00+00:00"
-  },
-  {
-    "id": "3010522a1bce",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lQks2dXRIUzRJQVhlOFlTTjRqa2dFaHdMNloxc2JaU2ctOWRvOW84Z1YwdWJqZWNENGtDUGQtZ3ZnNTZ1MDdQd1V0cDljd3JNaWpiOGln?oc=5\nネットいじめ対策において、その実効性を担保できるかどうかを問うているという。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
-    "theme": "cruaute",
-    "score": 4,
-    "source": "Google News 検索 教育",
-    "source_title": "ネットいじめ対策 実効性を担保できるか - 佐賀新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lQks2dXRIUzRJQVhlOFlTTjRqa2dFaHdMNloxc2JaU2ctOWRvOW84Z1YwdWJqZWNENGtDUGQtZ3ZnNTZ1MDdQd1V0cDljd3JNaWpiOGln?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "opinion"
-    ],
-    "quote_id": "II.11",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T02:26:25.213514+00:00",
-    "publish_at": "2026-12-02T01:17:00+00:00",
-    "timestamp": "2026-12-02T01:17:00+00:00"
-  },
-  {
-    "id": "f4c0e9dc4cd6",
-    "text": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3IwRjQ1ODh0NnhZVEVJdVA5X1pVNVRmMzQ2ZmFoRFpvUi1yRTlfWUNCUGJkWnJlajlscXNKZ0UyZUc2S1AwckJRSlFMakZ1b3UxQVhvY0syc0RqQXpybTRKbFhKTEV4YmpST3ViYm1kck5Ock5fbDBOZ29mVGRQbS0yUElTYTFLanZNSkxBTGhOZWdBdlE?oc=5\nカペラはホスピタリティと先進医療を融合させ、バンコクに健康寿命を豊かにする最高級レジデンスが誕生したという。\n「健康へ導いてくれる道ならば、どんな道であれ、私にとって険しすぎることも高すぎることもない。」\n『エセー II.37「子が父に似ることについて」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "カペラのホスピタリティと先進医療が融合。バンコクに健康寿命を豊かにする最高級レジデンスが誕生 - RICHESSE（リシェス）",
-    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3IwRjQ1ODh0NnhZVEVJdVA5X1pVNVRmMzQ2ZmFoRFpvUi1yRTlfWUNCUGJkWnJlajlscXNKZ0UyZUc2S1AwckJRSlFMakZ1b3UxQVhvY0syc0RqQXpybTRKbFhKTEV4YmpST3ViYm1kck5Ock5fbDBOZ29mVGRQbS0yUElTYTFLanZNSkxBTGhOZWdBdlE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine"
-    ],
-    "quote_id": "II.37c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T02:23:07.828168+00:00",
-    "publish_at": "2026-12-01T22:17:00+00:00",
-    "timestamp": "2026-12-01T22:17:00+00:00"
-  },
-  {
-    "id": "874d74223c10",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kNlJUdDlheTZpUFVDVWxNeFFUcEgzNEVZSzBsbUUtUW0zeFp2ZUtCcV9nSGpobGxPMWl4a2VITkFBLWZMUGdiblc2eXN5RFlKcU5uM21rZGpNMUtqc1o0b1JGd1pDNmg3dVl2RVhn?oc=5\nニセ警察官の詐欺電話で音声を得たが、『強制捜査』などの不安あおる言葉が流れたという。\n「もっともらしいことでも、絶対確実だと押しつけられると、私はそれが嫌いになる。」\n『エセー III.11「足の不自由な人々について」』",
-    "theme": "opinion",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "“ニセ警察官”詐欺電話の音声入手 「強制捜査」「380日勾留」など不安あおる言葉も 「警察から事前に電話すること絶対ない」 - au Webポータル",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kNlJUdDlheTZpUFVDVWxNeFFUcEgzNEVZSzBsbUUtUW0zeFp2ZUtCcV9nSGpobGxPMWl4a2VITkFBLWZMUGdiblc2eXN5RFlKcU5uM21rZGpNMUtqc1o0b1JGd1pDNmg3dVl2RVhn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "opinion",
-      "peur"
-    ],
-    "quote_id": "III.11d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T02:20:43.857919+00:00",
-    "publish_at": "2026-12-01T19:17:00+00:00",
-    "timestamp": "2026-12-01T19:17:00+00:00"
   }
 ]
