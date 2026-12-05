@@ -1,5 +1,47 @@
 [
   {
+    "id": "365be212955a",
+    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82S0JsUktnMk5NUWdNSHhQNXhGdzJrOU9TQ0R3a1JaZGF4aDdHMnluc0N1d2M4M2xuWmxyNjVVWWhFdnVzb1Q1TEl6REFidzlwMlVhdHN3?oc=5\n文化放送は「政府広報に陰謀論系YouTuber起用 その狙いと問題点とは」と報じた。\n「人間の知性は、その性質から、事物のうちに実際に見出す以上の秩序と均整を、たやすく想定してしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム45",
+    "original": "Intellectus humanus ex proprietate sua facile supponit majorem ordinem et aequalitatem in rebus, quam invenit …",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 8,
+    "source": "Google News 偽情報・言説",
+    "source_title": "政府広報に陰謀論系YouTuber起用 その狙いと問題点とは - 文化放送",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82S0JsUktnMk5NUWdNSHhQNXhGdzJrOU9TQ0R3a1JaZGF4aDdHMnluc0N1d2M4M2xuWmxyNjVVWWhFdnVzb1Q1TEl6REFidzlwMlVhdHN3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "NO1.45",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T19:55:13.311949+00:00",
+    "publish_at": "2026-12-06T17:17:00+00:00",
+    "timestamp": "2026-12-06T17:17:00+00:00"
+  },
+  {
+    "id": "4ec321473f03",
+    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zNENpUkdCY3o1SzdhdTlGNEF6WDRkYThCUGNRMktsWGt2YWFtaDhUeXNwMm52WmZsN1p2M0F4Y2UwclI2QWRCd0I1MENaODRlVzFVdXZmQjdnbjhxel9pUUVpSzA?oc=5\n読売新聞は「急速なＡＩ開発『チャイナ・スピード』に影響も…エヌビディア巡り米が輸出規制を強化か」と報じた。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 8,
+    "source": "Google News テクノロジー",
+    "source_title": "急速なＡＩ開発「チャイナ・スピード」に影響も…エヌビディア巡り米が輸出規制を強化か - 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zNENpUkdCY3o1SzdhdTlGNEF6WDRkYThCUGNRMktsWGt2YWFtaDhUeXNwMm52WmZsN1p2M0F4Y2UwclI2QWRCd0I1MENaODRlVzFVdXZmQjdnbjhxel9pUUVpSzA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "NO1.129b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T19:43:56.678622+00:00",
+    "publish_at": "2026-12-06T14:17:00+00:00",
+    "timestamp": "2026-12-06T14:17:00+00:00"
+  },
+  {
     "id": "36fa6c186d13",
     "text": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JdnVhUktvb09mSmdCMWtpRVZXYnlLZnVWdkhYVnJwWlV1NXE0N2ZYOExCWDdTRndQNl9qTmxLT2wwMVgxdHk0ZjBOdGd5WXJURGdnN3I1MXdXck9KWk1KV18wMzkzakQ2eU56Rk9aVXROSy1CMnp1Um93bks?oc=5\n日テレNEWS NNNは「女子大学生になりすましSNSにウソの投稿…電子マネーだまし取ったか 27歳男逮捕（2026年12月5日掲載）」と報じた。\n「極端な自己愛者の性質とはこうしたもので、自分の卵を焼くためだけにでも、家に火をつけかねない。」\n『随筆集』第23篇「自分のための知恵について」",
     "original": "It is the nature of extreme self-lovers, as they will set an house on fire, and it were but to roast their eggs …",
@@ -757,47 +799,5 @@
     "generated_at": "2026-12-01T03:56:49.374662+00:00",
     "publish_at": "2026-12-02T02:17:00+00:00",
     "timestamp": "2026-12-02T02:17:00+00:00"
-  },
-  {
-    "id": "f97fb89995d3",
-    "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02U3JDMVIxU2liWjZ1QVhWQllsZ0VDS2c4eVRwWEg5aldxNllSOUdCM0g4UmEzY0g5am5xbmJkdzNBbEdrTGlQempTbll4ZHM4cjBPSEZxQUItT2QyTjJLUlhpZmd5c09aeXkteU0xVGY?oc=5\n信濃毎日新聞デジタルは「〈社説〉陰謀論系配信者 政府は広報起用をやめよ」と報じた。\n「国家に対する誹謗と放縦な言説が頻繁かつ公然と行われるとき、また同様に、国家に不利な偽りの知らせがしばしば飛び交い、性急に受け容れられるとき、それは騒乱の兆しの一つである。」\n『随筆集』第15篇「騒乱と動揺について」",
-    "original": "Libels and licentious discourses against the state, when they are frequent and open; and in like sort, false news often running up and down, to the disadvantage of the state, and hastily embraced; are amongst the signs of troubles.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 8,
-    "source": "Google News 偽情報・言説",
-    "source_title": "〈社説〉陰謀論系配信者 政府は広報起用をやめよ - 信濃毎日新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02U3JDMVIxU2liWjZ1QVhWQllsZ0VDS2c4eVRwWEg5aldxNllSOUdCM0g4UmEzY0g5am5xbmJkdzNBbEdrTGlQempTbll4ZHM4cjBPSEZxQUItT2QyTjJLUlhpZmd5c09aeXkteU0xVGY?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E15a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T03:32:22.950111+00:00",
-    "publish_at": "2026-12-01T23:17:00+00:00",
-    "timestamp": "2026-12-01T23:17:00+00:00"
-  },
-  {
-    "id": "d791367ad812",
-    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tM29xOGpuU2lMUkJsSHdHUEcwQmxydTFES1dLWHozemI1aHdwbDIyTTk4ZUo1YnpmMEhMOVVnU19keE9qcXd3UHo0UlB1UGdLRXA4S3BsRk4yU01xd0dEaE1Qb0dCVWoyN01PTkdMbV9FdnRN?oc=5\nAnthropic社がウェブ暗号ではなく格子数学を指摘した『RSA-2048解読』の噂は的外れだったという。\n「自然誌の中の多くの実験は、誤って信じられ受け入れられることがありうるが、それらは、原因と公理が見出されると、まもなく容易に消し去られ、退けられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム118",
-    "original": "… multa in historia naturali experimenta falso credi et recipi posse, quae paulo post a causis et axiomatibus inventis facile expunguntur et rejiciuntur.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News 風評・噂",
-    "source_title": "マスク氏の「RSA-2048解読」噂は的外れ Anthropic論文はウェブ暗号ではなく格子数学を指摘 - BigGo ファイナンス",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tM29xOGpuU2lMUkJsSHdHUEcwQmxydTFES1dLWHozemI1aHdwbDIyTTk4ZUo1YnpmMEhMOVVnU19keE9qcXd3UHo0UlB1UGdLRXA4S3BsRk4yU01xd0dEaE1Qb0dCVWoyN01PTkdMbV9FdnRN?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "studium"
-    ],
-    "quote_id": "NO1.118",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T02:53:10.632366+00:00",
-    "publish_at": "2026-12-01T20:17:00+00:00",
-    "timestamp": "2026-12-01T20:17:00+00:00"
   }
 ]
