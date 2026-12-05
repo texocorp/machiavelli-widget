@@ -1,5 +1,45 @@
 [
   {
+    "id": "aa269cf0ab4c",
+    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTNpSUhSenotR2dKUWpHbWlkLW9MREw5QzVsNjdrT2EtY0RaN01iTnRWdGczbTRIZk9XZTlzWVAtWmN2MlMzd2RKVXozUTdkUWVJNkRtT2R6VWYtWHNjT3Q2NmFJaTN5cDNucDFmcElldkZLWjdEY0ZoRmlPY3VheWxXRWFDZw?oc=5\nロシアがウクライナ首都キーウに弾道ミサイルを撃ち込み、連日攻撃が続いている。\n「災いが国家の内に、あるいは国家に対して大きく育ってしまったなら、正面からぶつかるより、時間を稼いで凌ぐ方が賢明である。」\n『リウィウス論 I.33』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ウクライナ首都キーウにロシアの弾道ミサイル、連日の攻撃続く - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTNpSUhSenotR2dKUWpHbWlkLW9MREw5QzVsNjdrT2EtY0RaN01iTnRWdGczbTRIZk9XZTlzWVAtWmN2MlMzd2RKVXozUTdkUWVJNkRtT2R6VWYtWHNjT3Q2NmFJaTN5cDNucDFmcElldkZLWjdEY0ZoRmlPY3VheWxXRWFDZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D1.33",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T01:14:57.590640+00:00",
+    "publish_at": "2026-12-06T00:17:00+00:00",
+    "timestamp": "2026-12-06T00:17:00+00:00"
+  },
+  {
+    "id": "a7c3c789c543",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BRGRyallXTXY3T3VUVUh1NGZ5M2MtM0xHUDh6YXgyU01OQ2JiSkxwY1l4UUttZ3dnQ0Z5UWpIaFlXM2FMWmN1WFhOT1cxdk9EMld0NjA4VjZ6a3QwMi1uaFln?oc=5\nロシアは英仏がカリーニングラード奪取を話し合ったとする文書を報じたが、記者は出所が日本だと指摘しているという。\n「敵が大きな誤りを犯すのを見たら、その裏に罠が潜んでいると考えるべきである。」\n『リウィウス論 III.48』",
+    "theme": "guerra",
+    "score": 21,
+    "source": "Google News 国際(World)",
+    "source_title": "ロシア「英仏がカリーニングラード奪取を話し合った」…真偽不明文書を報じた記者「出所は日本だ」 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BRGRyallXTXY3T3VUVUh1NGZ5M2MtM0xHUDh6YXgyU01OQ2JiSkxwY1l4UUttZ3dnQ0Z5UWpIaFlXM2FMWmN1WFhOT1cxdk9EMld0NjA4VjZ6a3QwMi1uaFln?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D3.48",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-05T00:57:56.212505+00:00",
+    "publish_at": "2026-12-05T21:17:00+00:00",
+    "timestamp": "2026-12-05T21:17:00+00:00"
+  },
+  {
     "id": "33b8d4a4dcca",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SVGlzdHR3TkVQOGFiMEFyV1c5SVZGT0JQTjJkdHRBZ3ZrZm9wWTZFeEtudTlfRW5zdHY0SnNNdmxwYS1TalFtNEMxX19pTHVPV2ZNVVFCcmRtLVpHTUNr?oc=5\n岩屋前外相は、防衛費や増税で賄うべきではないとして、安保文書の改定への姿勢を示したという。\n「頼むに足り、確かで、長続きする防衛とは、汝自身と汝の力量にのみ拠るものである。」\n『君主論 cap.XXIV』",
     "theme": "alleanze_dipendenza",
@@ -721,48 +761,5 @@
     "generated_at": "2026-11-29T18:33:48.421811+00:00",
     "publish_at": "2026-11-30T15:17:00+00:00",
     "timestamp": "2026-11-30T15:17:00+00:00"
-  },
-  {
-    "id": "c130ed9723ae",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nbWdsb1ptRVBaTFktQ0xxNHRJLUt1dkpTemlyZ2ExbEZmVG90UGdoT0JMS0hJMG9qWEVkVG5sYS1fNWMyZEk5STgwc0FKQWFpUnZ2SmNVU2E3VlhTZ2VKeUp6RQ?oc=5\n米空軍の中核システム『クラウドワン』が不正侵入を受け、被害の全容を把握するよう急いでいると報道された。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "米空軍の中核システム「クラウドワン」に不正侵入 被害の全容把握急ぐ―報道：時事ドットコム - 時事ドットコム",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nbWdsb1ptRVBaTFktQ0xxNHRJLUt1dkpTemlyZ2ExbEZmVG90UGdoT0JMS0hJMG9qWEVkVG5sYS1fNWMyZEk5STgwc0FKQWFpUnZ2SmNVU2E3VlhTZ2VKeUp6RQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore"
-    ],
-    "quote_id": "P19a",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-29T18:05:35.601948+00:00",
-    "publish_at": "2026-11-30T12:17:00+00:00",
-    "timestamp": "2026-11-30T12:17:00+00:00"
-  },
-  {
-    "id": "6373e982c753",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyRU1EU2tCWWRBZllSNDhURWV2dTRReHdud1ZTd2NVRm5nU2lXQTVpSHM5UENmY1VXOHdRbU9teGdrZ1pxdGxyX1ZaeXdHaGF6REU5OFJTdTRJX1BCVjRBSHpZSmszeTU4QU9EMk15S0h3V1FZRXZDWXpLUXIwTEU?oc=5\nウクライナは兵器国産化を進めており、世界各国でアメリカへの依存を脱する動きが広がっているという。\n「自らの力に拠らぬ権勢の名声ほど、脆く不安定なものはない。」\n『君主論 cap.XIII』",
-    "theme": "guerra",
-    "score": 22,
-    "source": "Google News 国際(World)",
-    "source_title": "兵器国産化を進めるウクライナ 世界各国に広がる「脱・アメリカ依存」膨らむ軍事費が教育・年金など内政予算を逼迫 大国依存から脱した国際秩序とは…（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyRU1EU2tCWWRBZllSNDhURWV2dTRReHdud1ZTd2NVRm5nU2lXQTVpSHM5UENmY1VXOHdRbU9teGdrZ1pxdGxyX1ZaeXdHaGF6REU5OFJTdTRJX1BCVjRBSHpZSmszeTU4QU9EMk15S0h3V1FZRXZDWXpLUXIwTEU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "imperi_declino",
-      "popolo_principe",
-      "armi_proprie"
-    ],
-    "quote_id": "P13c",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-29T17:51:22.647710+00:00",
-    "publish_at": "2026-11-30T09:17:00+00:00",
-    "timestamp": "2026-11-30T09:17:00+00:00"
   }
 ]
