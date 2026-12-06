@@ -1,5 +1,65 @@
 [
   {
+    "id": "90c28cae7e53",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yMHZRemYwUmhkc3MyQmFkeWxjMm1zaDYySjJoRGJ5ODMzY29Wb1J0eVY3ZWd6Z0JXM0M2R1dDSll4aUgyT05EbVB3UGtGYXRuZDU0VnFkZ1E5aTRhRU9FS1VNYmNTc0N2cGViQWpkeTdmQ0dmUUNPLTVZYVhINWs?oc=5\nアフリカにおけるロシアの軍事プレゼンスについて、ウクライナがその弱点を突いた。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "アフリカにおけるロシアの軍事プレゼンス、ウクライナが突いたその弱点とは（CNN.co.jp） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yMHZRemYwUmhkc3MyQmFkeWxjMm1zaDYySjJoRGJ5ODMzY29Wb1J0eVY3ZWd6Z0JXM0M2R1dDSll4aUgyT05EbVB3UGtGYXRuZDU0VnFkZ1E5aTRhRU9FS1VNYmNTc0N2cGViQWpkeTdmQ0dmUUNPLTVZYVhINWs?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG6",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T17:39:25.628878+00:00",
+    "publish_at": "2026-12-07T15:17:00+00:00",
+    "timestamp": "2026-12-07T15:17:00+00:00"
+  },
+  {
+    "id": "e7f4309480a7",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GTGdCRmJLYkdxZ2tESl92OFZFTFpnM1dWNzVHU3V0OG9PV214dlJqNE1IM0RxQ2RYMWFLRThtWi04MHhtdk85NVV6Mm5sR3pKVTRQTU1xekkzVWxCbEQtUDlpZXBxOEpuZV9jTUZ2akNobnlMSDktVk13eHl3MTA?oc=5\n戦況が厳冬期に近づく中、ウクライナは創意工夫とテクノロジーによって稀有な勝利を収めているという。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 国際(World)",
+    "source_title": "厳冬期に近づく戦場、創意工夫とテクノロジーがウクライナに稀有な勝利をもたらす（CNN.co.jp） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GTGdCRmJLYkdxZ2tESl92OFZFTFpnM1dWNzVHU3V0OG9PV214dlJqNE1IM0RxQ2RYMWFLRThtWi04MHhtdk85NVV6Mm5sR3pKVTRQTU1xekkzVWxCbEQtUDlpZXBxOEpuZV9jTUZ2akNobnlMSDktVk13eHl3MTA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG7",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T17:18:50.187543+00:00",
+    "publish_at": "2026-12-07T12:17:00+00:00",
+    "timestamp": "2026-12-07T12:17:00+00:00"
+  },
+  {
+    "id": "dcc36b925d08",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wZV8tdFpzWlB2b3pDXzhMZnFEWXhlZWdsVFZyeExaRTVXakhyR3ZlOEpDQ0hqU0Z6bzItQnBiSXhheEw2YzNCemZRTU5iOVlhMVpWeTRBNXpVOXd3MHJjT3kzRkYyTW1uelVUcA?oc=5\nイスラエルがハマスの軍事トップを殺害し、ネタニヤフ氏は報いを受けさせると述べた。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
+    "theme": "guerra",
+    "score": 21,
+    "source": "Google News 国際(World)",
+    "source_title": "イスラエル、ハマス軍事トップを殺害 ネタニヤフ氏「報い受けさせる」 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wZV8tdFpzWlB2b3pDXzhMZnFEWXhlZWdsVFZyeExaRTVXakhyR3ZlOEpDQ0hqU0Z6bzItQnBiSXhheEw2YzNCemZRTU5iOVlhMVpWeTRBNXpVOXd3MHJjT3kzRkYyTW1uelVUcA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "imperi_declino",
+      "economia",
+      "fortuna_virtu"
+    ],
+    "quote_id": "FV2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T17:07:40.374170+00:00",
+    "publish_at": "2026-12-07T09:17:00+00:00",
+    "timestamp": "2026-12-07T09:17:00+00:00"
+  },
+  {
     "id": "9e73a4744807",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wcXczWUIwbXcxcWVra1I3aFZCM21nX1FoQnNUQTRNMjl2WFl4d0xaazhYeWhYaEk1elc1T3BuUmlOaEhwSV92dmcydV8zSEpTdC04eEFHd2Z1djlTVjBJ?oc=5\n欧州で『放火の報酬80万円』というロシアからの発注による攻撃が増加している。\n「戦において、好機を見抜き、それをつかむことほど役立つものはない。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -703,69 +763,5 @@
     "generated_at": "2026-12-01T11:55:16.850666+00:00",
     "publish_at": "2026-12-02T06:17:00+00:00",
     "timestamp": "2026-12-02T06:17:00+00:00"
-  },
-  {
-    "id": "157f4d48ea3f",
-    "text": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBOXNVRENCWEhsTndtZFRJYTJDcVN6ZmMyTmNqT3hiMkUtU1B4UHhybmV3VHg0NFhjcUlNNHpoVXBDdElBU0RjQ2IxR19ONENPM21peFlaMkxiSnplME5IUEVBd2lRaEx2NGpnMEpWUnVKcDF3ak5jSS1Kem9MUdIBgwFBVV95cUxNUm9KR1lPOFZ0bmFOVjl4OE1iRDk0M0VmZGxHXzlUakpOa3IzTEMwaXJRUjdrd3E3Y1FUS2d2V3E2M2Z0d1kwOVlrVzdqbHJtS256b0NsRmdnNWxrNG84NUc3VzdXVkVXLWdMU3NOdUNiWTVWN08xc3pBZlBjX0owcUpmMA?oc=5\nロシアは5日からの局地停戦を提案し、ザポリージャ原発への送電線修復を図るという。\n「あらゆる人間の行い、とりわけ訴え出る法廷のない君主の行いにおいては、人は結果を見る。」\n『君主論 cap.XVIII』",
-    "theme": "guerra",
-    "score": 18,
-    "source": "Google News 国際(World)",
-    "source_title": "ロシア、5日から局地停戦提案　ザポリージャ原発送電線修復で - ｄメニューニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBOXNVRENCWEhsTndtZFRJYTJDcVN6ZmMyTmNqT3hiMkUtU1B4UHhybmV3VHg0NFhjcUlNNHpoVXBDdElBU0RjQ2IxR19ONENPM21peFlaMkxiSnplME5IUEVBd2lRaEx2NGpnMEpWUnVKcDF3ak5jSS1Kem9MUdIBgwFBVV95cUxNUm9KR1lPOFZ0bmFOVjl4OE1iRDk0M0VmZGxHXzlUakpOa3IzTEMwaXJRUjdrd3E3Y1FUS2d2V3E2M2Z0d1kwOVlrVzdqbHJtS256b0NsRmdnNWxrNG84NUc3VzdXVkVXLWdMU3NOdUNiWTVWN08xc3pBZlBjX0owcUpmMA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione",
-      "economia"
-    ],
-    "quote_id": "P18d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T11:51:38.706641+00:00",
-    "publish_at": "2026-12-02T03:17:00+00:00",
-    "timestamp": "2026-12-02T03:17:00+00:00"
-  },
-  {
-    "id": "15298fab3163",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WdmZuRms3ejJCUmlrNEhEdUxSelBOTy12bF9CbnFtdnBlQmtpWW9LT3R1ZnZQWFhqeU1Ua1RUcTFpZS1PLUxYeG5kSmszeXI1RFRiUjZIOXBDOUMtWUJlRjVEZTNpSGtUUDA4ZUl6S2FVdlk3VndlSzRtY1VZUEE?oc=5\nイランの安全保障トップは、米国が戦闘を再開すれば経済危機が起きると警告しているという。\n「敵は剣よりも飢えによって打ち負かす方がよい。剣による勝利には、力量よりも運命の働きがはるかに大きいからである。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 20,
-    "source": "Google News 国際(World)",
-    "source_title": "米国が戦闘再開すれば「経済危機」起こす、イラン安全保障トップが警告 CNN EXCLUSIVE（CNN.co.jp） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WdmZuRms3ejJCUmlrNEhEdUxSelBOTy12bF9CbnFtdnBlQmtpWW9LT3R1ZnZQWFhqeU1Ua1RUcTFpZS1PLUxYeG5kSmszeXI1RFRiUjZIOXBDOUMtWUJlRjVEZTNpSGtUUDA4ZUl6S2FVdlk3VndlSzRtY1VZUEE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "alleanze_dipendenza",
-      "economia",
-      "fortuna_virtu"
-    ],
-    "quote_id": "AG2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T11:48:55.398639+00:00",
-    "publish_at": "2026-12-02T00:17:00+00:00",
-    "timestamp": "2026-12-02T00:17:00+00:00"
-  },
-  {
-    "id": "40f5de78a2ed",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVm1CQ3VuV3c5UnBrTEhYSTJWUE4xNXQ3VUhNWE5yb3BhZFF0enV3UTNfWkZiWlFJN01kR1RhX3hPSE02R1RkMEd3OVo2Vml3c1pqWm9sWmxJWmt6QjZ1QlZ0QjhDRkVWSXZuY1pLcnhQVXpDUDdkeFBLRDlUNlAwMkZZTXc2Zw?oc=5\nゼレンスキー氏がリビアでのロシア艦攻撃について欧州同盟国と調整しなかった。\n「真に強い国家や君主は、友誼を金で買わず、力量と武力の評判によって得る。」\n『リウィウス論 II.30』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "リビアでのロシア艦攻撃、欧州同盟国と調整せず＝ゼレンスキー氏 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVm1CQ3VuV3c5UnBrTEhYSTJWUE4xNXQ3VUhNWE5yb3BhZFF0enV3UTNfWkZiWlFJN01kR1RhX3hPSE02R1RkMEd3OVo2Vml3c1pqWm9sWmxJWmt6QjZ1QlZ0QjhDRkVWSXZuY1pLcnhQVXpDUDdkeFBLRDlUNlAwMkZZTXc2Zw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "D2.30",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T23:17:01.888833+00:00",
-    "publish_at": "2026-12-01T21:17:00+00:00",
-    "timestamp": "2026-12-01T21:17:00+00:00"
   }
 ]
