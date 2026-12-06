@@ -1,5 +1,46 @@
 [
   {
+    "id": "5a9f4d76ad34",
+    "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xWlBiZlo2aHFSZkJ2Yk1ZaHYzVkc0VWFyS01PV2lhS2xWb0FnZDZuSWNiOXpQQS1meEJySDVnc3p2d19tcXBBNVF3?oc=5\nカブアンドの運営元が『株主のため退会不可』という警告をSNSで発したことが炎上し、運営元は謝罪して対応する方針を示した。\n「そして嫉妬は、噂と評判によっていつも倍加する。」\n『随筆集』第9篇「嫉妬について」",
+    "original": "… and envy ever redoubleth from speech and fame.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News SNS・報道",
+    "source_title": "カブアンド「株主のため退会不可」警告がSNSで炎上、運営元が謝罪し対応へ - ゴゴ通信",
+    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xWlBiZlo2aHFSZkJ2Yk1ZaHYzVkc0VWFyS01PV2lhS2xWb0FnZDZuSWNiOXpQQS1meEJySDVnc3p2d19tcXBBNVF3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E9a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T10:36:22.116189+00:00",
+    "publish_at": "2026-12-07T08:17:00+00:00",
+    "timestamp": "2026-12-07T08:17:00+00:00"
+  },
+  {
+    "id": "f242c5e56cf0",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zSE5zaDdrb3Q5bkdGdWVtMzFEZERFYmpEZDhIelhMYm1GUzFuQU9OZmhFcEtjcWhiOWRFbUo4TFNTYkc4dVVvYjZXSUU2VEE3UndNQ1ZIdVN1cUk1RlRFbTBIOVFFSHdPVWpoamliZzNZcjJVSHNKYkZTOWVSUXc?oc=5\nビジネス＋ITは「OpenAI『P=BQP証明』説で量子株・ビットコイン急落、研究者は否定」と報じた。\n「運は市場のようなものだ。しばしば、少し待つことができれば値は下がる。」\n『随筆集』第21篇「遅延について」",
+    "original": "Fortune is like the market; where many times if you can stay a little, the price will fall.",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 12,
+    "source": "Google News テクノロジー",
+    "source_title": "OpenAI「P=BQP証明」説で量子株・ビットコイン急落、研究者は否定（ビジネス＋IT） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zSE5zaDdrb3Q5bkdGdWVtMzFEZERFYmpEZDhIelhMYm1GUzFuQU9OZmhFcEtjcWhiOWRFbUo4TFNTYkc4dVVvYjZXSUU2VEE3UndNQ1ZIdVN1cUk1RlRFbTBIOVFFSHdPVWpoamliZzNZcjJVSHNKYkZTOWVSUXc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "studium"
+    ],
+    "quote_id": "E21a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T10:28:22.699711+00:00",
+    "publish_at": "2026-12-07T05:17:00+00:00",
+    "timestamp": "2026-12-07T05:17:00+00:00"
+  },
+  {
     "id": "4305f59419d1",
     "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwaC1OZ1RaekJWd2RfU0Zqb0xYUzJpNFk1cnNpSy1ITWh2NWFqdWplVDlWT2xMSHFTRXBwUVl5OTdCbTh5ZkExNE1LOU1tS1E?oc=5\n政府広報が予算上限1億円超えの陰謀論系YouTuberナオキマンを起用した広告の掲出先と期間について担当者が答えた。\n「権威の悪徳は、主に四つである。遅延、腐敗、粗暴、そして流されやすさである。」\n『随筆集』第11篇「高い地位について」",
     "original": "The vices of authority are chiefly four: delays, corruption, roughness, and facility.",
@@ -760,48 +801,5 @@
     "generated_at": "2026-12-01T21:03:28.763959+00:00",
     "publish_at": "2026-12-02T17:17:00+00:00",
     "timestamp": "2026-12-02T17:17:00+00:00"
-  },
-  {
-    "id": "e6be784c1bf7",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yVEdSb0h5RWlhMDNPM3V0a0huNUoyMXd2T3hzaXlRRmstVElYR3FLbDduX2xBNk9iS08ySjBTd2RWVmNaalRuN2lWbWpyb0IzNXhfQ2VVeWJBS2M1OFg4?oc=5\nライブドアニュースは「ナオキマンの降圧薬発言を厚労相が否定！誰が言ったかで信じてない？政府広報起用の看板が招くハロー効果の罠」と報じた。\n「人は言葉によって交わる。だが言葉は大衆の理解に合わせて名づけられる。それゆえ悪しき不適切な名づけは、驚くべき仕方で知性を包囲する。」\n『ノヴム・オルガヌム』第1巻 アフォリズム43",
-    "original": "Homines enim per sermones sociantur; at verba ex captu vulgi imponuntur. Itaque mala et inepta verborum impositio miris modis intellectum obsidet.",
-    "original_lang": "la",
-    "theme": "fori",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "ナオキマンの降圧薬発言を厚労相が否定！誰が言ったかで信じてない？政府広報起用の看板が招くハロー効果の罠 - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yVEdSb0h5RWlhMDNPM3V0a0huNUoyMXd2T3hzaXlRRmstVElYR3FLbDduX2xBNk9iS08ySjBTd2RWVmNaalRuN2lWbWpyb0IzNXhfQ2VVeWJBS2M1OFg4?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fori",
-      "fama"
-    ],
-    "quote_id": "NO1.43a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T20:47:38.205715+00:00",
-    "publish_at": "2026-12-02T14:17:00+00:00",
-    "timestamp": "2026-12-02T14:17:00+00:00"
-  },
-  {
-    "id": "9e8be852fb52",
-    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZSS1KV2JaSHZIYWZDTk41b016RnU3d3ZwMXp4SVRaek9FcXRuZmdUTUxlSGlqOWNIRV9JdUQtSEUwUmF6SGdnY3d5S01QX3JLb0R2MWhETEF0SDQ?oc=5\nKindle本が『効く』と言えたのはたった1つだけで、AI検索対策の定説20を論文92本で確かめたという。\n「真理は権威の娘ではなく、時の娘であると言われるのはもっともである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム84",
-    "original": "Recte enim Veritas Temporis filia dicitur, non Authoritatis.",
-    "original_lang": "la",
-    "theme": "theatri",
-    "score": 12,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "AI検索対策の定説20を論文92本で確かめたKindle本を発売、「効く」と言えたのは1つ - valuepress",
-    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZSS1KV2JaSHZIYWZDTk41b016RnU3d3ZwMXp4SVRaek9FcXRuZmdUTUxlSGlqOWNIRV9JdUQtSEUwUmF6SGdnY3d5S01QX3JLb0R2MWhETEF0SDQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "theatri",
-      "potentia",
-      "studium"
-    ],
-    "quote_id": "NO1.84b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T20:11:39.717365+00:00",
-    "publish_at": "2026-12-02T11:17:00+00:00",
-    "timestamp": "2026-12-02T11:17:00+00:00"
   }
 ]
