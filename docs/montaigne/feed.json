@@ -1,5 +1,42 @@
 [
   {
+    "id": "76fe2dc1f428",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53ZEI3ZnVzbmgtcnJrRlY4dFVtUGhZWF9CcExUMnpzSHlhQVhYRzZsbTFDRFVDSUNfaXlhMjlrbFdEVXNTVVlaTmNIdmZZQjg?oc=5\n老後資金を守る『5つの崖』対策として、元会社員は資産を築いたという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
+    "theme": "medecine",
+    "score": 2,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "《老後資金を守る「5つの崖」対策》リストラ危機に親の介護…50代で絶望を味わった元会社員が「資産1億円」を築くまでにやったこと - 週刊女性PRIME",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53ZEI3ZnVzbmgtcnJrRlY4dFVtUGhZWF9CcExUMnpzSHlhQVhYRzZsbTFDRFVDSUNfaXlhMjlrbFdEVXNTVVlaTmNIdmZZQjg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "soi"
+    ],
+    "quote_id": "I.3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T01:58:24.975636+00:00",
+    "publish_at": "2026-12-07T01:17:00+00:00",
+    "timestamp": "2026-12-07T01:17:00+00:00"
+  },
+  {
+    "id": "0b3c59384972",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12STJHbUg4QnJzZlZzQk5rOERXSENjcUhjOVRwOWhBTi1zOGVLYUFzXzdJTE96X3B5QXNwQ2l4Vkp0SGVPaks4NTJXZUZuN0NUS00zc0tqLWR1Qkx3YjhsbFhn?oc=5\n再審決定が出た滋賀・日野町事件の初公判は来年の春になり、弁護団は事件当日のアリバイを立証する方針である。\n「罪そのものより罪深い有罪判決を、私はいくつ見てきたことか。」\n『エセー III.13「経験について」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "再審決定の滋賀・日野町事件 初公判は来年３月か４月の見通し 弁護団は事件当日のアリバイを立証する方針 - 朝日放送",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12STJHbUg4QnJzZlZzQk5rOERXSENjcUhjOVRwOWhBTi1zOGVLYUFzXzdJTE96X3B5QXNwQ2l4Vkp0SGVPaks4NTJXZUZuN0NUS00zc0tqLWR1Qkx3YjhsbFhn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "III.13n",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T01:51:05.817280+00:00",
+    "publish_at": "2026-12-06T22:17:00+00:00",
+    "timestamp": "2026-12-06T22:17:00+00:00"
+  },
+  {
     "id": "2abc6e0bfb0b",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41ejdyZXhUT0pSUmlKUUhaOFpVbTJFV0dsclk3dFJwbWZZcjEzU1M2Wk4yeTNMaEw1ei1JWDRuUlRkUHFaMVRnemp4UHRFQjFRSVBudl9Bd0h0YlltVVo5elkzdWRuRElHMDBWbGI0X01sanB1bFdqNTF1WDlxMzg?oc=5\n『カナダ留学』も『リーダー経験』も嘘だった就活生は、入社後にPCを使えなかったという。\n「もし嘘が真実と同じく一つの顔しか持たないなら、事はもっと楽であろう。嘘つきの言うことの反対を確かなものと受け取ればよいのだから。だが真実の裏側には十万の姿があり、果てしない広がりがある。」\n『エセー I.9「嘘つきについて」』",
     "theme": "presomption",
@@ -665,42 +702,5 @@
     "generated_at": "2026-12-01T19:33:41.622515+00:00",
     "publish_at": "2026-12-02T10:17:00+00:00",
     "timestamp": "2026-12-02T10:17:00+00:00"
-  },
-  {
-    "id": "010adba91285",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IVXhiNldwYWdIWXFBdzdyNDFESEVWYXNVQ0x5NzVPWjdFUWR5MUpaSEJLZ0lxWmJhcjdodVhHcExTSk1LZUVzdHpSUVhlWjJINkJobkEyc2lzQkViLXNqUTdRR09HM2s?oc=5\n茨城大付属小が文科省に要請したのは、いじめを『保護者に言わないで』報告させるという。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
-    "theme": "cruaute",
-    "score": 4,
-    "source": "Google News 検索 教育",
-    "source_title": "いじめ未報告「保護者に言わないで」 茨城大付属小、文科省に要請 - 朝日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IVXhiNldwYWdIWXFBdzdyNDFESEVWYXNVQ0x5NzVPWjdFUWR5MUpaSEJLZ0lxWmJhcjdodVhHcExTSk1LZUVzdHpSUVhlWjJINkJobkEyc2lzQkViLXNqUTdRR09HM2s?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute"
-    ],
-    "quote_id": "II.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T19:31:23.350143+00:00",
-    "publish_at": "2026-12-02T07:17:00+00:00",
-    "timestamp": "2026-12-02T07:17:00+00:00"
-  },
-  {
-    "id": "f5685b9a48dd",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93NlVTNEFiVElINy1USnBaWnVGd1B6SXdTU1NicTV5eGhfNXlvR0U2VG95TFNTZ1ozaGpWQkdxcFBGSWJrX285UXB3WFRXYW83Z21tVGp5UmFDN1ZDSHpjRzcxWDhCek9DM0VDeGRzRHZ1MG5CNDRlTkRoVHpXREk?oc=5\nリーダーが健康を損なったのは、行き過ぎた責任感によるものであり、孤独と孤立を招いたという。\n「人は徳を愛しすぎることもあり、正しい行いにおいて度を越すこともある。」\n『エセー I.30「節度について」』",
-    "theme": "medecine",
-    "score": 8,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "リーダーの健康を損なう「行き過ぎた責任感」、孤独と孤立を回避するには？ - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93NlVTNEFiVElINy1USnBaWnVGd1B6SXdTU1NicTV5eGhfNXlvR0U2VG95TFNTZ1ozaGpWQkdxcFBGSWJrX285UXB3WFRXYW83Z21tVGp5UmFDN1ZDSHpjRzcxWDhCek9DM0VDeGRzRHZ1MG5CNDRlTkRoVHpXREk?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "soi"
-    ],
-    "quote_id": "I.30a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T19:27:40.214820+00:00",
-    "publish_at": "2026-12-02T04:17:00+00:00",
-    "timestamp": "2026-12-02T04:17:00+00:00"
   }
 ]
