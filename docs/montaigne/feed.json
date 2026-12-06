@@ -1,5 +1,61 @@
 [
   {
+    "id": "444daf552f4a",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFoyMlBuRXZON0hSOFNPTmlLX0dSbGRSNVNSSjFzSDZYNnhKT3F3OGJTZHd4SHZBRVhWbzg5UUtEUm1haDcxUlllNVZYRTR2S19fTGV1RmtWSmNQVk1oUldPRm1aTGdzUWFPb2ZGdWRpelJnU0R0LWlOWEVWbjBVT3RSZWJkM1A3NFBOQ0Fn?oc=5\n学生時代にいじめを経験した三谷紬アナは、一人でお昼ご飯を食べている誰かへ今伝えたいという。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "学生時代にいじめを経験したテレ朝・三谷紬アナが今伝えたいこと「一人でお昼ご飯を食べている誰か」へ (集英社オンライン) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFoyMlBuRXZON0hSOFNPTmlLX0dSbGRSNVNSSjFzSDZYNnhKT3F3OGJTZHd4SHZBRVhWbzg5UUtEUm1haDcxUlllNVZYRTR2S19fTGV1RmtWSmNQVk1oUldPRm1aTGdzUWFPb2ZGdWRpelJnU0R0LWlOWEVWbjBVT3RSZWJkM1A3NFBOQ0Fn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute"
+    ],
+    "quote_id": "II.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T10:45:15.227659+00:00",
+    "publish_at": "2026-12-07T10:17:00+00:00",
+    "timestamp": "2026-12-07T10:17:00+00:00"
+  },
+  {
+    "id": "3e63eecb1882",
+    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE85emZnR1Q5N1Vaa1RMWHluX1E5MFRybk0tb3J5RklURE8yU3ZVUXp4YTNaYnVlSER3MU9EY19peXpTb21JeHdiLVlYWDdPRzQzbTlnMjg5Y1EtTEpYUlNJU1BpcFBnbGUzcF9VSTlycTU2d9IBVEFVX3lxTFB4NW9VRnIyN253cWRPSThtUlNjaEIxc3otTkh1dHhZVGF4VlJuM2w2Zk9xT3czakI0NnlRNWZZUGZQU0FueEFoT0RpTVNqUExLTmRqbg?oc=5\n韓国の大学入試でAIカンニング対策のため、監督官の増員と文具の一律支給が行われたという。\n「(古い見解に言う)大きく正しくあろうとする者は細部で不正をなさざるをえず、大事で正義を貫こうとする者は小事で不公正をなさざるをえない。」\n『エセー III.13「経験について」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "韓国の大学入試「修能」、AIカンニング対策に約20億ウォン…監督官の増員と文具の一律支給に - AFPBB News",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85emZnR1Q5N1Vaa1RMWHluX1E5MFRybk0tb3J5RklURE8yU3ZVUXp4YTNaYnVlSER3MU9EY19peXpTb21JeHdiLVlYWDdPRzQzbTlnMjg5Y1EtTEpYUlNJU1BpcFBnbGUzcF9VSTlycTU2d9IBVEFVX3lxTFB4NW9VRnIyN253cWRPSThtUlNjaEIxc3otTkh1dHhZVGF4VlJuM2w2Zk9xT3czakI0NnlRNWZZUGZQU0FueEFoT0RpTVNqUExLTmRqbg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "presomption"
+    ],
+    "quote_id": "III.13o",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T10:41:35.778977+00:00",
+    "publish_at": "2026-12-07T07:17:00+00:00",
+    "timestamp": "2026-12-07T07:17:00+00:00"
+  },
+  {
+    "id": "5e76627e8644",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fU2hSc2xLN2Z6aHJLZ1B6bGh3V1AwbEEwa2thZ014eUlFYmprcFFxbGFFUGNTSWZLX0RqbkhZbmluWXJRQnZIcVZ2REFZTGNGR0VjODgyeWhqb2xseTdtcm9R?oc=5\nフィリピン教育省は新規則で学校に対し、いじめ加害生徒の除籍処分も可能にするという厳格な対応を要求した。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
+    "theme": "cruaute",
+    "score": 12,
+    "source": "Google News 検索 教育",
+    "source_title": "フィリピン教育省、いじめ加害生徒の除籍処分も可能に―新規則で学校に厳格な対応要求 - ダバオッチ",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fU2hSc2xLN2Z6aHJLZ1B6bGh3V1AwbEEwa2thZ014eUlFYmprcFFxbGFFUGNTSWZLX0RqbkhZbmluWXJRQnZIcVZ2REFZTGNGR0VjODgyeWhqb2xseTdtcm9R?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "savoir"
+    ],
+    "quote_id": "II.11",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T10:28:14.499829+00:00",
+    "publish_at": "2026-12-07T04:17:00+00:00",
+    "timestamp": "2026-12-07T04:17:00+00:00"
+  },
+  {
     "id": "76fe2dc1f428",
     "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53ZEI3ZnVzbmgtcnJrRlY4dFVtUGhZWF9CcExUMnpzSHlhQVhYRzZsbTFDRFVDSUNfaXlhMjlrbFdEVXNTVVlaTmNIdmZZQjg?oc=5\n老後資金を守る『5つの崖』対策として、元会社員は資産を築いたという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
     "theme": "medecine",
@@ -648,59 +704,5 @@
     "generated_at": "2026-12-01T19:40:05.504185+00:00",
     "publish_at": "2026-12-02T19:17:00+00:00",
     "timestamp": "2026-12-02T19:17:00+00:00"
-  },
-  {
-    "id": "b369dd5beaae",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWZBc0FuOFRHT051S2YtM0ZudW5XbDMwRDNvcFVCa1I2U3RfQVNGT0RnZ3VvQXRjbkJhUjZHcTFRNm9ndDZ2dXJ1YjlsenNuU3kxZzhxeFhBV2ozZWFENXpNTnJWbmhGbjRMYUZCdlJkZENINkVUTlJmYWxPeXZkVDZOc1lJLXBzdlpXTTNR?oc=5\n楽天創設1年目の田尾監督が、落合博満氏による忖度なしの毒舌に救われ、それがありがたかったと語った。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "落合博満氏による忖度なしの“毒舌”に救われた 楽天創設1年目の田尾監督「あれはありがたかった」 (スポニチアネックス) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWZBc0FuOFRHT051S2YtM0ZudW5XbDMwRDNvcFVCa1I2U3RfQVNGT0RnZ3VvQXRjbkJhUjZHcTFRNm9ndDZ2dXJ1YjlsenNuU3kxZzhxeFhBV2ozZWFENXpNTnJWbmhGbjRMYUZCdlJkZENINkVUTlJmYWxPeXZkVDZOc1lJLXBzdlpXTTNR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "I.39b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T19:37:50.600048+00:00",
-    "publish_at": "2026-12-02T16:17:00+00:00",
-    "timestamp": "2026-12-02T16:17:00+00:00"
-  },
-  {
-    "id": "8af50f312dde",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ETUU1UUl6RlMyVElhNkQyVHBpcFZiNHdOc3JQOGhyVjdLVWoyQU0tVGNrdEJqYXctMFMyMGs0MHhUbFoxS3ZndTZzR0E2RGpTOEpUdFlaWXo5bDRmSjBr?oc=5\n長岡の花火大会でチケットの不正転売が行われ、罰金50万円が科されたという。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
-    "theme": "lois",
-    "score": 2,
-    "source": "Google News 検索 世相",
-    "source_title": "長岡の花火大会チケット不正転売で罰金50万円 - NHKニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ETUU1UUl6RlMyVElhNkQyVHBpcFZiNHdOc3JQOGhyVjdLVWoyQU0tVGNrdEJqYXctMFMyMGs0MHhUbFoxS3ZndTZzR0E2RGpTOEpUdFlaWXo5bDRmSjBr?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "profit"
-    ],
-    "quote_id": "II.15",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T19:36:26.803996+00:00",
-    "publish_at": "2026-12-02T13:17:00+00:00",
-    "timestamp": "2026-12-02T13:17:00+00:00"
-  },
-  {
-    "id": "a16a4e7339b9",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBONHNBQ1Q4a0ctSjdnZEY0d0laWmpWcVozTnZsbGpRWi1wY1Z0WlQzbURTNl9PSUNzS0tuZjd4OXZzeG9zREpoVENWXzZEaWhSWEZfenZmOVNXWkpmQU1OUXdRMUVOX0pmNnlEbW1QMXhRR28xd3QzeXFEcEhCRUU?oc=5\n脂肪肝対策の基本は医師が教えるように、薬に頼らない生活習慣を心がけるという。\n「習慣は第二の天性であり、天性に劣らず強い。」\n『エセー III.10「自分の意志を節約することについて」』",
-    "theme": "mort",
-    "score": 2,
-    "source": "Google News 健康",
-    "source_title": "医師が教える「肝機能の数値」を下げる生活習慣》脂肪肝対策の基本は「薬に頼らない」「バランスのいい食事や運動」 それでも陥りやすい落とし穴とは（女性セブンプラス - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBONHNBQ1Q4a0ctSjdnZEY0d0laWmpWcVozTnZsbGpRWi1wY1Z0WlQzbURTNl9PSUNzS0tuZjd4OXZzeG9zREpoVENWXzZEaWhSWEZfenZmOVNXWkpmQU1OUXdRMUVOX0pmNnlEbW1QMXhRR28xd3QzeXFEcEhCRUU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine"
-    ],
-    "quote_id": "III.10d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T19:33:41.622515+00:00",
-    "publish_at": "2026-12-02T10:17:00+00:00",
-    "timestamp": "2026-12-02T10:17:00+00:00"
   }
 ]
