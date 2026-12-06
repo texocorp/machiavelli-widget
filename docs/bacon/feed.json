@@ -1,5 +1,68 @@
 [
   {
+    "id": "713310403785",
+    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lT3V0eXBpYVBSNFV0LTVCRHQwWEc4eW5YYmJ4MnRyMmE4WlltSGU0THUwZ2RrZGY0YkhMMU1iWnRpREQ2bFp5dUFFMndHOThJQW5xdGdDOER5c0t6Mzh2TUhramZNcGZCcGczalkzN3dXZw?oc=5\nスマイリーキクチさんが、毎日1000件の殺害予告を受けたり、殺人事件の犯人だとする事実無根の誹謗中傷を経験したりしたとして、『デマは一度広がると永遠に拡散』であると語った。\n「人間の知性をすでに占拠し、そこに深く根を張ったイドラと誤った観念は、人の心を包囲して、真理への入口を狭く険しいものにする。」\n『ノヴム・オルガヌム』第1巻 アフォリズム38",
+    "original": "Idola et notiones falsae, quae intellectum humanum jam occuparunt atque in eo alte haerent, non solum mentes hominum ita obsident, ut veritati aditus difficilis pateat …",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 12,
+    "source": "Google News ネットの騒動",
+    "source_title": "スマイリーキクチさん「殺害予告が毎日1000件きた」…殺人事件の犯人だとする事実無根の誹謗中傷を経験「デマは一度広がると永遠に拡散」 - 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lT3V0eXBpYVBSNFV0LTVCRHQwWEc4eW5YYmJ4MnRyMmE4WlltSGU0THUwZ2RrZGY0YkhMMU1iWnRpREQ2bFp5dUFFMndHOThJQW5xdGdDOER5c0t6Mzh2TUhramZNcGZCcGczalkzN3dXZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "NO1.38",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T19:52:47.257304+00:00",
+    "publish_at": "2026-12-07T17:17:00+00:00",
+    "timestamp": "2026-12-07T17:17:00+00:00"
+  },
+  {
+    "id": "ce0ac1764d1f",
+    "text": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeUdfM2hZQ1RNbEJXVkZ0VTdmdjlibFJiQmpMT3NVWG5xRENFQkVtS05UTzVFTUpJWVFVVFQyZHl0eG5ORUNHaXhuS1JOUEZQajBUb2pRZ2ZRRkh1VUxqZWdHZzdrV25CR2pXUTItckxIWlI2N2hwcWFkQ1E0RzZxSUNMVms?oc=5\ntheLetterは「安保三文書『有識者会議』が推進する『認知戦』と、分かれていく研究者」と報じた。\n「さもないと助言者たちは風向きを読むばかりで、自由な助言をする代わりに、ご機嫌取りの歌を歌うだろう。」\n『随筆集』第20篇「助言について」",
+    "original": "… for else counsellors will but take the wind of him, and instead of giving free counsel, sing him a song of placebo.",
+    "original_lang": "en",
+    "theme": "theatri",
+    "score": 12,
+    "source": "Google News 印象操作・情報戦",
+    "source_title": "安保三文書「有識者会議」が推進する「認知戦」と、分かれていく研究者 - theLetter",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeUdfM2hZQ1RNbEJXVkZ0VTdmdjlibFJiQmpMT3NVWG5xRENFQkVtS05UTzVFTUpJWVFVVFQyZHl0eG5ORUNHaXhuS1JOUEZQajBUb2pRZ2ZRRkh1VUxqZWdHZzdrV25CR2pXUTItckxIWlI2N2hwcWFkQ1E0RzZxSUNMVms?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "theatri",
+      "studium"
+    ],
+    "quote_id": "E20a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T19:40:11.504357+00:00",
+    "publish_at": "2026-12-07T14:17:00+00:00",
+    "timestamp": "2026-12-07T14:17:00+00:00"
+  },
+  {
+    "id": "44fccc9e009b",
+    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzVjM0RlBKeFlrOFA2OC04NVhqNXdDYkVSSFlrMVU2S2Z6TUEyVGt0am9hZUF2dzJXd1RwcklsaVJCSWhJVk9NVGRxZmJsRTVFRndRTFd0dWw3ZE1KV1B2bGp6MlcySTZKT0RKRENacGkxY2J5?oc=5\n華碩と仁寶は、AIサーバー出荷停止の噂に対して日曜に緊急声明を出して否定したという。\n「それゆえ賢明な為政者はみな、行動や計画そのものに対するのと同じほど、風評にも目を光らせ、心を配るべきである。」\n『随筆集』断章「風評について」",
+    "original": "Therefore let all wise governors have as great a watch and care over fames, as they have of the actions and designs themselves.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News 風評・噂",
+    "source_title": "NVIDIAのAIサーバー出荷停止の噂、華碩と仁寶が日曜に緊急声明で否定 - BigGo ファイナンス",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzVjM0RlBKeFlrOFA2OC04NVhqNXdDYkVSSFlrMVU2S2Z6TUEyVGt0am9hZUF2dzJXd1RwcklsaVJCSWhJVk9NVGRxZmJsRTVFRndRTFd0dWw3ZE1KV1B2bGp6MlcySTZKT0RKRENacGkxY2J5?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "potentia"
+    ],
+    "quote_id": "E59b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T19:28:01.525315+00:00",
+    "publish_at": "2026-12-07T11:17:00+00:00",
+    "timestamp": "2026-12-07T11:17:00+00:00"
+  },
+  {
     "id": "5a9f4d76ad34",
     "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xWlBiZlo2aHFSZkJ2Yk1ZaHYzVkc0VWFyS01PV2lhS2xWb0FnZDZuSWNiOXpQQS1meEJySDVnc3p2d19tcXBBNVF3?oc=5\nカブアンドの運営元が『株主のため退会不可』という警告をSNSで発したことが炎上し、運営元は謝罪して対応する方針を示した。\n「そして嫉妬は、噂と評判によっていつも倍加する。」\n『随筆集』第9篇「嫉妬について」",
     "original": "… and envy ever redoubleth from speech and fame.",
@@ -737,69 +800,5 @@
     "generated_at": "2026-12-02T16:36:21.473488+00:00",
     "publish_at": "2026-12-03T02:17:00+00:00",
     "timestamp": "2026-12-03T02:17:00+00:00"
-  },
-  {
-    "id": "cb819c616d06",
-    "text": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeXNiT0pPX0xYRE4tOGxRVWdQQzlxN1YxMGx5R3lFd0ZLdlNENWJNeFEtSlY1eEJsOGFZSkpvdDJjT2NPZm56UFVYbG1JcUc4ZklzaVFiZU50a0J1M0hqaGNiWV9tdFJDWmlKeEZJUkt6RnNWX3Q4YW1UaVF4OWhzZExDeFJOTTBtbWhpS0lyYzZtTXBZWFBDRGw5Y3ZobVJyODF3WXpWdkx1Qm9WRm1Na295NGE2SHVtaEZWX1ctbVU1aGdFZ0xscVlrS2g?oc=5\n宮城県知事が県内で再び土葬を検討するという誤情報が再拡散されているという。\n「人間の知性をすでに占拠し、そこに深く根を張ったイドラと誤った観念は、人の心を包囲して、真理への入口を狭く険しいものにする。」\n『ノヴム・オルガヌム』第1巻 アフォリズム38",
-    "original": "Idola et notiones falsae, quae intellectum humanum jam occuparunt atque in eo alte haerent, non solum mentes hominum ita obsident, ut veritati aditus difficilis pateat …",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 偽情報・言説",
-    "source_title": "宮城県知事が県内で再び土葬を検討？ 誤情報が再拡散 - 日本ファクトチェックセンター (JFC)",
-    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeXNiT0pPX0xYRE4tOGxRVWdQQzlxN1YxMGx5R3lFd0ZLdlNENWJNeFEtSlY1eEJsOGFZSkpvdDJjT2NPZm56UFVYbG1JcUc4ZklzaVFiZU50a0J1M0hqaGNiWV9tdFJDWmlKeEZJUkt6RnNWX3Q4YW1UaVF4OWhzZExDeFJOTTBtbWhpS0lyYzZtTXBZWFBDRGw5Y3ZobVJyODF3WXpWdkx1Qm9WRm1Na295NGE2SHVtaEZWX1ctbVU1aGdFZ0xscVlrS2g?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "NO1.38",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T16:24:23.144806+00:00",
-    "publish_at": "2026-12-02T23:17:00+00:00",
-    "timestamp": "2026-12-02T23:17:00+00:00"
-  },
-  {
-    "id": "7e92dcfacf66",
-    "text": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDIteXQ4c3BmLTRSTWpmQ3FmTWFDZmU3UkdHekVNaEhWSlUyX0txYUNRckVuNHB3dTRzaDcyM2I5cVQ1VUVoZC11X01CMHVhS0tZX25FZ1FsWGdsUE5fSHRVMVBhVG1mWEhsWmgxa3VpelNON1VIX0V5N3pwX1c1bHlYTVNpTnNXNHZYVmI1MHlOUnNadjN5SG9jb2gzWnNDR253cEhB?oc=5\nAnthropicがAI暗号研究で情報公開のあり方に疑問の声が上がっているが、RSA-2048解読の噂は事実ではないという。\n「ところが学者たちは、まことに怠惰で安易にも、経験についての噂、いわばその風評やそよ風を、自説を打ち立て裏づけるために取り込み、しかもそれに正規の証言の重みを与えてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム98",
-    "original": "Sed contra homines docti (supini sane et faciles) rumores quosdam experientiae, et quasi famas et auras ejus, ad philosophiam suam vel constituendam vel confirmandam exceperunt, atque illis nihilominus pondus legitimi testimonii attribuerunt.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 17,
-    "source": "Google News 風評・噂",
-    "source_title": "AnthropicのAI暗号研究を巡り批判相次ぐ、RSA-2048解読の噂は事実ではなく 情報公開のあり方に疑問の声 - 合同会社ロケットボーイズ",
-    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDIteXQ4c3BmLTRSTWpmQ3FmTWFDZmU3UkdHekVNaEhWSlUyX0txYUNRckVuNHB3dTRzaDcyM2I5cVQ1VUVoZC11X01CMHVhS0tZX25FZ1FsWGdsUE5fSHRVMVBhVG1mWEhsWmgxa3VpelNON1VIX0V5N3pwX1c1bHlYTVNpTnNXNHZYVmI1MHlOUnNadjN5SG9jb2gzWnNDR253cEhB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia",
-      "studium"
-    ],
-    "quote_id": "NO1.98",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T16:14:04.678973+00:00",
-    "publish_at": "2026-12-02T20:17:00+00:00",
-    "timestamp": "2026-12-02T20:17:00+00:00"
-  },
-  {
-    "id": "ba0ff8b96728",
-    "text": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdFA1VnNGVThmcHB0a1lHcDFMbzRDT1pJN0llT2NhRnNiVU9ieTFWUWZpUWZfVjk3cHMwRlpDYm5RbGt2WU14VGI2UVNJLUl2Sm9MS1JudmhVN0dMU2kyeDZfd1Etd05Eel9EZERwbm84cG9LbV9HcTBfVGZtUWRmSFpvZ2dvQ1hqUTlN0gGQAUFVX3lxTE9ZVDJDV1lUVHgtZmNNTGtKTVAzSVd0djZIS3piREtyQUFGbDcyZ2d6TDBzRFJkR2pEY0R6dFlvN0xUVUhOYnZTaVFtMVVrUDVlTWFhQTJHX3loVGstY0EwbGN5WTFocmFtNVVDRFppNmstdFg4WTVXZFRaT0dLdzVTLVh5VzM4UTVpUTdnQ3NKOQ?oc=5\nｄメニューニュースは「日本政府の安保広報に批判　陰謀論系配信者を起用」と報じた。\n「権威の悪徳は、主に四つである。遅延、腐敗、粗暴、そして流されやすさである。」\n『随筆集』第11篇「高い地位について」",
-    "original": "The vices of authority are chiefly four: delays, corruption, roughness, and facility.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 9,
-    "source": "Google News 偽情報・言説",
-    "source_title": "日本政府の安保広報に批判　陰謀論系配信者を起用 - ｄメニューニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdFA1VnNGVThmcHB0a1lHcDFMbzRDT1pJN0llT2NhRnNiVU9ieTFWUWZpUWZfVjk3cHMwRlpDYm5RbGt2WU14VGI2UVNJLUl2Sm9MS1JudmhVN0dMU2kyeDZfd1Etd05Eel9EZERwbm84cG9LbV9HcTBfVGZtUWRmSFpvZ2dvQ1hqUTlN0gGQAUFVX3lxTE9ZVDJDV1lUVHgtZmNNTGtKTVAzSVd0djZIS3piREtyQUFGbDcyZ2d6TDBzRFJkR2pEY0R6dFlvN0xUVUhOYnZTaVFtMVVrUDVlTWFhQTJHX3loVGstY0EwbGN5WTFocmFtNVVDRFppNmstdFg4WTVXZFRaT0dLdzVTLVh5VzM4UTVpUTdnQ3NKOQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E11b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T21:03:28.763959+00:00",
-    "publish_at": "2026-12-02T17:17:00+00:00",
-    "timestamp": "2026-12-02T17:17:00+00:00"
   }
 ]
