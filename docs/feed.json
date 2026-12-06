@@ -1,5 +1,88 @@
 [
   {
+    "id": "aa8d22481959",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44S0cxc25SeUZFQk8xWUNRM29ZV2VUYzlzcXZuZ2VGRmJrVHY3QUk4ZVFNeDk2UmNOYWppSGFacjBrck1JaVNwcFBVNVdFMU1xMHB2c2VuRGpacTVRdnFzMzA1S1pZT2NfSlZSZVRLQTA1ZlFMWEE?oc=5\n中国船が尖閣周辺の領海に侵入し、日本漁船に接近しようとした。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "尖閣周辺の領海に中国船2隻侵入 11月27日以来、26年21日目 日本漁船に接近図る - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44S0cxc25SeUZFQk8xWUNRM29ZV2VUYzlzcXZuZ2VGRmJrVHY3QUk4ZVFNeDk2UmNOYWppSGFacjBrck1JaVNwcFBVNVdFMU1xMHB2c2VuRGpacTVRdnFzMzA1S1pZT2NfSlZSZVRLQTA1ZlFMWEE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AP2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T00:45:27.954454+00:00",
+    "publish_at": "2026-12-07T00:17:00+00:00",
+    "timestamp": "2026-12-07T00:17:00+00:00"
+  },
+  {
+    "id": "bcb28dc9bb64",
+    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPaTZuV0Eza29Xc2xuNVRHOFRjdHloSUZaOE1sbzdGOFhJOHlKV2xRWXpkX05wWkItMTlRVkpYWEMxS3ZZbUNMdnlRQVZ2Mjh6VkHSAVRBVV95cUxPUXlnVmgtdGRrXzJfWGFWbkpQN014aExsTUFFdW50V1JtYmZweDNTNXpvWUlINmQ0TFJzNmJNVmVlanQ5SXRhRjlxWEFfNzJfUXl0S2I?oc=5\nNATO事務総長はロシアに敵対行為をやめるよう警告し、われわれの方が強いと述べたという。\n「あらゆる人間の行い、とりわけ訴え出る法廷のない君主の行いにおいては、人は結果を見る。」\n『君主論 cap.XVIII』",
+    "theme": "guerra",
+    "score": 15,
+    "source": "Google News 国際(World)",
+    "source_title": "NATO事務総長、ロシアに敵対行為やめるよう警告「われわれの方が強い」 - AFPBB News",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPaTZuV0Eza29Xc2xuNVRHOFRjdHloSUZaOE1sbzdGOFhJOHlKV2xRWXpkX05wWkItMTlRVkpYWEMxS3ZZbUNMdnlRQVZ2Mjh6VkHSAVRBVV95cUxPUXlnVmgtdGRrXzJfWGFWbkpQN014aExsTUFFdW50V1JtYmZweDNTNXpvWUlINmQ0TFJzNmJNVmVlanQ5SXRhRjlxWEFfNzJfUXl0S2I?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "inganno_simulazione",
+      "consiglio"
+    ],
+    "quote_id": "P18d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T00:17:47.981541+00:00",
+    "publish_at": "2026-12-06T21:17:00+00:00",
+    "timestamp": "2026-12-06T21:17:00+00:00"
+  },
+  {
+    "id": "4a8e2581e32d",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTGVTa1V1bTFiQ05fVFlfaHNRS2YzbGFyNGM2blhCb013U3RlRDVZQl9UeHBFUkR3bVlpSlZkU2FOTUd3ZnA5M1U0dE9VNVJHYUJjSU9KYmNkb3Bvc0RaSkg1S091RWYyM1lKb1FmcXZBaW5IcV9CQXZWMHFFcFU?oc=5\n米軍がホルムズ海峡で機雷を敷設していたイランの無人艇を攻撃し、これは1週間以内に起きた2回目の事件である。\n「敵に読まれたと気づいたなら、策を変えよ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 国際(World)",
+    "source_title": "米軍、ホルムズ海峡で機雷敷設のイラン無人艇攻撃 1週間で2度目 | ロイター - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTGVTa1V1bTFiQ05fVFlfaHNRS2YzbGFyNGM2blhCb013U3RlRDVZQl9UeHBFUkR3bVlpSlZkU2FOTUd3ZnA5M1U0dE9VNVJHYUJjSU9KYmNkb3Bvc0RaSkg1S091RWYyM1lKb1FmcXZBaW5IcV9CQXZWMHFFcFU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "inganno_simulazione"
+    ],
+    "quote_id": "AG9",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T00:13:00.955156+00:00",
+    "publish_at": "2026-12-06T18:17:00+00:00",
+    "timestamp": "2026-12-06T18:17:00+00:00"
+  },
+  {
+    "id": "0b2e1362f5f6",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94dllMRHJfcURKOEY3X1dpdTR6QmQ5cEtjcnQ2Qnd0RjMzb0FDOHBUMC1QenlHY1FsRmlldFBTUGlJeEJPSUozdGVadWhhVVc5X0ZCcHZrbw?oc=5\nイスラエルはイラン情勢を巡り、野党党首が軍・情報機関のトップと緊急会合を開いたという。\n「為すべきことについては多くの者に諮り、実際に為そうとすることは少数の者にだけ打ち明けよ。」\n『戦争の技法 lib.VII』",
+    "theme": "inganno_simulazione",
+    "score": 16,
+    "source": "Google News 国際(World)",
+    "source_title": "イスラエル 野党党首アイゼンコット氏が軍・情報機関のトップと緊急会合 イラン情勢めぐり - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94dllMRHJfcURKOEY3X1dpdTR6QmQ5cEtjcnQ2Qnd0RjMzb0FDOHBUMC1QenlHY1FsRmlldFBTUGlJeEJPSUozdGVadWhhVVc5X0ZCcHZrbw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "inganno_simulazione",
+      "imperi_declino",
+      "consiglio"
+    ],
+    "quote_id": "AG10",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T00:02:55.032864+00:00",
+    "publish_at": "2026-12-06T15:17:00+00:00",
+    "timestamp": "2026-12-06T15:17:00+00:00"
+  },
+  {
     "id": "c77be54f692e",
     "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KOFZLZnlraV9ETjhLOS1lc2lnbWRveWJQSWJvYUtVT282THdFdTZRZ2lNZFhRdXZBMXA5Rk9LZDZVMTJkMlF1WDVHeEd2RHVTTWFiQ3hTR2dMckZ4ckxDZHJzQU5HNWUwclpaM0duR2RJNW9lN09VNjJR?oc=5\n『日本語』の怪文書が発端となり、ロシアは英仏首脳を非難して戦争準備の証拠であると主張している。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
     "theme": "guerra",
@@ -684,45 +767,5 @@
     "generated_at": "2026-11-30T23:03:23.207134+00:00",
     "publish_at": "2026-12-01T15:17:00+00:00",
     "timestamp": "2026-12-01T15:17:00+00:00"
-  },
-  {
-    "id": "593b9f21ea4c",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wLWlCYmNYOThhenprMGNneUN5SDN1YW5TUjJ6bzFCM2FSMVhhMHZhMEt1UnBpVGpEcFVWUEtoMGdWdVItbERUa2tBdjROZGo1MnFYelBzTTZ1U0tBNTRrS0dR?oc=5\n米軍がイラン革命防衛隊の無人艇を攻撃し、同艇はホルムズ海峡への機雷設置を行う前に破壊された。\n「戦において、好機を見抜き、それをつかむことほど役立つものはない。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 検索 中東",
-    "source_title": "イラン革命防衛隊の無人艇、米軍が攻撃…ホルムズ海峡に機雷設置する前に破壊と説明 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wLWlCYmNYOThhenprMGNneUN5SDN1YW5TUjJ6bzFCM2FSMVhhMHZhMEt1UnBpVGpEcFVWUEtoMGdWdVItbERUa2tBdjROZGo1MnFYelBzTTZ1U0tBNTRrS0dR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "AG4",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T22:44:08.038123+00:00",
-    "publish_at": "2026-12-01T12:17:00+00:00",
-    "timestamp": "2026-12-01T12:17:00+00:00"
-  },
-  {
-    "id": "469b7f27508e",
-    "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EUW5FU3VxNnJnQXNhN1ZLTTR2dTZvZEFSZTFGSFNFald5b1dMWFBhVk1EcUN1THQ0Q1Q3cVBDNTNEaG9Cbnp6T0VB?oc=5\nロシア海軍の最新ステルス艦に対し刺客が突入して撃沈する瞬間を捉えた映像が公開されているという。\n「敵が是が非でも決戦を挑んでくるとき、指揮官はそれを避けることはできぬ。」\n『リウィウス論 III.10』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 国際(World)",
-    "source_title": "ロシア海軍の最新ステルス艦が「大爆発」 真横から「刺客」が突入し撃沈する瞬間を捉えた映像が公開（1/2 ページ） - 乗りものニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EUW5FU3VxNnJnQXNhN1ZLTTR2dTZvZEFSZTFGSFNFald5b1dMWFBhVk1EcUN1THQ0Q1Q3cVBDNTNEaG9Cbnp6T0VB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "D3.10",
-    "quote_choice": "llm",
-    "generated_at": "2026-11-30T22:39:21.247723+00:00",
-    "publish_at": "2026-12-01T09:17:00+00:00",
-    "timestamp": "2026-12-01T09:17:00+00:00"
   }
 ]
