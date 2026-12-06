@@ -1,5 +1,60 @@
 [
   {
+    "id": "ba147be8015d",
+    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCNjM0RXhjSVJGSVRLaXpBV0VvU28wM2psVU03dks4Yklob2lFc2lDXzJDSms1dDhXNC1YVWxBSlFmUERpVHEtSkI2bjNEYVE3d0FPNHVNUFA?oc=5\n徳川家の子孫も参加する『寛永行幸』の行列で、伝統技術によって装束を復元したという。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
+    "theme": "presomption",
+    "score": 4,
+    "source": "Google News 検索 世相",
+    "source_title": "いよいよ開催「寛永行幸」行列、見どころは？どこを通る？◇徳川家子孫も参加◇伝統技術で装束復元 - 京都新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCNjM0RXhjSVJGSVRLaXpBV0VvU28wM2psVU03dks4Yklob2lFc2lDXzJDSms1dDhXNC1YVWxBSlFmUERpVHEtSkI2bjNEYVE3d0FPNHVNUFA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "presomption",
+      "coutume"
+    ],
+    "quote_id": "II.15",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T19:28:08.950087+00:00",
+    "publish_at": "2026-12-07T19:17:00+00:00",
+    "timestamp": "2026-12-07T19:17:00+00:00"
+  },
+  {
+    "id": "43273cd26199",
+    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeVRGNVgxQU1fVzY5QzlTMkh2NW9oVWVkcFBEakV1OWs4V1g3REhhR3BIU3Rpc2JJTzR4N1h3M0dadDl3Uy1LZTVyYjlKcEVXYl9XaWNzdUsybzFQa2h2ZktzTGJnU0VXb0NoT21LNE41N0t5OUxPbmlpcVJxZ210UGo1SWdYQ2M?oc=5\n若狭神宮寺のお水送りでは長さ7メートルの竹を運び出す大変だった伝統行事が続いているという。\n「民にその古い慣わしを侮らせるのはたやすい。それを企てて成し遂げなかった者はいない。だが壊したものの代わりに、より良い状態を打ち立てることとなると、企てた者の多くが徒労に終わった。」\n『エセー II.17「うぬぼれについて」』",
+    "theme": "coutume",
+    "score": 4,
+    "source": "Google News 検索 世相",
+    "source_title": "「大変だった」伝統行事お水送り 松明（たいまつ）行列で使用の竹の掘り起こし作業 保存会や児童が汗 小浜市・若狭神宮寺 長さ7メートルの竹を運び出す - 日テレNEWS NNN",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeVRGNVgxQU1fVzY5QzlTMkh2NW9oVWVkcFBEakV1OWs4V1g3REhhR3BIU3Rpc2JJTzR4N1h3M0dadDl3Uy1LZTVyYjlKcEVXYl9XaWNzdUsybzFQa2h2ZktzTGJnU0VXb0NoT21LNE41N0t5OUxPbmlpcVJxZ210UGo1SWdYQ2M?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "coutume"
+    ],
+    "quote_id": "II.17c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T19:24:18.662752+00:00",
+    "publish_at": "2026-12-07T16:17:00+00:00",
+    "timestamp": "2026-12-07T16:17:00+00:00"
+  },
+  {
+    "id": "4bfa859bf94d",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00OFlHR1hPRVZZcDNqTVUtUGt2Nk91RFFuTDBxNGF3U003NGtWU2w2aXdQb3FqV1VhTWtTV3dnc3BlQzg0T2VQY1VoMnJEdUdIOWcxNGJsSFhsaE1HaHF6S2MtbDhiUi1u?oc=5\nにおいが途絶えても警察犬が30分で遭難者を発見し、栃木の警察は犬に感謝状を贈ったという。\n「私が猫と戯れているとき、私が猫で暇をつぶしている以上に、猫のほうが私で暇をつぶしていないと、誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 国内",
+    "source_title": "におい途絶えても…30分で遭難者発見 警察犬に感謝状 栃木 - 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00OFlHR1hPRVZZcDNqTVUtUGt2Nk91RFFuTDBxNGF3U003NGtWU2w2aXdQb3FqV1VhTWtTV3dnc3BlQzg0T2VQY1VoMnJEdUdIOWcxNGJsSFhsaE1HaHF6S2MtbDhiUi1u?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "II.12e",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T19:21:03.691921+00:00",
+    "publish_at": "2026-12-07T13:17:00+00:00",
+    "timestamp": "2026-12-07T13:17:00+00:00"
+  },
+  {
     "id": "444daf552f4a",
     "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFoyMlBuRXZON0hSOFNPTmlLX0dSbGRSNVNSSjFzSDZYNnhKT3F3OGJTZHd4SHZBRVhWbzg5UUtEUm1haDcxUlllNVZYRTR2S19fTGV1RmtWSmNQVk1oUldPRm1aTGdzUWFPb2ZGdWRpelJnU0R0LWlOWEVWbjBVT3RSZWJkM1A3NFBOQ0Fn?oc=5\n学生時代にいじめを経験した三谷紬アナは、一人でお昼ご飯を食べている誰かへ今伝えたいという。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
     "theme": "cruaute",
@@ -646,63 +701,5 @@
     "generated_at": "2026-12-02T16:24:05.635805+00:00",
     "publish_at": "2026-12-03T04:17:00+00:00",
     "timestamp": "2026-12-03T04:17:00+00:00"
-  },
-  {
-    "id": "53fcb85950d5",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYX2FzbGI0dXpDTVhkeFNJdEhMa2J3Uk5ZM0hYV0xUd1ozbldMaVkwX1RWNVdKR2FLR3VNaGx6THprbkFvSDM5R2pka0V6VFZlYmlyRjFn?oc=5\n慢性腎臓病やネフローゼ症候群など恐ろしい病気に取り組む腎臓の名医がいる病院を紹介しようという。\n「避けられぬものは、耐えることを学ばねばならぬ。」\n『エセー III.13「経験について」』",
-    "theme": "medecine",
-    "score": 10,
-    "source": "Google News 健康",
-    "source_title": "慢性腎臓病、ネフローゼ症候群、糸球体腎炎…実はコワい病気に取り組む「腎臓の名医」がいる病院を紹介しよう - 現代ビジネス",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYX2FzbGI0dXpDTVhkeFNJdEhMa2J3Uk5ZM0hYV0xUd1ozbldMaVkwX1RWNVdKR2FLR3VNaGx6THprbkFvSDM5R2pka0V6VFZlYmlyRjFn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "savoir",
-      "profit"
-    ],
-    "quote_id": "III.13m",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T16:18:24.703301+00:00",
-    "publish_at": "2026-12-03T01:17:00+00:00",
-    "timestamp": "2026-12-03T01:17:00+00:00"
-  },
-  {
-    "id": "9701a147a329",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52Xy1jT0kzR292c1pNX0JSVjgySnRnaDlaSllkSENlTHhGMTc3aDlPbjZzUmtUNlNwMUFkOWI1MF81Yk4tY3p2LUdoZEwxN1NXMzZxaDQ4VkR4dUIyamdFUVVtRVZiTHpjUFl4cjdKaTF6TlpDR29CWnZFX2hTd28?oc=5\nマンジャロ無許可販売の疑いで逮捕された七崎由紀乃容疑者について、関係者が『ホス狂い』という素顔を明かし、警察も介入した金銭トラブルがあった。\n「我々は皆つぎはぎでできている。その組み立てはまことに不定形でまちまちだから、どの切れ端も、どの瞬間も、それぞれ勝手に振る舞う。」\n『エセー II.1「我々の行為の一貫しなさについて」』",
-    "theme": "lois",
-    "score": 11,
-    "source": "Google News 国内",
-    "source_title": "「マスク越しでもわかる」強烈なにおい》マンジャロ無許可販売の疑いで逮捕の七崎由紀乃容疑者（40）関係者が明かした“ホス狂い”の素顔と警察も介入した金銭トラブル（NEWSポストセブン - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52Xy1jT0kzR292c1pNX0JSVjgySnRnaDlaSllkSENlTHhGMTc3aDlPbjZzUmtUNlNwMUFkOWI1MF81Yk4tY3p2LUdoZEwxN1NXMzZxaDQ4VkR4dUIyamdFUVVtRVZiTHpjUFl4cjdKaTF6TlpDR29CWnZFX2hTd28?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "medecine",
-      "profit"
-    ],
-    "quote_id": "II.1a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T16:12:59.454394+00:00",
-    "publish_at": "2026-12-02T22:17:00+00:00",
-    "timestamp": "2026-12-02T22:17:00+00:00"
-  },
-  {
-    "id": "b87ae8baecda",
-    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96QkkwN3Axc0NzSXJENFcxV1FTQnlfYTJpOUxyNUxNSGc4N29jaXhLclF4aHdtNXVDLTVrWVYxRnhVVkdsSkpCWHVFV2NLZVdqeWF5c1hLeW8yeHc?oc=5\n国は今、同調圧力という日本人の弱点を、日本経済復活の逆転の武器として推すという。\n「軽んじられた型がしばしば再び重んじられ、それがまたすぐに軽んじられるのは避けられない。同じ判断が十五年か二十年のうちに、異なるどころか正反対の意見を二つ三つと取る。信じがたいほどの移り気と軽はずみである。」\n『エセー I.49「古い慣習について」』",
-    "theme": "coutume",
-    "score": 0,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "「なぜ今、国はここまでNISAを推すのか？」日本人の弱点と思われていた〈同調圧力〉が日本経済復活の“逆転の武器”になるワケ - ゴールドオンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96QkkwN3Axc0NzSXJENFcxV1FTQnlfYTJpOUxyNUxNSGc4N29jaXhLclF4aHdtNXVDLTVrWVYxRnhVVkdsSkpCWHVFV2NLZVdqeWF5c1hLeW8yeHc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "coutume"
-    ],
-    "quote_id": "I.49",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T19:40:05.504185+00:00",
-    "publish_at": "2026-12-02T19:17:00+00:00",
-    "timestamp": "2026-12-02T19:17:00+00:00"
   }
 ]
