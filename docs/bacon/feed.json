@@ -1,5 +1,70 @@
 [
   {
+    "id": "4305f59419d1",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwaC1OZ1RaekJWd2RfU0Zqb0xYUzJpNFk1cnNpSy1ITWh2NWFqdWplVDlWT2xMSHFTRXBwUVl5OTdCbTh5ZkExNE1LOU1tS1E?oc=5\n政府広報が予算上限1億円超えの陰謀論系YouTuberナオキマンを起用した広告の掲出先と期間について担当者が答えた。\n「権威の悪徳は、主に四つである。遅延、腐敗、粗暴、そして流されやすさである。」\n『随筆集』第11篇「高い地位について」",
+    "original": "The vices of authority are chiefly four: delays, corruption, roughness, and facility.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 8,
+    "source": "Google News 偽情報・言説",
+    "source_title": "《予算上限は1億円超え》政府広報が陰謀論系YouTuber・ナオキマン起用した広告はいったいどこに？担当者が答えた掲出先とその期間 - 週刊女性PRIME",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwaC1OZ1RaekJWd2RfU0Zqb0xYUzJpNFk1cnNpSy1ITWh2NWFqdWplVDlWT2xMSHFTRXBwUVl5OTdCbTh5ZkExNE1LOU1tS1E?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E11b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T02:50:34.042282+00:00",
+    "publish_at": "2026-12-07T02:17:00+00:00",
+    "timestamp": "2026-12-07T02:17:00+00:00"
+  },
+  {
+    "id": "4536d641ae9d",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16WW5wRnZrUDNidUhFT291NG9GbmdKcnNFOXROaDI1ZlFCSmlrdFdtX25xQnJyVDB3eDg0ZERwSlVsb3pRWk05dWRqOXhKYlliM0NFRTItN0hFRjc2T2s1cTRTaHJreXNXUjJMazVXT1NZWF8wR2c?oc=5\n政府広報が陰謀論系のユーチューバーを起用する前に、高校の公民教科書を一度読むことをお勧めした。\n「助言者が言葉を濁すとき、書物は率直に語る。」\n『随筆集』第20篇「助言について」",
+    "original": "… books will speak plain, when counsellors blanch.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 8,
+    "source": "Google News 偽情報・言説",
+    "source_title": "政府広報は陰謀論系ユーチューバー起用の前に高校公民教科書の一読をお勧めします 教科書はこう書いている - 産経ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16WW5wRnZrUDNidUhFT291NG9GbmdKcnNFOXROaDI1ZlFCSmlrdFdtX25xQnJyVDB3eDg0ZERwSlVsb3pRWk05dWRqOXhKYlliM0NFRTItN0hFRjc2T2s1cTRTaHJreXNXUjJMazVXT1NZWF8wR2c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama",
+      "studium"
+    ],
+    "quote_id": "E20b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T02:22:48.386634+00:00",
+    "publish_at": "2026-12-06T23:17:00+00:00",
+    "timestamp": "2026-12-06T23:17:00+00:00"
+  },
+  {
+    "id": "cdb8033b5676",
+    "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wZDRKYXBobDBtRlJTblVjQ1ZVSWhjQjlJVHBNenc5aHlobHluVV9IbkVUMnJma0I2d05ibEpzbnJhNkx6bjdJLVI2c3MwZWthQ201VnN6WFZkTEhqV1B3bnBHZ2ZNZHZNcjRTeEZ0aW8?oc=5\nデイリー新潮は「『R-1』『iMUSE』は本当に効果がある？ 専門家は『根拠となる論文に不備がある』 『プラズマ乳酸菌を取った子供の方が欠席数が多い』というデータも（2ページ目）」と報じた。\n「否定的な事例よりも肯定的な事例によっていっそう動かされ、かき立てられること、これは人間の知性に固有の、絶えることのない誤りである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム46",
+    "original": "… is tamen humano intellectui error est proprius et perpetuus, ut magis moveatur et excitetur affirmativis, quam negativis …",
+    "original_lang": "la",
+    "theme": "theatri",
+    "score": 10,
+    "source": "Google News 検索 医療",
+    "source_title": "「R-1」「iMUSE」は本当に効果がある？ 専門家は「根拠となる論文に不備がある」 「プラズマ乳酸菌を取った子供の方が欠席数が多い」というデータも（2ページ目） - デイリー新潮",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wZDRKYXBobDBtRlJTblVjQ1ZVSWhjQjlJVHBNenc5aHlobHluVV9IbkVUMnJma0I2d05ibEpzbnJhNkx6bjdJLVI2c3MwZWthQ201VnN6WFZkTEhqV1B3bnBHZ2ZNZHZNcjRTeEZ0aW8?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "theatri",
+      "experientia",
+      "studium"
+    ],
+    "quote_id": "NO1.46c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T02:08:47.081527+00:00",
+    "publish_at": "2026-12-06T20:17:00+00:00",
+    "timestamp": "2026-12-06T20:17:00+00:00"
+  },
+  {
     "id": "365be212955a",
     "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82S0JsUktnMk5NUWdNSHhQNXhGdzJrOU9TQ0R3a1JaZGF4aDdHMnluc0N1d2M4M2xuWmxyNjVVWWhFdnVzb1Q1TEl6REFidzlwMlVhdHN3?oc=5\n文化放送は「政府広報に陰謀論系YouTuber起用 その狙いと問題点とは」と報じた。\n「人間の知性は、その性質から、事物のうちに実際に見出す以上の秩序と均整を、たやすく想定してしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム45",
     "original": "Intellectus humanus ex proprietate sua facile supponit majorem ordinem et aequalitatem in rebus, quam invenit …",
@@ -738,66 +803,5 @@
     "generated_at": "2026-12-01T20:11:39.717365+00:00",
     "publish_at": "2026-12-02T11:17:00+00:00",
     "timestamp": "2026-12-02T11:17:00+00:00"
-  },
-  {
-    "id": "7f4156613b22",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xNFU4UGhsdGE4YWZiUVNKelpNSHJqY25LWkxYZGY3eVRVNEtiMGQ2OXp6V0tRNFMyOVMxS0NiTXlJNF9vUTRCRVBUS3BhX1RxeGJ3YllvY1hqTkFpa1p3?oc=5\n謝罪したのにまだ叩かれる状況にある鉄道系YouTuber『スーツさん』の動画削除騒動で、SNSのあり方が問われているという。\n「言葉はまさしく知性に暴力を加え、すべてをかき乱し、人々を空しく果てしない論争と作り話へと導く。」\n『ノヴム・オルガヌム』第1巻 アフォリズム43",
-    "original": "Sed verba plane vim faciunt intellectui, et omnia turbant; et homines ad inanes et innumeras controversias et commenta deducunt.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News SNS・報道",
-    "source_title": "謝罪したのにまだ叩く？登録者127万人の鉄道系YouTuberスーツさんの動画削除・炎上騒動に見るSNSのあり方 - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xNFU4UGhsdGE4YWZiUVNKelpNSHJqY25LWkxYZGY3eVRVNEtiMGQ2OXp6V0tRNFMyOVMxS0NiTXlJNF9vUTRCRVBUS3BhX1RxeGJ3YllvY1hqTkFpa1p3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "NO1.43b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T19:59:40.694566+00:00",
-    "publish_at": "2026-12-02T08:17:00+00:00",
-    "timestamp": "2026-12-02T08:17:00+00:00"
-  },
-  {
-    "id": "1afed6bc0561",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFRVUHpOd3dNQnp6bWQwRnhzOWV1Q1c3YnpCUUlRclZwcnhwYW0wdUpzbUZoUzZOVkp4QnhLSTlxVXBHb21fWmNMcjQ2ZVJLUG50bXphZXJrbERtdFMtX2ZzWV9zWjh3NE1fRWg0QXh6TUd2X3p0T01OOW9hYkxNNi1xMUlJbUE?oc=5\n조선일보は「ディープフェイク広告詐欺からチ・チャンウク×キム・ジウォン偽熱愛説まで…AIの逆襲」と報じた。\n「空言を弄し空想にふける人々にも事欠かなかった。彼らは、一部は信じやすさから、一部は欺きから、人類を約束で押しつぶしてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム87",
-    "original": "Neque enim defuerunt homines vaniloqui et phantastici, qui partim ex credulitate, partim ex impostura, genus humanum promissis onerarunt …",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "ディープフェイク広告詐欺からチ・チャンウク×キム・ジウォン偽熱愛説まで…AIの逆襲 - 조선일보",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFRVUHpOd3dNQnp6bWQwRnhzOWV1Q1c3YnpCUUlRclZwcnhwYW0wdUpzbUZoUzZOVkp4QnhLSTlxVXBHb21fWmNMcjQ2ZVJLUG50bXphZXJrbERtdFMtX2ZzWV9zWjh3NE1fRWg0QXh6TUd2X3p0T01OOW9hYkxNNi1xMUlJbUE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "NO1.87",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T19:31:47.707472+00:00",
-    "publish_at": "2026-12-02T05:17:00+00:00",
-    "timestamp": "2026-12-02T05:17:00+00:00"
-  },
-  {
-    "id": "3490b386ab89",
-    "text": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nd195LU5OUTlyMWotM3ZTZmdNdXpzdVozRmhBTUJGejRKZW1OTVBGR2dZMURPbWtQUENGVmFfNjdrWU52c3o4Zg?oc=5\nemogramは「NHK朝ドラ『ブラッサム』（46）103年前のデマ、現代にも通じる恐怖」と報じた。\n「人間の知性は、ひとたび気に入ったもの(受け容れられ信じられているから、あるいは心地よいから)に、ほかのすべてを引き寄せ、それを支持し一致させようとする。」\n『ノヴム・オルガヌム』第1巻 アフォリズム46",
-    "original": "Intellectus humanus in iis quae semel placuerunt (aut quia recepta sunt et credita, aut quia delectant), alia etiam omnia trahit ad suffragationem et consensum cum illis …",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 8,
-    "source": "Google News 偽情報・言説",
-    "source_title": "NHK朝ドラ『ブラッサム』（46）103年前のデマ、現代にも通じる恐怖 - emogram",
-    "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nd195LU5OUTlyMWotM3ZTZmdNdXpzdVozRmhBTUJGejRKZW1OTVBGR2dZMURPbWtQUENGVmFfNjdrWU52c3o4Zg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio"
-    ],
-    "quote_id": "NO1.46a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T03:56:49.374662+00:00",
-    "publish_at": "2026-12-02T02:17:00+00:00",
-    "timestamp": "2026-12-02T02:17:00+00:00"
   }
 ]
