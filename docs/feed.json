@@ -1,5 +1,63 @@
 [
   {
+    "id": "52e99b8bd75e",
+    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16S3dvWGU1Xy13eERycFNTRHNJQzRtai11RGg4MVpWYi1pNkZibllNN1QwRHlQbHZiTHlpTjZqenhtdEYybGhyeUZLWFp0U2lKQ1AwZFl6TlBJWktKeVE?oc=5\n首相は消費減税に伴う影響はないとして、参院特別委において防衛費に関する詰めの作業を加速させているという。\n「新旧を問わず、あらゆる国家の主たる土台は、良き法と良き軍備である。」\n『君主論 cap.XII』",
+    "theme": "armi_proprie",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "消費減税 国防影響せず 首相 参院特別委で 防衛費 詰めの作業加速 - 沖縄タイムス社",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16S3dvWGU1Xy13eERycFNTRHNJQzRtai11RGg4MVpWYi1pNkZibllNN1QwRHlQbHZiTHlpTjZqenhtdEYybGhyeUZLWFp0U2lKQ1AwZFl6TlBJWktKeVE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "armi_proprie"
+    ],
+    "quote_id": "P12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T23:35:32.537152+00:00",
+    "publish_at": "2026-12-08T15:17:00+00:00",
+    "timestamp": "2026-12-08T15:17:00+00:00"
+  },
+  {
+    "id": "38cf57eae6d0",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVVheW1OMWFrelBpTWwybG9qNlJkWjI0cDhsYXJybkE1UnJEMWRCTG84MGtvN0xkR2VydVFMZGdrQ0Q5SmpxQVVReVNZZlRXb1F1TjFVX0x4RlZib0VlZGJkQ25IeGRPU243bGdEOVd1c1U0Nm8wYmxGRWx1Y0NncEhkakNRdEExUVlBN1JR?oc=5\nロシア国内から『北朝鮮空軍の攻撃機をウクライナに投入しよう』という提案が出されたという。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "「北朝鮮空軍の攻撃機をウクライナに投入しよう」ロシア国内から提案(高英起)へのコメント - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVVheW1OMWFrelBpTWwybG9qNlJkWjI0cDhsYXJybkE1UnJEMWRCTG84MGtvN0xkR2VydVFMZGdrQ0Q5SmpxQVVReVNZZlRXb1F1TjFVX0x4RlZib0VlZGJkQ25IeGRPU243bGdEOVd1c1U0Nm8wYmxGRWx1Y0NncEhkakNRdEExUVlBN1JR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T23:00:38.860973+00:00",
+    "publish_at": "2026-12-08T12:17:00+00:00",
+    "timestamp": "2026-12-08T12:17:00+00:00"
+  },
+  {
+    "id": "cc16250ea0c9",
+    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5X3EzWlJXaW1pbDZxZUd6QWtsVGh6VkIzTHEzSzFBTXRGN1hqZWNDcTcxTUd5MWwtTVVpLTNTOVI2dFotLTZzdU1zLS16SFpzcHFFSE5feHVLT0hlZE50TDEtdFc?oc=5\nロシアの攻撃が欧州諸国に拡大する可能性があり、日本語の怪文書が話題を呼び、米政権内で和平交渉について意見が分かれている。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシアの攻撃が欧州諸国に拡大？ 日本語の“怪文書”に波紋も 米政権内は和平交渉で食い違い - Infoseek",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5X3EzWlJXaW1pbDZxZUd6QWtsVGh6VkIzTHEzSzFBTXRGN1hqZWNDcTcxTUd5MWwtTVVpLTNTOVI2dFotLTZzdU1zLS16SFpzcHFFSE5feHVLT0hlZE50TDEtdFc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D1.46",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T22:53:44.619480+00:00",
+    "publish_at": "2026-12-08T09:17:00+00:00",
+    "timestamp": "2026-12-08T09:17:00+00:00"
+  },
+  {
     "id": "274de2b834e4",
     "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3p0eUt4akcweTB5djRENzZjQTZWaVctZ2ZYakpXdGRob2hTdU41Smt5alpmcVlTdzNidEtfUVNpdW0zckVDaE9GdkVTUU5iMjJ6c0ZBUjRQdWNldzJwcGZEdENTa0RNYnNwWUR2RGJScmlMc2ZYRFoyM2xNQlpVMkJrN3RIQQ?oc=5\nロシアは国境付近で軍事施設の急拡張を進め、衛星画像でもその状況が確認できているという。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
     "theme": "guerra",
@@ -658,109 +716,5 @@
     "generated_at": "2026-12-04T08:47:35.240841+00:00",
     "publish_at": "2026-12-04T08:47:35.240841+00:00",
     "timestamp": "2026-12-04T08:47:35.240841+00:00"
-  },
-  {
-    "id": "6138a212c555",
-    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XLWFzYlZlQzhNRk9SQWFLZUtqX21pUnBmTWI3NVhaOEg0MGc0YnRYRndDdUdNZzAwOURuWFlzQmUwbFIzT3o2SkxmcThlaWNsVWpSSUFqVFcyMVB3VTlVdHoxdEdVbWF5ZHBmRlFxX3cxN3pu?oc=5\nハマスが攻撃前に『地震を起こすことになる』と警告し、それをイスラエル側に伝達したという証言が3年前の奇襲をめぐり出たが、ネタニヤフ首相は強く否定している。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 9,
-    "source": "Google News 検索 中東",
-    "source_title": "「地震を起こすことになる」攻撃前にハマスの警告をイスラエル側へ伝達 3年前の奇襲めぐり新証言 ネタニヤフ首相は強く否定も問われる責任 - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XLWFzYlZlQzhNRk9SQWFLZUtqX21pUnBmTWI3NVhaOEg0MGc0YnRYRndDdUdNZzAwOURuWFlzQmUwbFIzT3o2SkxmcThlaWNsVWpSSUFqVFcyMVB3VTlVdHoxdEdVbWF5ZHBmRlFxX3cxN3pu?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore"
-    ],
-    "quote_id": "AG3",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T14:10:04.738309+00:00",
-    "publish_at": "2026-12-03T21:17:00+00:00",
-    "timestamp": "2026-12-03T21:17:00+00:00"
-  },
-  {
-    "id": "b5e0751b118d",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01aVo2UEs0Qi1tTHRJTC0tcWJrOGtQenFROWZiRmxndU9UWEhwN1c0RWFKRWFaTHVONXRLQkpGd2p2X3VQN29xbVNfQnVzWHJKOGVmUWpfSldndGFlMDNRLWx3?oc=5\nトランプ氏はヘグセス国防長官の後任人事を相談するかどうか、与野党からイラン軍事作戦の責任を問われているという。\n「君主の頭脳について最初に下される推量は、その周りにいる人間を見ることによってなされる。」\n『君主論 cap.XXII』",
-    "theme": "guerra",
-    "score": 9,
-    "source": "Google News 国際(World)",
-    "source_title": "トランプ氏、ヘグセス国防長官の後任人事を相談か…与野党から「イラン軍事作戦」責任問う声 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01aVo2UEs0Qi1tTHRJTC0tcWJrOGtQenFROWZiRmxndU9UWEhwN1c0RWFKRWFaTHVONXRLQkpGd2p2X3VQN29xbVNfQnVzWHJKOGVmUWpfSldndGFlMDNRLWx3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia",
-      "consiglio",
-      "armi_proprie"
-    ],
-    "quote_id": "P22",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T14:07:51.150743+00:00",
-    "publish_at": "2026-12-03T18:17:00+00:00",
-    "timestamp": "2026-12-03T18:17:00+00:00"
-  },
-  {
-    "id": "43fedb494b92",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03Njg4S2I4eFB5Nm5HdS1abnRYMU1BeUQ3azRyanRZTk1ZOTRVelFLNjlJXzFDaUh4dl9IeVBEOWxjcjZwUGJDQ1ZvblRvM2NwNmNCWXRsMkVtdEJSaWpsYW5BZ1F3NnZTeWhSZG44VGxhNERYbmFmRTcxdVllZk0?oc=5\nデンマーク首相は、フランス大統領と核抑止の意向表明書を署名する方針を示したという。\n「愛されるより恐れられる方が、はるかに安全である。両者を同時に得られぬのであれば。」\n『君主論 cap.XVII』",
-    "theme": "paura_amore",
-    "score": 10,
-    "source": "Google News 検索 安全保障",
-    "source_title": "デンマーク首相、仏大統領と核抑止の意向表明書に署名へ - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03Njg4S2I4eFB5Nm5HdS1abnRYMU1BeUQ3azRyanRZTk1ZOTRVelFLNjlJXzFDaUh4dl9IeVBEOWxjcjZwUGJDQ1ZvblRvM2NwNmNCWXRsMkVtdEJSaWpsYW5BZ1F3NnZTeWhSZG44VGxhNERYbmFmRTcxdVllZk0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "paura_amore"
-    ],
-    "quote_id": "PA1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T13:54:20.732657+00:00",
-    "publish_at": "2026-12-03T15:17:00+00:00",
-    "timestamp": "2026-12-03T15:17:00+00:00"
-  },
-  {
-    "id": "fa4c3f7d3c73",
-    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vZ0E1bE9HYjFzdGx4WmlQRlNBMzM2aGVzMlJQc2h2TWJ3dWs4YUtMay10amhjeFFIVkx1YkJ6bFZIUkh5RUZCczZodDFGTzQyOUJfblFBOGFGY2ZBdnFCc9IBZkFVX3lxTE5LeXdnalVieVduYi1EOURUNVdqRlBic0NqYmU0N05QaFp4dFdJVnUwcldFUVRHTXBXNEVZTWtvV3Q2Rm9RS2hDMjZxRDBnakxoUDVDaTdhS1cxSnNRZVdhZEthanFfZw?oc=5\nルビオ米国務長官はウクライナでの戦争が他国に波及する危険性を警告した。\n「追従から身を守るには、真実を語っても汝の機嫌を損ねぬと、人々に分からせるほかに道はない。」\n『君主論 cap.XXIII』",
-    "theme": "guerra",
-    "score": 15,
-    "source": "Google News 国際(World)",
-    "source_title": "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告 - BBC",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vZ0E1bE9HYjFzdGx4WmlQRlNBMzM2aGVzMlJQc2h2TWJ3dWs4YUtMay10amhjeFFIVkx1YkJ6bFZIUkh5RUZCczZodDFGTzQyOUJfblFBOGFGY2ZBdnFCc9IBZkFVX3lxTE5LeXdnalVieVduYi1EOURUNVdqRlBic0NqYmU0N05QaFp4dFdJVnUwcldFUVRHTXBXNEVZTWtvV3Q2Rm9RS2hDMjZxRDBnakxoUDVDaTdhS1cxSnNRZVdhZEthanFfZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "alleanze_dipendenza",
-      "inganno_simulazione",
-      "economia",
-      "consiglio"
-    ],
-    "quote_id": "P23a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T13:31:39.270990+00:00",
-    "publish_at": "2026-12-03T13:31:39.270990+00:00",
-    "timestamp": "2026-12-03T13:31:39.270990+00:00"
-  },
-  {
-    "id": "2dd6871ede46",
-    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15MnB3WXFFWDViYnhvQzdPX1RhZ1BoWVZuQkJ2a2Z3UTYwaE1IT2NxZkpnbUxNbE1fMlV5a0JmeUczMkxnWXFXeVdmb05Ub28t?oc=5\nウクライナはバルト海への攻撃を行い、ロシアの船を標的として沿岸国に懸念を招いているという。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "バルト海攻撃に沿岸国懸念 ウクライナ、ロシア船を標的 - 日本海新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15MnB3WXFFWDViYnhvQzdPX1RhZ1BoWVZuQkJ2a2Z3UTYwaE1IT2NxZkpnbUxNbE1fMlV5a0JmeUczMkxnWXFXeVdmb05Ub28t?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG7",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T12:25:38.064585+00:00",
-    "publish_at": "2026-12-02T21:17:00+00:00",
-    "timestamp": "2026-12-02T21:17:00+00:00"
   }
 ]
