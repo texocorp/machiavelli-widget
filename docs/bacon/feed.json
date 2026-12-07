@@ -1,5 +1,92 @@
 [
   {
+    "id": "7547a0be045a",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRklOZDFGR19UQ2JUSGV0eU9MVUhIVWNGNnFGaGNjUkJiY1NubXQzYUQweUpXUDhzUFpNSzZsWldLM0tGblpjWEctS0R1UkMxLTVJVWpBVTUyOUswOXpBX0o4V1JPckJxcXByaFRGX2xLSExHZTdZVHRiSzJaZEZFVU5CTXo2dHB4?oc=5\nYahoo!ニュースは「『AIが論文を書きAIが審査する混沌』成田悠輔が懸念した未来に、マルクス・ガブリエルが“楽観的”でいられる根拠」と報じた。\n「真理は、移ろいやすいある時代の幸運にではなく、永遠なる自然と経験の光に求められねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム56",
+    "original": "… veritas autem non a felicitate temporis alicujus, quae res varia est; sed a lumine naturae et experientiae, quod aeternum est, petenda est.",
+    "original_lang": "la",
+    "theme": "experientia",
+    "score": 11,
+    "source": "Google News 科学",
+    "source_title": "「AIが論文を書きAIが審査する混沌」成田悠輔が懸念した未来に、マルクス・ガブリエルが“楽観的”でいられる根拠 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRklOZDFGR19UQ2JUSGV0eU9MVUhIVWNGNnFGaGNjUkJiY1NubXQzYUQweUpXUDhzUFpNSzZsWldLM0tGblpjWEctS0R1UkMxLTVJVWpBVTUyOUswOXpBX0o4V1JPckJxcXByaFRGX2xLSExHZTdZVHRiSzJaZEZFVU5CTXo2dHB4?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "experientia",
+      "potentia",
+      "studium",
+      "tribus"
+    ],
+    "quote_id": "NO1.56b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T12:19:45.971851+00:00",
+    "publish_at": "2026-12-08T11:17:00+00:00",
+    "timestamp": "2026-12-08T11:17:00+00:00"
+  },
+  {
+    "id": "4089c14b7b51",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Ykk2dU5FT2pMOW1KUFQyZWlhMTNyekpyT05DS3ZzeElrdFFCZTNJR2NhbXRkQjZ2dTdXNVVmbjQzam9RS1NhUjRhVDdJUmZRSjAyUUo3T2RaWHRXZmdR?oc=5\nライブドアニュースは「『東日本大震災を“人工地震”としたことも』 なぜ官邸は陰謀論者を起用した？ 広報官は過去にも炎上」と報じた。\n「迷信の主人は民衆であり、あらゆる迷信において、賢者が愚者に従う。」\n『随筆集』第17篇「迷信について」",
+    "original": "The master of superstition, is the people; and in all superstition, wise men follow fools …",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "「東日本大震災を“人工地震”としたことも」 なぜ官邸は陰謀論者を起用した？ 広報官は過去にも炎上 - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Ykk2dU5FT2pMOW1KUFQyZWlhMTNyekpyT05DS3ZzeElrdFFCZTNJR2NhbXRkQjZ2dTdXNVVmbjQzam9RS1NhUjRhVDdJUmZRSjAyUUo3T2RaWHRXZmdR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E17b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T12:12:31.941661+00:00",
+    "publish_at": "2026-12-08T08:17:00+00:00",
+    "timestamp": "2026-12-08T08:17:00+00:00"
+  },
+  {
+    "id": "559c9ac50325",
+    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CUXNMVlBXdG5LX2VqeDFnY0JqTmN5YXc2UE5XNUs5UWJPdURtWDNFSG1paTd0Vm9RdmtON2RoOGI4UEtXLUV6YXpFMVlZLTdNQmxvc2dyWEVSUQ?oc=5\nnoteは「『どこが差別的なんですか？』『ファクトだと思います。』と開き直った、小池都知事発言のデマ部分を徹底検証。｜木村知」と報じた。\n「ところが学者たちは、まことに怠惰で安易にも、経験についての噂、いわばその風評やそよ風を、自説を打ち立て裏づけるために取り込み、しかもそれに正規の証言の重みを与えてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム98",
+    "original": "Sed contra homines docti (supini sane et faciles) rumores quosdam experientiae, et quasi famas et auras ejus, ad philosophiam suam vel constituendam vel confirmandam exceperunt, atque illis nihilominus pondus legitimi testimonii attribuerunt.",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "「どこが差別的なんですか？」「ファクトだと思います。」と開き直った、小池都知事発言のデマ部分を徹底検証。｜木村知 - note",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CUXNMVlBXdG5LX2VqeDFnY0JqTmN5YXc2UE5XNUs5UWJPdURtWDNFSG1paTd0Vm9RdmtON2RoOGI4UEtXLUV6YXpFMVlZLTdNQmxvc2dyWEVSUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fori",
+      "experientia"
+    ],
+    "quote_id": "NO1.98",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T12:06:13.737484+00:00",
+    "publish_at": "2026-12-08T05:17:00+00:00",
+    "timestamp": "2026-12-08T05:17:00+00:00"
+  },
+  {
+    "id": "e17ce37fd443",
+    "text": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BZWt2VHBNNzJEcV8tRWxDSHhYLTFyZFBsbE5PSWFaZHk3amx0NVZwODVyM01NMTU1MEtveDd2Q3k4b1NYb1dlUVIwZ3EyZGMxMFNqcy14elJPRi10aHFOclBheWRDX01aTlBFMl84dkJkajjSAXhBVV95cUxQc1BzS3BlbkQ1NjBXek0wenBsR21zTjRmTVUtR0RKMFBteEpwRHc5ZllPQV83VmNxNGVodEZxa0hGNkVzSlJyeXVrUjdmc2I3OG4wZmMtMzlqRGpRTjdsY2luQ3c5aUJsbmg0OUhaeDNMS3VHRGhITkc?oc=5\nEUが性的なAIディープフェイクの禁止令を発効させ、米IT大手に対して情報提供を求めた。\n「ある人々はひどく秘密主義で、自分の品物を薄暗い明かりの下でしか見せず、いつも何かを隠し持っているように見せかける。」\n『随筆集』第26篇「賢く見えることについて」",
+    "original": "Some are so close and reserved, as they will not show their wares, but by a dark light; and seem always to keep back somewhat …",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "EU、性的なAIディープフェイク禁止令が発効　米IT大手に情報提供要求 - Infoseek",
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BZWt2VHBNNzJEcV8tRWxDSHhYLTFyZFBsbE5PSWFaZHk3amx0NVZwODVyM01NMTU1MEtveDd2Q3k4b1NYb1dlUVIwZ3EyZGMxMFNqcy14elJPRi10aHFOclBheWRDX01aTlBFMl84dkJkajjSAXhBVV95cUxQc1BzS3BlbkQ1NjBXek0wenBsR21zTjRmTVUtR0RKMFBteEpwRHc5ZllPQV83VmNxNGVodEZxa0hGNkVzSlJyeXVrUjdmc2I3OG4wZmMtMzlqRGpRTjdsY2luQ3c5aUJsbmg0OUhaeDNMS3VHRGhITkc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "E26b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T11:53:32.267235+00:00",
+    "publish_at": "2026-12-08T02:17:00+00:00",
+    "timestamp": "2026-12-08T02:17:00+00:00"
+  },
+  {
     "id": "93b5f5cc06f3",
     "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04NlF1clMyNzc1a0ZFNHc4VW1SMk1iRk9jNnlWVk84TXNjSVdKbG4xeVBPNFFwSkhsUHU0UWdWd3c2V0dLRHhlMjRpMWpwZnFvWnhDWFVNbkk3djNpWUZSN2NfcS1KNkdYYWJJ?oc=5\nBBSSが、AIを活用したSNS誹謗中傷対策・分析サービスを提供開始したという。\n「素手も、放任された知性も、大したことはできない。事は道具と補助によって成し遂げられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム2",
     "original": "Nec manus nuda, nec intellectus sibi permissus, multum valet; instrumentis et auxiliis res perficitur …",
@@ -714,91 +801,5 @@
     "generated_at": "2026-12-03T18:56:56.680740+00:00",
     "publish_at": "2026-12-03T20:17:00+00:00",
     "timestamp": "2026-12-03T20:17:00+00:00"
-  },
-  {
-    "id": "b3ebcbbf2086",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnOFJnU2hmb09NMkNBNWxweWFsZkpUVUZ1ZTYza21ncC1HR2MxRm1nQml6S3FMNWFGc1g3Ui01SVNBTWI5LXJLTG9MWDFKYlBxanY4V1NTcHVJS0lwclViZDlyUUs3amh3?oc=5\nSeo MinsukさんらがFrontria AIの偽情報ハッカソンで優勝した。\n「しるしの中で、果実から取るしるしほど確かで高貴なものはない。果実と生み出された成果こそが、学説の真実の保証人のようなものだからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム73",
-    "original": "Inter signa, nullum magis certum aut nobile est, quam quod ex fructibus. Fructus enim et opera inventa pro veritate philosophiarum velut sponsores et fidejussores sunt.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "Seo MinsukさんらがFrontria AI・偽情報ハッカソンにて優勝 ｜明治大学 - Meiji NOW",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnOFJnU2hmb09NMkNBNWxweWFsZkpUVUZ1ZTYza21ncC1HR2MxRm1nQml6S3FMNWFGc1g3Ui01SVNBTWI5LXJLTG9MWDFKYlBxanY4V1NTcHVJS0lwclViZDlyUUs3amh3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia",
-      "studium"
-    ],
-    "quote_id": "NO1.73",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T18:34:17.655278+00:00",
-    "publish_at": "2026-12-03T18:34:17.655278+00:00",
-    "timestamp": "2026-12-03T18:34:17.655278+00:00"
-  },
-  {
-    "id": "acd1715dc9a1",
-    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UdFlNWUJtQmZWZVJNRU1Ra0FqSkh3NTVQNVUxeVk4NGlRTVh1eFNiRXc1RmdaQUdTcnB4ay1xbVNMOExwX1VrenNEcWdoTDRkaTZ6Uw?oc=5\nCNNは「オックスフォード大が選んだ『今年の言葉』は『スロパガンダ』、AI生成の政治的誤情報」と報じた。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
-    "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "オックスフォード大が選んだ「今年の言葉」は「スロパガンダ」、AI生成の政治的誤情報 - CNN",
-    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UdFlNWUJtQmZWZVJNRU1Ra0FqSkh3NTVQNVUxeVk4NGlRTVh1eFNiRXc1RmdaQUdTcnB4ay1xbVNMOExwX1VrenNEcWdoTDRkaTZ6Uw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fori",
-      "potentia"
-    ],
-    "quote_id": "E1b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T17:39:42.517575+00:00",
-    "publish_at": "2026-12-03T14:17:00+00:00",
-    "timestamp": "2026-12-03T14:17:00+00:00"
-  },
-  {
-    "id": "0b2f7633aa07",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wdW41Z0NscldRdU5HZmtTckw4a1FLTzNlRExfTUlrdWttdXVhWVlHbjRWZURhTWxtN2tNT0M5ZWVQSzgtQzZZc0Rka3dhS1BTTUNJRjB1TTBUSkhtczZtVkU1TjN1b0VWcDFoVlcxNy1kWFZRZ29XU004REs2QU0?oc=5\n木原官房長官が座る直前に『陰謀論系YouTuber！』というヤジが飛び交い、世論誘導や予算問題も議論の的となったという。\n「人間の本性には、概して賢者よりも愚者の部分が多い。それゆえ人の心の愚かな部分をとらえる能力こそ、最も強力なのである。」\n『随筆集』第12篇「大胆について」",
-    "original": "There is in human nature generally, more of the fool than of the wise; and therefore those faculties, by which the foolish part of men's minds is taken, are most potent.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "木原官房長官が座る直前に「陰謀論系YouTuber！」とヤジ 世論誘導や予算も論点に（ABEMA TIMES） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wdW41Z0NscldRdU5HZmtTckw4a1FLTzNlRExfTUlrdWttdXVhWVlHbjRWZURhTWxtN2tNT0M5ZWVQSzgtQzZZc0Rka3dhS1BTTUNJRjB1TTBUSkhtczZtVkU1TjN1b0VWcDFoVlcxNy1kWFZRZ29XU004REs2QU0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E12a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T17:28:40.338721+00:00",
-    "publish_at": "2026-12-03T11:17:00+00:00",
-    "timestamp": "2026-12-03T11:17:00+00:00"
-  },
-  {
-    "id": "fadcc41d89d8",
-    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkczOVd3cld1RWhkd2YwNU1LLW5aS3ZUSXVnMzNyTUd2WXUyZEMxREYySkhLWVRzcTZSYnRhcHJsdnB5aU9CRFpsMVZvNDZIaGxKbG5xSjdXZWJoVjM1dlhjRERnZmk1T3FRWUdMUXpaQWtTLURhaWNURDJNUjNlcWdqdUpXeHcxOU5RNg?oc=5\n立民の小西氏は政府広報への起用を『露骨な世論誘導』と批判し、木原長官が反論しているという。\n「風評の力は大きく、それが大きな役割を果たさなかった大事業はほとんどない。」\n『随筆集』断章「風評について」",
-    "original": "Fame is of that force, as there is scarcely any great action, wherein it hath not a great part …",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 13,
-    "source": "Google News 偽情報・言説",
-    "source_title": "「露骨な世論誘導」立民・小西氏、政府広報への陰謀論系配信者起用を批判 木原長官は反論 - 産経ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkczOVd3cld1RWhkd2YwNU1LLW5aS3ZUSXVnMzNyTUd2WXUyZEMxREYySkhLWVRzcTZSYnRhcHJsdnB5aU9CRFpsMVZvNDZIaGxKbG5xSjdXZWJoVjM1dlhjRERnZmk1T3FRWUdMUXpaQWtTLURhaWNURDJNUjNlcWdqdUpXeHcxOU5RNg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E59a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T17:03:41.986672+00:00",
-    "publish_at": "2026-12-03T08:17:00+00:00",
-    "timestamp": "2026-12-03T08:17:00+00:00"
   }
 ]
