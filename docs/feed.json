@@ -1,5 +1,64 @@
 [
   {
+    "id": "274de2b834e4",
+    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3p0eUt4akcweTB5djRENzZjQTZWaVctZ2ZYakpXdGRob2hTdU41Smt5alpmcVlTdzNidEtfUVNpdW0zckVDaE9GdkVTUU5iMjJ6c0ZBUjRQdWNldzJwcGZEdENTa0RNYnNwWUR2RGJScmlMc2ZYRFoyM2xNQlpVMkJrN3RIQQ?oc=5\nロシアは国境付近で軍事施設の急拡張を進め、衛星画像でもその状況が確認できているという。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "焦点：ロシア、ＮＡＴＯ諸国との国境付近で軍事施設急拡張 衛星画像で確認 - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3p0eUt4akcweTB5djRENzZjQTZWaVctZ2ZYakpXdGRob2hTdU41Smt5alpmcVlTdzNidEtfUVNpdW0zckVDaE9GdkVTUU5iMjJ6c0ZBUjRQdWNldzJwcGZEdENTa0RNYnNwWUR2RGJScmlMc2ZYRFoyM2xNQlpVMkJrN3RIQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "P19a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T08:38:39.975565+00:00",
+    "publish_at": "2026-12-08T06:17:00+00:00",
+    "timestamp": "2026-12-08T06:17:00+00:00"
+  },
+  {
+    "id": "829642106168",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KTDBuVVZvcUUxOVJJWTJmM0N4d1NFMEh0bDFkalhOOTFBcktMcWRDSU5mUEtROEIya3RXVDJjSVVYS0tDbXB5cDA4R21qSmtHYUdWdXJHNjFneXNDQl9peUFpdWFXaW84R1ExR0JqRWpmZ0V1eFN2MlpsZ1N5WTA?oc=5\nイスラエルはハマス軍事部門トップを殺害し、ガザ停戦は薄氷の上にあるという状況だ。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 中東",
+    "source_title": "イスラエル、ハマス軍事部門トップを殺害、5人目…ガザ停戦「薄氷の上」（中央日報日本語版） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KTDBuVVZvcUUxOVJJWTJmM0N4d1NFMEh0bDFkalhOOTFBcktMcWRDSU5mUEtROEIya3RXVDJjSVVYS0tDbXB5cDA4R21qSmtHYUdWdXJHNjFneXNDQl9peUFpdWFXaW84R1ExR0JqRWpmZ0V1eFN2MlpsZ1N5WTA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "AG3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T08:20:52.045700+00:00",
+    "publish_at": "2026-12-08T03:17:00+00:00",
+    "timestamp": "2026-12-08T03:17:00+00:00"
+  },
+  {
+    "id": "abd6fab6262a",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wc29uMzZqcHVnRU5Fb2hxWkF3VklfNGxZUDdNUjVWS2lDLTZmdElHSHQzZG9YQmxuOF9aazI1ZHI1a1lJNWZFVTNLNFRqeXE4dE1kWURCNA?oc=5\nイスラエルはイスラム組織ハマス幹部を殺害し軍事成果を強調したが、これによりパレスチナ自治区ガザで子どもを含む6人が死亡したという。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 検索 中東",
+    "source_title": "イスラエル・ネタニヤフ首相“イスラム組織ハマス幹部を殺害” パレスチナ自治区ガザを攻撃 子ども含む6人死亡 軍事成果強調で政権交代をけん制か - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wc29uMzZqcHVnRU5Fb2hxWkF3VklfNGxZUDdNUjVWS2lDLTZmdElHSHQzZG9YQmxuOF9aazI1ZHI1a1lJNWZFVTNLNFRqeXE4dE1kWURCNA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "imperi_declino"
+    ],
+    "quote_id": "D2.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T08:07:55.182463+00:00",
+    "publish_at": "2026-12-08T00:17:00+00:00",
+    "timestamp": "2026-12-08T00:17:00+00:00"
+  },
+  {
     "id": "6becc321669a",
     "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMYVU4UWxCSGhvMGlLSEJOOVpOSlFLZmtHd1AzM3oxVDZiN2dNUjJGVnpaaWhsdFFNOHRYbGFKdE9OblEwamg2SXJNaVBEbE4xR3RIVm9ZQmdnenlRNXc?oc=5\n中国船2隻が尖閣周辺の領海に出ており、これは今年22日目の侵入であるという。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -703,61 +762,5 @@
     "generated_at": "2026-12-02T12:25:38.064585+00:00",
     "publish_at": "2026-12-02T21:17:00+00:00",
     "timestamp": "2026-12-02T21:17:00+00:00"
-  },
-  {
-    "id": "0ab21f45376f",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oSlFtcm0yZ3U4OU1KRUNMcEhNOU1fdEFodW1DREZ0SXFwalJwNkN0M3p0a2ltcFhKRjB0Ym1tN0VTdEJ1S05NVnpsc2FtQ2N0ek1tLTAtWQ?oc=5\nウクライナのキーウでロシア軍がイギリス大使公邸に攻撃をしかけ、在英ロシア臨時代理大使の召喚が決まったという。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナ・キーウでイギリス大使公邸にロシア軍の攻撃による破片命中 在英ロシア臨時代理大使を召喚へ - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oSlFtcm0yZ3U4OU1KRUNMcEhNOU1fdEFodW1DREZ0SXFwalJwNkN0M3p0a2ltcFhKRjB0Ym1tN0VTdEJ1S05NVnpsc2FtQ2N0ek1tLTAtWQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "ID2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T12:23:03.835337+00:00",
-    "publish_at": "2026-12-02T18:17:00+00:00",
-    "timestamp": "2026-12-02T18:17:00+00:00"
-  },
-  {
-    "id": "ab4f2fdeebaf",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YWHgyLXE2Tl9ZMmh1Xy02SExEZFQzSVo4U2R6eTFlQUVPQS1DRi1VMFNOeDI2TmZBNS1vSFp4ektQTnNNdzVGV1Y4Q1J1aU9SN0Fz?oc=5\n防衛省は大学での軍事研究拠点整備を計画し、資金供給を拡大中という。\n「人は必要に迫られなければ、何ひとつ善きことを行わぬ。」\n『リウィウス論 I.3』",
-    "theme": "necessita",
-    "score": 8,
-    "source": "Google News 検索 安全保障",
-    "source_title": "防衛省が大学に「軍事研究」拠点整備を計画…資金供給も拡大中 自制してきた大学側はなぜ「変節」 - 東京新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YWHgyLXE2Tl9ZMmh1Xy02SExEZFQzSVo4U2R6eTFlQUVPQS1DRi1VMFNOeDI2TmZBNS1vSFp4ektQTnNNdzVGV1Y4Q1J1aU9SN0Fz?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "D1.3b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T11:52:46.405536+00:00",
-    "publish_at": "2026-12-02T15:17:00+00:00",
-    "timestamp": "2026-12-02T15:17:00+00:00"
-  },
-  {
-    "id": "dbb827054326",
-    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWZlbFAxV0xoaXdtOHRETkJXbGVBRjJ6U1lvSVFpSTY1NWNEYXJjNi1ZckdIYjkyTXp0VnZod3ZQUFg3eXEtZlZoQ0FPcWVwQkJiNTd5eGVPbEVkMElmOUVEUi1jNUNQc1BubTRSTDczUGh5VWxYZ0RHWFpldmxQT0lQYXdOUFFkMkRWYg?oc=5\nロシアは軍事費を過去最高を更新し、戦勝のために国力を集中させるという方針だ。\n「世間で言われるのとは違い、金銭は戦争の要ではない。」\n『リウィウス論 II.10』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 国際(World)",
-    "source_title": "ロシアが27年の軍事費3割増、過去最高更新し歳出の35％に 「戦勝」へ国力集中 - 産経ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWZlbFAxV0xoaXdtOHRETkJXbGVBRjJ6U1lvSVFpSTY1NWNEYXJjNi1ZckdIYjkyTXp0VnZod3ZQUFg3eXEtZlZoQ0FPcWVwQkJiNTd5eGVPbEVkMElmOUVEUi1jNUNQc1BubTRSTDczUGh5VWxYZ0RHWFpldmxQT0lQYXdOUFFkMkRWYg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "armi_proprie"
-    ],
-    "quote_id": "GU2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T11:04:55.571967+00:00",
-    "publish_at": "2026-12-02T12:17:00+00:00",
-    "timestamp": "2026-12-02T12:17:00+00:00"
   }
 ]
