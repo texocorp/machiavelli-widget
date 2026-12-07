@@ -1,5 +1,49 @@
 [
   {
+    "id": "93b5f5cc06f3",
+    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04NlF1clMyNzc1a0ZFNHc4VW1SMk1iRk9jNnlWVk84TXNjSVdKbG4xeVBPNFFwSkhsUHU0UWdWd3c2V0dLRHhlMjRpMWpwZnFvWnhDWFVNbkk3djNpWUZSN2NfcS1KNkdYYWJJ?oc=5\nBBSSが、AIを活用したSNS誹謗中傷対策・分析サービスを提供開始したという。\n「素手も、放任された知性も、大したことはできない。事は道具と補助によって成し遂げられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム2",
+    "original": "Nec manus nuda, nec intellectus sibi permissus, multum valet; instrumentis et auxiliis res perficitur …",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 14,
+    "source": "Google News SNS・報道",
+    "source_title": "AIを活用したSNS誹謗中傷対策・分析サービス「BODYGUARD」、BBSSが提供開始 - INTERNET Watch",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04NlF1clMyNzc1a0ZFNHc4VW1SMk1iRk9jNnlWVk84TXNjSVdKbG4xeVBPNFFwSkhsUHU0UWdWd3c2V0dLRHhlMjRpMWpwZnFvWnhDWFVNbkk3djNpWUZSN2NfcS1KNkdYYWJJ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "experientia",
+      "potentia"
+    ],
+    "quote_id": "NO1.2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T02:06:00.788373+00:00",
+    "publish_at": "2026-12-07T23:17:00+00:00",
+    "timestamp": "2026-12-07T23:17:00+00:00"
+  },
+  {
+    "id": "1fee8cb550ce",
+    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiZ1pXV2JZUVYtak9HT2txNEJpa3g2bXQxRG4xMTQ4NzN6bTJES1VZMGNVNzFXYjkxUlVzVTQydkZpLTVRT1VubzBJVDIzWEpxUXpfQXdiRXFKZ2tF?oc=5\n7月の熊本地震に関連して、デマや悪質なAI画像が100件を超えたことについて、熊本県警は根拠のない情報を鵜呑みにしないよう呼びかけた。\n「人間の知性はとめどなく膨らみ、立ち止まることも落ち着くこともできず、さらに先を求める。だが、それは空しい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム48",
+    "original": "Gliscit intellectus humanus, neque consistere aut acquiescere potis est, sed ulterius petit; at frustra.",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 14,
+    "source": "Google News 偽情報・言説",
+    "source_title": "7月の熊本地震でデマや悪質なAI画像が100件超 熊本県警「根拠のない情報を鵜呑みにしないで」 | TBS NEWS DIG - TBS NEWS DIG",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiZ1pXV2JZUVYtak9HT2txNEJpa3g2bXQxRG4xMTQ4NzN6bTJES1VZMGNVNzFXYjkxUlVzVTQydkZpLTVRT1VubzBJVDIzWEpxUXpfQXdiRXFKZ2tF?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "experientia",
+      "potentia"
+    ],
+    "quote_id": "NO1.48",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T01:54:58.038763+00:00",
+    "publish_at": "2026-12-07T20:17:00+00:00",
+    "timestamp": "2026-12-07T20:17:00+00:00"
+  },
+  {
     "id": "713310403785",
     "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lT3V0eXBpYVBSNFV0LTVCRHQwWEc4eW5YYmJ4MnRyMmE4WlltSGU0THUwZ2RrZGY0YkhMMU1iWnRpREQ2bFp5dUFFMndHOThJQW5xdGdDOER5c0t6Mzh2TUhramZNcGZCcGczalkzN3dXZw?oc=5\nスマイリーキクチさんが、毎日1000件の殺害予告を受けたり、殺人事件の犯人だとする事実無根の誹謗中傷を経験したりしたとして、『デマは一度広がると永遠に拡散』であると語った。\n「人間の知性をすでに占拠し、そこに深く根を張ったイドラと誤った観念は、人の心を包囲して、真理への入口を狭く険しいものにする。」\n『ノヴム・オルガヌム』第1巻 アフォリズム38",
     "original": "Idola et notiones falsae, quae intellectum humanum jam occuparunt atque in eo alte haerent, non solum mentes hominum ita obsident, ut veritati aditus difficilis pateat …",
@@ -756,49 +800,5 @@
     "generated_at": "2026-12-02T17:03:41.986672+00:00",
     "publish_at": "2026-12-03T08:17:00+00:00",
     "timestamp": "2026-12-03T08:17:00+00:00"
-  },
-  {
-    "id": "da4769d463b7",
-    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zN25yVEowenBTTWp2cVFPamFmWV9hZmRjZmVKLUVUMUlXVXMwN2E2V3NJSkttcjFBOUZiT3RfRThFQWFyTFVrdGlqdGlpSFh3Y00wYjhpWmxicGlMXzNXSTZGaTg?oc=5\n岩屋毅議員がSNS対応に追いつかないと話したことで、選挙期間中のルール改正が話題になっているという。\n「それゆえ賢明な為政者はみな、行動や計画そのものに対するのと同じほど、風評にも目を光らせ、心を配るべきである。」\n『随筆集』断章「風評について」",
-    "original": "Therefore let all wise governors have as great a watch and care over fames, as they have of the actions and designs themselves.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "デマ拡散…岩屋毅議員「対応が追いつかない」 選挙期間中のSNSルールが来年3月改正、適用される新制度とは - TBS NEWS DIG",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zN25yVEowenBTTWp2cVFPamFmWV9hZmRjZmVKLUVUMUlXVXMwN2E2V3NJSkttcjFBOUZiT3RfRThFQWFyTFVrdGlqdGlpSFh3Y00wYjhpWmxicGlMXzNXSTZGaTg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama",
-      "novitas"
-    ],
-    "quote_id": "E59b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T16:52:06.164868+00:00",
-    "publish_at": "2026-12-03T05:17:00+00:00",
-    "timestamp": "2026-12-03T05:17:00+00:00"
-  },
-  {
-    "id": "e45041fc370c",
-    "text": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeHg5RHZwdW9lLXlkNzB4R2xyTXBtLXJzSDV3LTRDaVoyYlhlUzhESHVJSVMwVUNhMDEtVkkyN3BxQVpWWHBJR3RfY0xMRVB2Y1Q4ZEk2dGFFY0xGNjIzTlo3Q2ZiWEpVWDE4SUNrckVMSVktQ0VxWDZMVjlETVNNRm1GdmRqUWtqVnNtLU5PWWFINXpMTTdOVzhyRVBBYnFSRWtMSmwxOHlIWktDbmI3Y2FmMXhUZw?oc=5\nmotorsport.com 日本版｜モータースポーツ情報サイトは「AIデマじゃないの……！？ F1界にも衝撃を与えたマルク・マルケスMotoGP電撃引退。同郷アロンソも偽情報と勘違い」と報じた。\n「総じて、事物の本性を考察する者は誰でも、自分の知性を最も強く捉えて離さないものを、何であれ疑わしいものとみなすべきである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム58",
-    "original": "Generaliter autem pro suspecto habendum unicuique rerum naturam contemplanti quicquid intellectum suum potissimum capit et detinet …",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 偽情報・言説",
-    "source_title": "AIデマじゃないの……！？ F1界にも衝撃を与えたマルク・マルケスMotoGP電撃引退。同郷アロンソも偽情報と勘違い - motorsport.com 日本版｜モータースポーツ情報サイト",
-    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeHg5RHZwdW9lLXlkNzB4R2xyTXBtLXJzSDV3LTRDaVoyYlhlUzhESHVJSVMwVUNhMDEtVkkyN3BxQVpWWHBJR3RfY0xMRVB2Y1Q4ZEk2dGFFY0xGNjIzTlo3Q2ZiWEpVWDE4SUNrckVMSVktQ0VxWDZMVjlETVNNRm1GdmRqUWtqVnNtLU5PWWFINXpMTTdOVzhyRVBBYnFSRWtMSmwxOHlIWktDbmI3Y2FmMXhUZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "superstitio",
-      "potentia"
-    ],
-    "quote_id": "NO1.58",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T16:36:21.473488+00:00",
-    "publish_at": "2026-12-03T02:17:00+00:00",
-    "timestamp": "2026-12-03T02:17:00+00:00"
   }
 ]
