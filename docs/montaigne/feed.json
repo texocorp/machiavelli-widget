@@ -1,5 +1,60 @@
 [
   {
+    "id": "5399d791273e",
+    "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kbVkzeGpqT1J6YVdpMjQwNkFBUkRjeWdGTF9sUVFRUW9OOTZTd3pfWjJMSVBXWFFrOG4tdjRwTERzZFdSelRXMThBLTlqNEY4YUlEenNyOGluQjRpYUlEQjZuN2dSV180TUE?oc=5\n訪日した中国人富裕層向けに『破廉恥パーティ』と称され、女体を献上する催しがあったという。\n「財の貧しさは癒やしやすいが、魂の貧しさは癒やしようがない。」\n『エセー III.10「自分の意志を節約することについて」』",
+    "theme": "vanite",
+    "score": 0,
+    "source": "Google News 検索 慣習・同調",
+    "source_title": "訪日した中国人富裕層向けの「破廉恥パーティ」 “女体”を献上など - デイリー新潮",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kbVkzeGpqT1J6YVdpMjQwNkFBUkRjeWdGTF9sUVFRUW9OOTZTd3pfWjJMSVBXWFFrOG4tdjRwTERzZFdSelRXMThBLTlqNEY4YUlEenNyOGluQjRpYUlEQjZuN2dSV180TUE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "vanite"
+    ],
+    "quote_id": "III.10e",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T11:49:20.587193+00:00",
+    "publish_at": "2026-12-08T10:17:00+00:00",
+    "timestamp": "2026-12-08T10:17:00+00:00"
+  },
+  {
+    "id": "b5e668be8729",
+    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjRXdFd1JiY2txbFRnRlhvMk1BcG1tYzlxRDFrTWdCa3FYNDRlbVRCalN0cmphcDZmMTRBX25NSXQ2Y281S001b19CX0FLOV9LcDNXaDA3NFVPcHlZ?oc=5\n富山市長は人口水増し問題について、前例踏襲からの脱却やコンプライアンス強化、高い規範意識と倫理観を持つよう訓示した。\n「自然から生まれると我々が言う良心の掟は、実は慣習から生まれる。」\n『エセー I.23「慣習について」』",
+    "theme": "vanite",
+    "score": 0,
+    "source": "Google News 検索 慣習・同調",
+    "source_title": "「前例踏襲からの脱却を」人口水増し問題で富山市長が訓示「高い規範意識と倫理観もって」コンプライアンス強化も | TBS NEWS DIG - TBS NEWS DIG",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjRXdFd1JiY2txbFRnRlhvMk1BcG1tYzlxRDFrTWdCa3FYNDRlbVRCalN0cmphcDZmMTRBX25NSXQ2Y281S001b19CX0FLOV9LcDNXaDA3NFVPcHlZ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "vanite",
+      "coutume"
+    ],
+    "quote_id": "I.23b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T11:46:44.092405+00:00",
+    "publish_at": "2026-12-08T07:17:00+00:00",
+    "timestamp": "2026-12-08T07:17:00+00:00"
+  },
+  {
+    "id": "063281ad0400",
+    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CWHhwNmZZeTdvdndTWGJxQ0NabEpaeENiTEZ4V05Fc3Jna3hYSE1GZFRTS2o4aXRWUlJOQkJoZUVvelFMT3FackE0MkZjdlZoZHpxcjAwSDU?oc=5\n川田翔子市長が産休中にボーナス満額を受け取ったことに対し『税金泥棒』と批判され、弁護士が特別職のルールの不公平感を指摘した。\n「平等は、公正の第一の要素である。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "vanite",
+    "score": 1,
+    "source": "Google News 国内",
+    "source_title": "京都府八幡市・川田翔子市長、3か月超の産休も〈ボーナス満額190万円〉に「税金泥棒」と批判噴出、弁護士が指摘する“特別職のルール”と不公平感の正体（3ページ目） - 週刊女性PRIME",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CWHhwNmZZeTdvdndTWGJxQ0NabEpaeENiTEZ4V05Fc3Jna3hYSE1GZFRTS2o4aXRWUlJOQkJoZUVvelFMT3FackE0MkZjdlZoZHpxcjAwSDU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "vanite"
+    ],
+    "quote_id": "I.20g",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-07T11:43:30.679419+00:00",
+    "publish_at": "2026-12-08T04:17:00+00:00",
+    "timestamp": "2026-12-08T04:17:00+00:00"
+  },
+  {
     "id": "80af43f724fe",
     "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tOXhtREdpdl9EV0w5Z3BnR3pnaHpEVnVVcmM2aEZyampFbDExeUtTRWY2Q0QwRk1pc2dqYlJOYkJWU3l2ZnJ6VjFTRjRiWEowMkpoSExR?oc=5\n福岡県議会の海外活動公文書偽造事件で、忖度や慣例を超えた一線が踏み越えられたという。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
     "theme": "inconstance",
@@ -640,60 +695,5 @@
     "generated_at": "2026-12-03T18:17:08.239933+00:00",
     "publish_at": "2026-12-03T19:17:00+00:00",
     "timestamp": "2026-12-03T19:17:00+00:00"
-  },
-  {
-    "id": "2979b1308ee4",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfT3VfYlFCd3FlaDg3MEpKS21Qa2ZxOVo0N0w2dzA1VVlnMmJmdHZqMURqNVN4Z3oyNnVkckxHT2Q3eWlHMExEYnkxd1FPdVlaZk9YNThGcXF4dXNRUlB5Q19TWHFldjZod0lVU2dUbEZWbUZaek1ScDRfVkx4T2s?oc=5\nSTARTO社は、仲介行為に対する法整備の必要性にも言及し、大規模なチケット不正転売事案で逮捕者が出る声明を発表した。\n「絶えず変わり続ける我々の行為と、固定されて動かぬ法との間には、ほとんど釣り合いがない。最も望ましい法とは、最も数が少なく、最も簡素で、一般的なものだ。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 世相",
-    "source_title": "STARTO社が声明 大規模なチケット不正転売事案で逮捕者 総数は約1万8000枚「売上の総額は数億円」仲介行為に対する法整備の必要性にも言及（オリコン） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfT3VfYlFCd3FlaDg3MEpKS21Qa2ZxOVo0N0w2dzA1VVlnMmJmdHZqMURqNVN4Z3oyNnVkckxHT2Q3eWlHMExEYnkxd1FPdVlaZk9YNThGcXF4dXNRUlB5Q19TWHFldjZod0lVU2dUbEZWbUZaek1ScDRfVkx4T2s?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "profit"
-    ],
-    "quote_id": "III.13d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T16:49:02.359769+00:00",
-    "publish_at": "2026-12-03T16:17:00+00:00",
-    "timestamp": "2026-12-03T16:17:00+00:00"
-  },
-  {
-    "id": "8da354788e8d",
-    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fVlhGdXpld3JVMllmaTB1QnB1dXFNZGs2MmFFdHRUMDJHcGN1dlY4NjNNWmF4d1psR21jUHJiWS1UWFdaVzNFS3JaeXRLdThFVjJsODgzTVZKN1RCZlVjYXlPcTQ?oc=5\n大学入試の教科『情報』は、3年目の共通テストからどのように変わっていくのかという。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 検索 教育",
-    "source_title": "大学入試の教科「情報」はどうなる？ 3年目の共通テストから展望する情報教育 - 朝日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fVlhGdXpld3JVMllmaTB1QnB1dXFNZGs2MmFFdHRUMDJHcGN1dlY4NjNNWmF4d1psR21jUHJiWS1UWFdaVzNFS3JaeXRLdThFVjJsODgzTVZKN1RCZlVjYXlPcTQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "I.26a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T16:41:10.867454+00:00",
-    "publish_at": "2026-12-03T13:17:00+00:00",
-    "timestamp": "2026-12-03T13:17:00+00:00"
-  },
-  {
-    "id": "936d46bbcf44",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QMFlvOGFjWG5UY21oQ2lQbW1rSGNuTVJxWEgwZThLNjBfcjZjVnhONEJJRkExS1lGMkFOcXZHWURVeDFPQ3d5OFpfZG9OcVROX1ptTlhrRUVkbGhjVmFFVS02NGc2cXM?oc=5\n投資の神様であるウォーレン・バフェットが迎えた最期でも『終活』も周到だったという。\n「死に方を知らなくとも、気にすることはない。その時になれば、自然がすっかり十分に教えてくれる。」\n『エセー III.12「人相について」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "「終活」も周到だったウォーレン・バフェット 「投資の神様」が迎えた最期 - ニューズウィーク日本版",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QMFlvOGFjWG5UY21oQ2lQbW1rSGNuTVJxWEgwZThLNjBfcjZjVnhONEJJRkExS1lGMkFOcXZHWURVeDFPQ3d5OFpfZG9OcVROX1ptTlhrRUVkbGhjVmFFVS02NGc2cXM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort"
-    ],
-    "quote_id": "III.12b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T16:36:33.505317+00:00",
-    "publish_at": "2026-12-03T10:17:00+00:00",
-    "timestamp": "2026-12-03T10:17:00+00:00"
   }
 ]
