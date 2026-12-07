@@ -1,5 +1,43 @@
 [
   {
+    "id": "6becc321669a",
+    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMYVU4UWxCSGhvMGlLSEJOOVpOSlFLZmtHd1AzM3oxVDZiN2dNUjJGVnpaaWhsdFFNOHRYbGFKdE9OblEwamg2SXJNaVBEbE4xR3RIVm9ZQmdnenlRNXc?oc=5\n中国船2隻が尖閣周辺の領海に出ており、これは今年22日目の侵入であるという。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "中国船２隻が領海出る 尖閣周辺、侵入今年２２日目 | 全国のニュース - 福井新聞社",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMYVU4UWxCSGhvMGlLSEJOOVpOSlFLZmtHd1AzM3oxVDZiN2dNUjJGVnpaaWhsdFFNOHRYbGFKdE9OblEwamg2SXJNaVBEbE4xR3RIVm9ZQmdnenlRNXc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG13",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T23:55:25.230767+00:00",
+    "publish_at": "2026-12-07T21:17:00+00:00",
+    "timestamp": "2026-12-07T21:17:00+00:00"
+  },
+  {
+    "id": "3d52faeceb74",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yOWpfQV9DbGlQaU50b3ZUVnJubGJvcmdoN29TeXQ5enRlc19SYWRmZ3pCZERKcERHckt6YzlxQ3FRUjFPaGtEbV9sQ2dYckp0aDhGaUZlaENtNkd4OEhz?oc=5\n中国海警局船が日本領海に侵入した事実があり、その後離れる動きを見せたという。\n「敗走する敵を無秩序に追う者は、勝者から敗者に転じようとしているに等しい。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "沖縄 尖閣諸島沖 日本領海に侵入の中国海警局船2隻離れる - NHKニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yOWpfQV9DbGlQaU50b3ZUVnJubGJvcmdoN29TeXQ5enRlc19SYWRmZ3pCZERKcERHckt6YzlxQ3FRUjFPaGtEbV9sQ2dYckp0aDhGaUZlaENtNkd4OEhz?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG15",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-06T23:52:55.391399+00:00",
+    "publish_at": "2026-12-07T18:17:00+00:00",
+    "timestamp": "2026-12-07T18:17:00+00:00"
+  },
+  {
     "id": "90c28cae7e53",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yMHZRemYwUmhkc3MyQmFkeWxjMm1zaDYySjJoRGJ5ODMzY29Wb1J0eVY3ZWd6Z0JXM0M2R1dDSll4aUgyT05EbVB3UGtGYXRuZDU0VnFkZ1E5aTRhRU9FS1VNYmNTc0N2cGViQWpkeTdmQ0dmUUNPLTVZYVhINWs?oc=5\nアフリカにおけるロシアの軍事プレゼンスについて、ウクライナがその弱点を突いた。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -721,47 +759,5 @@
     "generated_at": "2026-12-02T11:04:55.571967+00:00",
     "publish_at": "2026-12-02T12:17:00+00:00",
     "timestamp": "2026-12-02T12:17:00+00:00"
-  },
-  {
-    "id": "47fe073a631e",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TSUg5SkI1YnVjb25IUnVIVThVY1JqRDdoNThtRDVEY2lqb2tlSHNHanJIcktPWFNFMzJfbE1oVjJmdFBOcll1b2pNRzNuTzFLOW9zY0l3dzlOU2k4LWZkLTFqWHd1ZVZ1?oc=5\nトランプ氏はイランとの合意が必要ないと述べ、海上封鎖の継続の方針を示したという。\n「賢慮ある君主は、信義を守ることが己に不利益となるとき、これを守ってはならぬし、守るべきでもない。」\n『君主論 cap.XVIII』",
-    "theme": "guerra",
-    "score": 18,
-    "source": "Google News 国際(World)",
-    "source_title": "トランプ氏「イランとの合意はもう必要ない」、海上封鎖継続へ - 毎日新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TSUg5SkI1YnVjb25IUnVIVThVY1JqRDdoNThtRDVEY2lqb2tlSHNHanJIcktPWFNFMzJfbE1oVjJmdFBOcll1b2pNRzNuTzFLOW9zY0l3dzlOU2k4LWZkLTFqWHd1ZVZ1?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione",
-      "economia"
-    ],
-    "quote_id": "IS2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-02T10:57:12.246974+00:00",
-    "publish_at": "2026-12-02T10:57:12.246974+00:00",
-    "timestamp": "2026-12-02T10:57:12.246974+00:00"
-  },
-  {
-    "id": "1a6ee9a7b48a",
-    "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzcDBXdmJIM25PcUZqX3BQRG04TGNiblJzZUxtNC1lWVdSUURIbEM1MmJKeURjeTd5QUdaVFRZY2JtTWNYVEtzU2pR?oc=5\nロシア軍は巡航ミサイルで重要拠点を急襲し、強力な戦闘爆撃機が発着する飛行場を標的にしたという。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 13,
-    "source": "Google News 国際(World)",
-    "source_title": "ロシア軍の重要拠点を「巡航ミサイルで急襲」 強力な戦闘爆撃機が発着する飛行場が標的に（1/2 ページ） - 乗りものニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzcDBXdmJIM25PcUZqX3BQRG04TGNiblJzZUxtNC1lWVdSUURIbEM1MmJKeURjeTd5QUdaVFRZY2JtTWNYVEtzU2pR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "economia"
-    ],
-    "quote_id": "AG13",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-01T11:55:16.850666+00:00",
-    "publish_at": "2026-12-02T06:17:00+00:00",
-    "timestamp": "2026-12-02T06:17:00+00:00"
   }
 ]
