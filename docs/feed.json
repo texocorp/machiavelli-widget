@@ -1,5 +1,106 @@
 [
   {
+    "id": "6cebbf13fb66",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CVGN3amVPVkVfX1ZGdUhtQlJCX05abFVlRHZzNk52NTBhUHhHcjVXY1poS3cyaGJreGdQOVRVRzVCZTM4YjNtZFZ1UktFVFVGMVBVeW11UGNuUV9MemY1Y2k0T3dIMlAxNGt6dnhUazBkbE5IU1E?oc=5\n中国は独自の主張を示しつつ尖閣周辺で4日間連続して日本領海に侵入し、日本漁船に接近した。\n「必要とする者にとって戦は正しく、武器のほかに望みなき者にとって武器は神聖である。」\n『君主論 cap.XXVI』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "中国船が領海侵入 尖閣周辺で4日連続 独自の主張をしながら日本漁船に接近 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CVGN3amVPVkVfX1ZGdUhtQlJCX05abFVlRHZzNk52NTBhUHhHcjVXY1poS3cyaGJreGdQOVRVRzVCZTM4YjNtZFZ1UktFVFVGMVBVeW11UGNuUV9MemY1Y2k0T3dIMlAxNGt6dnhUazBkbE5IU1E?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "P26",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T09:10:15.671135+00:00",
+    "publish_at": "2026-12-09T06:17:00+00:00",
+    "timestamp": "2026-12-09T06:17:00+00:00"
+  },
+  {
+    "id": "54a11cd02a47",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15Zi1LeEhRQUcyeGY5c1laNV9CVm0tRnhWaWFjSllqOW02eW1KS1YxRTVUQVF3djk2bDdoTGl4dHRtUWRtLXdFZDNKRTA3eU9fbjB4YUJRb0F1VUdwMEVN?oc=5\n中国海警局の船2隻が沖縄の尖閣諸島沖で日本領海に再び侵入した。\n「秩序が整わず、ローマ人の力量に倣わぬ国家にとって、領土の獲得は栄達ではなく破滅のもととなる。」\n『リウィウス論 II.19』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "中国海警局の船2隻 沖縄 尖閣諸島沖で日本領海に再び侵入 - NHKニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15Zi1LeEhRQUcyeGY5c1laNV9CVm0tRnhWaWFjSllqOW02eW1KS1YxRTVUQVF3djk2bDdoTGl4dHRtUWRtLXdFZDNKRTA3eU9fbjB4YUJRb0F1VUdwMEVN?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D2.19",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T08:42:20.498154+00:00",
+    "publish_at": "2026-12-09T03:17:00+00:00",
+    "timestamp": "2026-12-09T03:17:00+00:00"
+  },
+  {
+    "id": "5f53aaae7335",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OVkI2M0FYXzhtdU8yekduTHlmcUtXUXAyWE9rc2xPTW1Za1MwVVlQUXh4SDRqRW1BUXYxb1dUWUozajMzMVBTVHRUeXhSbEItVWVTVmNwRTdnQnhjSS1XQVNUeldib3UtQjRIOUpObmdMU0F3V3dvLU1RcFFZOVU?oc=5\nプーチンはここにきて戦争拡大の行方を示唆し、容易に停戦に応じないスタンスを崩さないという。\n「敵が是が非でも決戦を挑んでくるとき、指揮官はそれを避けることはできぬ。」\n『リウィウス論 III.10』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ここにきて戦争拡大が懸念されるロシア・ウクライナ戦争の行方を舛添要一氏が解説「スターリンの手法を引き継ぐプーチンは容易に停戦には応じない」（NEWSポストセブン） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OVkI2M0FYXzhtdU8yekduTHlmcUtXUXAyWE9rc2xPTW1Za1MwVVlQUXh4SDRqRW1BUXYxb1dUWUozajMzMVBTVHRUeXhSbEItVWVTVmNwRTdnQnhjSS1XQVNUeldib3UtQjRIOUpObmdMU0F3V3dvLU1RcFFZOVU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D3.10",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T08:13:48.072318+00:00",
+    "publish_at": "2026-12-09T00:17:00+00:00",
+    "timestamp": "2026-12-09T00:17:00+00:00"
+  },
+  {
+    "id": "674e5d637a9d",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DVTQ0WTdnT3pFWmp1ZXdhX1I2QURKRDVGaTNPbXNuMTBNak5fZ3NZRERyTFBfMVJMUHJqXzZ0aS11WkZXeUFNaWZhVWVtLTg?oc=5\n朝鮮中央テレビは、日本人に知られざる金正恩の中国滞在記を全解説し、その内容を伝えたという。\n「人は懐柔するか、さもなくば抹殺するかのどちらかでなければならぬ。軽い危害には報復できても、重い危害には報復できぬからである。」\n『君主論 cap.III』",
+    "theme": "paura_amore",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "朝鮮中央テレビが伝えた「日本人が知らない金正恩の中国滞在記」全解説 - 現代ビジネス",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DVTQ0WTdnT3pFWmp1ZXdhX1I2QURKRDVGaTNPbXNuMTBNak5fZ3NZRERyTFBfMVJMUHJqXzZ0aS11WkZXeUFNaWZhVWVtLTg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "paura_amore",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "P03a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T07:48:10.911941+00:00",
+    "publish_at": "2026-12-08T21:17:00+00:00",
+    "timestamp": "2026-12-08T21:17:00+00:00"
+  },
+  {
+    "id": "d2c00ebdef25",
+    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQzJZMzV4X2NXMG1LclotMXRJV1J0a1paQ0xkNm41MGIxeFpJbG15VG14UDVvVExsMWhTdVJ1ZlN6ZkJCX29NeW1SR3RfQ1hRc3duVGdMTFFSWmVDNVgtVlIyNlpzbFRWSHoxS3dSV1RuSG1hLWpKQnZJUWY2X05TNk43NWg5NmFxRjNIOA?oc=5\n米副大統領はイランへの大規模攻撃に消極姿勢を示しており、CIA長官も原油歳入が月内に枯渇すると述べているという。\n「敵は剣よりも飢えによって打ち負かす方がよい。剣による勝利には、力量よりも運命の働きがはるかに大きいからである。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 15,
+    "source": "Google News 国際(World)",
+    "source_title": "米副大統領、イラン大規模攻撃に消極姿勢 CIA長官「原油歳入が月内に枯渇」 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQzJZMzV4X2NXMG1LclotMXRJV1J0a1paQ0xkNm41MGIxeFpJbG15VG14UDVvVExsMWhTdVJ1ZlN6ZkJCX29NeW1SR3RfQ1hRc3duVGdMTFFSWmVDNVgtVlIyNlpzbFRWSHoxS3dSV1RuSG1hLWpKQnZJUWY2X05TNk43NWg5NmFxRjNIOA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "economia",
+      "consiglio"
+    ],
+    "quote_id": "AG2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T07:42:44.283204+00:00",
+    "publish_at": "2026-12-08T18:17:00+00:00",
+    "timestamp": "2026-12-08T18:17:00+00:00"
+  },
+  {
     "id": "52e99b8bd75e",
     "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16S3dvWGU1Xy13eERycFNTRHNJQzRtai11RGg4MVpWYi1pNkZibllNN1QwRHlQbHZiTHlpTjZqenhtdEYybGhyeUZLWFp0U2lKQ1AwZFl6TlBJWktKeVE?oc=5\n首相は消費減税に伴う影響はないとして、参院特別委において防衛費に関する詰めの作業を加速させているという。\n「新旧を問わず、あらゆる国家の主たる土台は、良き法と良き軍備である。」\n『君主論 cap.XII』",
     "theme": "armi_proprie",
@@ -655,66 +756,5 @@
     "generated_at": "2026-12-04T09:25:06.619926+00:00",
     "publish_at": "2026-12-04T15:17:00+00:00",
     "timestamp": "2026-12-04T15:17:00+00:00"
-  },
-  {
-    "id": "2f7694a3ff8c",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mNkFPeWlnZ3BCbDZzTldCQjk0d3JFbjY4Z0t0Q18ydlVmS0Zjdlg3aWVYVUdQSE1PajhFNTVseDA5N2R1NXdpV0k3bnZud0tZMnVxc0pTYnJwLVVUdGRFd2hHSQ?oc=5\nトランプ氏が国防長官の交代を検討している可能性があり、後任候補としてCIA長官らが挙げられているとした。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "トランプ氏、国防長官交代検討か 後任候補にＣＩＡ長官ら―米報道 - 時事ドットコム",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mNkFPeWlnZ3BCbDZzTldCQjk0d3JFbjY4Z0t0Q18ydlVmS0Zjdlg3aWVYVUdQSE1PajhFNTVseDA5N2R1NXdpV0k3bnZud0tZMnVxc0pTYnJwLVVUdGRFd2hHSQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "consiglio",
-      "armi_proprie"
-    ],
-    "quote_id": "AG1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T09:09:31.961809+00:00",
-    "publish_at": "2026-12-04T12:17:00+00:00",
-    "timestamp": "2026-12-04T12:17:00+00:00"
-  },
-  {
-    "id": "820f4a09de7a",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05cjJvdlh3RTRWSC1TZEV2ZHlBNFhBWEFKUVJ2V0ktb3BxS2xUOHl5bXh0cEEwcUlZaUZYSVNQY2ptY25tNXRYNU5sTUFibnhaQTU5S1BoNFR3UVU1NWFVTDZxRDR4bnI1QmVHUw?oc=5\nアルメニア首相はプーチン氏と会談し、ロシアによる国境警備の撤収について合意したという。\n「大物の間では、新たな恩恵が古い恨みを忘れさせると信じる者は、思い違いをしている。」\n『君主論 cap.VII』",
-    "theme": "alleanze_dipendenza",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "アルメニア首相「ロシアが国境警備撤収へ」 プーチン氏と会談で合意 - 日本経済新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05cjJvdlh3RTRWSC1TZEV2ZHlBNFhBWEFKUVJ2V0ktb3BxS2xUOHl5bXh0cEEwcUlZaUZYSVNQY2ptY25tNXRYNU5sTUFibnhaQTU5S1BoNFR3UVU1NWFVTDZxRDR4bnI1QmVHUw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "inganno_simulazione",
-      "economia"
-    ],
-    "quote_id": "P07",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T09:04:11.510286+00:00",
-    "publish_at": "2026-12-04T09:17:00+00:00",
-    "timestamp": "2026-12-04T09:17:00+00:00"
-  },
-  {
-    "id": "8dcd0804974a",
-    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuUzU1SGJpMG1RLW9YeENRdjBzbFBjLWZOcHVtODJiajVoWlNWYUpMajk2NWFBSFFWUllQRWFrRjBQVFVRdW9tYmpiR0VMdFF3NG5YMTdUSXB3UXhN?oc=5\n中国軍の偵察・攻撃型無人機1機が与那国島と台湾の間を飛行した。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "中国軍偵察／攻撃型無人機1機が与那国島と台湾の間を飛行（12月3日、TB-001） - J ディフェンス ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuUzU1SGJpMG1RLW9YeENRdjBzbFBjLWZOcHVtODJiajVoWlNWYUpMajk2NWFBSFFWUllQRWFrRjBQVFVRdW9tYmpiR0VMdFF3NG5YMTdUSXB3UXhN?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D1.46",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T08:47:35.240841+00:00",
-    "publish_at": "2026-12-04T08:47:35.240841+00:00",
-    "timestamp": "2026-12-04T08:47:35.240841+00:00"
   }
 ]
