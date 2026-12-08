@@ -1,5 +1,68 @@
 [
   {
+    "id": "2ef714a93b87",
+    "text": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Mc3hLaFlpeC10QWlnMkEyVjVkV0g1NWc2ZFl3eVNGOGFWanc1MGh1S1hBMjVCVmt6LXFOVVJ6bGhrSmV1Y2c?oc=5\nNNAアジアは「〔泡沫無限〕取り付け騒ぎに備えよ！ＡＩ 偽情報に警戒」と報じた。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
+    "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "〔泡沫無限〕取り付け騒ぎに備えよ！ＡＩ 偽情報に警戒 - NNAアジア",
+    "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Mc3hLaFlpeC10QWlnMkEyVjVkV0g1NWc2ZFl3eVNGOGFWanc1MGh1S1hBMjVCVmt6LXFOVVJ6bGhrSmV1Y2c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "E1b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T13:33:46.251264+00:00",
+    "publish_at": "2026-12-09T11:17:00+00:00",
+    "timestamp": "2026-12-09T11:17:00+00:00"
+  },
+  {
+    "id": "b162b7c537c7",
+    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZbnRGQkI1X3lzZjBPeDJNdmc1WFpVZi0yZUQ4WVBRZmQwelhlZlFBUDNUVG11NjVZQ1J1UGdzdDhaalk3VE5VaDdmU0FvdTY0bUNDWnNnZFltdw?oc=5\n専門家が進化するディープフェイクを見抜く鍵が『不自然さ』から『出来の良さ』へと移ったと解説した。\n「彼らは野心と気取りをもってそれを示し、仮面をかぶせたように形を整えて人々の前に出す。あたかもあらゆる点で完全で、完成に至っているかのように。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
+    "original": "Illi enim ea ambitione et affectatione eas proponunt, atque in eum modum efformatas ac veluti personatas in hominum conspectum producunt, ac si illae omni ex parte perfectae essent et ad exitum perductae.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 14,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "進化するディープフェイク、見抜く鍵は「不自然さ」から「出来の良さ」へ 専門家が解説 - Forbes JAPAN",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZbnRGQkI1X3lzZjBPeDJNdmc1WFpVZi0yZUQ4WVBRZmQwelhlZlFBUDNUVG11NjVZQ1J1UGdzdDhaalk3VE5VaDdmU0FvdTY0bUNDWnNnZFltdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "theatri"
+    ],
+    "quote_id": "NO1.86a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T13:23:51.565982+00:00",
+    "publish_at": "2026-12-09T08:17:00+00:00",
+    "timestamp": "2026-12-09T08:17:00+00:00"
+  },
+  {
+    "id": "96ae4e8bafb8",
+    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mNU9odlZ5UzJmZ3lnOGswTGZUMldUcEM0VTFqVk8yWkUyX0hZUHFvbmJqU3p3bVBLaE9iOG9wS3d1TGdHUktTYmxqV2UwRmNBZk52N0VDMDJndw?oc=5\n\"外国人窃盗\"の偽情報が拡散しており、SNSで過去の動画が流用されているという。\n「人間の知性は、一挙に、しかも突然に心を打ち、入り込んでくるものによって最も動かされる。想像力はそうしたものによって満たされ、膨らまされるのが常である。」\n『ノヴム・オルガヌム』第1巻 アフォリズム47",
+    "original": "Intellectus humanus illis, quae simul et subito mentem ferire et subire possunt, maxime movetur; a quibus phantasia impleri et inflari consuevit …",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 14,
+    "source": "Google News 偽情報・言説",
+    "source_title": "「外国人窃盗」の偽情報が拡散 ＳＮＳで、過去の動画流用 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mNU9odlZ5UzJmZ3lnOGswTGZUMldUcEM0VTFqVk8yWkUyX0hZUHFvbmJqU3p3bVBLaE9iOG9wS3d1TGdHUktTYmxqV2UwRmNBZk52N0VDMDJndw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "NO1.47",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T13:18:45.228942+00:00",
+    "publish_at": "2026-12-09T05:17:00+00:00",
+    "timestamp": "2026-12-09T05:17:00+00:00"
+  },
+  {
     "id": "51f4f1aca9ca",
     "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTEI1ZlF3V2NlbU5KQ3F1aklFTnQ0RjdGV25weEd5VnlEVDRfcjNiRVhZTzRjS3lZTElrWFYyeE5BdmVaYTNjeGJvdF9EWkp1SDhGMEhLSVBFb0hp?oc=5\n『自転車転倒で顔に大ケガ』という滝川クリステルの投稿に対し、陰謀論が唱えられているという。\n「第二に、もっともらしい推測や曖昧な言い伝えが、しばしば予言へと姿を変える。」\n『随筆集』第35篇「予言について」",
     "original": "The second is, that probable conjectures, or obscure traditions, many times turn themselves into prophecies …",
@@ -737,68 +800,5 @@
     "generated_at": "2026-12-04T10:29:34.208612+00:00",
     "publish_at": "2026-12-04T20:17:00+00:00",
     "timestamp": "2026-12-04T20:17:00+00:00"
-  },
-  {
-    "id": "3ce114775c12",
-    "text": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPamtpR3RlSkc4VXpJQVo4MWZKS3RhRU1VX2dic19UUlFrRHRQd3h5QlFIUFZ1WTk4ZHRTZ3JLOHVkQVI2NzRUdGxTWkVhWVJJMXdMdzQ5LU9EdzNTeFliZjhSNHQ2UzJjTl9aWXQxNmtXbUxEZ2x2c0hvd010WFl1cDkwcHpqY3VadkwzcmNHM3Z1VmlZNVJ3dUdFMGRhNUpSU1E?oc=5\neSecurity Planetは「Microsoft Teamsにディープフェイクのなりすましを見抜く新機能」と報じた。\n「彼らは野心と気取りをもってそれを示し、仮面をかぶせたように形を整えて人々の前に出す。あたかもあらゆる点で完全で、完成に至っているかのように。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
-    "original": "Illi enim ea ambitione et affectatione eas proponunt, atque in eum modum efformatas ac veluti personatas in hominum conspectum producunt, ac si illae omni ex parte perfectae essent et ad exitum perductae.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "Microsoft Teamsにディープフェイクのなりすましを見抜く新機能 - eSecurity Planet",
-    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPamtpR3RlSkc4VXpJQVo4MWZKS3RhRU1VX2dic19UUlFrRHRQd3h5QlFIUFZ1WTk4ZHRTZ3JLOHVkQVI2NzRUdGxTWkVhWVJJMXdMdzQ5LU9EdzNTeFliZjhSNHQ2UzJjTl9aWXQxNmtXbUxEZ2x2c0hvd010WFl1cDkwcHpqY3VadkwzcmNHM3Z1VmlZNVJ3dUdFMGRhNUpSU1E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio"
-    ],
-    "quote_id": "NO1.86a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T10:11:31.757627+00:00",
-    "publish_at": "2026-12-04T17:17:00+00:00",
-    "timestamp": "2026-12-04T17:17:00+00:00"
-  },
-  {
-    "id": "2d593b305ee7",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtQnV6Z1NwTndHQ3FweF9MNVFkUXppbnNMdlU0b2h3NFNVV0p3UnBYUS1NSmw4bUwteFZfOWJmWjdlTGRhRG5kVWd5aVBBcUhQUHM1cEtORndfX0xKbThFeDZB?oc=5\n琉球新報デジタルは「データ整備で誤解釈防止 那覇でフォーラム生成ＡＩ」と報じた。\n「経験派は蟻のように、ただ集めて使うだけである。理論派は蜘蛛のように、自分の中から網を紡ぐ。だが蜜蜂のやり方はその中間にあり、庭や野の花から材料を集めながら、それを自らの力で変え、消化する。」\n『ノヴム・オルガヌム』第1巻 アフォリズム95",
-    "original": "Empirici, formicae more, congerunt tantum, et utuntur: rationales, aranearum more, telas ex se conficiunt: apis vero ratio media est, quae materiam ex floribus horti et agri elicit; sed tamen eam propria facultate vertit et digerit.",
-    "original_lang": "la",
-    "theme": "experientia",
-    "score": 12,
-    "source": "Google News AI・研究政策",
-    "source_title": "データ整備で誤解釈防止 那覇でフォーラム生成ＡＩ - 琉球新報デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtQnV6Z1NwTndHQ3FweF9MNVFkUXppbnNMdlU0b2h3NFNVV0p3UnBYUS1NSmw4bUwteFZfOWJmWjdlTGRhRG5kVWd5aVBBcUhQUHM1cEtORndfX0xKbThFeDZB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "experientia",
-      "potentia",
-      "tribus"
-    ],
-    "quote_id": "NO1.95",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T10:07:43.719875+00:00",
-    "publish_at": "2026-12-04T14:17:00+00:00",
-    "timestamp": "2026-12-04T14:17:00+00:00"
-  },
-  {
-    "id": "3f47282b9e3f",
-    "text": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWlnTUQ5aksySVVXNFB6UEFXR1U1MG9TVDNOYXVnQ0RkLXlSVmtYajZCdE1idEY2VjJVX2dNWmljeFBJVW1CcGF5YU5WMmIyWENWY0IyNDJEVUM4U1B4WlJvTGlNUHUzaXU5Q2o3MzJQZk5Ba3BERDBfVE1pTDNQTlVuR0FhNUpmakZJb3FobmpTREFnUzF3LXI5ZmZ0MnM?oc=5\n議論が封じられていることは、非合意のディープフェイクが蔓延する一因となっているという。\n「隠し立ては、弱々しい策略、あるいは知恵にすぎない。いつ真実を語るべきかを知り、それを実行するには、強い知恵と強い心がいるからである。」\n『随筆集』第6篇「偽装と隠し立てについて」",
-    "original": "Dissimulation is but a faint kind of policy, or wisdom; for it asketh a strong wit, and a strong heart, to know when to tell truth, and to do it.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 17,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "非合意のディープフェイクが蔓延する一因は、議論が封じられていること - Unite.AI",
-    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWlnTUQ5aksySVVXNFB6UEFXR1U1MG9TVDNOYXVnQ0RkLXlSVmtYajZCdE1idEY2VjJVX2dNWmljeFBJVW1CcGF5YU5WMmIyWENWY0IyNDJEVUM4U1B4WlJvTGlNUHUzaXU5Q2o3MzJQZk5Ba3BERDBfVE1pTDNQTlVuR0FhNUpmakZJb3FobmpTREFnUzF3LXI5ZmZ0MnM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "E6",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T09:50:37.033069+00:00",
-    "publish_at": "2026-12-04T11:17:00+00:00",
-    "timestamp": "2026-12-04T11:17:00+00:00"
   }
 ]
