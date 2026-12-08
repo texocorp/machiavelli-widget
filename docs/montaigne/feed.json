@@ -1,5 +1,81 @@
 [
   {
+    "id": "a8ceb6c164a9",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYzI1RElpRTJhaE00a0U0dUdjODlEaGpqNmV3b21wcy1zZVpjdnZuRFJXb0JLc3Q0SndKemh0b25fSnlQUjdQdXBwNlhlekVfTmZCTDZnRjNzZk1DSDZNQUpielp3d3M?oc=5\n捜査が『経済安保』という大義名分によってゆがめられ、冤罪事件が起きたという。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "「経済安保」という大義名分がゆがめた捜査 大川原化工機冤罪の教訓 - 朝日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYzI1RElpRTJhaE00a0U0dUdjODlEaGpqNmV3b21wcy1zZVpjdnZuRFJXb0JLc3Q0SndKemh0b25fSnlQUjdQdXBwNlhlekVfTmZCTDZnRjNzZk1DSDZNQUpielp3d3M?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "III.11a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T13:40:13.304921+00:00",
+    "publish_at": "2026-12-09T13:17:00+00:00",
+    "timestamp": "2026-12-09T13:17:00+00:00"
+  },
+  {
+    "id": "9003be842fc1",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wSVhuNzRXODh5dkwwbHBXd3l6T0ZwRERvN1FUNkhFQVA4X1VUZzEwdVVDM2JzaGhkRnNBdzJNMUpINHgtT0RKZjZ4Sl9rMHJBb1NPQQ?oc=5\n大阪・海遊館にはラッコグッズが続々と並び、中には全国的に珍しいアイテムもあるという。\n「物事の大きさよりも、その目新しさのほうが、我々をその原因の探究へと駆り立てる。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
+    "theme": "lois",
+    "score": 5,
+    "source": "Google News 国内",
+    "source_title": "大阪・海遊館に「ラッコ」グッズ続々…「全国的に珍しい」アイテムも - Lmaga.jp",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wSVhuNzRXODh5dkwwbHBXd3l6T0ZwRERvN1FUNkhFQVA4X1VUZzEwdVVDM2JzaGhkRnNBdzJNMUpINHgtT0RKZjZ4Sl9rMHJBb1NPQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "medecine",
+      "autrui"
+    ],
+    "quote_id": "I.27b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T13:36:47.575616+00:00",
+    "publish_at": "2026-12-09T10:17:00+00:00",
+    "timestamp": "2026-12-09T10:17:00+00:00"
+  },
+  {
+    "id": "5e30e79c3608",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOYXBRbV9nRHU4bm9SdENtOEJRcWpGVDU0bUZMQWI2dFJLZ2JWNTVSX2VWZkpjSjQtcXlYYkNtQ2ZfejVRTENnbTZldml1SVRzNWRBSWZVZllNY19YM19ud2t4VXVZUVlfSy13MmxCdWctMmNNSGlJaFBjdlpTeXM?oc=5\n奥田交番襲撃事件で、一審の無期懲役から一転、死刑判決が下された理由について差し戻し審が行われたという。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
+    "theme": "lois",
+    "score": 8,
+    "source": "Google News 検索 世相",
+    "source_title": "奥田交番襲撃の差し戻し審 一審の無期懲役から一転、死刑判決が下された理由（富山テレビ） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOYXBRbV9nRHU4bm9SdENtOEJRcWpGVDU0bUZMQWI2dFJLZ2JWNTVSX2VWZkpjSjQtcXlYYkNtQ2ZfejVRTENnbTZldml1SVRzNWRBSWZVZllNY19YM19ud2t4VXVZUVlfSy13MmxCdWctMmNNSGlJaFBjdlpTeXM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "inconstance"
+    ],
+    "quote_id": "II.11b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T13:29:34.699212+00:00",
+    "publish_at": "2026-12-09T07:17:00+00:00",
+    "timestamp": "2026-12-09T07:17:00+00:00"
+  },
+  {
+    "id": "23f2e352de6c",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZUlxX1N4aWV0OHd0cXlmZDg4d0NXcU1aa1dyMG1pUW9HaGtuVnIwUUlFZUpBVzhFUEVOQkI0OHpjX1pZWUZlOTNEdk15b193UEpJSjNsV19ZSnctNUc1YVoxV2NzQXJW?oc=5\n神戸の6歳児虐待死事件で主犯の叔父が懲役30年求刑され、『もはや拷問』と言われた。\n「死んだ人間を食うより、生きた人間を食うほうがよほど野蛮だと私は思う。」\n『エセー I.31「人食い人種について」』",
+    "theme": "cruaute",
+    "score": 8,
+    "source": "Google News 国内",
+    "source_title": "「もはや拷問」 神戸6歳児虐待死、主犯の叔父に懲役30年求刑 - 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZUlxX1N4aWV0OHd0cXlmZDg4d0NXcU1aa1dyMG1pUW9HaGtuVnIwUUlFZUpBVzhFUEVOQkI0OHpjX1pZWUZlOTNEdk15b193UEpJSjNsV19ZSnctNUc1YVoxV2NzQXJW?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "lois"
+    ],
+    "quote_id": "I.31c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T13:18:31.633212+00:00",
+    "publish_at": "2026-12-09T04:17:00+00:00",
+    "timestamp": "2026-12-09T04:17:00+00:00"
+  },
+  {
     "id": "df243b4aa4c4",
     "text": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWlk2SGFMbHlKamFBbGtiQVdIaGhmeWxLbDM0SmUzbUZRSUhmbkpOTEoycHBJaGN6bkVTblJFUlRMMWtmanZhRkhEczJTN3pGNEdVQ3EtNDhNOVNRMXZ6aHB3eUVQZXBSVFFrcWI2NExRS3phc2JXTW0wUGpuR3FxbTR6VTZSb25BVzNV0gGLAUFVX3lxTE5aWTZIYUxseUpqYUFsa2JBV0hoaGZ5bEtsMzRKZTNtRlFJSGZuSk5MSjJwcEloY3puRVNuUkVSVEwxa2ZqdmFGSERzMlM3ekY0R1VDcS00OE05U1ExdnpocHd5RVBlcFJUUWtxYjY0TFFLemFzYldNbTBQam5HcXFtNHpVNlJvbkFXM1U?oc=5\nFair Wearは縫製業の最低賃金引き上げに伴い、国際ブランドに価格転嫁を要請したという。\n「他人の損失なくして生まれる利益など、一つもない。」\n『エセー I.22「一方の得は他方の損」』",
     "theme": "profit",
@@ -615,79 +691,5 @@
     "generated_at": "2026-12-04T09:50:48.803327+00:00",
     "publish_at": "2026-12-04T22:17:00+00:00",
     "timestamp": "2026-12-04T22:17:00+00:00"
-  },
-  {
-    "id": "3c1276ae149f",
-    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TOGFOQ0lNT3RQUGh2Z2xRS0Mtb3dQeGtHZEFicWJWOXpvRkdlbmJFNlJCMkpqNXkyN0Z5VzdTWEFrWmRZM3pQak91UmdQSWx1LWs4amZuYWc5RlBLN0E?oc=5\n那覇の栄町市場では、高齢者が『ゆんたくしながら』内職をするイベントを開き、居場所と孤立緩和を目指したという。\n「踊るときは踊り、眠るときは眠る。」\n『エセー III.13「経験について」』",
-    "theme": "soi",
-    "score": 8,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "那覇・栄町市場で「ゆんたくしながら」お試し内職イベント 高齢者の居場所づくりへ、孤立緩和目指す - 沖縄タイムス社",
-    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TOGFOQ0lNT3RQUGh2Z2xRS0Mtb3dQeGtHZEFicWJWOXpvRkdlbmJFNlJCMkpqNXkyN0Z5VzdTWEFrWmRZM3pQak91UmdQSWx1LWs4amZuYWc5RlBLN0E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "III.13r",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T09:45:22.569515+00:00",
-    "publish_at": "2026-12-04T19:17:00+00:00",
-    "timestamp": "2026-12-04T19:17:00+00:00"
-  },
-  {
-    "id": "4ab93367a537",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZRkNJT1A2Uk5jSmp2aTJ4WXNqNHpPYy1pTWozM2ZUa3ZvUDJOY3IxMnZ2TlFzZWdyZXc0NUZQT3FwTUVrOWdlVkN2SUxqNnA1cHVpVl9yUEc4cUdzUnFiNUFXZmNxTW15bTBVbE82NFJIbThGUlUwMDZzYkZ1OEU?oc=5\n京都府議会にカスハラ防止条例案が提出され、フリーランスや学生など働く全ての人を保護するが、罰則はつけないという。\n「法はしばしば愚か者によって作られる。さらにしばしば、平等を憎むあまり公正を欠く人々によって作られる。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 2,
-    "source": "Google News 検索 職場",
-    "source_title": "カスハラ防止条例案を京都府議会に提出 フリーランスやインターンシップの学生など含めた「全ての働く人」が保護の対象 罰則なし - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZRkNJT1A2Uk5jSmp2aTJ4WXNqNHpPYy1pTWozM2ZUa3ZvUDJOY3IxMnZ2TlFzZWdyZXc0NUZQT3FwTUVrOWdlVkN2SUxqNnA1cHVpVl9yUEc4cUdzUnFiNUFXZmNxTW15bTBVbE82NFJIbThGUlUwMDZzYkZ1OEU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "III.13b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T19:01:03.825000+00:00",
-    "publish_at": "2026-12-04T16:17:00+00:00",
-    "timestamp": "2026-12-04T16:17:00+00:00"
-  },
-  {
-    "id": "fb306c10f98e",
-    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSZGJnU2pGMXdjWHdoM0tkUU1OaW1yZnZ6RGJNWmQxSjVPRTlLX1pWWjNDMUFwVk81VmE2MzRpdExhLWFWT0c0TFN3VQ?oc=5\n大分県警の可搬式オービス使用法について『これはヘイトを買って当然』とSNSで言われたという。\n「理性の規則に照らせば、彼らを野蛮と呼ぶこともできよう。だが我々に照らしてではない。我々はあらゆる種類の野蛮において彼らを凌いでいるのだから。」\n『エセー I.31「人食い人種について」』",
-    "theme": "opinion",
-    "score": 2,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "「これはヘイトを買って当然」大分県警の可搬式オービスの使用法、SNSで物議 「本来の使い方ではない」指摘も - 乗りものニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSZGJnU2pGMXdjWHdoM0tkUU1OaW1yZnZ6RGJNWmQxSjVPRTlLX1pWWjNDMUFwVk81VmE2MzRpdExhLWFWT0c0TFN3VQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "opinion",
-      "autrui"
-    ],
-    "quote_id": "I.31b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T18:56:26.298778+00:00",
-    "publish_at": "2026-12-04T13:17:00+00:00",
-    "timestamp": "2026-12-04T13:17:00+00:00"
-  },
-  {
-    "id": "165f178d459a",
-    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tRXk3SzR4RWJGbjFWMEVMZTdNOFpzV1JDeHFMUmphLVRLSEpWUTc3Qm1mUnlLQndCN3ZjWTg5cXVhLUZWOTRRTjhBempzVmU4?oc=5\n年収1千万円だった55歳会社員が休職し収入が減ったと、想定外でしたと言っている。\n「自分に理解できないものを軽んじるのは、愚かな無謀さを伴うばかりか、重大な結果を招く危険な大胆さである。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "「想定外でした……」年収1千万円だった55歳会社員、休職後に収入減 教育費と住宅ローンが家計を圧迫 「人生の3大費用」を同時に抱える50代が少なくないワケ - AERA DIGITAL",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tRXk3SzR4RWJGbjFWMEVMZTdNOFpzV1JDeHFMUmphLVRLSEpWUTc3Qm1mUnlLQndCN3ZjWTg5cXVhLUZWOTRRTjhBempzVmU4?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "presomption"
-    ],
-    "quote_id": "I.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T18:52:58.780435+00:00",
-    "publish_at": "2026-12-04T10:17:00+00:00",
-    "timestamp": "2026-12-04T10:17:00+00:00"
   }
 ]
