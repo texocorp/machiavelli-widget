@@ -1,5 +1,94 @@
 [
   {
+    "id": "df243b4aa4c4",
+    "text": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWlk2SGFMbHlKamFBbGtiQVdIaGhmeWxLbDM0SmUzbUZRSUhmbkpOTEoycHBJaGN6bkVTblJFUlRMMWtmanZhRkhEczJTN3pGNEdVQ3EtNDhNOVNRMXZ6aHB3eUVQZXBSVFFrcWI2NExRS3phc2JXTW0wUGpuR3FxbTR6VTZSb25BVzNV0gGLAUFVX3lxTE5aWTZIYUxseUpqYUFsa2JBV0hoaGZ5bEtsMzRKZTNtRlFJSGZuSk5MSjJwcEloY3puRVNuUkVSVEwxa2ZqdmFGSERzMlM3ekY0R1VDcS00OE05U1ExdnpocHd5RVBlcFJUUWtxYjY0TFFLemFzYldNbTBQam5HcXFtNHpVNlJvbkFXM1U?oc=5\nFair Wearは縫製業の最低賃金引き上げに伴い、国際ブランドに価格転嫁を要請したという。\n「他人の損失なくして生まれる利益など、一つもない。」\n『エセー I.22「一方の得は他方の損」』",
+    "theme": "profit",
+    "score": 0,
+    "source": "Google News 検索 慣習・同調",
+    "source_title": "Fair Wear、縫製業の最低賃金引上げで国際ブランドに価格転嫁要請 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs - Sustainable Japan",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWlk2SGFMbHlKamFBbGtiQVdIaGhmeWxLbDM0SmUzbUZRSUhmbkpOTEoycHBJaGN6bkVTblJFUlRMMWtmanZhRkhEczJTN3pGNEdVQ3EtNDhNOVNRMXZ6aHB3eUVQZXBSVFFrcWI2NExRS3phc2JXTW0wUGpuR3FxbTR6VTZSb25BVzNV0gGLAUFVX3lxTE5aWTZIYUxseUpqYUFsa2JBV0hoaGZ5bEtsMzRKZTNtRlFJSGZuSk5MSjJwcEloY3puRVNuUkVSVEwxa2ZqdmFGSERzMlM3ekY0R1VDcS00OE05U1ExdnpocHd5RVBlcFJUUWtxYjY0TFFLemFzYldNbTBQam5HcXFtNHpVNlJvbkFXM1U?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "profit",
+      "vanite"
+    ],
+    "quote_id": "I.22",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T02:21:44.615058+00:00",
+    "publish_at": "2026-12-09T01:17:00+00:00",
+    "timestamp": "2026-12-09T01:17:00+00:00"
+  },
+  {
+    "id": "2f06078616eb",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mVnVQUDRBYXJWLUplVTd5VGtIRHdhMlUyLXUzdktDOVVqLVI3WUIyT3ZzaEF5d2QwMlJGSjRyTi10MTZtWDNmLVJkbkRuOHotclFWNlBUc1puM1p2MEY3cjhLWFoya29lTDI0ZzBRUnBENml1MDh1Qm5kSlMzNkE?oc=5\n東大法学部卒だけど『理科がニガテ』だった山口真由さんも、子どもの好奇心が物理への扉を開くと太鼓判を押すという。\n「知りたいという欲望ほど、自然な欲望はない。」\n『エセー III.13「経験について」』",
+    "theme": "savoir",
+    "score": 0,
+    "source": "Google News 科学",
+    "source_title": "東大法学部卒だけど「理科がニガテ」だった、山口真由さんも太鼓判！ 子どもの好奇心が「物理」への扉をひらく、韓国発の学習マンガ（Bookレビュー）（Book Bang） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mVnVQUDRBYXJWLUplVTd5VGtIRHdhMlUyLXUzdktDOVVqLVI3WUIyT3ZzaEF5d2QwMlJGSjRyTi10MTZtWDNmLVJkbkRuOHotclFWNlBUc1puM1p2MEY3cjhLWFoya29lTDI0ZzBRUnBENml1MDh1Qm5kSlMzNkE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "III.13h",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T02:18:37.037703+00:00",
+    "publish_at": "2026-12-08T22:17:00+00:00",
+    "timestamp": "2026-12-08T22:17:00+00:00"
+  },
+  {
+    "id": "04c8c7f63c6d",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUxSX1V6R3RmM0tNaDRKdmJPR0NqX0U1Rl9QSXc2WUI1RjY4b1pWWDhqMV9PQTBBU016dm5MV2pJRlVaYVJQZDNQb2xqd0FhVGlKYW5YeEVZd29XZ1ZRUnF5M25GcWM1MFZtTHNxQmxmNWdFRWhIMmVlOVE3bzJUX09NbEhVUGdI?oc=5\nもし『発達障害かも』と言われたら、心理検査を受ける前にできることがあるという。\n「人間の疫病、それは知っているという思い込みである。」\n『エセー II.12「レーモン・スボンの弁護」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 科学",
+    "source_title": "「発達障害かも」と言われたら、心理検査の前にできること──スマホ育児と「誤診」リスクを考える（石田雅彦） - エキスパート - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUxSX1V6R3RmM0tNaDRKdmJPR0NqX0U1Rl9QSXc2WUI1RjY4b1pWWDhqMV9PQTBBU016dm5MV2pJRlVaYVJQZDNQb2xqd0FhVGlKYW5YeEVZd29XZ1ZRUnF5M25GcWM1MFZtTHNxQmxmNWdFRWhIMmVlOVE3bzJUX09NbEhVUGdI?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "II.12c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T02:15:59.014059+00:00",
+    "publish_at": "2026-12-08T19:17:00+00:00",
+    "timestamp": "2026-12-08T19:17:00+00:00"
+  },
+  {
+    "id": "e56a83e68d21",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLQVBIX2FPb2liaElTeTdLMVZaMUYyTkRPNDZNT1pFeDBub2dsVHRsOGFmV3d0b0RLZXZOTFFDZmpWVm1rd1p3Znl0d3UzYmtKcE9qTUthX002bF9WbnhyWlhQQXhFOEdTdy1ETlNOcTlBb3MwQTdxLXhRdVUxbUE?oc=5\n老後の家計と生活設計について、住宅ローンや老後資金の現実、定年後の働き方など多様な意見が議論されている。\n「他の人々があなたに場所を譲ったように、あなたも他の人々に場所を譲りなさい。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "soi",
+    "score": 3,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "「住宅ローンと老後資金の現実」「定年後の働き方や生き方に多様な意見」 - 老後の家計と生活設計を巡る議論 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLQVBIX2FPb2liaElTeTdLMVZaMUYyTkRPNDZNT1pFeDBub2dsVHRsOGFmV3d0b0RLZXZOTFFDZmpWVm1rd1p3Znl0d3UzYmtKcE9qTUthX002bF9WbnhyWlhQQXhFOEdTdy1ETlNOcTlBb3MwQTdxLXhRdVUxbUE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "I.20e",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T02:13:18.941758+00:00",
+    "publish_at": "2026-12-08T16:17:00+00:00",
+    "timestamp": "2026-12-08T16:17:00+00:00"
+  },
+  {
+    "id": "611e3204c175",
+    "text": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80dm5kaGw2M0pxRmhmcWhObEM2a3g4VVNxNjc3NHVxU1Frc09PSmROcktyUXpWU1ZIUVhGNFJUc2FPOFFEWS1CSDBtclU2cWhnUEU1MXdKNHUzeHVhWmN6emN0U1VCb2tTVk5SN1E5WkZqU3c?oc=5\n仙台で開かれた日弁連の大会は、偏見や差別の解消を求めた決議を出したという。\n「人はみな、自分の習慣にないものを野蛮と呼ぶ。」\n『エセー I.31「人食い人種について」』",
+    "theme": "autrui",
+    "score": 4,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "偏見や差別の解消求め決議 仙台で日弁連人権擁護大会 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80dm5kaGw2M0pxRmhmcWhObEM2a3g4VVNxNjc3NHVxU1Frc09PSmROcktyUXpWU1ZIUVhGNFJUc2FPOFFEWS1CSDBtclU2cWhnUEU1MXdKNHUzeHVhWmN6emN0U1VCb2tTVk5SN1E5WkZqU3c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "autrui"
+    ],
+    "quote_id": "I.31a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T02:09:19.855490+00:00",
+    "publish_at": "2026-12-08T13:17:00+00:00",
+    "timestamp": "2026-12-08T13:17:00+00:00"
+  },
+  {
     "id": "5399d791273e",
     "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kbVkzeGpqT1J6YVdpMjQwNkFBUkRjeWdGTF9sUVFRUW9OOTZTd3pfWjJMSVBXWFFrOG4tdjRwTERzZFdSelRXMThBLTlqNEY4YUlEenNyOGluQjRpYUlEQjZuN2dSV180TUE?oc=5\n訪日した中国人富裕層向けに『破廉恥パーティ』と称され、女体を献上する催しがあったという。\n「財の貧しさは癒やしやすいが、魂の貧しさは癒やしようがない。」\n『エセー III.10「自分の意志を節約することについて」』",
     "theme": "vanite",
@@ -600,100 +689,5 @@
     "generated_at": "2026-12-03T18:52:58.780435+00:00",
     "publish_at": "2026-12-04T10:17:00+00:00",
     "timestamp": "2026-12-04T10:17:00+00:00"
-  },
-  {
-    "id": "f5173a15fde0",
-    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yVkU0Y25Ienlwb2x3MjY3U2pBTzdBb09DdkVhQ3A1akNjYUJyNk8weGxlb2ZFSEFhZEFBUm1iV09oZXJXSG1WdWlybEQzdHVqRWc?oc=5\n終活クラブの現代ロックバンド化学は、ついに顔出しに踏み切り、剥き出しのポジティブさで聴かせたという。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "終活クラブ『現代ロックバンド化学』顔出しに踏み切ったバンドが剥き出しのポジティさを聴かせるメジャー4th EP - Mikiki by TOWER RECORDS",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yVkU0Y25Ienlwb2x3MjY3U2pBTzdBb09DdkVhQ3A1akNjYUJyNk8weGxlb2ZFSEFhZEFBUm1iV09oZXJXSG1WdWlybEQzdHVqRWc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort"
-    ],
-    "quote_id": "I.20d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T18:49:27.610402+00:00",
-    "publish_at": "2026-12-04T07:17:00+00:00",
-    "timestamp": "2026-12-04T07:17:00+00:00"
-  },
-  {
-    "id": "3e6f7b9e0bf2",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80clZPZExPakVHMzZHOGxUSld5OXM3Z1VfbU81UzRsaWdnaUZBWXBzMTZCc3VhUzkzellJb0Z4YnlybmtaVlllX1Jsc2U5WUZzTGtubGtodjhZZHZ3eWJzaFFGQk9FRFc3?oc=5\n冤罪を防ぐアミカス・ブリーフについて、フェリス女学院大名誉教授の馬橋憲男が語ったという。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "発言：冤罪防ぐアミカス・ブリーフ＝馬橋憲男 フェリス女学院大名誉教授 - 毎日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80clZPZExPakVHMzZHOGxUSld5OXM3Z1VfbU81UzRsaWdnaUZBWXBzMTZCc3VhUzkzellJb0Z4YnlybmtaVlllX1Jsc2U5WUZzTGtubGtodjhZZHZ3eWJzaFFGQk9FRFc3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "vanite"
-    ],
-    "quote_id": "III.11a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T18:43:31.315305+00:00",
-    "publish_at": "2026-12-04T04:17:00+00:00",
-    "timestamp": "2026-12-04T04:17:00+00:00"
-  },
-  {
-    "id": "ea1b60bf0255",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0FFZzZOQVBlRE5kSFE2TC1mMVdHeWpLR1M3MTVkbVk4clRBSngxM1A5NkNHeHFiSnI3dE5iX2l2akdlRWRQRmt3VG9tWFQ0Vnl1Y1o3eEpaM25sLTRXV0MteDA5ZDh0REFnMVQzM2UxMkU5bDI5X01OYklmdEtsa1RoNWVCYzA?oc=5\n大阪地検特捜部への『検察なめんなよ』という叫びは、裁判で取り調べを受けた男性が被害を受けてないと言っている。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "「検察なめんなよ」大阪地検特捜部の取り調べめぐる裁判 取り調べを受けた男性「検事から被害を受けたとは考えてない」 - 日テレNEWS NNN",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0FFZzZOQVBlRE5kSFE2TC1mMVdHeWpLR1M3MTVkbVk4clRBSngxM1A5NkNHeHFiSnI3dE5iX2l2akdlRWRQRmt3VG9tWFQ0Vnl1Y1o3eEpaM25sLTRXV0MteDA5ZDh0REFnMVQzM2UxMkU5bDI5X01OYklmdEtsa1RoNWVCYzA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "peur"
-    ],
-    "quote_id": "II.5",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T18:40:36.206623+00:00",
-    "publish_at": "2026-12-04T01:17:00+00:00",
-    "timestamp": "2026-12-04T01:17:00+00:00"
-  },
-  {
-    "id": "fe80659047c4",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wU2FmTkJUYUFiRURFLTViaHYyVjduY2d0Qmw4N0RkWkItVk4za0Q4eUlTS08wVFRwRWplWTFOLVZTVERxM0hkd09fSFJMdnM?oc=5\n宇城市のトラック放火事件で、差し戻し審は一転有罪となり、被告に懲役２年の判決が下ったという。\n「我々と我々自身との間には、我々と他人との間と同じほどの違いがある。」\n『エセー II.1「我々の行為の一貫しなさについて」』",
-    "theme": "lois",
-    "score": 8,
-    "source": "Google News 検索 世相",
-    "source_title": "宇城市のトラック放火事件 差し戻し審で一転有罪 被告に懲役２年 熊本地裁判決 - 熊本日日新聞社",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wU2FmTkJUYUFiRURFLTViaHYyVjduY2d0Qmw4N0RkWkItVk4za0Q4eUlTS08wVFRwRWplWTFOLVZTVERxM0hkd09fSFJMdnM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "inconstance"
-    ],
-    "quote_id": "II.1b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T18:21:10.225773+00:00",
-    "publish_at": "2026-12-03T22:17:00+00:00",
-    "timestamp": "2026-12-03T22:17:00+00:00"
-  },
-  {
-    "id": "5b71a7457ed0",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZTFFYTA1cWJpcTBwVWd0NVMzWE5oTVE5dWE0cHZlLXhQa1VDb3lhZWQ1TnJ0dnZVWU5iY2tvLUYzU2piYXFoZ0dWYmV1SmpqVl9weUllNThVUW1EeTIzVlduUXg5TVVTYzE3OXhqTFRrYkRVbmU1aDV1SmwxMlk?oc=5\nNASAは生物学AIを公開し、宇宙実験データを学び、有人探査への活用も期待されているという。\n「知りたいという欲望ほど、自然な欲望はない。」\n『エセー III.13「経験について」』",
-    "theme": "medecine",
-    "score": 14,
-    "source": "Google News 科学",
-    "source_title": "NASAが生物学AI「BridgeRNA」を公開 宇宙実験のデータも学習、医療研究や有人探査への活用に期待 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZTFFYTA1cWJpcTBwVWd0NVMzWE5oTVE5dWE0cHZlLXhQa1VDb3lhZWQ1TnJ0dnZVWU5iY2tvLUYzU2piYXFoZ0dWYmV1SmpqVl9weUllNThVUW1EeTIzVlduUXg5TVVTYzE3OXhqTFRrYkRVbmU1aDV1SmwxMlk?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "savoir",
-      "presomption"
-    ],
-    "quote_id": "III.13h",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T18:17:08.239933+00:00",
-    "publish_at": "2026-12-03T19:17:00+00:00",
-    "timestamp": "2026-12-03T19:17:00+00:00"
   }
 ]
