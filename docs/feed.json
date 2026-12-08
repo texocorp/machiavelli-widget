@@ -1,5 +1,68 @@
 [
   {
+    "id": "9e9fdfaa433e",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PeDJlZG1Sc0FOckJkRHFaOW53R3NKUlF4bE5qZGdubmNNcnBsT3hhU0xPek1DeWJTMmFGeVVnVVBQdDVfT2RXNmFsZFRXR2VPSG1ydXgyVHpTX1NzUEZz?oc=5\n中国海警局の船4隻が沖縄の尖閣諸島沖で日本の領海に侵入した。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "沖縄 中国海警局の船4隻が尖閣諸島沖で日本の領海に侵入 - NHKニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PeDJlZG1Sc0FOckJkRHFaOW53R3NKUlF4bE5qZGdubmNNcnBsT3hhU0xPek1DeWJTMmFGeVVnVVBQdDVfT2RXNmFsZFRXR2VPSG1ydXgyVHpTX1NzUEZz?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "P03c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T21:00:53.833266+00:00",
+    "publish_at": "2026-12-09T15:17:00+00:00",
+    "timestamp": "2026-12-09T15:17:00+00:00"
+  },
+  {
+    "id": "256534710ead",
+    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wQmpFVW9XWFRla2dabEMxMDhPbzVERDFxcVNGYmNRSVhKSXVhUVd5NWRieXN3eFFOMUkwaXIyMy1OVF9vNktzRWgxT0JwVWY0eFVBVTB0SWQ3WnJGbDJtWl9RRDdRMGN2dV9OR1Zn?oc=5\nイラン革命防衛隊は無許可航路の航行を行い、ホルムズ海峡でタンカーが爆発・炎上したという。\n「祖国は、恥辱をもってであれ栄光をもってであれ守らねばならぬ。いかなる仕方であれ、守られればそれでよい。」\n『リウィウス論 III.41』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "ホルムズ海峡でタンカー3隻爆発・炎上、無許可航路航行とイラン革命防衛隊｜Infoseekニュース - Infoseek",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wQmpFVW9XWFRla2dabEMxMDhPbzVERDFxcVNGYmNRSVhKSXVhUVd5NWRieXN3eFFOMUkwaXIyMy1OVF9vNktzRWgxT0JwVWY0eFVBVTB0SWQ3WnJGbDJtWl9RRDdRMGN2dV9OR1Zn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia"
+    ],
+    "quote_id": "NE1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T20:46:36.917807+00:00",
+    "publish_at": "2026-12-09T12:17:00+00:00",
+    "timestamp": "2026-12-09T12:17:00+00:00"
+  },
+  {
+    "id": "52ebfddc28b6",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nLWhrZ3VRSHNBS0lEVnJEMUpQa1pNQy1keURFX0JFYzdUdW9jaU9aUGJPOUFNRzluZERQQ2VvOWZsWUxpMjBLdTRQVmNZTUxpYUUxRHFMMUg0QkRqR1VvWDdBcXJWcDhTNXo0SGlCTnBkZEJtZDJKRmhxZUdjM1k?oc=5\nベッセント長官が対イラン制裁の強化を警告し、攻撃に対しては壊滅的な報復を行うと述べた。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
+    "theme": "guerra",
+    "score": 25,
+    "source": "Google News 国際(World)",
+    "source_title": "ベッセント長官、対イラン制裁の強化警告-攻撃なら「壊滅的な報復」（TBS CROSS DIG with Bloomberg） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nLWhrZ3VRSHNBS0lEVnJEMUpQa1pNQy1keURFX0JFYzdUdW9jaU9aUGJPOUFNRzluZERQQ2VvOWZsWUxpMjBLdTRQVmNZTUxpYUUxRHFMMUg0QkRqR1VvWDdBcXJWcDhTNXo0SGlCTnBkZEJtZDJKRmhxZUdjM1k?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "alleanze_dipendenza",
+      "economia",
+      "consiglio",
+      "necessita"
+    ],
+    "quote_id": "ID2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T20:26:04.879907+00:00",
+    "publish_at": "2026-12-09T09:17:00+00:00",
+    "timestamp": "2026-12-09T09:17:00+00:00"
+  },
+  {
     "id": "6cebbf13fb66",
     "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CVGN3amVPVkVfX1ZGdUhtQlJCX05abFVlRHZzNk52NTBhUHhHcjVXY1poS3cyaGJreGdQOVRVRzVCZTM4YjNtZFZ1UktFVFVGMVBVeW11UGNuUV9MemY1Y2k0T3dIMlAxNGt6dnhUazBkbE5IU1E?oc=5\n中国は独自の主張を示しつつ尖閣周辺で4日間連続して日本領海に侵入し、日本漁船に接近した。\n「必要とする者にとって戦は正しく、武器のほかに望みなき者にとって武器は神聖である。」\n『君主論 cap.XXVI』",
     "theme": "guerra",
@@ -678,83 +741,5 @@
     "generated_at": "2026-12-04T10:14:01.689987+00:00",
     "publish_at": "2026-12-05T03:17:00+00:00",
     "timestamp": "2026-12-05T03:17:00+00:00"
-  },
-  {
-    "id": "f1e5d78df02b",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51R1h4ZFBmMURLaE5TQmQ2anZ1blZtLW1PUVp1MzEwT3A4ZGF6LXBUcUhzaWFkQmZJU1pCQUhObjYtcWItZkE0T0NOUmFDeXRCdi1RN2tWQjBYV3QxSm1KYndsTTRrbVhZd2VXMlU0Z0VOT0Vuanc?oc=5\nロシア軍は自律型無人機による攻撃を続け、ウクライナの首都で3日連続の攻撃により20人が死亡したという。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシア軍の自律型無人機攻撃でウクライナの被害拡大か 3日連続の首都攻撃で20人死亡 - 産経ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51R1h4ZFBmMURLaE5TQmQ2anZ1blZtLW1PUVp1MzEwT3A4ZGF6LXBUcUhzaWFkQmZJU1pCQUhObjYtcWItZkE0T0NOUmFDeXRCdi1RN2tWQjBYV3QxSm1KYndsTTRrbVhZd2VXMlU0Z0VOT0Vuanc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG8",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T10:06:00.446776+00:00",
-    "publish_at": "2026-12-05T00:17:00+00:00",
-    "timestamp": "2026-12-05T00:17:00+00:00"
-  },
-  {
-    "id": "ffbee0412682",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51S0hnXy1Lclo3MmtDd1BSV190bEV4VzNNbU8xZDVKNVZobktsbjF4Q1Q5clNqWVZmSVFWRTVvTEdnZzNLYWEteHR0M3Zib25TZk5OM0lCSQ?oc=5\nルビオ国務長官は、ロシアがウクライナ和平交渉に真剣ではないと語り、NATO各国との非公開会合でその実情を指摘したという。\n「物事の想像よりも、現実の真実を追う方が適切だと余は考えた。」\n『君主論 cap.XV』",
-    "theme": "inganno_simulazione",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ルビオ国務長官「ロシアはウクライナ和平交渉に真剣ではない」 NATO各国との非公開会合で - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51S0hnXy1Lclo3MmtDd1BSV190bEV4VzNNbU8xZDVKNVZobktsbjF4Q1Q5clNqWVZmSVFWRTVvTEdnZzNLYWEteHR0M3Zib25TZk5OM0lCSQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione",
-      "consiglio"
-    ],
-    "quote_id": "P15a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T09:58:12.085169+00:00",
-    "publish_at": "2026-12-04T21:17:00+00:00",
-    "timestamp": "2026-12-04T21:17:00+00:00"
-  },
-  {
-    "id": "b5730f505bdc",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHA3V0cxNDhIbm5SSWpqelp3WXQ0b0dRVXNUZldINXpGVzh0UGFreVcxYm5HTndPblVfeTJzN1IwVVdHSlNkSDZKdzFka2hCcEZJNURPNXRSd3RCRUdSel9zcTNURk9WV1FLTE9fcnBTajg5N0sxMFVjelBxY2l1YTRlcTZLZw?oc=5\nウクライナは製油所への攻撃を再開したことでロシアでガソリン不足が再燃しているという。\n「必要とする者にとって戦は正しく、武器のほかに望みなき者にとって武器は神聖である。」\n『君主論 cap.XXVI』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシアでガソリン不足再燃、ウクライナによる製油所攻撃再開で - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHA3V0cxNDhIbm5SSWpqelp3WXQ0b0dRVXNUZldINXpGVzh0UGFreVcxYm5HTndPblVfeTJzN1IwVVdHSlNkSDZKdzFka2hCcEZJNURPNXRSd3RCRUdSel9zcTNURk9WV1FLTE9fcnBTajg5N0sxMFVjelBxY2l1YTRlcTZLZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia"
-    ],
-    "quote_id": "P26",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T09:40:41.595117+00:00",
-    "publish_at": "2026-12-04T18:17:00+00:00",
-    "timestamp": "2026-12-04T18:17:00+00:00"
-  },
-  {
-    "id": "4a9e054ce9ac",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckFYSFBDUWJUSTAzSVVTRVFwVzZaQl8zcmsxQXp1NWNUbWtBdE81WWdYa3BQWnZnazJuLWJVQ3VBaXZpb2U3dFdSUzlKalJ2cGo3eWRUX1ZnenVkRUtvN3R4X21nSG5NYm9kME91YTlIejlTRzVJRVV2ZHNKelZ5UlhCOThKQ2Zx?oc=5\n防衛装備庁は新艦対艦誘導弾のミサイル本体の新型開発を検討しており、取材に対して回答したという。\n「祖国は、恥辱をもってであれ栄光をもってであれ守らねばならぬ。いかなる仕方であれ、守られればそれでよい。」\n『リウィウス論 III.41』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 安全保障",
-    "source_title": "新艦対艦誘導弾、ミサイル本体の新型開発を検討 防衛装備庁が取材に回答（高橋浩祐） - エキスパート - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckFYSFBDUWJUSTAzSVVTRVFwVzZaQl8zcmsxQXp1NWNUbWtBdE81WWdYa3BQWnZnazJuLWJVQ3VBaXZpb2U3dFdSUzlKalJ2cGo3eWRUX1ZnenVkRUtvN3R4X21nSG5NYm9kME91YTlIejlTRzVJRVV2ZHNKelZ5UlhCOThKQ2Zx?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "NE1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T09:25:06.619926+00:00",
-    "publish_at": "2026-12-04T15:17:00+00:00",
-    "timestamp": "2026-12-04T15:17:00+00:00"
   }
 ]
