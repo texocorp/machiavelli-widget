@@ -1,5 +1,112 @@
 [
   {
+    "id": "51f4f1aca9ca",
+    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTEI1ZlF3V2NlbU5KQ3F1aklFTnQ0RjdGV25weEd5VnlEVDRfcjNiRVhZTzRjS3lZTElrWFYyeE5BdmVaYTNjeGJvdF9EWkp1SDhGMEhLSVBFb0hp?oc=5\n『自転車転倒で顔に大ケガ』という滝川クリステルの投稿に対し、陰謀論が唱えられているという。\n「第二に、もっともらしい推測や曖昧な言い伝えが、しばしば予言へと姿を変える。」\n『随筆集』第35篇「予言について」",
+    "original": "The second is, that probable conjectures, or obscure traditions, many times turn themselves into prophecies …",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "滝川クリステル「自転車転倒で顔に大ケガ」インスタ投稿に浮上する“陰謀論” まさかの言説が唱えられる背景に“義父・小泉純一郎”の存在《2026年12月Choice》 - 週刊女性PRIME",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTEI1ZlF3V2NlbU5KQ3F1aklFTnQ0RjdGV25weEd5VnlEVDRfcjNiRVhZTzRjS3lZTElrWFYyeE5BdmVaYTNjeGJvdF9EWkp1SDhGMEhLSVBFb0hp?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E35b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T03:01:21.428045+00:00",
+    "publish_at": "2026-12-09T02:17:00+00:00",
+    "timestamp": "2026-12-09T02:17:00+00:00"
+  },
+  {
+    "id": "3337b90f13a7",
+    "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jbG10akFSN2hIQlIzUFg0M2xwSGtlME5zSmIwbFlRZHhxSkx4Sk5INFAzOGI3eTFFMEV3M01MYVJfN2h5MS14aDdRbHY?oc=5\n偽情報が火種となり、SNSで増幅されて民族対立を招いたパプア騒乱が発生したという。\n「心がおのずから集める疑惑は羽音にすぎない。だが他人の作り話や囁きによって人為的に育てられ、頭に吹き込まれた疑惑には、針がある。」\n『随筆集』第31篇「疑惑について」",
+    "original": "Suspicions that the mind of itself gathers, are but buzzes; but suspicions that are artificially nourished, and put into men's heads, by the tales and whisperings of others, have stings.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "パプア騒乱 偽情報が火種—ＳＮＳで増幅する民族対立 - Jakarta Nippo",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jbG10akFSN2hIQlIzUFg0M2xwSGtlME5zSmIwbFlRZHhxSkx4Sk5INFAzOGI3eTFFMEV3M01MYVJfN2h5MS14aDdRbHY?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "E31c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T02:45:07.309669+00:00",
+    "publish_at": "2026-12-08T23:17:00+00:00",
+    "timestamp": "2026-12-08T23:17:00+00:00"
+  },
+  {
+    "id": "bbe3d58953ca",
+    "text": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LWnVTRkJfLTlvZ1VnazhxbWoxdnIzX1p4RVZaYVRkR0ZxSzVXejdMcHE4OUJsOXJfcllFNlBoTFdoV29ISVJXLUgxc1hjVUhZcXA0ZWlWT1kxOG40ekxTbTRTQm9tUWRrQ050UGQzNktRZDc4aDB0N2VHTQ?oc=5\nニコニコニュースは「大学内での生成AI活用、約87％が『セキュリティ上の懸念』 教職員の生成AI活用を『個人』から『組織』へ」と報じた。\n「ひとりで離れて働く習慣の力が大きいとすれば、結びつき、寄り合い、集団をなした習慣の力は、はるかに大きい。」\n『随筆集』第39篇「習慣と教育について」",
+    "original": "But if the force of custom simple and separate, be great, the force of custom copulate and conjoined and collegiate, is far greater.",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 11,
+    "source": "Google News AI・研究政策",
+    "source_title": "大学内での生成AI活用、約87％が「セキュリティ上の懸念」 教職員の生成AI活用を「個人」から「組織」へ - ニコニコニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LWnVTRkJfLTlvZ1VnazhxbWoxdnIzX1p4RVZaYVRkR0ZxSzVXejdMcHE4OUJsOXJfcllFNlBoTFdoV29ISVJXLUgxc1hjVUhZcXA0ZWlWT1kxOG40ekxTbTRTQm9tUWRrQ050UGQzNktRZDc4aDB0N2VHTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "studium",
+      "tribus"
+    ],
+    "quote_id": "E39b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T02:36:16.260312+00:00",
+    "publish_at": "2026-12-08T20:17:00+00:00",
+    "timestamp": "2026-12-08T20:17:00+00:00"
+  },
+  {
+    "id": "bbce4d8a17c4",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ySHFSei1hdkg1LWpPTWkwSmFtTFZSQlRHZjJsZXJ5cGZldFczNW5LTlBrekctZEMzc3hHLWtNQjlzYWlWU0kxWGxTMlF6TndLZl9vMnpPcHdZS0NwYk4yNDN4bmpTbk9h?oc=5\n教員たちが授業で生成AIをどのように扱うかについて期待と懸念を抱きながら模索している。\n「反駁し論破するために読むな。信じ込み、鵜呑みにするためでもなく、話の種を見つけるためでもなく、量り、考えるために読め。」\n『随筆集』第50篇「学問について」",
+    "original": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 11,
+    "source": "Google News AI・研究政策",
+    "source_title": "教育のいま：授業で生成AIどう扱う？ 期待と懸念抱き、模索する教員たち - 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ySHFSei1hdkg1LWpPTWkwSmFtTFZSQlRHZjJsZXJ5cGZldFczNW5LTlBrekctZEMzc3hHLWtNQjlzYWlWU0kxWGxTMlF6TndLZl9vMnpPcHdZS0NwYk4yNDN4bmpTbk9h?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "studium",
+      "tribus"
+    ],
+    "quote_id": "E50a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T02:24:22.656746+00:00",
+    "publish_at": "2026-12-08T17:17:00+00:00",
+    "timestamp": "2026-12-08T17:17:00+00:00"
+  },
+  {
+    "id": "723ea425f32e",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWlqRVFRQUF6YjEwNDMtdkF5U3gtcURPNkZ5aFM0WmhFYjlxcklZdTF5Y3NDQmI5UDJrd2p3Wk1TcGNiUGF1SHRzQTAwNmx4N2o4ZVN4cHhoX3A1Z0hwQjh4OHo1SUxOdFpmcGNoS3MwWUptekNJT3NsSHNWMWxEeXZXYkJkS0FUN0hjUEtn?oc=5\nYahoo!ニュースは「選挙におけるデマ、誹謗中傷拡散への歯止めとなるのか。立花孝志被告に対し神戸地裁が異例の厳しい判決下す」と報じた。\n「国家に対する誹謗と放縦な言説が頻繁かつ公然と行われるとき、また同様に、国家に不利な偽りの知らせがしばしば飛び交い、性急に受け容れられるとき、それは騒乱の兆しの一つである。」\n『随筆集』第15篇「騒乱と動揺について」",
+    "original": "Libels and licentious discourses against the state, when they are frequent and open; and in like sort, false news often running up and down, to the disadvantage of the state, and hastily embraced; are amongst the signs of troubles.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 16,
+    "source": "Google News 偽情報・言説",
+    "source_title": "選挙におけるデマ、誹謗中傷拡散への歯止めとなるのか。立花孝志被告に対し神戸地裁が異例の厳しい判決下す - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWlqRVFRQUF6YjEwNDMtdkF5U3gtcURPNkZ5aFM0WmhFYjlxcklZdTF5Y3NDQmI5UDJrd2p3Wk1TcGNiUGF1SHRzQTAwNmx4N2o4ZVN4cHhoX3A1Z0hwQjh4OHo1SUxOdFpmcGNoS3MwWUptekNJT3NsSHNWMWxEeXZXYkJkS0FUN0hjUEtn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E15a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-08T02:07:34.211637+00:00",
+    "publish_at": "2026-12-08T14:17:00+00:00",
+    "timestamp": "2026-12-08T14:17:00+00:00"
+  },
+  {
     "id": "7547a0be045a",
     "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRklOZDFGR19UQ2JUSGV0eU9MVUhIVWNGNnFGaGNjUkJiY1NubXQzYUQweUpXUDhzUFpNSzZsWldLM0tGblpjWEctS0R1UkMxLTVJVWpBVTUyOUswOXpBX0o4V1JPckJxcXByaFRGX2xLSExHZTdZVHRiSzJaZEZFVU5CTXo2dHB4?oc=5\nYahoo!ニュースは「『AIが論文を書きAIが審査する混沌』成田悠輔が懸念した未来に、マルクス・ガブリエルが“楽観的”でいられる根拠」と報じた。\n「真理は、移ろいやすいある時代の幸運にではなく、永遠なる自然と経験の光に求められねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム56",
     "original": "… veritas autem non a felicitate temporis alicujus, quae res varia est; sed a lumine naturae et experientiae, quod aeternum est, petenda est.",
@@ -693,113 +800,5 @@
     "generated_at": "2026-12-04T09:50:37.033069+00:00",
     "publish_at": "2026-12-04T11:17:00+00:00",
     "timestamp": "2026-12-04T11:17:00+00:00"
-  },
-  {
-    "id": "ca8a137b37de",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NdEtHRldGTFY0VFBFcE5wZXVaZVZ4c2VJS3B6ME5FMDFmSXNuVEc1Y0NNYV9GeF91Q1dNYmUzN2xETmJFaTlkWld4UGNRTTF4dVNpZ19lLWVvLUVmNGFMd0NwYlFkeHBXemJaci1FaF9LcENMY2cwM1lXUnY0UGs?oc=5\n生成ＡＩの普及に不安を持つ子どもが7割を超えたが、その理由の一つはデマや偏った情報を正しいと思い込んでしまうことにあるという。\n「人間の知性は、事物の光を受ける歪んだ鏡のようなものであり、自らの性質を事物の性質に混ぜ合わせて、それを歪め、染めてしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム41",
-    "original": "Estque intellectus humanus instar speculi inaequalis ad radios rerum, qui suam naturam naturae rerum immiscet, eamque distorquet et inficit.",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 18,
-    "source": "Google News 偽情報・言説",
-    "source_title": "生成ＡＩ普及が「不安」な子どもは７割超、最多理由は「デマや偏った情報を正しいと思ってしまうこと」（読売新聞オンライン） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NdEtHRldGTFY0VFBFcE5wZXVaZVZ4c2VJS3B6ME5FMDFmSXNuVEc1Y0NNYV9GeF91Q1dNYmUzN2xETmJFaTlkWld4UGNRTTF4dVNpZ19lLWVvLUVmNGFMd0NwYlFkeHBXemJaci1FaF9LcENMY2cwM1lXUnY0UGs?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "potentia",
-      "tribus"
-    ],
-    "quote_id": "NO1.41b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T09:45:54.129927+00:00",
-    "publish_at": "2026-12-04T09:45:54.129927+00:00",
-    "timestamp": "2026-12-04T09:45:54.129927+00:00"
-  },
-  {
-    "id": "21d34fc4759c",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WMmxSYklBckhYd1pLR3BrMU9oVVJ1d1NuOGZsazRqalBtVmJOM1RGTFV3cjFEUjEwQW5aNm56ZGlXUk5ZeFFuWnpuNWF0Qy11c0N0Yk9R?oc=5\nKFB福島放送は「九大生が実験データ改ざんや盗用 コンテスト資料 AI使い写真を無断でイラストに」と報じた。\n「その区分の一つ一つが中身に乏しく、空の小箱のようであっても、世間の知性の前では、完全な学問の体裁と筋道を見せる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
-    "original": "Atque licet membra illa male impleta et veluti capsulae inanes sint; tamen apud intellectum vulgarem scientiae formam et rationem integrae prae se ferunt.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 研究不正・論文",
-    "source_title": "九大生が実験データ改ざんや盗用 コンテスト資料 AI使い写真を無断でイラストに - KFB福島放送",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WMmxSYklBckhYd1pLR3BrMU9oVVJ1d1NuOGZsazRqalBtVmJOM1RGTFV3cjFEUjEwQW5aNm56ZGlXUk5ZeFFuWnpuNWF0Qy11c0N0Yk9R?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "experientia",
-      "potentia"
-    ],
-    "quote_id": "NO1.86b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T19:55:30.538275+00:00",
-    "publish_at": "2026-12-04T05:17:00+00:00",
-    "timestamp": "2026-12-04T05:17:00+00:00"
-  },
-  {
-    "id": "369921e67005",
-    "text": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMFNSY2ZXSExMYllkeUVxNjNreGtMLUpXSFpkYk1uWHdqbnJfMHE4LS1yRy11TVQ1TGpxTE9nbldaak5Xa2pVM1BSQXFibDF6Nzd3TUtCQ05Uck9GRFR0WktkS2VFSjlEamo3RDlSWWJSckM0Y2h1eWt0UHZ5WlJSQ0NjTQ?oc=5\nEUはきょうから『ヌード化』アプリとAIの性的ディープフェイクを禁止する方針を示したという。\n「見せかけの迅速さは、仕事にとってありうる最も危険なものの一つである。」\n『随筆集』第25篇「迅速について」",
-    "original": "Affected dispatch is one of the most dangerous things to business that can be.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 生成AIの論争",
-    "source_title": "EU、きょうから「ヌード化」アプリとAIの性的ディープフェイクを禁止 - Pasquale Pillitteri",
-    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMFNSY2ZXSExMYllkeUVxNjNreGtMLUpXSFpkYk1uWHdqbnJfMHE4LS1yRy11TVQ1TGpxTE9nbldaak5Xa2pVM1BSQXFibDF6Nzd3TUtCQ05Uck9GRFR0WktkS2VFSjlEamo3RDlSWWJSckM0Y2h1eWt0UHZ5WlJSQ0NjTQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "E25a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T19:44:08.398157+00:00",
-    "publish_at": "2026-12-04T02:17:00+00:00",
-    "timestamp": "2026-12-04T02:17:00+00:00"
-  },
-  {
-    "id": "e17c4b60b402",
-    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OSnpYZjE2OXpnejlsYUVZRzNwWlFHMUlpd0FJdTFKUW5OeVA3M05XeE1tb0VtYU54V2tFVDFyMHJkcXRvbWMtb3NoUE1xTGpvUkd0VFBVakhUaXhDS3RlUjVJZTJZVGZLVGIyQm1wdzZmTlZnUV93?oc=5\n受け手は偽情報への免疫を身につけ、その手口や動機を知りながら拡散に備えるという。\n「反駁し論破するために読むな。信じ込み、鵜呑みにするためでもなく、話の種を見つけるためでもなく、量り、考えるために読め。」\n『随筆集』第50篇「学問について」",
-    "original": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "偽情報、受け手に「免疫」 手口や動機知り拡散備え - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OSnpYZjE2OXpnejlsYUVZRzNwWlFHMUlpd0FJdTFKUW5OeVA3M05XeE1tb0VtYU54V2tFVDFyMHJkcXRvbWMtb3NoUE1xTGpvUkd0VFBVakhUaXhDS3RlUjVJZTJZVGZLVGIyQm1wdzZmTlZnUV93?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "E50a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T19:26:53.822656+00:00",
-    "publish_at": "2026-12-03T23:17:00+00:00",
-    "timestamp": "2026-12-03T23:17:00+00:00"
-  },
-  {
-    "id": "d4bc9e0b9fd3",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fdFY5UDZ3MWl2RHp4cUpaQURYM1VoelNWcXlRQVlnUlNQNlFUWXU1VW5JbmdKa05vNXlXUExIS19FdmVmc2g0TUdtTm1TRTVJeW5XV2MxUGJlbm83NklXMGRn?oc=5\nBODYGUARDはAIを活用してSNS誹謗中傷対策を行う分析クラウドサービスであり、国内販売を開始したという。\n「素手も、放任された知性も、大したことはできない。事は道具と補助によって成し遂げられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム2",
-    "original": "Nec manus nuda, nec intellectus sibi permissus, multum valet; instrumentis et auxiliis res perficitur …",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 14,
-    "source": "Google News SNS・報道",
-    "source_title": "AIを活用したSNS誹謗中傷対策・分析クラウドサービス「BODYGUARD」の国内販売を開始 (2026年12月3日掲載) - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fdFY5UDZ3MWl2RHp4cUpaQURYM1VoelNWcXlRQVlnUlNQNlFUWXU1VW5JbmdKa05vNXlXUExIS19FdmVmc2g0TUdtTm1TRTVJeW5XV2MxUGJlbm83NklXMGRn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "experientia",
-      "potentia"
-    ],
-    "quote_id": "NO1.2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-03T18:56:56.680740+00:00",
-    "publish_at": "2026-12-03T20:17:00+00:00",
-    "timestamp": "2026-12-03T20:17:00+00:00"
   }
 ]
