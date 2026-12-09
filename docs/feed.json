@@ -1,5 +1,99 @@
 [
   {
+    "id": "e0c2b15cd2cd",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZHR4ZXpiZXdaNTZTelpua0x4VGdiRV9lSktES3ZIdGp0bHBKVGhrbVVCY1ljRV8xVHd6YXY2VjNEVk43b0g4WFpnSjF5XzJzRlFLZUVFQVBFclZDX3FWM2dmZ2loUm5NQkpGUzBUOFctQVNkVW9hSFBHUFZTUzA?oc=5\n陸上自衛隊が規則にない書類選考を誤って記載し公開したため、防衛事務官2人が停職や戒告などの懲戒処分を受けたという。\n「よく治まった国家は市民に賞と罰を定め、決して一方を他方で相殺することはない。」\n『リウィウス論 I.24』",
+    "theme": "necessita",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "陸上自衛隊 採用試験で規則にない「書類選考」を誤記載し公開 防衛事務官2人を停職・戒告の懲戒処分 北恵庭駐屯地 - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZHR4ZXpiZXdaNTZTelpua0x4VGdiRV9lSktES3ZIdGp0bHBKVGhrbVVCY1ljRV8xVHd6YXY2VjNEVk43b0g4WFpnSjF5XzJzRlFLZUVFQVBFclZDX3FWM2dmZ2loUm5NQkpGUzBUOFctQVNkVW9hSFBHUFZTUzA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "D1.24",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T06:44:49.842042+00:00",
+    "publish_at": "2026-12-10T06:17:00+00:00",
+    "timestamp": "2026-12-10T06:17:00+00:00"
+  },
+  {
+    "id": "042f9337e449",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zam5jMVR5MmdGaTYtVU5TQ0QxZG9QSGsxM1dqaG9yOHlpeV8xSXNfSkJUUVFIcEhma05HN3o5d20ySlBXSERMSk1WUk1VdG1ZdVZnUlNvNXRhV2VjcXhJ?oc=5\n政府が防衛費の財源として当面は増税しない見通しを示す案を検討しているとした。\n「頼むに足り、確かで、長続きする防衛とは、汝自身と汝の力量にのみ拠るものである。」\n『君主論 cap.XXIV』",
+    "theme": "armi_proprie",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "防衛費の財源 当面は増税せず見通しつける案 政府検討 | NHKニュース | 防衛、安全保障関連3文書 - NHKニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zam5jMVR5MmdGaTYtVU5TQ0QxZG9QSGsxM1dqaG9yOHlpeV8xSXNfSkJUUVFIcEhma05HN3o5d20ySlBXSERMSk1WUk1VdG1ZdVZnUlNvNXRhV2VjcXhJ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "armi_proprie"
+    ],
+    "quote_id": "P24b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T06:42:26.275309+00:00",
+    "publish_at": "2026-12-10T03:17:00+00:00",
+    "timestamp": "2026-12-10T03:17:00+00:00"
+  },
+  {
+    "id": "9fd2e5bf35e4",
+    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVA0Z1NmcjlvVmVtMzlLTWE5WjN2dTdVM0R5bFZCdmNFNTRYSWJiaWFkbkFUdG5HZUVvaF9iZnVhYjQ3cXFVTFpKdWM2bXNzanJuLU5BUDJRM1FxREtGSGY1RU14QWdkUTZfNm0tVlotYjR6am55b0c2aXMzUVU5LTZmQjQ0Zw?oc=5\nロシアはウクライナでのエネルギー施設への攻撃を強化し、全域停電という新たな事態を起こしたという。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 9,
+    "source": "Google News 国際(World)",
+    "source_title": "ウクライナ2都市で全域停電、ロシアがエネ施設攻撃強化 - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVA0Z1NmcjlvVmVtMzlLTWE5WjN2dTdVM0R5bFZCdmNFNTRYSWJiaWFkbkFUdG5HZUVvaF9iZnVhYjQ3cXFVTFpKdWM2bXNzanJuLU5BUDJRM1FxREtGSGY1RU14QWdkUTZfNm0tVlotYjR6am55b0c2aXMzUVU5LTZmQjQ0Zw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG8",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T06:29:22.023878+00:00",
+    "publish_at": "2026-12-10T00:17:00+00:00",
+    "timestamp": "2026-12-10T00:17:00+00:00"
+  },
+  {
+    "id": "daf047060ba8",
+    "text": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss\nエイラティ投資と安全保障パートナーシップにより、UAEはアフリカにおける役割を拡大させ、同盟を再編するとともに国家主権に関する疑問を提起した。\n「自前の軍備を持たぬ君主国に安全はない。それどころか、すべてを運命に委ねることになる。」\n『君主論 cap.XIII』",
+    "theme": "alleanze_dipendenza",
+    "score": 10,
+    "source": "Al Jazeera",
+    "source_title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
+    "source_title_ja": "ポート、金、電力：UAE のアフリカにおける拡大する役割の内側",
+    "source_url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "economia"
+    ],
+    "quote_id": "P13a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T06:19:59.588873+00:00",
+    "publish_at": "2026-12-09T21:17:00+00:00",
+    "timestamp": "2026-12-09T21:17:00+00:00"
+  },
+  {
+    "id": "a11500e85ba4",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTm12bjNyYmJETEFNdkJSX21lRkdvNGhDNDhZaWdQbC0zQlJXbjFRbDNBWTNseTdxQjRtT2RLUXUtNk9XX0xSMEtKOEdrZzVLQzI4ZUdlOWpkNVg1dXhqVjFwQkRXZnBhczllR2dyRUY3WkhCRkxxWG9Kby1laV96OUhtQUZVWm8x?oc=5\nウクライナは遅いプロペラ型ドローンで速いジェット型を撃墜するヘッドオン迎撃に成功したという。\n「賢明な指揮官は、味方の兵には戦わざるを得ぬ必要を課し、敵の兵からはそれを取り除くべきである。」\n『リウィウス論 III.12』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "ウクライナがドローンのヘッドオン迎撃に成功、遅いプロペラ型で速いジェット型を撃墜可能にする技術（JSF） - エキスパート - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTm12bjNyYmJETEFNdkJSX21lRkdvNGhDNDhZaWdQbC0zQlJXbjFRbDNBWTNseTdxQjRtT2RLUXUtNk9XX0xSMEtKOEdrZzVLQzI4ZUdlOWpkNVg1dXhqVjFwQkRXZnBhczllR2dyRUY3WkhCRkxxWG9Kby1laV96OUhtQUZVWm8x?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D3.12",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T05:47:23.163171+00:00",
+    "publish_at": "2026-12-09T18:17:00+00:00",
+    "timestamp": "2026-12-09T18:17:00+00:00"
+  },
+  {
     "id": "9e9fdfaa433e",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PeDJlZG1Sc0FOckJkRHFaOW53R3NKUlF4bE5qZGdubmNNcnBsT3hhU0xPek1DeWJTMmFGeVVnVVBQdDVfT2RXNmFsZFRXR2VPSG1ydXgyVHpTX1NzUEZz?oc=5\n中国海警局の船4隻が沖縄の尖閣諸島沖で日本の領海に侵入した。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
     "theme": "guerra",
@@ -663,83 +757,5 @@
     "generated_at": "2026-12-04T19:02:50.751191+00:00",
     "publish_at": "2026-12-05T15:17:00+00:00",
     "timestamp": "2026-12-05T15:17:00+00:00"
-  },
-  {
-    "id": "4dd02238e697",
-    "text": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlPcXEwMzdvLUJhM2xXZlVTSVN5c09DOEdoeWU3Rlh5Z0dDMkt0dlk2YTNJSG1JMFgydlM3SzcyUV80NklPbExfc1FoZVVaUW1aSmdXWktPWWdTYXhYeU1qWXJFRzZRS1pGRGtrV29BTFlBSEU3d3hxLUY3RGpkVzl3M0dxSnJ6Y3ZhUXlYMGlSeDU3TnJQXzdJdVR3cTR0dlk4MVVWOXpUUU1Zd19mQVk2RlZvNld10gG-AUFVX3lxTE1aMU5xY25oZEhsQmEzbk43YVVoQmxtOG1oVU5zUENkVUtBTG1LQV9janJ3Ri1vdUVIWk54dWlTREdoekNmalQ2Y2xwR3JvczhOZ2xtbmhEQ2N6dEZmdFFIYWw4S0pjemdIbjI4XzdWM2hGN3VxdERCX1dpVmVXN3NPaHVNeDAtOFcwSTVYRzJ0MUVCblJQOUF6YWp6STVmSExFMjEtRlA1MjNpb1QwaWxiMU1nQzdxM3g5c1NlWlE?oc=5\nウクライナ軍参謀本部は、ロシア領への攻撃実施の結果を報告したという。\n「賢明な指揮官は、味方の兵には戦わざるを得ぬ必要を課し、敵の兵からはそれを取り除くべきである。」\n『リウィウス論 III.12』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナ軍参謀本部、ロシア領への攻撃結果を報告 - ウクルインフォルム通信",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlPcXEwMzdvLUJhM2xXZlVTSVN5c09DOEdoeWU3Rlh5Z0dDMkt0dlk2YTNJSG1JMFgydlM3SzcyUV80NklPbExfc1FoZVVaUW1aSmdXWktPWWdTYXhYeU1qWXJFRzZRS1pGRGtrV29BTFlBSEU3d3hxLUY3RGpkVzl3M0dxSnJ6Y3ZhUXlYMGlSeDU3TnJQXzdJdVR3cTR0dlk4MVVWOXpUUU1Zd19mQVk2RlZvNld10gG-AUFVX3lxTE1aMU5xY25oZEhsQmEzbk43YVVoQmxtOG1oVU5zUENkVUtBTG1LQV9janJ3Ri1vdUVIWk54dWlTREdoekNmalQ2Y2xwR3JvczhOZ2xtbmhEQ2N6dEZmdFFIYWw4S0pjemdIbjI4XzdWM2hGN3VxdERCX1dpVmVXN3NPaHVNeDAtOFcwSTVYRzJ0MUVCblJQOUF6YWp6STVmSExFMjEtRlA1MjNpb1QwaWxiMU1nQzdxM3g5c1NlWlE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D3.12",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T18:52:21.361864+00:00",
-    "publish_at": "2026-12-05T12:17:00+00:00",
-    "timestamp": "2026-12-05T12:17:00+00:00"
-  },
-  {
-    "id": "9e5c3c7b3717",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmJJWlBpOTg0cjdGRXdkckxOUTMzY0VQRzNPc1N0YUdKQTEwTTlMNHY2MWtORjk1YXVjNjdjcHQ4RXFrMU9fQVVrbVhNbk44RW9uMDQzbDVKanFXVTZrLXpQZElFTlRKbWtnajBiN3cwanoxaW9qVDN1TmkxYWdpajcxMkhKUQ?oc=5\nウクライナはロシア最大級の爆薬工場や軍需関連施設を攻撃し、敵を自らの力に導こうとしているという。\n「自由に慣れた都市の主となりながら、それを打ち砕かぬ者は、やがてその都市に打ち砕かれると覚悟せよ。」\n『君主論 cap.V』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナ、ロシア最大級の爆薬工場や軍需関連施設攻撃＝ゼレンスキー氏 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmJJWlBpOTg0cjdGRXdkckxOUTMzY0VQRzNPc1N0YUdKQTEwTTlMNHY2MWtORjk1YXVjNjdjcHQ4RXFrMU9fQVVrbVhNbk44RW9uMDQzbDVKanFXVTZrLXpQZElFTlRKbWtnajBiN3cwanoxaW9qVDN1TmkxYWdpajcxMkhKUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "P05",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T18:48:03.643411+00:00",
-    "publish_at": "2026-12-05T09:17:00+00:00",
-    "timestamp": "2026-12-05T09:17:00+00:00"
-  },
-  {
-    "id": "2f646e00fa39",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQzJmUXhnY0dpUFNEenJZM2tKclFlckZnNjZGbE9vYU1CQ3Z6YjFDd3pRUDJGSFVWbnlOcDVoMFpXLXRnTEtOblBielFjYkE3S3lESmFQUUNJdDJwaFUwNVNwa2tKSUh4WHo5R01sUU5XZEdaaXNaekJtWnNlU2k3c3I4SmtEQQ?oc=5\nメキシコはウクライナ戦争においてメキシコ人を勧誘しており、シェインバウム氏はロシアと協議しているという。\n「必要から戦う理由がなくなれば、人は野心のために戦う。」\n『リウィウス論 I.37』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナ戦争にメキシコ人勧誘、ロシアと協議＝シェインバウム氏 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQzJmUXhnY0dpUFNEenJZM2tKclFlckZnNjZGbE9vYU1CQ3Z6YjFDd3pRUDJGSFVWbnlOcDVoMFpXLXRnTEtOblBielFjYkE3S3lESmFQUUNJdDJwaFUwNVNwa2tKSUh4WHo5R01sUU5XZEdaaXNaekJtWnNlU2k3c3I4SmtEQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D1.37b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T18:45:31.984450+00:00",
-    "publish_at": "2026-12-05T06:17:00+00:00",
-    "timestamp": "2026-12-05T06:17:00+00:00"
-  },
-  {
-    "id": "fca6d9cff8da",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa3dob1B1V2xDdEJzWFRFNXZqc2RiV085M3dQOXpEWkRhLWxfZ0x0UGpBbk9HRnFuWDdkcVFyWE9CYThsbmhzX0JIWTBjYTRfSXlrYzk3SWQxVTlMQjZwVWlBRndKV3BjX3Bxd0xtRWJtYmRRcldhQ1RqTGVUQngyRXAzcVlPZw?oc=5\nロシアがウクライナのエネルギー施設を3日間にわたって40回攻撃したとウクライナ閣僚が発表した。\n「秩序が整わず、ローマ人の力量に倣わぬ国家にとって、領土の獲得は栄達ではなく破滅のもととなる。」\n『リウィウス論 II.19』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシア、エネルギー施設に3日間で40回攻撃＝ウクライナ閣僚 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa3dob1B1V2xDdEJzWFRFNXZqc2RiV085M3dQOXpEWkRhLWxfZ0x0UGpBbk9HRnFuWDdkcVFyWE9CYThsbmhzX0JIWTBjYTRfSXlrYzk3SWQxVTlMQjZwVWlBRndKV3BjX3Bxd0xtRWJtYmRRcldhQ1RqTGVUQngyRXAzcVlPZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia",
-      "consiglio"
-    ],
-    "quote_id": "D2.19",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T10:14:01.689987+00:00",
-    "publish_at": "2026-12-05T03:17:00+00:00",
-    "timestamp": "2026-12-05T03:17:00+00:00"
   }
 ]
