@@ -1,5 +1,82 @@
 [
   {
+    "id": "9c41ecf6535c",
+    "text": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVZOREE0clIyVVVvc1pCM0Z3SzJ5T2gySlFzTnVjTkI5OHpUSGpQUkZxNVYwSE9LTkFCMGJ3Sng3dEk2R19kWVlqeE9NUGhDYnB0cEVWWFByX3ZjNzQxUWpaYVExc1pZNFNvVUNOWHZ1U003Njg3WDcwUmh4N3pLQi1adHDSAYoBQVVfeXFMTWdTQ08zS0t4bG91VXN1Vy1zcnFwbVZWRWlUeUxJLWNtMDVvQ1RoeXVFdG5fVF9LbjFKejBmUmtqSEVmbHJtd2UxckVuRER5STl1WE51YktNX2JBQUNSdnUtWUhyNDZ5QzIwMTdSeWhuTE05MzdSUjlZWDBkbXhFVkx4bGdvRVk2Y0t3?oc=5\nクマより学習能力が低い前橋市が、脱走は『想定外』だとかいう安易な捕獲大作戦を行ったという。\n「自分に理解できないものを軽んじるのは、愚かな無謀さを伴うばかりか、重大な結果を招く危険な大胆さである。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 学説・未知",
+    "source_title": "脱走は「想定外」だとか…クマより学習能力が低い、前橋市の安易な「捕獲大作戦」 - ｄメニューニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVZOREE0clIyVVVvc1pCM0Z3SzJ5T2gySlFzTnVjTkI5OHpUSGpQUkZxNVYwSE9LTkFCMGJ3Sng3dEk2R19kWVlqeE9NUGhDYnB0cEVWWFByX3ZjNzQxUWpaYVExc1pZNFNvVUNOWHZ1U003Njg3WDcwUmh4N3pLQi1adHDSAYoBQVVfeXFMTWdTQ08zS0t4bG91VXN1Vy1zcnFwbVZWRWlUeUxJLWNtMDVvQ1RoeXVFdG5fVF9LbjFKejBmUmtqSEVmbHJtd2UxckVuRER5STl1WE51YktNX2JBQUNSdnUtWUhyNDZ5QzIwMTdSeWhuTE05MzdSUjlZWDBkbXhFVkx4bGdvRVk2Y0t3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "presomption",
+      "autrui"
+    ],
+    "quote_id": "I.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T12:10:29.335689+00:00",
+    "publish_at": "2026-12-10T10:17:00+00:00",
+    "timestamp": "2026-12-10T10:17:00+00:00"
+  },
+  {
+    "id": "98991dc6bb7e",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IX1IzT0tNbjRnM2d1bTVackJWbGtqb2hNRUJSc1FWRWQ5LXV3cXh0emo2RWxETEh1Z293RXl0Y3I4YTZZbUVONnpuRlRETGc0bFI2bkJVWEFwUkJacEJFbjRn?oc=5\n秋田で始動したエイジテックは、医療人材不足や健康寿命延伸といった多様な課題を逆手に事業化するという。\n「あなたの生のたえまない営みは、死を築くことにほかならない。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "秋田で始動「エイジテック」 医療人材不足・健康寿命延伸…多様な課題逆手に事業化 - 秋田魁新報電子版",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IX1IzT0tNbjRnM2d1bTVackJWbGtqb2hNRUJSc1FWRWQ5LXV3cXh0emo2RWxETEh1Z293RXl0Y3I4YTZZbUVONnpuRlRETGc0bFI2bkJVWEFwUkJacEJFbjRn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "medecine"
+    ],
+    "quote_id": "I.20c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T11:55:52.532823+00:00",
+    "publish_at": "2026-12-10T07:17:00+00:00",
+    "timestamp": "2026-12-10T07:17:00+00:00"
+  },
+  {
+    "id": "275064da07b7",
+    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zLTkxTGxRXzRUQ0tad3Rsc1VJNDg3aTlScmYwRVBMRkx6ekltdndTcWt0akZnVmRSSHFKX1JXdHh1eWRodUl6cmdyMWJNaDFTWEdjbnB4c1VhYmp1ZHhXa2hhdw?oc=5\n小中学校で教職員の長時間労働などの課題があり、津山市総合教育会議で意見交換を行ったという。\n「人は自分を賃貸しする。その能力は自分のためではなく、仕える相手のためにある。」\n『エセー III.10「自分の意志を節約することについて」』",
+    "theme": "savoir",
+    "score": 8,
+    "source": "Google News 検索 職場",
+    "source_title": "教職員の長時間労働など 小中学校の課題巡り意見交換 津山市総合教育会議 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zLTkxTGxRXzRUQ0tad3Rsc1VJNDg3aTlScmYwRVBMRkx6ekltdndTcWt0akZnVmRSSHFKX1JXdHh1eWRodUl6cmdyMWJNaDFTWEdjbnB4c1VhYmp1ZHhXa2hhdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "soi"
+    ],
+    "quote_id": "III.10c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T11:35:45.319851+00:00",
+    "publish_at": "2026-12-10T04:17:00+00:00",
+    "timestamp": "2026-12-10T04:17:00+00:00"
+  },
+  {
+    "id": "d210dde0fc6f",
+    "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kejN1UXh4Rkk1UE1CQVVBOEJFSTBEbzlxN2drWnBrd0Mydy03cDJGM3BpNVl1YUpPQlBfWm1ieEpTSXRoNVlTcmxVT2VjaXNDTkNiUnVaQjZaaWpmeVh4MHdNSThRRmZlTDd5T2gtREQ?oc=5\n上田市で理学療法士だった指導員が、高齢者の運転について『リハビリ』『終活』という選択肢を提案したという。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "mort",
+    "score": 8,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "高齢者の運転「リハビリ」「終活」という選択肢 理学療法士だった上田市の指導員の提案 - 信濃毎日新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kejN1UXh4Rkk1UE1CQVVBOEJFSTBEbzlxN2drWnBrd0Mydy03cDJGM3BpNVl1YUpPQlBfWm1ieEpTSXRoNVlTcmxVT2VjaXNDTkNiUnVaQjZaaWpmeVh4MHdNSThRRmZlTDd5T2gtREQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "soi"
+    ],
+    "quote_id": "I.20d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T11:30:58.665631+00:00",
+    "publish_at": "2026-12-10T01:17:00+00:00",
+    "timestamp": "2026-12-10T01:17:00+00:00"
+  },
+  {
     "id": "db7475491cd4",
     "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YT1Z2YVZvWnktSHBpVjVGSFFaaFdzWHo4QkZqcWxfdXl4c0VpQVUwSThNc2F2S01JbzdVQTNEdFRXSWNoRm9KczBwVmViS1VDcGN5cFktTUFGMFV4cFpPYVFOLUd3M19rRHRpTGpia2NXM3V3cmc?oc=5\n社説は不登校による子供の孤立を放置するなと訴えているという。\n「奇跡とは、自然の在り方によるのではなく、自然についての我々の無知によるものである。慣れは、我々の判断の目を眠らせる。」\n『エセー I.23「慣習について」』",
     "theme": "soi",
@@ -617,78 +694,5 @@
     "generated_at": "2026-12-04T19:28:25.973690+00:00",
     "publish_at": "2026-12-05T19:17:00+00:00",
     "timestamp": "2026-12-05T19:17:00+00:00"
-  },
-  {
-    "id": "66bfa41ae842",
-    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90UHViX2Y0enBWcFhhSEJLaWZ4NUJpSmJ6QWJFd3E1RjlWY1RLTFg2S3oyczRMNDF2cGpSYjZZVmdTNjM0X29RWVFteEVJRUZwaXdiYg?oc=5\nAI時代において『PMはシステム開発者である』という常識が覆され、バックオフィスのプロジェクトマネジメント人材の育成が求められている。\n「そこから何を学ぶべきか。二つの説のどちらが正しいかに心を煩わすには及ばぬ、ということではないか。千年後に第三の説が現れて、先の二つを覆さぬと誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
-    "theme": "presomption",
-    "score": 4,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "「PM＝システム開発」の常識を覆す、AI時代に求められる“バックオフィスのプロジェクトマネジメント人材”を育成 - ニコニコニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90UHViX2Y0enBWcFhhSEJLaWZ4NUJpSmJ6QWJFd3E1RjlWY1RLTFg2S3oyczRMNDF2cGpSYjZZVmdTNjM0X29RWVFteEVJRUZwaXdiYg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "presomption",
-      "coutume"
-    ],
-    "quote_id": "II.12f",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T19:15:43.401467+00:00",
-    "publish_at": "2026-12-05T16:17:00+00:00",
-    "timestamp": "2026-12-05T16:17:00+00:00"
-  },
-  {
-    "id": "f8ceb069324f",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzTThXM0t4dGZ3a010LUtqeDVma3JERUw4X0tYNUNlSWtSRS1jUFRRUzlINmRSQ01uMDBMLXlITUtoRlh5VUtRLUF0YUNmRHNsVDd1N0F3dDE4VHpCTG1WMEZ2c1h5SEhCeklSQktoQmE2TUlNMVFiRFpFUEh3WGM?oc=5\n救命病棟24時の第8話が大きな反響を呼んだのは、延命治療というすごく難しい問題を描いたからだという。\n「我々は死を案じて生をかき乱し、生を案じて死をかき乱す。」\n『エセー III.12「人相について」』",
-    "theme": "medecine",
-    "score": 6,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "救命病棟24時＞延命治療描いた第8話、反響相次ぐ 「最終回かと思うほどの神回」「すごく難しい問題」「考えさせられた」（ネタバレあり）（MANTANWEB） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzTThXM0t4dGZ3a010LUtqeDVma3JERUw4X0tYNUNlSWtSRS1jUFRRUzlINmRSQ01uMDBMLXlITUtoRlh5VUtRLUF0YUNmRHNsVDd1N0F3dDE4VHpCTG1WMEZ2c1h5SEhCeklSQktoQmE2TUlNMVFiRFpFUEh3WGM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine"
-    ],
-    "quote_id": "III.12a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T19:09:33.671714+00:00",
-    "publish_at": "2026-12-05T13:17:00+00:00",
-    "timestamp": "2026-12-05T13:17:00+00:00"
-  },
-  {
-    "id": "eeef8f6c4634",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FMVRqZFdUVWpQR0wyUUhvUUM2M3JISFRKX2VlalIycXJIOFhYdDdZVWo2ZDNGUUdRVkhvV0h3UGc2ZlBxaV9seFNya05PQm9ZRDdBV0lwWUNES3pzRVRsRFNEQWN4bEszQXFjQXNhZzlpaHNjTWUwODlTc19Zb1U?oc=5\n偏差値65超の一流大学出身選手が、実はすごく頭が良いとされ、オフには非情な通告があった。\n「誰がより多く知っているかではなく、誰がよりよく知っているかを問うべきであった。」\n『エセー I.25「衒学について」』",
-    "theme": "savoir",
-    "score": 0,
-    "source": "Google News 検索 教育",
-    "source_title": "実はすごく頭が良い…偏差値65超の一流大学出身選手（5）凄すぎる偏差値「70」も…オフに非情通告（ベースボールチャンネル） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FMVRqZFdUVWpQR0wyUUhvUUM2M3JISFRKX2VlalIycXJIOFhYdDdZVWo2ZDNGUUdRVkhvV0h3UGc2ZlBxaV9seFNya05PQm9ZRDdBV0lwWUNES3pzRVRsRFNEQWN4bEszQXFjQXNhZzlpaHNjTWUwODlTc19Zb1U?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "I.25b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T10:20:26.862233+00:00",
-    "publish_at": "2026-12-05T10:17:00+00:00",
-    "timestamp": "2026-12-05T10:17:00+00:00"
-  },
-  {
-    "id": "832517691de2",
-    "text": "https://news.google.com/rss/articles/CBMikARBVV95cUxQRWVWU2ZWZWpJaW9RSmEyLXM3TjlWNXpiRUdLLXIydDU0SVBkeE1OS29MRFhoRFRXRkIxT0hkd0NCNFZKcFRoZ0RuS09McDNWelBCNzVLdEtHaTVRalZQRFgyTk1lS19MNUNQaXloekQwV2dkeGxYdklHaVRGM2hKaUtpUnlWYUJJX2lUUDJSQW9TblZTRkxWZDhDZ0htTWw2a0d4REVSZURfcEZyd0lfOVNzNDZQcUl3Mk52dTJXTVNUOWRPa2pXcmJlbjVRSTZoNjZiSUxpRFJKNThZQld3UXU0NlVQMVg5d3JjdDR4dndGTTF1dGNrdm9CX3FtVjNUanJPU25CMjVjOG9sNDBlYkFvVjl3NTFLbjZacUY0TkszOVdiSlEzc0M4WWwwS0pJaDhqb201czc1S3ZxX0IxanBveTZGUHlDODFrclpCMmdsZndSMzB5ZFV0VERNVVhjWGUwbW5jcWp1TkJvSHdlVmhJUWdqOTNCNU1VRDVXOXhLNXppNU1VNkJ1UHA3UTI4MnYwRVpHTWJWd0xsVTFEbU9CR2dzam9IYS0xRnRiMVpyQ1ExOUo5NUh0bloxaEN5Mjlfb0JhZW9Od2ZoTVJZTmMyNURicnpnZHdPVTExdm5lMktQLWRJclRhUVNGNGd6VFU1ZXB1alVFZkpEeFVMVmwyVzNWVmNwTHhQR1FaYlY?oc=5\nダークパターンと呼ばれる欺瞞的な商慣行に対し、欧州はどのような対策を準備しているという。\n「まことに慣習とは、荒々しく、しかも裏切りに満ちた教師である。」\n『エセー I.23「慣習について」』",
-    "theme": "coutume",
-    "score": 0,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "ダークパターン：欺瞞的な商慣行に対し、欧州はどのような対策を準備しているのか？ - FashionNetwork France",
-    "source_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQRWVWU2ZWZWpJaW9RSmEyLXM3TjlWNXpiRUdLLXIydDU0SVBkeE1OS29MRFhoRFRXRkIxT0hkd0NCNFZKcFRoZ0RuS09McDNWelBCNzVLdEtHaTVRalZQRFgyTk1lS19MNUNQaXloekQwV2dkeGxYdklHaVRGM2hKaUtpUnlWYUJJX2lUUDJSQW9TblZTRkxWZDhDZ0htTWw2a0d4REVSZURfcEZyd0lfOVNzNDZQcUl3Mk52dTJXTVNUOWRPa2pXcmJlbjVRSTZoNjZiSUxpRFJKNThZQld3UXU0NlVQMVg5d3JjdDR4dndGTTF1dGNrdm9CX3FtVjNUanJPU25CMjVjOG9sNDBlYkFvVjl3NTFLbjZacUY0TkszOVdiSlEzc0M4WWwwS0pJaDhqb201czc1S3ZxX0IxanBveTZGUHlDODFrclpCMmdsZndSMzB5ZFV0VERNVVhjWGUwbW5jcWp1TkJvSHdlVmhJUWdqOTNCNU1VRDVXOXhLNXppNU1VNkJ1UHA3UTI4MnYwRVpHTWJWd0xsVTFEbU9CR2dzam9IYS0xRnRiMVpyQ1ExOUo5NUh0bloxaEN5Mjlfb0JhZW9Od2ZoTVJZTmMyNURicnpnZHdPVTExdm5lMktQLWRJclRhUVNGNGd6VFU1ZXB1alVFZkpEeFVMVmwyVzNWVmNwTHhQR1FaYlY?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "coutume"
-    ],
-    "quote_id": "I.23a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T10:14:21.617910+00:00",
-    "publish_at": "2026-12-05T07:17:00+00:00",
-    "timestamp": "2026-12-05T07:17:00+00:00"
   }
 ]
