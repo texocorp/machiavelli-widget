@@ -1,5 +1,88 @@
 [
   {
+    "id": "5c02e97cf1ea",
+    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CWndDT1JwaU9XYzNpRWFLU25fYUJKcWFXOE9oNGtXM2tUcmhLR2puQ0NxR1lRMllrUFkybnBzOGRoaUdpSF8xMTBGT3dITmNONDk5azNOZy0wUG1pVG9KY1lCM0Q5ZWlJWHlzUjBMVmdqNUpH?oc=5\nBBSSはSNS誹謗中傷対策・分析クラウドサービス『BODYGUARD』を販売するという。\n「復讐とは一種の野生の正義である。人の本性がそれに走れば走るほど、法はそれを抜き取らねばならない。」\n『随筆集』第4篇「復讐について」",
+    "original": "Revenge is a kind of wild justice; which the more man's nature runs to, the more ought law to weed it out.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "BBSS、SNS誹謗中傷対策・分析クラウドサービス「BODYGUARD」を販売 - 週刊BCN＋",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CWndDT1JwaU9XYzNpRWFLU25fYUJKcWFXOE9oNGtXM2tUcmhLR2puQ0NxR1lRMllrUFkybnBzOGRoaUdpSF8xMTBGT3dITmNONDk5azNOZy0wUG1pVG9KY1lCM0Q5ZWlJWHlzUjBMVmdqNUpH?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "experientia"
+    ],
+    "quote_id": "E4",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T01:15:11.544372+00:00",
+    "publish_at": "2026-12-09T23:17:00+00:00",
+    "timestamp": "2026-12-09T23:17:00+00:00"
+  },
+  {
+    "id": "693982883c1c",
+    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zM1NIMUxzbm1RYTkxUzZCcDh5U3BKcEZ5VlpQbHdlQ25vWnZNYVZfUjNuWnY3dFdQQXFUaGhfUGpBdXJGMEhfX04yZjU0dTRf?oc=5\nSNS上で炎上している小園海斗について、記者がその思いを語った。\n「まことに評判は川のようなもので、軽く膨れたものを浮かべ、重く堅固なものを沈める。」\n『随筆集』第53篇「称賛について」",
+    "original": "Certainly fame is like a river, that beareth up things light and swoln, and drowns things weighty and solid.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "SNSで炎上の小園海斗 記者の思い - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zM1NIMUxzbm1RYTkxUzZCcDh5U3BKcEZ5VlpQbHdlQ25vWnZNYVZfUjNuWnY3dFdQQXFUaGhfUGpBdXJGMEhfX04yZjU0dTRf?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E53",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T01:09:07.452437+00:00",
+    "publish_at": "2026-12-09T20:17:00+00:00",
+    "timestamp": "2026-12-09T20:17:00+00:00"
+  },
+  {
+    "id": "a777507c798d",
+    "text": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRWRwU1U1MnQ0TEhobHdsa2Y1RHFQX3FFSmdxdFVDMnhPZXVJUmVGLXVIWFZlSXVFMTh3SURlOFp3dzhYSkIzSm1mTG9HZXBNYUZEdHdpZXZVakZ1aEhQNzR1NUhVRnJkNENfM3pSRUdFTFdiUThfV0ZEZDZuMlZDdzZNT2d3NEs3QjJn?oc=5\n総務省は熊本地震を受け、インターネット上の偽・誤情報への注意喚起とともにチェック項目を提示したという。\n「思考の中の疑惑は、鳥の中の蝙蝠のようなもので、いつも薄明かりの中を飛ぶ。」\n『随筆集』第31篇「疑惑について」",
+    "original": "Suspicions amongst thoughts, are like bats amongst birds, they ever fly by twilight.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "総務省、熊本地震受け「インターネット上の偽・誤情報」への注意喚起 チェック項目も - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRWRwU1U1MnQ0TEhobHdsa2Y1RHFQX3FFSmdxdFVDMnhPZXVJUmVGLXVIWFZlSXVFMTh3SURlOFp3dzhYSkIzSm1mTG9HZXBNYUZEdHdpZXZVakZ1aEhQNzR1NUhVRnJkNENfM3pSRUdFTFdiUThfV0ZEZDZuMlZDdzZNT2d3NEs3QjJn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "E31a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T01:00:40.378199+00:00",
+    "publish_at": "2026-12-09T17:17:00+00:00",
+    "timestamp": "2026-12-09T17:17:00+00:00"
+  },
+  {
+    "id": "b926be878bcd",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UX04zZUhoNTZvcTBGZnl4dmVlNEVnRWwtczJOeU0tSE1kay1BdzVCZUJqWXJIMHg5cjlmN3FYc2RvQ0RINFVVZlpia2F2V0lxOTl6MzdaNUJhX0hhTy1ESEtyMHdmUzNyS3kzMF9uVXczNGJ0ODdvdFlobGdWaE0?oc=5\n毎日新聞は「『気持ち悪い』『不自然』 炎上しない生成AI画像を作るには」と報じた。\n「言葉はまさしく知性に暴力を加え、すべてをかき乱し、人々を空しく果てしない論争と作り話へと導く。」\n『ノヴム・オルガヌム』第1巻 アフォリズム43",
+    "original": "Sed verba plane vim faciunt intellectui, et omnia turbant; et homines ad inanes et innumeras controversias et commenta deducunt.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News AI・研究政策",
+    "source_title": "「気持ち悪い」「不自然」 炎上しない生成AI画像を作るには（毎日新聞） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UX04zZUhoNTZvcTBGZnl4dmVlNEVnRWwtczJOeU0tSE1kay1BdzVCZUJqWXJIMHg5cjlmN3FYc2RvQ0RINFVVZlpia2F2V0lxOTl6MzdaNUJhX0hhTy1ESEtyMHdmUzNyS3kzMF9uVXczNGJ0ODdvdFlobGdWaE0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "potentia"
+    ],
+    "quote_id": "NO1.43b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T00:46:37.335708+00:00",
+    "publish_at": "2026-12-09T14:17:00+00:00",
+    "timestamp": "2026-12-09T14:17:00+00:00"
+  },
+  {
     "id": "2ef714a93b87",
     "text": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Mc3hLaFlpeC10QWlnMkEyVjVkV0g1NWc2ZFl3eVNGOGFWanc1MGh1S1hBMjVCVmt6LXFOVVJ6bGhrSmV1Y2c?oc=5\nNNAアジアは「〔泡沫無限〕取り付け騒ぎに備えよ！ＡＩ 偽情報に警戒」と報じた。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
     "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
@@ -718,87 +801,5 @@
     "generated_at": "2026-12-04T11:12:49.051486+00:00",
     "publish_at": "2026-12-05T08:17:00+00:00",
     "timestamp": "2026-12-05T08:17:00+00:00"
-  },
-  {
-    "id": "b472463cca3d",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iOHNSVHZOWklhMkNLQm02ZGdCN0RnSjNmRkZTQTg4UUNMWmowOXlENVlQUEIxXzRKbWlEeW0tNTJxTVhIbEluMDdsX29GX1ZNTERUQ250clZSZw?oc=5\n世論操作系報道ノベルゲーム『コメンテーター』の配信日が12月10日に決定したという。\n「だがアリストテレスの哲学に同意した者の大多数は、先入見と他人の権威とによって、自らをそれに隷属させたのである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム77",
-    "original": "At numerus longe maximus eorum, qui in Aristotelis philosophiam consenserunt, ex praejudicio et authoritate aliorum se illi mancipavit …",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "世論操作系報道ノベルゲーム『コメンテーター』配信日が12月10日に決定 - 電撃オンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iOHNSVHZOWklhMkNLQm02ZGdCN0RnSjNmRkZTQTg4UUNMWmowOXlENVlQUEIxXzRKbWlEeW0tNTJxTVhIbEluMDdsX29GX1ZNTERUQ250clZSZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "NO1.77",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T11:08:12.396318+00:00",
-    "publish_at": "2026-12-05T05:17:00+00:00",
-    "timestamp": "2026-12-05T05:17:00+00:00"
-  },
-  {
-    "id": "043ca8ca4225",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zVkdKdXMwRUpDM1JDT2xKS3RPbTVENE41RG5fd1REbjl5dWczQkVvaXRxLVVERWtDSjE4LV96VHpPRTBlaXZKalBnV0M0dU5WVVNaTHhVSXJ4UFEza1dycUZRRS05cVpHOEVrbkRWTVcxVXhYSjZjWGRBS1VsWFU?oc=5\nYahoo!ニュースは「『“生成AIを使わない”インディーゲームショーケース』の運営が生成AIを多用？実際にはSNSで使ってるとしてツッコミが寄せられる」と報じた。\n「思考の中の疑惑は、鳥の中の蝙蝠のようなもので、いつも薄明かりの中を飛ぶ。」\n『随筆集』第31篇「疑惑について」",
-    "original": "Suspicions amongst thoughts, are like bats amongst birds, they ever fly by twilight.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News AI・研究政策",
-    "source_title": "「“生成AIを使わない”インディーゲームショーケース」の運営が生成AIを多用？実際にはSNSで使ってるとしてツッコミが寄せられる - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zVkdKdXMwRUpDM1JDT2xKS3RPbTVENE41RG5fd1REbjl5dWczQkVvaXRxLVVERWtDSjE4LV96VHpPRTBlaXZKalBnV0M0dU5WVVNaTHhVSXJ4UFEza1dycUZRRS05cVpHOEVrbkRWTVcxVXhYSjZjWGRBS1VsWFU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "E31a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T11:03:49.679121+00:00",
-    "publish_at": "2026-12-05T02:17:00+00:00",
-    "timestamp": "2026-12-05T02:17:00+00:00"
-  },
-  {
-    "id": "97c36b27076a",
-    "text": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9wWjI0N2JoUlUzbUkzR1cyZ2UwSjdMZUk4WHhXSzdZNkNjSURHTTVwUkQwWXZXOTJVT2F3eTRKcTVXbG01aUE?oc=5\n毎日新聞が被害者の住所を『丁目』まで報じて批判を受け、記者の間で事件報道の在り方が議論されているという。\n「知ることが少ないことほど、人に多くを疑わせるものはない。」\n『随筆集』第31篇「疑惑について」",
-    "original": "There is nothing makes a man suspect much, more than to know little …",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "馬喰町駅の事件で、毎日新聞が被害者の住所を「丁目」まで報じて批判殺到→そもそも新聞はなぜ住所まで書くのか？ SNS時代の事件報道をめぐり記者の間でも議論に - Togetter",
-    "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9wWjI0N2JoUlUzbUkzR1cyZ2UwSjdMZUk4WHhXSzdZNkNjSURHTTVwUkQwWXZXOTJVT2F3eTRKcTVXbG01aUE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E31b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T10:59:30.075035+00:00",
-    "publish_at": "2026-12-04T23:17:00+00:00",
-    "timestamp": "2026-12-04T23:17:00+00:00"
-  },
-  {
-    "id": "6deed95a4e08",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Pd0x0VnBUM0V3ekxjcE5XUGVHb2RqYU5qV214U254aG5oa2FPbVFULUxvVnJEUGp0OFlmR1BLVkJyNWZOOTU4RTVQM05lZmlobVg5Mi1HZVZRaFlZVFlQdXgydEpHQ2JrOXJUaWZpUmdjS1EzRjVTOGJCdDktdnc?oc=5\nJR馬喰町駅の突き落とし事件において、AIで作成された事件直前の画像がSNSで拡散した。\n「心がおのずから集める疑惑は羽音にすぎない。だが他人の作り話や囁きによって人為的に育てられ、頭に吹き込まれた疑惑には、針がある。」\n『随筆集』第31篇「疑惑について」",
-    "original": "Suspicions that the mind of itself gathers, are but buzzes; but suspicions that are artificially nourished, and put into men's heads, by the tales and whisperings of others, have stings.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News テクノロジー",
-    "source_title": "JR馬喰町駅突き落とし事件 AIで作成された事件直前の画像がSNSで拡散（テレビ朝日系（ANN）） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Pd0x0VnBUM0V3ekxjcE5XUGVHb2RqYU5qV214U254aG5oa2FPbVFULUxvVnJEUGp0OFlmR1BLVkJyNWZOOTU4RTVQM05lZmlobVg5Mi1HZVZRaFlZVFlQdXgydEpHQ2JrOXJUaWZpUmdjS1EzRjVTOGJCdDktdnc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "E31c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T10:29:34.208612+00:00",
-    "publish_at": "2026-12-04T20:17:00+00:00",
-    "timestamp": "2026-12-04T20:17:00+00:00"
   }
 ]
