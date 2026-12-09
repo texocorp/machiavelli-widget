@@ -1,5 +1,61 @@
 [
   {
+    "id": "db7475491cd4",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YT1Z2YVZvWnktSHBpVjVGSFFaaFdzWHo4QkZqcWxfdXl4c0VpQVUwSThNc2F2S01JbzdVQTNEdFRXSWNoRm9KczBwVmViS1VDcGN5cFktTUFGMFV4cFpPYVFOLUd3M19rRHRpTGpia2NXM3V3cmc?oc=5\n社説は不登校による子供の孤立を放置するなと訴えているという。\n「奇跡とは、自然の在り方によるのではなく、自然についての我々の無知によるものである。慣れは、我々の判断の目を眠らせる。」\n『エセー I.23「慣習について」』",
+    "theme": "soi",
+    "score": 4,
+    "source": "Google News 国内",
+    "source_title": "＜主張＞不登校 子供の孤立を放置するな 社説 - 産経ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YT1Z2YVZvWnktSHBpVjVGSFFaaFdzWHo4QkZqcWxfdXl4c0VpQVUwSThNc2F2S01JbzdVQTNEdFRXSWNoRm9KczBwVmViS1VDcGN5cFktTUFGMFV4cFpPYVFOLUd3M19rRHRpTGpia2NXM3V3cmc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "I.23d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T00:27:09.059560+00:00",
+    "publish_at": "2026-12-09T22:17:00+00:00",
+    "timestamp": "2026-12-09T22:17:00+00:00"
+  },
+  {
+    "id": "4093465e0d74",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnOVJUU2NxVGdQRnpXT2JvQy0wV1ZLdXAwQmJsY1RaeEZuRmNNRXlnQ2FwQkQ4SlczWWhlSFpweExuVjVNRXVHSnRiZUpvc0oyQWZkMlJwWnJ1U3RXV0REWGNqWlF2b1pzZjBQb0FRa3pDdlZTc3kyRUNWb0Vwbm8?oc=5\n入試が変われば教育が変わるという考えから、内田洋行と電気通信大学は次世代CBTの共同研究講座を開設した。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
+    "theme": "savoir",
+    "score": 8,
+    "source": "Google News 検索 教育",
+    "source_title": "入試が変われば教育が変わる、内田洋行と電気通信大学が次世代CBTの共同研究講座を開設（こどもとIT） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnOVJUU2NxVGdQRnpXT2JvQy0wV1ZLdXAwQmJsY1RaeEZuRmNNRXlnQ2FwQkQ4SlczWWhlSFpweExuVjVNRXVHSnRiZUpvc0oyQWZkMlJwWnJ1U3RXV0REWGNqWlF2b1pzZjBQb0FRa3pDdlZTc3kyRUNWb0Vwbm8?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "I.26a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T00:22:11.638432+00:00",
+    "publish_at": "2026-12-09T19:17:00+00:00",
+    "timestamp": "2026-12-09T19:17:00+00:00"
+  },
+  {
+    "id": "8f1c6adbb63a",
+    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXb0U2Tk5MMTJYX25uRzZKY1dMZllWZzhZcFJwMzhfeVFJR0ZHSGpRekhCNDlGMzhtdEh2OGpMekRYZkxISGNyWjNreDFmV3pOMGdVcXdjNVRoV3F3VEE?oc=5\n冤罪被害者救う改正を訴え、再審無罪となった前川さんらがデモを行っているという。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
+    "theme": "lois",
+    "score": 8,
+    "source": "Google News 検索 裁き",
+    "source_title": "「冤罪被害者救う改正を」訴え 再審無罪の前川さんらデモ - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXb0U2Tk5MMTJYX25uRzZKY1dMZllWZzhZcFJwMzhfeVFJR0ZHSGpRekhCNDlGMzhtdEh2OGpMekRYZkxISGNyWjNreDFmV3pOMGdVcXdjNVRoV3F3VEE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "nouveaute",
+      "peur"
+    ],
+    "quote_id": "II.5",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-09T00:18:34.955066+00:00",
+    "publish_at": "2026-12-09T16:17:00+00:00",
+    "timestamp": "2026-12-09T16:17:00+00:00"
+  },
+  {
     "id": "a8ceb6c164a9",
     "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYzI1RElpRTJhaE00a0U0dUdjODlEaGpqNmV3b21wcy1zZVpjdnZuRFJXb0JLc3Q0SndKemh0b25fSnlQUjdQdXBwNlhlekVfTmZCTDZnRjNzZk1DSDZNQUpielp3d3M?oc=5\n捜査が『経済安保』という大義名分によってゆがめられ、冤罪事件が起きたという。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
     "theme": "lois",
@@ -634,62 +690,5 @@
     "generated_at": "2026-12-04T10:14:21.617910+00:00",
     "publish_at": "2026-12-05T07:17:00+00:00",
     "timestamp": "2026-12-05T07:17:00+00:00"
-  },
-  {
-    "id": "d2b6f2b508c3",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jbEJyMmlSbnJDUmNfSm1SV2c2RHE2X0VBQm42T2NFb3hDb0R5STFLOFZtenlWcVdhZU9WSkNONnl2SXlsbjdRZ2dkMk5lSVg4Sjl3cHpzQQ?oc=5\n知事が県企画理事のパワハラで報告書を見て初めて知るに至ったという。\n「役はきちんと演じねばならぬ。だが借り物の人物の役としてだ。仮面や外見を真の本質としてはならず、借り物を自分のものとしてはならぬ。」\n『エセー III.10「自分の意志を節約することについて」』",
-    "theme": "vanite",
-    "score": 1,
-    "source": "Google News 検索 職場",
-    "source_title": "知事「報告書で初めて知るに至った」県企画理事パワハラで - IAT岩手朝日テレビ",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jbEJyMmlSbnJDUmNfSm1SV2c2RHE2X0VBQm42T2NFb3hDb0R5STFLOFZtenlWcVdhZU9WSkNONnl2SXlsbjdRZ2dkMk5lSVg4Sjl3cHpzQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "vanite",
-      "nouveaute"
-    ],
-    "quote_id": "III.10b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T10:04:28.722696+00:00",
-    "publish_at": "2026-12-05T04:17:00+00:00",
-    "timestamp": "2026-12-05T04:17:00+00:00"
-  },
-  {
-    "id": "44c9ac584832",
-    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pTE1zVVhWTVRFaWNrM3N4OHZsRlFaQVJBWHRrNTRCX0RxZ0tDbFpDZWYxbU5XRllGRTA2YUtoZHdTNjU4QW5lVzI0dw?oc=5\nシニアがスポットワークで働きながら迎えるのは、大きく変わる老後であるという。\n「まったく自分だけの、まったく自由な奥の小部屋を取っておかねばならぬ。そこに我々の真の自由と、何よりの隠れ家と孤独を打ち立てるのだ。」\n『エセー I.39「孤独について」』",
-    "theme": "soi",
-    "score": 2,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "シニアの働き方 広がるスポットワーク 変わる老後 - TVer",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pTE1zVVhWTVRFaWNrM3N4OHZsRlFaQVJBWHRrNTRCX0RxZ0tDbFpDZWYxbU5XRllGRTA2YUtoZHdTNjU4QW5lVzI0dw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "I.39a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T09:59:30.162740+00:00",
-    "publish_at": "2026-12-05T01:17:00+00:00",
-    "timestamp": "2026-12-05T01:17:00+00:00"
-  },
-  {
-    "id": "a6ae166cb36f",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12enhvT2pfNnpNSFJpRjNOdHFFcEhpU1JOb09DMURfaW83TXpYTUc0QWtUU2QtXzdobnBoS05WWWRVc28zcWlQLUxqZlJEQXE0aDRqbUpR?oc=5\n老いて差別発言をしていた父が本当に『ネット右翼化』だったかどうかという。\n「あなたの生のたえまない営みは、死を築くことにほかならない。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "opinion",
-    "score": 4,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "老いて差別発言をしていた父…それは本当に「ネット右翼化」だったか？ ネトウヨの「定義」を学んで見えたこと（鈴木 大介） - 現代ビジネス",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12enhvT2pfNnpNSFJpRjNOdHFFcEhpU1JOb09DMURfaW83TXpYTUc0QWtUU2QtXzdobnBoS05WWWRVc28zcWlQLUxqZlJEQXE0aDRqbUpR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "opinion",
-      "autrui",
-      "profit"
-    ],
-    "quote_id": "I.20c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T09:50:48.803327+00:00",
-    "publish_at": "2026-12-04T22:17:00+00:00",
-    "timestamp": "2026-12-04T22:17:00+00:00"
   }
 ]
