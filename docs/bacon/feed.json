@@ -1,5 +1,108 @@
 [
   {
+    "id": "e5dce3041ac9",
+    "text": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsVFFzUXBHdU1ZbXFYUjZNSWFMeHBFdVkzRmVieUdEZ0ZKb3lleGU4aGRfeFVlR0ZtLVM0MlFyTjVWckwy?oc=5\n@DIME アットダイムは「ラーメン店のSNSはなぜ荒れる？相次ぐ炎上騒動にみる『ルールの伝え方』の難しさ」と報じた。\n「不平と不満が蒸発するよう適度な自由を与えることは、度を越した傲慢や虚勢を伴わない限り、安全なやり方である。」\n『随筆集』第15篇「騒乱と動揺について」",
+    "original": "To give moderate liberty for griefs and discontentments to evaporate (so it be without too great insolency or bravery), is a safe way.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "ラーメン店のSNSはなぜ荒れる？相次ぐ炎上騒動にみる「ルールの伝え方」の難しさ - @DIME アットダイム",
+    "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsVFFzUXBHdU1ZbXFYUjZNSWFMeHBFdVkzRmVieUdEZ0ZKb3lleGU4aGRfeFVlR0ZtLVM0MlFyTjVWckwy?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E15d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T04:54:19.925770+00:00",
+    "publish_at": "2026-12-11T02:17:00+00:00",
+    "timestamp": "2026-12-11T02:17:00+00:00"
+  },
+  {
+    "id": "7683faf29e26",
+    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TejFnTHZjdnRtVXZncXNzYVI0cGh2dGU0NGxVSXJYTUtxZGZSdDBEVXR5OHhaOVJnM0lqb1ducnZMT0x3dmVNYlZOMkZ1bUlPdXhDaDI3eFB0ekxkbzN4RDFLNA?oc=5\n『デマだ！』と断言した編集長が一転して謝罪し、選挙ドットコムの信用失墜を招いたという。\n「セネカはよく言った。怒りは崩れ落ちる建物のようなもので、落ちかかった相手の上で自らも砕ける、と。」\n『随筆集』第57篇「怒りについて」",
+    "original": "Seneca saith well, That anger is like ruin, which breaks itself upon that it falls.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "「デマだ！」と断言した編集長が一転謝罪――選挙ドットコムの信用失墜と選挙ビジネスの闇 - SAMEJIMA TIMES",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TejFnTHZjdnRtVXZncXNzYVI0cGh2dGU0NGxVSXJYTUtxZGZSdDBEVXR5OHhaOVJnM0lqb1ducnZMT0x3dmVNYlZOMkZ1bUlPdXhDaDI3eFB0ekxkbzN4RDFLNA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio"
+    ],
+    "quote_id": "E57a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T04:50:13.720494+00:00",
+    "publish_at": "2026-12-10T23:17:00+00:00",
+    "timestamp": "2026-12-10T23:17:00+00:00"
+  },
+  {
+    "id": "d6bd945c0dfe",
+    "text": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbU13VmlsRnQ4SkZmaDRNdlhzdDg0c0dOS00tNWFWblRWdTB3UldOV2NRRFZDSDBSd3lRXzhDcUtMRl96dURZMlFQNTE4Y2t2dXFNa0w0eGttbXBzcTZzelQxc1VwallpSnBpSk8yYlJGWU41eFpBSW5qa3M4TVV6dGZmMjY1bG1TTVphWk1BdjBTR2FBRnhGZFpIMUJrNzlNT0V3cUs0cjFHRDZSNEZ3eXBpS0hOanZXWE5jZk94bjVqdDNSRlJsRHBJQVZueTlldjlRU2o4NmktNGdWM3V0dU5MVGlnaFVvdFlsdWxhR1FFRER4TnVhdjhmMm5XQlFyZUlHQXN2WUt4eEt6SzVHckJpa9IBmAJBVV95cUxNXzhVSzJLbXF5ZG5QOWRtZGlFdzA4NS1HZVRsZVR0Q0dYVGNPeFFHaEIwQjlJTElnbkp4WndSam5MRVUyQm1TU0ctMGx2bjNFbjJ6NEc4WkFaR1JBaG51NGY1N2d0WEoxOUxMSVkyX1d4NTRqN0xvWDNxYzZfSFVvenpsV0JZbFpBUTNPc29OaU9PRWh1aXpDOV9uQzQtSTFyVURkNUYtNllqSEN3T2EzMWtyYndtUlFkcDR3ZklFZjhVVEJ2NnBXdnNGcWk4Z24zRTVaR0FVaHNNcHdKaW1HWllwaDZUMnRMYk9ZamRBeVA0WnFMclpOYkt5Z092X1FPcHdkVHpyaDRNRUYxc3hCYjUtMi1OLUVf?oc=5\nウメロウ宇対外情報庁長官は、『ミリタリー・アフリカ』に自身の名義で掲載されたコラムが偽情報だと指摘したという。\n「必要なだけのことを知り、それでもなお自分は十分には知っていないと考えるほうが、十分に知っていると考えながら、必要なことを何一つ知らないよりもよい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム126",
+    "original": "Atque melius est scire quantum opus sit, et tamen nos non penitus scire putare, quam penitus scire nos putare, et tamen nil eorum quae opus est scire.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "ウメロウ宇対外情報庁長官、『ミリタリー・アフリカ』に自身の名義で掲載されたコラムは偽情報だと指摘 - ウクルインフォルム通信",
+    "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbU13VmlsRnQ4SkZmaDRNdlhzdDg0c0dOS00tNWFWblRWdTB3UldOV2NRRFZDSDBSd3lRXzhDcUtMRl96dURZMlFQNTE4Y2t2dXFNa0w0eGttbXBzcTZzelQxc1VwallpSnBpSk8yYlJGWU41eFpBSW5qa3M4TVV6dGZmMjY1bG1TTVphWk1BdjBTR2FBRnhGZFpIMUJrNzlNT0V3cUs0cjFHRDZSNEZ3eXBpS0hOanZXWE5jZk94bjVqdDNSRlJsRHBJQVZueTlldjlRU2o4NmktNGdWM3V0dU5MVGlnaFVvdFlsdWxhR1FFRER4TnVhdjhmMm5XQlFyZUlHQXN2WUt4eEt6SzVHckJpa9IBmAJBVV95cUxNXzhVSzJLbXF5ZG5QOWRtZGlFdzA4NS1HZVRsZVR0Q0dYVGNPeFFHaEIwQjlJTElnbkp4WndSam5MRVUyQm1TU0ctMGx2bjNFbjJ6NEc4WkFaR1JBaG51NGY1N2d0WEoxOUxMSVkyX1d4NTRqN0xvWDNxYzZfSFVvenpsV0JZbFpBUTNPc29OaU9PRWh1aXpDOV9uQzQtSTFyVURkNUYtNllqSEN3T2EzMWtyYndtUlFkcDR3ZklFZjhVVEJ2NnBXdnNGcWk4Z24zRTVaR0FVaHNNcHdKaW1HWllwaDZUMnRMYk9ZamRBeVA0WnFMclpOYkt5Z092X1FPcHdkVHpyaDRNRUYxc3hCYjUtMi1OLUVf?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio"
+    ],
+    "quote_id": "NO1.126",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T04:42:21.364688+00:00",
+    "publish_at": "2026-12-10T20:17:00+00:00",
+    "timestamp": "2026-12-10T20:17:00+00:00"
+  },
+  {
+    "id": "cc7f20209d71",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vQkQ1aHU2dU11aTF0VXFLaGF0bW1yY2dMRWhGb2w2bFl4SWVCeTNuVExCTERScl9KY1NaZGV4d1dnczFiWGFoLWRVajBUNmcybTRTLQ?oc=5\n観光経済新聞は「『AIで偽情報、日本の統一地方選が標的に』カスペルスキーGReATが2027年のAPAC脅威動向を予測」と報じた。\n「その区分の一つ一つが中身に乏しく、空の小箱のようであっても、世間の知性の前では、完全な学問の体裁と筋道を見せる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
+    "original": "Atque licet membra illa male impleta et veluti capsulae inanes sint; tamen apud intellectum vulgarem scientiae formam et rationem integrae prae se ferunt.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "「AIで偽情報、日本の統一地方選が標的に」カスペルスキーGReATが2027年のAPAC脅威動向を予測 - 観光経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vQkQ1aHU2dU11aTF0VXFLaGF0bW1yY2dMRWhGb2w2bFl4SWVCeTNuVExCTERScl9KY1NaZGV4d1dnczFiWGFoLWRVajBUNmcybTRTLQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "NO1.86b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T04:25:02.473333+00:00",
+    "publish_at": "2026-12-10T17:17:00+00:00",
+    "timestamp": "2026-12-10T17:17:00+00:00"
+  },
+  {
+    "id": "bdd115b205a6",
+    "text": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLUZ2dVFfSS13Y3B3bk9vdHVfamgyZldkcFhTUFAyMTRTUkpibDcwbnU4dktOM3pYWWk3Wng2eVY3a0RzMVY4OW93S3hQZ2NJRTF6SVFpS1hfYW8zcFFncEdOTHd5Y1paVUdnb3F6LXkwbUJtMXh1bnh1Zy1vNElldl8yaXc5d0tsSXVxZmlFVVRub3k0VEV0NFRMREI2NkU3Nmw0MXprRTBxeVNTTjY0RmRCYUJvOU9lenQxTw?oc=5\n市場でエヌビディアをめぐる論争が技術企業の自主規制のリスクを浮き彫りにしており、ウォーレン氏はAIに対するより厳格な規則導入を推進する準備を進めている。\n「風評の力は大きく、それが大きな役割を果たさなかった大事業はほとんどない。」\n『随筆集』断章「風評について」",
+    "original": "Fame is of that force, as there is scarcely any great action, wherein it hath not a great part …",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 14,
+    "source": "Google News 風評・噂",
+    "source_title": "市場の噂：エヌビディアをめぐる論争は技術企業の自主規制のリスクを浮き彫りにし、ウォーレン氏はAIに対するより厳格な規則導入を推進する準備を進めている - Moomoo",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLUZ2dVFfSS13Y3B3bk9vdHVfamgyZldkcFhTUFAyMTRTUkpibDcwbnU4dktOM3pYWWk3Wng2eVY3a0RzMVY4OW93S3hQZ2NJRTF6SVFpS1hfYW8zcFFncEdOTHd5Y1paVUdnb3F6LXkwbUJtMXh1bnh1Zy1vNElldl8yaXc5d0tsSXVxZmlFVVRub3k0VEV0NFRMREI2NkU3Nmw0MXprRTBxeVNTTjY0RmRCYUJvOU9lenQxTw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "E59a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T04:21:09.701369+00:00",
+    "publish_at": "2026-12-10T14:17:00+00:00",
+    "timestamp": "2026-12-10T14:17:00+00:00"
+  },
+  {
     "id": "c53700cb53ed",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uOHluVDZqWkpxRG9DaFUtMTc5SGVxZ21yZHV1YVl1Tng3eVp6MG5Ea1VzQ1l2N2R2SzYtMTdRWF91eXdIRG5lT3RnY25CTDN5UWhNUGgxdjdWWmpoeTh3UV90R0IyS2E2OGdrNVI2MEJxRlI2TVBaMm9qVmVSU1E?oc=5\n『クルセイダーキングスIII』DLCへの批判を受け、生成AI利用を説明するParadoxが品質管理の強化とSteamでの利用開示拡大の方針を打ち出したという。\n「隠し立ては、弱々しい策略、あるいは知恵にすぎない。いつ真実を語るべきかを知り、それを実行するには、強い知恵と強い心がいるからである。」\n『随筆集』第6篇「偽装と隠し立てについて」",
     "original": "Dissimulation is but a faint kind of policy, or wisdom; for it asketh a strong wit, and a strong heart, to know when to tell truth, and to do it.",
@@ -699,110 +802,5 @@
     "generated_at": "2026-12-05T11:43:06.546659+00:00",
     "publish_at": "2026-12-06T11:17:00+00:00",
     "timestamp": "2026-12-06T11:17:00+00:00"
-  },
-  {
-    "id": "a978a94a4740",
-    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vdVZnQ1czZmZIUTVZSXpHdFFhR3JCeVprcE1qMjhWMHRLNGl0T180VlVJcTZYZGhLdGY5bDVlSzZzS0U4XzRvdUhFMWltZDNRenJzU3I4NW5uMU1kbGJHaVQwVnZISXhRTDAwNnlRSk9maW4yQzJR0gF_QVVfeXFMTy1NN1pTWlVJYXV3MEFNeEZlNVpjUFpRb0hzenJ1REMwWDJZUk00VEVmSkxLRzRwdWRHT0RQUHBkcXB3WHpEZ1J6bWlSbk5TanpHSkJFdFFyVGtHYXJCeVkyUFV0T3VFT2ktNlZOaERfWVdIenpTd1ZhdXpGRUg5Zw?oc=5\n日刊スポーツは「メッセンジャー黒田、SNSでのネタバレが炎上する背景『自慢したい感もあるから…』」と報じた。\n「自慢屋は、賢者には軽蔑され、愚者には感嘆され、取り巻きには偶像とされ、自らの大言壮語の奴隷となる。」\n『随筆集』第54篇「虚栄について」",
-    "original": "Glorious men are the scorn of wise men, the admiration of fools, the idols of parasites, and the slaves of their own vaunts.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "メッセンジャー黒田、SNSでのネタバレが炎上する背景「自慢したい感もあるから…」 - 日刊スポーツ",
-    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vdVZnQ1czZmZIUTVZSXpHdFFhR3JCeVprcE1qMjhWMHRLNGl0T180VlVJcTZYZGhLdGY5bDVlSzZzS0U4XzRvdUhFMWltZDNRenJzU3I4NW5uMU1kbGJHaVQwVnZISXhRTDAwNnlRSk9maW4yQzJR0gF_QVVfeXFMTy1NN1pTWlVJYXV3MEFNeEZlNVpjUFpRb0hzenJ1REMwWDJZUk00VEVmSkxLRzRwdWRHT0RQUHBkcXB3WHpEZ1J6bWlSbk5TanpHSkJFdFFyVGtHYXJCeVkyUFV0T3VFT2ktNlZOaERfWVdIenpTd1ZhdXpGRUg5Zw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E54b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T11:26:10.443015+00:00",
-    "publish_at": "2026-12-06T08:17:00+00:00",
-    "timestamp": "2026-12-06T08:17:00+00:00"
-  },
-  {
-    "id": "7b775ff56982",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TRzlNbC1SVDl4VE9kNklSbG9VSVpJQlR5WEF3U3JFMXRyOHFqWmtRR3hFZ3VlbVdyQzFfS1c2NWVzcDRXN3BpVF9yYkRSenZkb1NN?oc=5\n怒鳴られたママの愚痴がSNSで大炎上したことで、『誰しもいつ炎上してもおかしくない』と語られるという。\n「厳格さは恐れを生むが、粗暴さは憎しみを生む。」\n『随筆集』第11篇「高い地位について」",
-    "original": "Severity breedeth fear, but roughness breedeth hate.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "「ベビーカー畳めよバカ野郎！」怒鳴られたママの愚痴がSNSで大炎上 「誰しもいつ炎上してもおかしくない」作者が込めた思いとは - マイナビ子育て",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TRzlNbC1SVDl4VE9kNklSbG9VSVpJQlR5WEF3U3JFMXRyOHFqWmtRR3hFZ3VlbVdyQzFfS1c2NWVzcDRXN3BpVF9yYkRSenZkb1NN?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E11c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T11:14:21.957040+00:00",
-    "publish_at": "2026-12-06T05:17:00+00:00",
-    "timestamp": "2026-12-06T05:17:00+00:00"
-  },
-  {
-    "id": "39cab3ab69d2",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxTmdUbUFXODFIS2h4bXBNOXFzWW1LQnktbjE3NUZKWWZwUEtYUE1ETkpadmx3X2QyWWVtZjVBYzEyMVVkVklrZ2Ztd3cycGhDTVhB?oc=5\n2026年を象徴する言葉として『スロパガンダ』が挙げられ、生成AIに対する懸念が示された。\n「人は、自分の理性が言葉を支配していると信じている。だが言葉のほうが、その力を逆に知性へと跳ね返すことも起こる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム59",
-    "original": "Credunt enim homines, rationem suam verbis imperare. Sed fit etiam ut verba vim suam super intellectum retorqueant et reflectant …",
-    "original_lang": "la",
-    "theme": "fori",
-    "score": 11,
-    "source": "Google News 生成AIの論争",
-    "source_title": "2026年を象徴する言葉は「スロパガンダ」 生成AIへの懸念（英オックスフォード大学） - カラパイア",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxTmdUbUFXODFIS2h4bXBNOXFzWW1LQnktbjE3NUZKWWZwUEtYUE1ETkpadmx3X2QyWWVtZjVBYzEyMVVkVklrZ2Ztd3cycGhDTVhB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fori",
-      "potentia",
-      "studium",
-      "tribus"
-    ],
-    "quote_id": "NO1.59b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T10:55:42.358980+00:00",
-    "publish_at": "2026-12-06T02:17:00+00:00",
-    "timestamp": "2026-12-06T02:17:00+00:00"
-  },
-  {
-    "id": "18485efaad53",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZGYwRTdlQlVWT3dRNU9oVlZXX2U4eVlQWGxqeHFrS082aXFhYjZrbkROSE1uQ1pWQ0N4WTBNN1gxeXk4VGtDVUhLeXBlaWk4N2hRM3Bxdk1XNFN4QmhuY083WDR3OGJDTTA0UnVYMF9RUXVPQ3JhR0JKNG9aZlE?oc=5\nＢＰＯ放送人権委員会がＳＮＳや生成ＡＩなどについて議論を行なう意見交換会を開いたという。\n「人間の感覚が事物の尺度であるという主張は誤りである。むしろ感覚のものであれ心のものであれ、知覚はすべて人間に照らしてのものであって、宇宙に照らしてのものではない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム41",
-    "original": "Falso enim asseritur, sensum humanum esse mensuram rerum; quin contra, omnes perceptiones, tam sensus quam mentis, sunt ex analogia hominis, non ex analogia universi.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 11,
-    "source": "Google News AI・研究政策",
-    "source_title": "ＳＮＳや生成ＡＩなどについて議論 ＢＰＯ放送人権委員会 意見交換会（yab山口朝日放送） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZGYwRTdlQlVWT3dRNU9oVlZXX2U4eVlQWGxqeHFrS082aXFhYjZrbkROSE1uQ1pWQ0N4WTBNN1gxeXk4VGtDVUhLeXBlaWk4N2hRM3Bxdk1XNFN4QmhuY083WDR3OGJDTTA0UnVYMF9RUXVPQ3JhR0JKNG9aZlE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "NO1.41a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T02:02:09.821581+00:00",
-    "publish_at": "2026-12-05T23:17:00+00:00",
-    "timestamp": "2026-12-05T23:17:00+00:00"
-  },
-  {
-    "id": "0cb5adfb9598",
-    "text": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsdlhtR092SmxIbzg0UGJsenRGVUpDdzd1RmJfV0ZXajJHTlo5SjJfYnJ2NWxpdUZSS0s5bFVUWkpqQ00?oc=5\nオープンAIの科学者が、ビットコインの電子署名を脅かすような成果を得ていないという噂を否定した。\n「最も危険な不満とは、実際の痛みよりも恐れのほうが大きい不満である。」\n『随筆集』第15篇「騒乱と動揺について」",
-    "original": "… for they are the most dangerous discontentments, where the fear is greater than the feeling.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News 風評・噂",
-    "source_title": "オープンAI科学者、ビットコインの電子署名を脅かしうる成果は得ていないと噂を否定 - CoinPost",
-    "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsdlhtR092SmxIbzg0UGJsenRGVUpDdzd1RmJfV0ZXajJHTlo5SjJfYnJ2NWxpdUZSS0s5bFVUWkpqQ00?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "E15c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T01:55:57.605754+00:00",
-    "publish_at": "2026-12-05T20:17:00+00:00",
-    "timestamp": "2026-12-05T20:17:00+00:00"
   }
 ]
