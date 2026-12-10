@@ -1,5 +1,97 @@
 [
   {
+    "id": "e203c1b4efc4",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tSGNrRC1vVmRfSzN2cEZkLWMyRkRycHk2UXlxZTdEcEZ1b2xGaGEzajk2WXF0bUN2R2VfQi1YRGNBcjhsUzJBSEZCLXozS0g0cWc2dmZDMlA2V0lsWjE4cThmcDZ1Zk83ODcyTFdwMi1fakFrUHctLUQ2dW1nc0U?oc=5\n徳島県教委が、学校や教職員に対するカスハラ（嫌がらせ）への対応をまとめたガイドを作成して公開した。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 職場",
+    "source_title": "学校・教職員への「カスハラ」に対応ガイド 徳島県教委が作成・公開（朝日新聞） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tSGNrRC1vVmRfSzN2cEZkLWMyRkRycHk2UXlxZTdEcEZ1b2xGaGEzajk2WXF0bUN2R2VfQi1YRGNBcjhsUzJBSEZCLXozS0g0cWc2dmZDMlA2V0lsWjE4cThmcDZ1Zk83ODcyTFdwMi1fakFrUHctLUQ2dW1nc0U?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "III.8a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T03:29:12.370154+00:00",
+    "publish_at": "2026-12-11T01:17:00+00:00",
+    "timestamp": "2026-12-11T01:17:00+00:00"
+  },
+  {
+    "id": "404d4d9c188f",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWVOWjZyVFNJbzNzT1hTWTN5RlZnYjNyWVd0cFNZd3pYTktTd2JRdUJ5X3loTHFDenYwenJPVTBoT0tNRWNfaVBwMy0tSWN0TWxkbDZ2bDNfNzctZEhXVE1GNHo4b0hMeUsydEZiVnIweHJrSTdueUZxSWdEaG5pZjg5U1dEYTdtNXJwYWZ3?oc=5\n偏差値で学校を選ぶ時代が終わる中、親子共通の軸を見つけるために書き出すべきことは何かという。\n「誰がより多く知っているかではなく、誰がよりよく知っているかを問うべきであった。」\n『エセー I.25「衒学について」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "偏差値で学校を選ぶ時代は終わり。「親子共通の軸」を見つけるために書きだすべきことは？｜STORY (magacol) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWVOWjZyVFNJbzNzT1hTWTN5RlZnYjNyWVd0cFNZd3pYTktTd2JRdUJ5X3loTHFDenYwenJPVTBoT0tNRWNfaVBwMy0tSWN0TWxkbDZ2bDNfNzctZEhXVE1GNHo4b0hMeUsydEZiVnIweHJrSTdueUZxSWdEaG5pZjg5U1dEYTdtNXJwYWZ3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "I.25b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T03:26:19.995151+00:00",
+    "publish_at": "2026-12-10T22:17:00+00:00",
+    "timestamp": "2026-12-10T22:17:00+00:00"
+  },
+  {
+    "id": "0847490b353b",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PRjdwbjBQVHNxNWdBaW5Cd0ZGZ0Z5NjlwbzFHdmVyRHVOQUx5bE03YXU5YjdtUzF2TDg3SDEwMFgwUGFyb09uZ1IwNkdHS00?oc=5\n『ドンカン』と呼ばれ、孤独に弱く、無類の寂しがり屋だった少年の素顔が、実弟によって明らかにされたという。\n「我々は皆つぎはぎでできている。その組み立てはまことに不定形でまちまちだから、どの切れ端も、どの瞬間も、それぞれ勝手に振る舞う。」\n『エセー II.1「我々の行為の一貫しなさについて」』",
+    "theme": "profit",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "「“ドンカン”と呼ばれ、内向的で大人しい少年だった」孤独に弱く、無類の寂しがり屋…実弟が明かす「アントニオ猪木」の素顔 - 現代ビジネス",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PRjdwbjBQVHNxNWdBaW5Cd0ZGZ0Z5NjlwbzFHdmVyRHVOQUx5bE03YXU5YjdtUzF2TDg3SDEwMFgwUGFyb09uZ1IwNkdHS00?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "profit",
+      "soi"
+    ],
+    "quote_id": "II.1a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T03:22:41.526690+00:00",
+    "publish_at": "2026-12-10T19:17:00+00:00",
+    "timestamp": "2026-12-10T19:17:00+00:00"
+  },
+  {
+    "id": "a7c49fee5b36",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQ0tZQm9TTWhsNEtsQVlfYTFIa002dnI4bnctcHYtSVlMVE9nOThmSlNJbkFWXzhXUkxlYmlZWTFlUFRWMnhzOC1BZnNDclBZVVdLbjFCZVoyTVZETUpxazZlSjJNdW1MUm5hWkgtdWpIcF9mX1oydzZtelFINTQ?oc=5\n最新研究が、睡眠不足が意思決定にどう関わるかを示しているという。\n「踊るときは踊り、眠るときは眠る。」\n『エセー III.13「経験について」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 健康",
+    "source_title": "最新研究が示す睡眠不足と意思決定の関わり（ヨガジャーナルオンライン） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQ0tZQm9TTWhsNEtsQVlfYTFIa002dnI4bnctcHYtSVlMVE9nOThmSlNJbkFWXzhXUkxlYmlZWTFlUFRWMnhzOC1BZnNDclBZVVdLbjFCZVoyTVZETUpxazZlSjJNdW1MUm5hWkgtdWpIcF9mX1oydzZtelFINTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "III.13r",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T03:19:46.970416+00:00",
+    "publish_at": "2026-12-10T16:17:00+00:00",
+    "timestamp": "2026-12-10T16:17:00+00:00"
+  },
+  {
+    "id": "610058e13116",
+    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lQXY4VWJOSWJmUEY5SlRURENwM2loNl9Hd1pkem9aUDBBalpQVXp6cmhsWlFOeEl3V1FxQ0xfa1MyUmdBSk50TWV1NjVmd9IBTkFVX3lxTE9lQXY4VWJOSWJmUEY5SlRURENwM2loNl9Hd1pkem9aUDBBalpQVXp6cmhsWlFOeEl3V1FxQ0xfa1MyUmdBSk50TWV1NjVmdw?oc=5\n自民・終末期医療PTの宮﨑座長は、患者と家族が孤立しない社会を目指すという。\n「だが私の考えでは、死はたしかに生の終わりではあっても、生の目的ではない。生の果て、その末端ではあっても、目指すところではない。」\n『エセー III.12「人相について」』",
+    "theme": "medecine",
+    "score": 12,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "「患者と家族が孤立しない社会目指す」 自民・終末期医療PT、宮﨑座長 - MEDIFAX web",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lQXY4VWJOSWJmUEY5SlRURENwM2loNl9Hd1pkem9aUDBBalpQVXp6cmhsWlFOeEl3V1FxQ0xfa1MyUmdBSk50TWV1NjVmd9IBTkFVX3lxTE9lQXY4VWJOSWJmUEY5SlRURENwM2loNl9Hd1pkem9aUDBBalpQVXp6cmhsWlFOeEl3V1FxQ0xfa1MyUmdBSk50TWV1NjVmdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "soi"
+    ],
+    "quote_id": "III.12c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T03:10:26.112681+00:00",
+    "publish_at": "2026-12-10T13:17:00+00:00",
+    "timestamp": "2026-12-10T13:17:00+00:00"
+  },
+  {
     "id": "9c41ecf6535c",
     "text": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVZOREE0clIyVVVvc1pCM0Z3SzJ5T2gySlFzTnVjTkI5OHpUSGpQUkZxNVYwSE9LTkFCMGJ3Sng3dEk2R19kWVlqeE9NUGhDYnB0cEVWWFByX3ZjNzQxUWpaYVExc1pZNFNvVUNOWHZ1U003Njg3WDcwUmh4N3pLQi1adHDSAYoBQVVfeXFMTWdTQ08zS0t4bG91VXN1Vy1zcnFwbVZWRWlUeUxJLWNtMDVvQ1RoeXVFdG5fVF9LbjFKejBmUmtqSEVmbHJtd2UxckVuRER5STl1WE51YktNX2JBQUNSdnUtWUhyNDZ5QzIwMTdSeWhuTE05MzdSUjlZWDBkbXhFVkx4bGdvRVk2Y0t3?oc=5\nクマより学習能力が低い前橋市が、脱走は『想定外』だとかいう安易な捕獲大作戦を行ったという。\n「自分に理解できないものを軽んじるのは、愚かな無謀さを伴うばかりか、重大な結果を招く危険な大胆さである。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
     "theme": "savoir",
@@ -604,95 +696,5 @@
     "generated_at": "2026-12-05T11:16:38.264138+00:00",
     "publish_at": "2026-12-06T10:17:00+00:00",
     "timestamp": "2026-12-06T10:17:00+00:00"
-  },
-  {
-    "id": "bb75eaab94ac",
-    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QSWFKanhBLTRzNC1aTzZyeUhHNDMzQkpOR2hNUF9QbGxvV2NyVXdPTkxzajVUS3JDd01zanpjSE9GaEhrNlZPT2xGOHB0N1NtSUFmNWJGZXdTdnlEdGV6dUpzb1NjM0hKZTcxRmo4N1hkYUxwOHRyNk9R0gF6QVVfeXFMTlBJYUpqeEEtNHM0LVpPNnJ5SEc0MzNCSk5HaE1QX1BsbG9XY3JVd09OTHNqNVRLckN3TXNqemNIT0ZoSGs2Vk9PbEY4cHQ3U21JQWY1YkZld1N2eUR0ZXp1SnNvU2MzSEplNzFGajg3WGRhTHA4dHI2T1E?oc=5\n排外主義へ送る愛のカウンターとして、ファン・モガのウェブマガジンで先行公開が開始したという。\n「私はすべての人間を同胞と思い、フランス人を抱擁するようにポーランド人をも抱擁する。国民としての絆を、普遍的で共通の絆より後に置くのだ。」\n『エセー III.9「むなしさについて」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "排外主義へ送る愛のカウンター　ファン・モガ「グリーン・レター」（訳：かかり真魚）ウェブマガジンで先行公開開始！ - VG+ (バゴプラ)",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QSWFKanhBLTRzNC1aTzZyeUhHNDMzQkpOR2hNUF9QbGxvV2NyVXdPTkxzajVUS3JDd01zanpjSE9GaEhrNlZPT2xGOHB0N1NtSUFmNWJGZXdTdnlEdGV6dUpzb1NjM0hKZTcxRmo4N1hkYUxwOHRyNk9R0gF6QVVfeXFMTlBJYUpqeEEtNHM0LVpPNnJ5SEc0MzNCSk5HaE1QX1BsbG9XY3JVd09OTHNqNVRLckN3TXNqemNIT0ZoSGs2Vk9PbEY4cHQ3U21JQWY1YkZld1N2eUR0ZXp1SnNvU2MzSEplNzFGajg3WGRhTHA4dHI2T1E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "III.9b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T11:13:02.852958+00:00",
-    "publish_at": "2026-12-06T07:17:00+00:00",
-    "timestamp": "2026-12-06T07:17:00+00:00"
-  },
-  {
-    "id": "c4f4f483cd34",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lZzh3TGRUVnVzN2xkUkQwc29tSkRoRXFfMUdYYzV2dXY1TW41elJlT3hUZVNVTWdpZm54cjB6VlhXdGZSa3hHVHpTczVNMjl0WXJDY0tCZnI2dw?oc=5\n再審制度の見直し案で抗告は原則禁止となったが、まだ余地が残るという。\n「受け容れられてきた法を改めることに、それがどんな法であれ、揺り動かす害を上回るほどの明白な益があるかは、大いに疑わしい。」\n『エセー I.23「慣習について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "再審制度見直し案、閣議決定 抗告「原則禁止」、余地は残る - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lZzh3TGRUVnVzN2xkUkQwc29tSkRoRXFfMUdYYzV2dXY1TW41elJlT3hUZVNVTWdpZm54cjB6VlhXdGZSa3hHVHpTczVNMjl0WXJDY0tCZnI2dw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "nouveaute"
-    ],
-    "quote_id": "I.23c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T10:50:33.917658+00:00",
-    "publish_at": "2026-12-06T04:17:00+00:00",
-    "timestamp": "2026-12-06T04:17:00+00:00"
-  },
-  {
-    "id": "cbe3f8dff025",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RMndkYkxLUzJMWXRPNGZtWWNCbkxVdlppdXZvR1BNUUxEeGdtYXVKRHRpb0k5WDNJRTZsVWdUMGRpaFF2eHhrTEszbWZEUk5icHJfR0VUYkdqMl9CaVc2Z0ZnWDJRZXlZSFR6Ym1YZ1BiYl9WYmVWcFBOc3hTXzQ?oc=5\n韓国の安山駅をムスリムが占拠しているという説は、実は『ＡＩ偽画像』によるものという。\n「人間の理性は、両刃の危険な剣である。」\n『エセー II.17「うぬぼれについて」』",
-    "theme": "presomption",
-    "score": 4,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "ムスリム数百人が韓国の安山駅を占拠？…ヘイトをあおる「ＡＩ偽画像」（ハンギョレ新聞） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RMndkYkxLUzJMWXRPNGZtWWNCbkxVdlppdXZvR1BNUUxEeGdtYXVKRHRpb0k5WDNJRTZsVWdUMGRpaFF2eHhrTEszbWZEUk5icHJfR0VUYkdqMl9CaVc2Z0ZnWDJRZXlZSFR6Ym1YZ1BiYl9WYmVWcFBOc3hTXzQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "presomption",
-      "autrui"
-    ],
-    "quote_id": "II.17d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T02:03:29.770781+00:00",
-    "publish_at": "2026-12-06T01:17:00+00:00",
-    "timestamp": "2026-12-06T01:17:00+00:00"
-  },
-  {
-    "id": "f1768b06b8a2",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zS3dvblpoUHlvMTU0LWtncEMwODBQaG42UmVVRk41aEJwQUdfR2QxQmZ0aXotemtaMGZvS01BbDlGcUNQYTBtaVE5OG1ybWN6LTNYLWs4Y0VLMnB3YWVBUF9zbldoOWJEcmR2ZVlORlJMbFNVSWQyZ3ZZTzZqZ0k?oc=5\n研究でわかった“ちょうどいい親”の接し方は、厳しすぎず甘すぎないバランスであるという。\n「我々の最大の悪徳は、ごく幼いころにその癖がつく。我々を主に統べているのは、乳母たちの手なのだと思う。」\n『エセー I.23「慣習について」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 科学",
-    "source_title": "子どもの「しつけ」は厳しくても甘すぎてもダメ！研究でわかった“ちょうどいい親”の接し方（ダイヤモンド・オンライン） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zS3dvblpoUHlvMTU0LWtncEMwODBQaG42UmVVRk41aEJwQUdfR2QxQmZ0aXotemtaMGZvS01BbDlGcUNQYTBtaVE5OG1ybWN6LTNYLWs4Y0VLMnB3YWVBUF9zbldoOWJEcmR2ZVlORlJMbFNVSWQyZ3ZZTzZqZ0k?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "I.23f",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T01:58:31.511116+00:00",
-    "publish_at": "2026-12-05T22:17:00+00:00",
-    "timestamp": "2026-12-05T22:17:00+00:00"
-  },
-  {
-    "id": "a86ee411ce00",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFaDZUcThlQzc4NUN0aTB2MjQtM1dsNXVYa0g5M0kwLVRPcGN3c1d1M1ROTG5SR3ZrNVdYdXhJVV9lN3U5eGZ1UlYtdTNnSVc2R0xOVVVBb2V3OVRhYUNlcE5RcWg2THpPQXJOMDVUazlGcUM1MlNYSTJzN3d5WTA?oc=5\n日本高野連は、昨夏の広陵の不祥事に関する苦情を繰り返す事例も踏まえ、カスハラ対策を宣言したという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
-    "theme": "vanite",
-    "score": 0,
-    "source": "Google News 検索 職場",
-    "source_title": "日本高野連がカスハラ対策を宣言 昨夏の広陵の不祥事めぐり苦情繰り返す事例も（デイリースポーツ） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFaDZUcThlQzc4NUN0aTB2MjQtM1dsNXVYa0g5M0kwLVRPcGN3c1d1M1ROTG5SR3ZrNVdYdXhJVV9lN3U5eGZ1UlYtdTNnSVc2R0xOVVVBb2V3OVRhYUNlcE5RcWg2THpPQXJOMDVUazlGcUM1MlNYSTJzN3d5WTA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "vanite"
-    ],
-    "quote_id": "III.8a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-04T19:28:25.973690+00:00",
-    "publish_at": "2026-12-05T19:17:00+00:00",
-    "timestamp": "2026-12-05T19:17:00+00:00"
   }
 ]
