@@ -1,5 +1,131 @@
 [
   {
+    "id": "9fadf23a8011",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RbndiTlgtTlpsMWN6MmlUVDhnRl9LMmxmaml1ZEh0RFlxblhEeUlEemt0M2s5Rmowa01RRXNQSEFiZVRwaG8xTXd3bXN2TU55MF9MS1pMbWpJNnlLcjVDVXFRZlhDUnhvR3ByaVJvRFJETlQ1Xy1yT2xYYTdremM?oc=5\n生成AIが領収書などを偽造し、20代の市職員が病気休暇を不正取得する事態が起きたという。\n「最後に、学問や技術が悪意や奢侈などへと堕落させられると異を唱える者がいても、それに心を動かされる必要はない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "Postremo, siquis depravationem scientiarum et artium ad malitiam et luxuriam et similia objecerit; id neminem moveat.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News AI・研究政策",
+    "source_title": "生成AIで領収書などを偽造し病気休暇を不正取得 20代の市職員を懲戒免職 福島（福島中央テレビ） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RbndiTlgtTlpsMWN6MmlUVDhnRl9LMmxmaml1ZEh0RFlxblhEeUlEemt0M2s5Rmowa01RRXNQSEFiZVRwaG8xTXd3bXN2TU55MF9MS1pMbWpJNnlLcjVDVXFRZlhDUnhvR3ByaVJvRFJETlQ1Xy1yT2xYYTdremM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "NO1.129d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T21:02:07.859260+00:00",
+    "publish_at": "2026-12-11T20:17:00+00:00",
+    "timestamp": "2026-12-11T20:17:00+00:00"
+  },
+  {
+    "id": "7dd40b052625",
+    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MTjVDb2VaQUw1R25oZ0ZSYWU2cEY5U3FhSWZGWURTSy1QUnIwcU1SN29Wdkxtc2ZhZU5rSDJUZm9JQ1kyOFBnR2xUWm04OXRDSUlGVkJZQUx3a1JsTzNHYzFfekZ0cWg2ZDM4?oc=5\n中国の音楽配信サービスにおいて、梁傑財さんを誹謗中傷したとされる米国のラッパーが排除される動きがあるとして中国メディアが報じた。\n「最も危険な不満とは、実際の痛みよりも恐れのほうが大きい不満である。」\n『随筆集』第15篇「騒乱と動揺について」",
+    "original": "… for they are the most dangerous discontentments, where the fear is greater than the feeling.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "中国の音楽配信サービスで梁傑財さんを誹謗中傷した米ラッパー排除の動き―中国メディア｜Infoseekニュース - Infoseek",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MTjVDb2VaQUw1R25oZ0ZSYWU2cEY5U3FhSWZGWURTSy1QUnIwcU1SN29Wdkxtc2ZhZU5rSDJUZm9JQ1kyOFBnR2xUWm04OXRDSUlGVkJZQUx3a1JsTzNHYzFfekZ0cWg2ZDM4?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E15c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T20:55:47.965216+00:00",
+    "publish_at": "2026-12-11T17:17:00+00:00",
+    "timestamp": "2026-12-11T17:17:00+00:00"
+  },
+  {
+    "id": "0d2e3f057eb3",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81WkdjRkVlLUNRTnRYVng0TTFfRmt3UERpX1psV1NpNVpYM0hWUktHaVdnbXF1a3o2bVg5bEsyRGFxWC14NDRkeVdiVkcwSVRQUmtZMQ?oc=5\nABEMA TIMESは「『食事と家事以外はほぼ一日中』大谷翔平の動画から陰謀論にも…60代母に家族が抱く不安と“ドパ高齢者”問題 脳科学者『何でドーパミンを出すかで自分が変わる』趣味と依存の境界線とは」と報じた。\n「習慣は人の生活を司る第一の為政者であるから、人はあらゆる手を尽くして、よい習慣を身につけるよう努めるべきである。」\n『随筆集』第39篇「習慣と教育について」",
+    "original": "Therefore, since custom is the principal magistrate of man's life, let men by all means endeavor, to obtain good customs.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "「食事と家事以外はほぼ一日中」大谷翔平の動画から陰謀論にも…60代母に家族が抱く不安と“ドパ高齢者”問題 脳科学者「何でドーパミンを出すかで自分が変わる」趣味と依存の境界線とは - ABEMA TIMES",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81WkdjRkVlLUNRTnRYVng0TTFfRmt3UERpX1psV1NpNVpYM0hWUktHaVdnbXF1a3o2bVg5bEsyRGFxWC14NDRkeVdiVkcwSVRQUmtZMQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "specus",
+      "tribus"
+    ],
+    "quote_id": "E39a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T20:35:49.568899+00:00",
+    "publish_at": "2026-12-11T14:17:00+00:00",
+    "timestamp": "2026-12-11T14:17:00+00:00"
+  },
+  {
+    "id": "66b2982b749a",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yNHVaWG5IeVBPamlXeVlGazMtSVBGOEJSQjZLekRZQ2g4VHd3VTZFMUxmb0NZZTVoek9OeXh0b2tfRnBSY25tVXpHM3RFWWFsUUVvVw?oc=5\n世論操作系報道ノベルゲーム『コメンテーター』が、自らの発言によって社会の動向を左右する内容でリリースされた。\n「人間の本性には、概して賢者よりも愚者の部分が多い。それゆえ人の心の愚かな部分をとらえる能力こそ、最も強力なのである。」\n『随筆集』第12篇「大胆について」",
+    "original": "There is in human nature generally, more of the fool than of the wise; and therefore those faculties, by which the foolish part of men's minds is taken, are most potent.",
+    "original_lang": "en",
+    "theme": "fori",
+    "score": 12,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "自らの発言によって社会の動向を左右する世論操作系報道ノベルゲーム「コメンテーター」がリリース！ - Gamer",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yNHVaWG5IeVBPamlXeVlGazMtSVBGOEJSQjZLekRZQ2g4VHd3VTZFMUxmb0NZZTVoek9OeXh0b2tfRnBSY25tVXpHM3RFWWFsUUVvVw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fori",
+      "fama"
+    ],
+    "quote_id": "E12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T20:06:33.809828+00:00",
+    "publish_at": "2026-12-11T11:17:00+00:00",
+    "timestamp": "2026-12-11T11:17:00+00:00"
+  },
+  {
+    "id": "a5d5e4a8b6de",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KSkF6YndObW91OS1LUkhFdWJxWmc3RzhoLXR0aURaSE9CczJUNXVFaEMwbU95VG5McFUyeTdIOVhJYUNZbHlBMEF0TVY0d25FQXFVUGY5cFVJRE05bzN2Zm9DcE9rczhPTnY4REVfS3ZmdVhVNW1Pa2xBZkFhYzg?oc=5\n生成AIで医療機関の領収書を捏造し、病気休暇を不正取得した喜多方市の20代職員が懲戒免職となったという。\n「学問におけるほとんどあらゆる禍の原因と根はただ一つ、人間の知性の力を誤って讃え持ち上げるあまり、知性の真の助けを求めないことにある。」\n『ノヴム・オルガヌム』第1巻 アフォリズム9",
+    "original": "Causa vero et radix fere omnium malorum in scientiis ea una est; quod dum mentis humanae vires falso miramur et extollimus, vera ejus auxilia non quaeramus.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 14,
+    "source": "Google News AI・研究政策",
+    "source_title": "生成AIで医療機関の領収書を捏造 病気休暇を不正取得の喜多方市20代職員を懲戒免職（ふくしまNEWS -KFBデジタル-） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KSkF6YndObW91OS1LUkhFdWJxWmc3RzhoLXR0aURaSE9CczJUNXVFaEMwbU95VG5McFUyeTdIOVhJYUNZbHlBMEF0TVY0d25FQXFVUGY5cFVJRE05bzN2Zm9DcE9rczhPTnY4REVfS3ZmdVhVNW1Pa2xBZkFhYzg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "NO1.9",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T19:56:49.067902+00:00",
+    "publish_at": "2026-12-11T08:17:00+00:00",
+    "timestamp": "2026-12-11T08:17:00+00:00"
+  },
+  {
+    "id": "604b7a60e637",
+    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hQjIwMnBDQnpJY1lONWZham56a0lnRHNBeXVVV1FBNTN6ZWZSZ3FYd0gyZ2Zsa3BLQ2V3ZW92RFVqRDJpbkdXTGx1RmJmeVh4NDBsNGN2V2lxdGhZem9DWmRFbGRicldHVDI2dnhn?oc=5\nAI写真アプリには、ディープフェイクだけではないあまり知られていないセキュリティリスクが潜んでいるという。\n「それゆえ考察はほとんど目に見えるところで止まり、目に見えないものは、わずかしか、あるいはまったく観察されない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム50",
+    "original": "Itaque contemplatio fere desinit cum aspectu; adeo ut rerum invisibilium exigua aut nulla sit observatio.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "ディープフェイクだけではない：AI写真アプリに潜む、あまり知られていないセキュリティリスク - Unite.AI",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hQjIwMnBDQnpJY1lONWZham56a0lnRHNBeXVVV1FBNTN6ZWZSZ3FYd0gyZ2Zsa3BLQ2V3ZW92RFVqRDJpbkdXTGx1RmJmeVh4NDBsNGN2V2lxdGhZem9DWmRFbGRicldHVDI2dnhn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "NO1.50",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T19:50:50.032798+00:00",
+    "publish_at": "2026-12-11T05:17:00+00:00",
+    "timestamp": "2026-12-11T05:17:00+00:00"
+  },
+  {
     "id": "e5dce3041ac9",
     "text": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsVFFzUXBHdU1ZbXFYUjZNSWFMeHBFdVkzRmVieUdEZ0ZKb3lleGU4aGRfeFVlR0ZtLVM0MlFyTjVWckwy?oc=5\n@DIME アットダイムは「ラーメン店のSNSはなぜ荒れる？相次ぐ炎上騒動にみる『ルールの伝え方』の難しさ」と報じた。\n「不平と不満が蒸発するよう適度な自由を与えることは、度を越した傲慢や虚勢を伴わない限り、安全なやり方である。」\n『随筆集』第15篇「騒乱と動揺について」",
     "original": "To give moderate liberty for griefs and discontentments to evaporate (so it be without too great insolency or bravery), is a safe way.",
@@ -673,134 +799,5 @@
     "generated_at": "2026-12-06T10:28:22.699711+00:00",
     "publish_at": "2026-12-07T05:17:00+00:00",
     "timestamp": "2026-12-07T05:17:00+00:00"
-  },
-  {
-    "id": "4305f59419d1",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwaC1OZ1RaekJWd2RfU0Zqb0xYUzJpNFk1cnNpSy1ITWh2NWFqdWplVDlWT2xMSHFTRXBwUVl5OTdCbTh5ZkExNE1LOU1tS1E?oc=5\n政府広報が予算上限1億円超えの陰謀論系YouTuberナオキマンを起用した広告の掲出先と期間について担当者が答えた。\n「権威の悪徳は、主に四つである。遅延、腐敗、粗暴、そして流されやすさである。」\n『随筆集』第11篇「高い地位について」",
-    "original": "The vices of authority are chiefly four: delays, corruption, roughness, and facility.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 8,
-    "source": "Google News 偽情報・言説",
-    "source_title": "《予算上限は1億円超え》政府広報が陰謀論系YouTuber・ナオキマン起用した広告はいったいどこに？担当者が答えた掲出先とその期間 - 週刊女性PRIME",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwaC1OZ1RaekJWd2RfU0Zqb0xYUzJpNFk1cnNpSy1ITWh2NWFqdWplVDlWT2xMSHFTRXBwUVl5OTdCbTh5ZkExNE1LOU1tS1E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E11b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T02:50:34.042282+00:00",
-    "publish_at": "2026-12-07T02:17:00+00:00",
-    "timestamp": "2026-12-07T02:17:00+00:00"
-  },
-  {
-    "id": "4536d641ae9d",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16WW5wRnZrUDNidUhFT291NG9GbmdKcnNFOXROaDI1ZlFCSmlrdFdtX25xQnJyVDB3eDg0ZERwSlVsb3pRWk05dWRqOXhKYlliM0NFRTItN0hFRjc2T2s1cTRTaHJreXNXUjJMazVXT1NZWF8wR2c?oc=5\n政府広報が陰謀論系のユーチューバーを起用する前に、高校の公民教科書を一度読むことをお勧めした。\n「助言者が言葉を濁すとき、書物は率直に語る。」\n『随筆集』第20篇「助言について」",
-    "original": "… books will speak plain, when counsellors blanch.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 8,
-    "source": "Google News 偽情報・言説",
-    "source_title": "政府広報は陰謀論系ユーチューバー起用の前に高校公民教科書の一読をお勧めします 教科書はこう書いている - 産経ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16WW5wRnZrUDNidUhFT291NG9GbmdKcnNFOXROaDI1ZlFCSmlrdFdtX25xQnJyVDB3eDg0ZERwSlVsb3pRWk05dWRqOXhKYlliM0NFRTItN0hFRjc2T2s1cTRTaHJreXNXUjJMazVXT1NZWF8wR2c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama",
-      "studium"
-    ],
-    "quote_id": "E20b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T02:22:48.386634+00:00",
-    "publish_at": "2026-12-06T23:17:00+00:00",
-    "timestamp": "2026-12-06T23:17:00+00:00"
-  },
-  {
-    "id": "cdb8033b5676",
-    "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wZDRKYXBobDBtRlJTblVjQ1ZVSWhjQjlJVHBNenc5aHlobHluVV9IbkVUMnJma0I2d05ibEpzbnJhNkx6bjdJLVI2c3MwZWthQ201VnN6WFZkTEhqV1B3bnBHZ2ZNZHZNcjRTeEZ0aW8?oc=5\nデイリー新潮は「『R-1』『iMUSE』は本当に効果がある？ 専門家は『根拠となる論文に不備がある』 『プラズマ乳酸菌を取った子供の方が欠席数が多い』というデータも（2ページ目）」と報じた。\n「否定的な事例よりも肯定的な事例によっていっそう動かされ、かき立てられること、これは人間の知性に固有の、絶えることのない誤りである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム46",
-    "original": "… is tamen humano intellectui error est proprius et perpetuus, ut magis moveatur et excitetur affirmativis, quam negativis …",
-    "original_lang": "la",
-    "theme": "theatri",
-    "score": 10,
-    "source": "Google News 検索 医療",
-    "source_title": "「R-1」「iMUSE」は本当に効果がある？ 専門家は「根拠となる論文に不備がある」 「プラズマ乳酸菌を取った子供の方が欠席数が多い」というデータも（2ページ目） - デイリー新潮",
-    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wZDRKYXBobDBtRlJTblVjQ1ZVSWhjQjlJVHBNenc5aHlobHluVV9IbkVUMnJma0I2d05ibEpzbnJhNkx6bjdJLVI2c3MwZWthQ201VnN6WFZkTEhqV1B3bnBHZ2ZNZHZNcjRTeEZ0aW8?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "theatri",
-      "experientia",
-      "studium"
-    ],
-    "quote_id": "NO1.46c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T02:08:47.081527+00:00",
-    "publish_at": "2026-12-06T20:17:00+00:00",
-    "timestamp": "2026-12-06T20:17:00+00:00"
-  },
-  {
-    "id": "365be212955a",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82S0JsUktnMk5NUWdNSHhQNXhGdzJrOU9TQ0R3a1JaZGF4aDdHMnluc0N1d2M4M2xuWmxyNjVVWWhFdnVzb1Q1TEl6REFidzlwMlVhdHN3?oc=5\n文化放送は「政府広報に陰謀論系YouTuber起用 その狙いと問題点とは」と報じた。\n「人間の知性は、その性質から、事物のうちに実際に見出す以上の秩序と均整を、たやすく想定してしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム45",
-    "original": "Intellectus humanus ex proprietate sua facile supponit majorem ordinem et aequalitatem in rebus, quam invenit …",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 8,
-    "source": "Google News 偽情報・言説",
-    "source_title": "政府広報に陰謀論系YouTuber起用 その狙いと問題点とは - 文化放送",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82S0JsUktnMk5NUWdNSHhQNXhGdzJrOU9TQ0R3a1JaZGF4aDdHMnluc0N1d2M4M2xuWmxyNjVVWWhFdnVzb1Q1TEl6REFidzlwMlVhdHN3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "NO1.45",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T19:55:13.311949+00:00",
-    "publish_at": "2026-12-06T17:17:00+00:00",
-    "timestamp": "2026-12-06T17:17:00+00:00"
-  },
-  {
-    "id": "4ec321473f03",
-    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zNENpUkdCY3o1SzdhdTlGNEF6WDRkYThCUGNRMktsWGt2YWFtaDhUeXNwMm52WmZsN1p2M0F4Y2UwclI2QWRCd0I1MENaODRlVzFVdXZmQjdnbjhxel9pUUVpSzA?oc=5\n読売新聞は「急速なＡＩ開発『チャイナ・スピード』に影響も…エヌビディア巡り米が輸出規制を強化か」と報じた。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
-    "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 8,
-    "source": "Google News テクノロジー",
-    "source_title": "急速なＡＩ開発「チャイナ・スピード」に影響も…エヌビディア巡り米が輸出規制を強化か - 読売新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zNENpUkdCY3o1SzdhdTlGNEF6WDRkYThCUGNRMktsWGt2YWFtaDhUeXNwMm52WmZsN1p2M0F4Y2UwclI2QWRCd0I1MENaODRlVzFVdXZmQjdnbjhxel9pUUVpSzA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "NO1.129b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T19:43:56.678622+00:00",
-    "publish_at": "2026-12-06T14:17:00+00:00",
-    "timestamp": "2026-12-06T14:17:00+00:00"
-  },
-  {
-    "id": "36fa6c186d13",
-    "text": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JdnVhUktvb09mSmdCMWtpRVZXYnlLZnVWdkhYVnJwWlV1NXE0N2ZYOExCWDdTRndQNl9qTmxLT2wwMVgxdHk0ZjBOdGd5WXJURGdnN3I1MXdXck9KWk1KV18wMzkzakQ2eU56Rk9aVXROSy1CMnp1Um93bks?oc=5\n日テレNEWS NNNは「女子大学生になりすましSNSにウソの投稿…電子マネーだまし取ったか 27歳男逮捕（2026年12月5日掲載）」と報じた。\n「極端な自己愛者の性質とはこうしたもので、自分の卵を焼くためだけにでも、家に火をつけかねない。」\n『随筆集』第23篇「自分のための知恵について」",
-    "original": "It is the nature of extreme self-lovers, as they will set an house on fire, and it were but to roast their eggs …",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 10,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "女子大学生になりすましSNSにウソの投稿…電子マネーだまし取ったか 27歳男逮捕（2026年12月5日掲載） - 日テレNEWS NNN",
-    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JdnVhUktvb09mSmdCMWtpRVZXYnlLZnVWdkhYVnJwWlV1NXE0N2ZYOExCWDdTRndQNl9qTmxLT2wwMVgxdHk0ZjBOdGd5WXJURGdnN3I1MXdXck9KWk1KV18wMzkzakQ2eU56Rk9aVXROSy1CMnp1Um93bks?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama",
-      "studium"
-    ],
-    "quote_id": "E23",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T11:43:06.546659+00:00",
-    "publish_at": "2026-12-06T11:17:00+00:00",
-    "timestamp": "2026-12-06T11:17:00+00:00"
   }
 ]
