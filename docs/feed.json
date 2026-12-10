@@ -1,5 +1,85 @@
 [
   {
+    "id": "26bbcbb10cd9",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uWkZ6YWVQei03M0Z0Ung2NHdBQkNwY2ZlSEhTZ056SkNDdTFCdFkzZEtqU2N6YXc2MkVnS0V3ZDhyYlRDRDVib18wOXlaQzBydk54REl2bHFKNTNIdHNB?oc=5\n防衛力強化が進む佐世保において、市民団体は自衛隊に関する勉強会を開いたという。\n「不意の出来事には手当てが難しいが、予期していた出来事にはたやすく手当てできる。」\n『戦争の技法 lib.VII』",
+    "theme": "armi_proprie",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "防衛力強化進む佐世保 市民団体が自衛隊に関する勉強会 - NHKニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uWkZ6YWVQei03M0Z0Ung2NHdBQkNwY2ZlSEhTZ056SkNDdTFCdFkzZEtqU2N6YXc2MkVnS0V3ZDhyYlRDRDVib18wOXlaQzBydk54REl2bHFKNTNIdHNB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "armi_proprie"
+    ],
+    "quote_id": "AG12",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T11:15:28.527256+00:00",
+    "publish_at": "2026-12-11T03:17:00+00:00",
+    "timestamp": "2026-12-11T03:17:00+00:00"
+  },
+  {
+    "id": "95a76c600723",
+    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdnV6d2UwbmNxMi1BQmtvbDNXcWM1c2Q1a3lrZFoyZFE0Y3ljWEhHVVBkTUtSbkhYZXpIbUY2ZzZOSWdLWGxoLUlET01NakRLZ2Z0V0M2LWVvUEFwbXN2ODlzV0hPck41NzJSQTM0ZDUwV09GWWh2cjZSclZpVFNabVNlOXFPUQ?oc=5\n米司法省の運航機が3日間で2度目となるロシアへの飛行を行い、双方とも説明を未だ行っていないという。\n「あらゆる人間の行い、とりわけ訴え出る法廷のない君主の行いにおいては、人は結果を見る。」\n『君主論 cap.XVIII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "米司法省運航機がロシアに飛行、3日間で2度目 両国とも説明せず - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdnV6d2UwbmNxMi1BQmtvbDNXcWM1c2Q1a3lrZFoyZFE0Y3ljWEhHVVBkTUtSbkhYZXpIbUY2ZzZOSWdLWGxoLUlET01NakRLZ2Z0V0M2LWVvUEFwbXN2ODlzV0hPck41NzJSQTM0ZDUwV09GWWh2cjZSclZpVFNabVNlOXFPUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione",
+      "consiglio"
+    ],
+    "quote_id": "P18d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T10:56:34.161021+00:00",
+    "publish_at": "2026-12-11T00:17:00+00:00",
+    "timestamp": "2026-12-11T00:17:00+00:00"
+  },
+  {
+    "id": "1f19b24dfb96",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SOVpsMFlBSGVQb0t3eEhTUUhIaGpMeVhtT1h4YWNycW83b1Z4NS1JOXlSXzBOT2xYY2F0eUpaWnNWampqQ3hrTGJnaEtZbnZWeUZCcHJvTEotMWxXMndlOE15VFJiN1NpOWxodtIBbEFVX3lxTE1SOVpsMFlBSGVQb0t3eEhTUUhIaGpMeVhtT1h4YWNycW83b1Z4NS1JOXlSXzBOT2xYY2F0eUpaWnNWampqQ3hrTGJnaEtZbnZWeUZCcHJvTEotMWxXMndlOE15VFJiN1NpOWxodg?oc=5\n元在韓米軍司令官は韓半島と台湾の同時危機に対応するため、常設多国籍計画チームの設立を提案したという。\n「君主は、真の味方であり真の敵であるとき、すなわち何の遠慮もなく一方に与して他方に敵対するとき、重んじられる。そのやり方は、中立にとどまるより常に得策である。」\n『君主論 cap.XXI』",
+    "theme": "alleanze_dipendenza",
+    "score": 9,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "元在韓米軍司令官、「常設多国籍計画チーム」を提案…韓半島・台湾同時危機に対応 - Infoseek",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SOVpsMFlBSGVQb0t3eEhTUUhIaGpMeVhtT1h4YWNycW83b1Z4NS1JOXlSXzBOT2xYY2F0eUpaWnNWampqQ3hrTGJnaEtZbnZWeUZCcHJvTEotMWxXMndlOE15VFJiN1NpOWxodtIBbEFVX3lxTE1SOVpsMFlBSGVQb0t3eEhTUUhIaGpMeVhtT1h4YWNycW83b1Z4NS1JOXlSXzBOT2xYY2F0eUpaWnNWampqQ3hrTGJnaEtZbnZWeUZCcHJvTEotMWxXMndlOE15VFJiN1NpOWxodg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "fortuna_virtu"
+    ],
+    "quote_id": "NT1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T10:27:48.832998+00:00",
+    "publish_at": "2026-12-10T21:17:00+00:00",
+    "timestamp": "2026-12-10T21:17:00+00:00"
+  },
+  {
+    "id": "25fc21f797e7",
+    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtOGtZTHJnRkp3WGVTbjBZa0JjR2hkUzVqQlY4U3VMREFTRHpJRXRrVWpCWHcxQTFSa0lRNWd1cDdlR1JDQXdKX2pab3ZwMU5m?oc=5\n海外分析が東アジアの次なる危機が台湾ではなく日本周辺から来る可能性を警告し、米中の接近の陰で日中間の防衛ホットラインが機能不全に陥っているとした。\n「凪の時に嵐への備えを怠るのは、人間に共通の欠点である。」\n『君主論 cap.XXIV』",
+    "theme": "paura_amore",
+    "score": 10,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "東アジアの次の危機は台湾ではなく日本周辺から？ 海外分析が警告、 米中接近の陰で日中防衛ホットラインは機能不全 - 風傳媒",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtOGtZTHJnRkp3WGVTbjBZa0JjR2hkUzVqQlY4U3VMREFTRHpJRXRrVWpCWHcxQTFSa0lRNWd1cDdlR1JDQXdKX2pab3ZwMU5m?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "paura_amore",
+      "fortuna_virtu"
+    ],
+    "quote_id": "P24a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-10T10:13:37.015867+00:00",
+    "publish_at": "2026-12-10T18:17:00+00:00",
+    "timestamp": "2026-12-10T18:17:00+00:00"
+  },
+  {
     "id": "1f344ce9e1fb",
     "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TkdmV0FsdGl6TVg2UVBRSUtDYTNYU1J3V1NuT0o3VHNRbUFTeE1yanB1dEVJNEhLcFlWQnBpT3FPNE5SbE94aGI0QnVEcWl3ZU5QbDBGUnlWcnJuRHYwVmQ0QWpzdw?oc=5\nロシアによるエネルギー施設の攻撃でウクライナの2都市が全域で停電し、数十万人に影響を与え、冬の電力供給への懸念が高まった。\n「災いが国家の内に、あるいは国家に対して大きく育ってしまったなら、正面からぶつかるより、時間を稼いで凌ぐ方が賢明である。」\n『リウィウス論 I.33』",
     "theme": "guerra",
@@ -635,89 +715,5 @@
     "generated_at": "2026-12-06T00:13:00.955156+00:00",
     "publish_at": "2026-12-06T18:17:00+00:00",
     "timestamp": "2026-12-06T18:17:00+00:00"
-  },
-  {
-    "id": "0b2e1362f5f6",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94dllMRHJfcURKOEY3X1dpdTR6QmQ5cEtjcnQ2Qnd0RjMzb0FDOHBUMC1QenlHY1FsRmlldFBTUGlJeEJPSUozdGVadWhhVVc5X0ZCcHZrbw?oc=5\nイスラエルはイラン情勢を巡り、野党党首が軍・情報機関のトップと緊急会合を開いたという。\n「為すべきことについては多くの者に諮り、実際に為そうとすることは少数の者にだけ打ち明けよ。」\n『戦争の技法 lib.VII』",
-    "theme": "inganno_simulazione",
-    "score": 16,
-    "source": "Google News 国際(World)",
-    "source_title": "イスラエル 野党党首アイゼンコット氏が軍・情報機関のトップと緊急会合 イラン情勢めぐり - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94dllMRHJfcURKOEY3X1dpdTR6QmQ5cEtjcnQ2Qnd0RjMzb0FDOHBUMC1QenlHY1FsRmlldFBTUGlJeEJPSUozdGVadWhhVVc5X0ZCcHZrbw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione",
-      "imperi_declino",
-      "consiglio"
-    ],
-    "quote_id": "AG10",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T00:02:55.032864+00:00",
-    "publish_at": "2026-12-06T15:17:00+00:00",
-    "timestamp": "2026-12-06T15:17:00+00:00"
-  },
-  {
-    "id": "c77be54f692e",
-    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KOFZLZnlraV9ETjhLOS1lc2lnbWRveWJQSWJvYUtVT282THdFdTZRZ2lNZFhRdXZBMXA5Rk9LZDZVMTJkMlF1WDVHeEd2RHVTTWFiQ3hTR2dMckZ4ckxDZHJzQU5HNWUwclpaM0duR2RJNW9lN09VNjJR?oc=5\n『日本語』の怪文書が発端となり、ロシアは英仏首脳を非難して戦争準備の証拠であると主張している。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
-    "theme": "guerra",
-    "score": 9,
-    "source": "Google News 国際(World)",
-    "source_title": "“日本語”の怪文書が発端 ロシアが英仏首脳を非難 “戦争準備の証拠”と主張 - テレ朝NEWS",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KOFZLZnlraV9ETjhLOS1lc2lnbWRveWJQSWJvYUtVT282THdFdTZRZ2lNZFhRdXZBMXA5Rk9LZDZVMTJkMlF1WDVHeEd2RHVTTWFiQ3hTR2dMckZ4ckxDZHJzQU5HNWUwclpaM0duR2RJNW9lN09VNjJR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione",
-      "popolo_principe",
-      "economia"
-    ],
-    "quote_id": "D3.40",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T18:39:09.240531+00:00",
-    "publish_at": "2026-12-06T12:17:00+00:00",
-    "timestamp": "2026-12-06T12:17:00+00:00"
-  },
-  {
-    "id": "c739e85e69a6",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTA1VTBwTi11ZWllaW9FV01QLTIzZ0d4aklKbDZWVFZVTktzM1BhZHNPZnQ3bmNrU3l1YmdRUlk1NzJYUXltU082UGxGMHg4OU9PRC1RU0NYM1lsRjg0ejE2WS01Q2Rs?oc=5\n中東情勢においてホルムズ海峡で米軍の戦闘機が墜落し、イラン側は攻撃を否定した。\n「優れた指揮官は、必要に迫られるか好機に招かれぬ限り、決して決戦に臨まぬ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 中東",
-    "source_title": "中東情勢：ホルムズ海峡で米軍戦闘機墜落 イラン攻撃否定 - 毎日新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTA1VTBwTi11ZWllaW9FV01QLTIzZ0d4aklKbDZWVFZVTktzM1BhZHNPZnQ3bmNrU3l1YmdRUlk1NzJYUXltU082UGxGMHg4OU9PRC1RU0NYM1lsRjg0ejE2WS01Q2Rs?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "AG11",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T17:59:05.914779+00:00",
-    "publish_at": "2026-12-06T09:17:00+00:00",
-    "timestamp": "2026-12-06T09:17:00+00:00"
-  },
-  {
-    "id": "525eba7d3e78",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpdUtxcGhpZ1prTy1QWEtPWFV6SzhSUUE5OU9VbFphUW0yNG5GMWYwSGVmcENIdjhUZEU1RGRLYk9Wbk9RZk10TDhTY0lGQzRqamdqUVVqSQ?oc=5\n核兵器禁止条約の初の再検討会議が閉幕し、『核抑止は誤り』とする政治宣言が採択された。\n「人は、恐れられている者よりも、愛されている者を害することにためらいが少ない。」\n『君主論 cap.XVII』",
-    "theme": "paura_amore",
-    "score": 8,
-    "source": "Google News 検索 安全保障",
-    "source_title": "核兵器禁止条約 初の再検討会議が閉幕 「核抑止は誤り」政治宣言を採択 - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpdUtxcGhpZ1prTy1QWEtPWFV6SzhSUUE5OU9VbFphUW0yNG5GMWYwSGVmcENIdjhUZEU1RGRLYk9Wbk9RZk10TDhTY0lGQzRqamdqUVVqSQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "paura_amore",
-      "alleanze_dipendenza",
-      "armi_proprie"
-    ],
-    "quote_id": "P17a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-05T10:43:25.542254+00:00",
-    "publish_at": "2026-12-06T06:17:00+00:00",
-    "timestamp": "2026-12-06T06:17:00+00:00"
   }
 ]
