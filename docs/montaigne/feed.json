@@ -1,5 +1,98 @@
 [
   {
+    "id": "ce942a4f8711",
+    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oY2lQVVRlTjU2SGRmM21KbXYtbVhNbDNNVS1yc1RxWUYxX1ZROEZ1ZW40YjNzTWZaYlpvVWg1d2xGaHFRM2hfT2V5cw?oc=5\n彼は老後資金2千万円を注ぎ込み、無人島での孤立生活を送るという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
+    "theme": "nouveaute",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "老後資金2千万円を注ぎ込みナゼ無人島へ？定期船廃止…島で謎の孤立生活SP - TVer",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oY2lQVVRlTjU2SGRmM21KbXYtbVhNbDNNVS1yc1RxWUYxX1ZROEZ1ZW40YjNzTWZaYlpvVWg1d2xGaHFRM2hfT2V5cw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "nouveaute",
+      "soi"
+    ],
+    "quote_id": "I.3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T10:08:35.086163+00:00",
+    "publish_at": "2026-12-12T07:17:00+00:00",
+    "timestamp": "2026-12-12T07:17:00+00:00"
+  },
+  {
+    "id": "1902147f0b7f",
+    "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94eThXUjIxd0c1Q25JR2hyOVJfTU0yRGpCaDBwRFpRNkJVN3B2X2pzWnJ4QjctZUNjbnVMc2gyUXVpMi1CaS1HeGd3R0bSAVJBVV95cUxOTXJrN0doWFptYnlCbUVyM0FtRlVaTUNUaGFqeXpHUHd3RFJsVEd5NUVfdm5uaFJ0cmJ2ZGVUUjZJajh1MmxiOEFBcDdwUDNIYVNn?oc=5\n東京医療センターの南修司郎科長は、難聴の早期対策が健康寿命にも影響すると言います。\n「自然の流れに逆らって来るものは、どれも厭わしいかもしれない。だが自然に従って来るものは、いつも快いはずである。」\n『エセー III.13「経験について」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "難聴は早期対策を～健康寿命にも影響（東京医療センター　南修司郎科長）～ - 時事メディカル",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94eThXUjIxd0c1Q25JR2hyOVJfTU0yRGpCaDBwRFpRNkJVN3B2X2pzWnJ4QjctZUNjbnVMc2gyUXVpMi1CaS1HeGd3R0bSAVJBVV95cUxOTXJrN0doWFptYnlCbUVyM0FtRlVaTUNUaGFqeXpHUHd3RFJsVEd5NUVfdm5uaFJ0cmJ2ZGVUUjZJajh1MmxiOEFBcDdwUDNIYVNn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "medecine"
+    ],
+    "quote_id": "III.13j",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T10:05:25.489132+00:00",
+    "publish_at": "2026-12-12T04:17:00+00:00",
+    "timestamp": "2026-12-12T04:17:00+00:00"
+  },
+  {
+    "id": "913e100d61b6",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IcFBSWnZBWkhieklPdXdUYXc4WGFfYU9QNkFuVmpOM2h5N256OVU3VTltbnFMdTlnVThLcC1xRHJuVHRkMzJfRzNhVzRWQjFWczA1NFlkdVBfNENJcXdZNG9fRFNscVdKa2VzZ0NHZ296SnRpZVIzRHhRNGo4Qlk?oc=5\n同じ苦しみを味わった人が、二度と同じことが起きないよう冤罪防止のために精力的に活動している。\n「罪そのものより罪深い有罪判決を、私はいくつ見てきたことか。」\n『エセー III.13「経験について」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "同じ苦しみ、二度と 冤罪防止へ精力的活動（共同通信） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IcFBSWnZBWkhieklPdXdUYXc4WGFfYU9QNkFuVmpOM2h5N256OVU3VTltbnFMdTlnVThLcC1xRHJuVHRkMzJfRzNhVzRWQjFWczA1NFlkdVBfNENJcXdZNG9fRFNscVdKa2VzZ0NHZ296SnRpZVIzRHhRNGo4Qlk?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "III.13n",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T10:02:20.356568+00:00",
+    "publish_at": "2026-12-12T01:17:00+00:00",
+    "timestamp": "2026-12-12T01:17:00+00:00"
+  },
+  {
+    "id": "a42402124993",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1Y1owMHlzU0pHdWVPSlczNmJlUllIaVVvaGZSM2oyS2RVdEwtOTVrVjNsNmRud2hmdEJ3Ri00MHloNHBXbUJtMUVZWGxjbEg3OE9zODhIUHFHeUdyOGpvMzk3c2ZDb2c?oc=5\n『苦しまずに逝かせてやりたい』と、がんとの闘いから安楽死を選んだ愛猫の飼い主はそう願っているという。\n「死をあらかじめ思うことは、自由をあらかじめ思うことである。死ぬことを学んだ者は、隷従することを忘れたのだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "mort",
+    "score": 6,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "「苦しまずに逝かせてやりたい」がんと闘った14歳の愛猫 「安楽死」を選んだ飼い主の思い - Infoseek",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1Y1owMHlzU0pHdWVPSlczNmJlUllIaVVvaGZSM2oyS2RVdEwtOTVrVjNsNmRud2hmdEJ3Ri00MHloNHBXbUJtMUVZWGxjbEg3OE9zODhIUHFHeUdyOGpvMzk3c2ZDb2c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "medecine"
+    ],
+    "quote_id": "I.20b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T09:57:09.922399+00:00",
+    "publish_at": "2026-12-11T22:17:00+00:00",
+    "timestamp": "2026-12-11T22:17:00+00:00"
+  },
+  {
+    "id": "9a9b3868ea71",
+    "text": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnNKWGRtQ040RmpLR1NaajVENFctdUZoTTVHcWhvdVlaMDFhM04wRG02aFBhVERYME41V3d0OGp4cUw4RjhWc1Bpd1lrdGFwMnI0RDFETllRSG5TeHQ3RXp3S3gta0xzTDVzMXZFUWVhVElCUWhIR3hpaWVuMHd1RmlONkFMNGJMTWpmeF8ta1dZUQ?oc=5\n『仮面を脱げる』ような場づくりに取り組んで、孤独や孤立の予防に努めている。\n「人間ほど人づきあいを損ない、しかも人づきあいを求めるものはない。前者はその悪徳により、後者はその本性による。」\n『エセー I.39「孤独について」』",
+    "theme": "soi",
+    "score": 8,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "“仮面を脱げる”場づくりで孤独・孤立の予防に取り組む - 神奈川県",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnNKWGRtQ040RmpLR1NaajVENFctdUZoTTVHcWhvdVlaMDFhM04wRG02aFBhVERYME41V3d0OGp4cUw4RjhWc1Bpd1lrdGFwMnI0RDFETllRSG5TeHQ3RXp3S3gta0xzTDVzMXZFUWVhVElCUWhIR3hpaWVuMHd1RmlONkFMNGJMTWpmeF8ta1dZUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "I.39c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T09:50:56.524988+00:00",
+    "publish_at": "2026-12-11T19:17:00+00:00",
+    "timestamp": "2026-12-11T19:17:00+00:00"
+  },
+  {
     "id": "119770c01a76",
     "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SazlZZXoySWs5X0NEeVU0dVpSYUdPMTdyb01TSlR5bG5aZC1xYWlDa2lGajZKRVc3Umx2VWVSdU90TE85U05vMjRpUjRWSjVyQlRoWkNvOVNOQ0s5UXVPQlBRVdIBaEFVX3lxTE1nYzdtd1RjZ2xrMTJLN2pOSVdmRDhvczVNM2F3c3NwSURob2wtdC1lVDYxenNzSGF5aE1rLVJna08wcXIxOE8zM0c2Y1F1MHM3ckEtQlJzTFRINDlIZ0lQWUUza3Y5RXhX?oc=5\n『Yo』と送るだけで100万人が使ったアプリが約10年ぶりに復活した。\n「軽んじられた型がしばしば再び重んじられ、それがまたすぐに軽んじられるのは避けられない。同じ判断が十五年か二十年のうちに、異なるどころか正反対の意見を二つ三つと取る。信じがたいほどの移り気と軽はずみである。」\n『エセー I.49「古い慣習について」』",
     "theme": "inconstance",
@@ -603,98 +696,5 @@
     "generated_at": "2026-12-06T19:24:18.662752+00:00",
     "publish_at": "2026-12-07T16:17:00+00:00",
     "timestamp": "2026-12-07T16:17:00+00:00"
-  },
-  {
-    "id": "4bfa859bf94d",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00OFlHR1hPRVZZcDNqTVUtUGt2Nk91RFFuTDBxNGF3U003NGtWU2w2aXdQb3FqV1VhTWtTV3dnc3BlQzg0T2VQY1VoMnJEdUdIOWcxNGJsSFhsaE1HaHF6S2MtbDhiUi1u?oc=5\nにおいが途絶えても警察犬が30分で遭難者を発見し、栃木の警察は犬に感謝状を贈ったという。\n「私が猫と戯れているとき、私が猫で暇をつぶしている以上に、猫のほうが私で暇をつぶしていないと、誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 国内",
-    "source_title": "におい途絶えても…30分で遭難者発見 警察犬に感謝状 栃木 - 毎日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00OFlHR1hPRVZZcDNqTVUtUGt2Nk91RFFuTDBxNGF3U003NGtWU2w2aXdQb3FqV1VhTWtTV3dnc3BlQzg0T2VQY1VoMnJEdUdIOWcxNGJsSFhsaE1HaHF6S2MtbDhiUi1u?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "II.12e",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T19:21:03.691921+00:00",
-    "publish_at": "2026-12-07T13:17:00+00:00",
-    "timestamp": "2026-12-07T13:17:00+00:00"
-  },
-  {
-    "id": "444daf552f4a",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFoyMlBuRXZON0hSOFNPTmlLX0dSbGRSNVNSSjFzSDZYNnhKT3F3OGJTZHd4SHZBRVhWbzg5UUtEUm1haDcxUlllNVZYRTR2S19fTGV1RmtWSmNQVk1oUldPRm1aTGdzUWFPb2ZGdWRpelJnU0R0LWlOWEVWbjBVT3RSZWJkM1A3NFBOQ0Fn?oc=5\n学生時代にいじめを経験した三谷紬アナは、一人でお昼ご飯を食べている誰かへ今伝えたいという。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
-    "theme": "cruaute",
-    "score": 4,
-    "source": "Google News 検索 教育",
-    "source_title": "学生時代にいじめを経験したテレ朝・三谷紬アナが今伝えたいこと「一人でお昼ご飯を食べている誰か」へ (集英社オンライン) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFoyMlBuRXZON0hSOFNPTmlLX0dSbGRSNVNSSjFzSDZYNnhKT3F3OGJTZHd4SHZBRVhWbzg5UUtEUm1haDcxUlllNVZYRTR2S19fTGV1RmtWSmNQVk1oUldPRm1aTGdzUWFPb2ZGdWRpelJnU0R0LWlOWEVWbjBVT3RSZWJkM1A3NFBOQ0Fn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute"
-    ],
-    "quote_id": "II.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T10:45:15.227659+00:00",
-    "publish_at": "2026-12-07T10:17:00+00:00",
-    "timestamp": "2026-12-07T10:17:00+00:00"
-  },
-  {
-    "id": "3e63eecb1882",
-    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE85emZnR1Q5N1Vaa1RMWHluX1E5MFRybk0tb3J5RklURE8yU3ZVUXp4YTNaYnVlSER3MU9EY19peXpTb21JeHdiLVlYWDdPRzQzbTlnMjg5Y1EtTEpYUlNJU1BpcFBnbGUzcF9VSTlycTU2d9IBVEFVX3lxTFB4NW9VRnIyN253cWRPSThtUlNjaEIxc3otTkh1dHhZVGF4VlJuM2w2Zk9xT3czakI0NnlRNWZZUGZQU0FueEFoT0RpTVNqUExLTmRqbg?oc=5\n韓国の大学入試でAIカンニング対策のため、監督官の増員と文具の一律支給が行われたという。\n「(古い見解に言う)大きく正しくあろうとする者は細部で不正をなさざるをえず、大事で正義を貫こうとする者は小事で不公正をなさざるをえない。」\n『エセー III.13「経験について」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 検索 教育",
-    "source_title": "韓国の大学入試「修能」、AIカンニング対策に約20億ウォン…監督官の増員と文具の一律支給に - AFPBB News",
-    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85emZnR1Q5N1Vaa1RMWHluX1E5MFRybk0tb3J5RklURE8yU3ZVUXp4YTNaYnVlSER3MU9EY19peXpTb21JeHdiLVlYWDdPRzQzbTlnMjg5Y1EtTEpYUlNJU1BpcFBnbGUzcF9VSTlycTU2d9IBVEFVX3lxTFB4NW9VRnIyN253cWRPSThtUlNjaEIxc3otTkh1dHhZVGF4VlJuM2w2Zk9xT3czakI0NnlRNWZZUGZQU0FueEFoT0RpTVNqUExLTmRqbg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "presomption"
-    ],
-    "quote_id": "III.13o",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T10:41:35.778977+00:00",
-    "publish_at": "2026-12-07T07:17:00+00:00",
-    "timestamp": "2026-12-07T07:17:00+00:00"
-  },
-  {
-    "id": "5e76627e8644",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fU2hSc2xLN2Z6aHJLZ1B6bGh3V1AwbEEwa2thZ014eUlFYmprcFFxbGFFUGNTSWZLX0RqbkhZbmluWXJRQnZIcVZ2REFZTGNGR0VjODgyeWhqb2xseTdtcm9R?oc=5\nフィリピン教育省は新規則で学校に対し、いじめ加害生徒の除籍処分も可能にするという厳格な対応を要求した。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
-    "theme": "cruaute",
-    "score": 12,
-    "source": "Google News 検索 教育",
-    "source_title": "フィリピン教育省、いじめ加害生徒の除籍処分も可能に―新規則で学校に厳格な対応要求 - ダバオッチ",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fU2hSc2xLN2Z6aHJLZ1B6bGh3V1AwbEEwa2thZ014eUlFYmprcFFxbGFFUGNTSWZLX0RqbkhZbmluWXJRQnZIcVZ2REFZTGNGR0VjODgyeWhqb2xseTdtcm9R?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "savoir"
-    ],
-    "quote_id": "II.11",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T10:28:14.499829+00:00",
-    "publish_at": "2026-12-07T04:17:00+00:00",
-    "timestamp": "2026-12-07T04:17:00+00:00"
-  },
-  {
-    "id": "76fe2dc1f428",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53ZEI3ZnVzbmgtcnJrRlY4dFVtUGhZWF9CcExUMnpzSHlhQVhYRzZsbTFDRFVDSUNfaXlhMjlrbFdEVXNTVVlaTmNIdmZZQjg?oc=5\n老後資金を守る『5つの崖』対策として、元会社員は資産を築いたという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
-    "theme": "medecine",
-    "score": 2,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "《老後資金を守る「5つの崖」対策》リストラ危機に親の介護…50代で絶望を味わった元会社員が「資産1億円」を築くまでにやったこと - 週刊女性PRIME",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53ZEI3ZnVzbmgtcnJrRlY4dFVtUGhZWF9CcExUMnpzSHlhQVhYRzZsbTFDRFVDSUNfaXlhMjlrbFdEVXNTVVlaTmNIdmZZQjg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "soi"
-    ],
-    "quote_id": "I.3",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T01:58:24.975636+00:00",
-    "publish_at": "2026-12-07T01:17:00+00:00",
-    "timestamp": "2026-12-07T01:17:00+00:00"
   }
 ]
