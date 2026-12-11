@@ -1,5 +1,128 @@
 [
   {
+    "id": "d4d38378c1d9",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1waExuZGw2azUtTURUOTYtYjFyZnZqZlFhYm56MjdKaXNDX1BCaTRYRDBvZ1MyWkhBejhENUN6OTJWMnhQa1lfSGc2ZGVVTWxYdUNXV1FQYURZdnMyZU1MYk9VaUx2ODhBdl83cmxDTUdPTHUtWEY2a1BZVVJmbkk?oc=5\n北朝鮮は2日連続で短距離弾道ミサイル発射を実施し、米韓側は非核化目標を再確認しているという。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "北朝鮮、2日連続で短距離弾道ミサイル発射…米韓が非核化目標を再確認（KOREA WAVE） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1waExuZGw2azUtTURUOTYtYjFyZnZqZlFhYm56MjdKaXNDX1BCaTRYRDBvZ1MyWkhBejhENUN6OTJWMnhQa1lfSGc2ZGVVTWxYdUNXV1FQYURZdnMyZU1MYk9VaUx2ODhBdl83cmxDTUdPTHUtWEY2a1BZVVJmbkk?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "FV2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T05:05:24.497723+00:00",
+    "publish_at": "2026-12-11T21:17:00+00:00",
+    "timestamp": "2026-12-11T21:17:00+00:00"
+  },
+  {
+    "id": "513a1cdb63aa",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wZ0J4QWtrMXpjZU9qdHpSZUtQek1GOVdnSDJCbnNCdWJtZU5kSGdNYWFsak4tZkNRUkZhdUNaQWozNDlNcjI1RHNwNW4xTWdsZWJXdzlmOUdFU2lWUUo4TWZ3?oc=5\n中国の軍主催航空ショーについて、小原凡司氏が『欧米の武器が買えない国には魅力的』と述べた。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "［深層ＮＥＷＳ］中国の軍主催航空ショー、「欧米の武器が買えない国には魅力的」…小原凡司氏 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wZ0J4QWtrMXpjZU9qdHpSZUtQek1GOVdnSDJCbnNCdWJtZU5kSGdNYWFsak4tZkNRUkZhdUNaQWozNDlNcjI1RHNwNW4xTWdsZWJXdzlmOUdFU2lWUUo4TWZ3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia",
+      "armi_proprie"
+    ],
+    "quote_id": "AG13",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T04:52:21.340360+00:00",
+    "publish_at": "2026-12-11T18:17:00+00:00",
+    "timestamp": "2026-12-11T18:17:00+00:00"
+  },
+  {
+    "id": "09b6da66b217",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRYXJVcUNlNTR6SjNBVlNxZ1ZzNnhWcEdnOWg0RFdfdGEtSFdQc2c3c2RJU1dyYWw1RjdPNTlDUXEzZDN1RC04YmFTQzAzbmp0OUxWUS10aDBYQjhTaDY2ME1MV0tKQTRzM2EyT2lPSVNLb1lzdXkteVNKS2YxUVE?oc=5\nプーチン大統領がドネツク州全域の掌握は避けられないと述べ、ウクライナ侵攻の終結時期については明言しなかった。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "プーチン大統領「ドネツク州全域の掌握は避けられない」ウクライナ侵攻の終結時期は明言せず - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRYXJVcUNlNTR6SjNBVlNxZ1ZzNnhWcEdnOWg0RFdfdGEtSFdQc2c3c2RJU1dyYWw1RjdPNTlDUXEzZDN1RC04YmFTQzAzbmp0OUxWUS10aDBYQjhTaDY2ME1MV0tKQTRzM2EyT2lPSVNLb1lzdXkteVNKS2YxUVE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "armi_proprie"
+    ],
+    "quote_id": "AP2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T04:48:23.576579+00:00",
+    "publish_at": "2026-12-11T15:17:00+00:00",
+    "timestamp": "2026-12-11T15:17:00+00:00"
+  },
+  {
+    "id": "86373b75a5cf",
+    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ERFY1ZmFPa2hCU2d2X3BYT1NuZFF2d1htLThyZXNpeEF5dEpEUGRrTzRiVWhTUnRPcmFWY3h2WWw5LUlaQjM0WEFRQ3hLM3J0aVBkdzd2Z1NMSkVaa2Q2Q0YxWQ?oc=5\n北朝鮮は核保有の意思を繰り返し表明し、米韓間の拡大抑止に関する会合に反発を示しているという。\n「愛されるより恐れられる方が、はるかに安全である。両者を同時に得られぬのであれば。」\n『君主論 cap.XVII』",
+    "theme": "paura_amore",
+    "score": 11,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "北朝鮮、核保有の意思を重ねて表明 米韓の拡大抑止会合に反発 - 時事ドットコム",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ERFY1ZmFPa2hCU2d2X3BYT1NuZFF2d1htLThyZXNpeEF5dEpEUGRrTzRiVWhTUnRPcmFWY3h2WWw5LUlaQjM0WEFRQ3hLM3J0aVBkdzd2Z1NMSkVaa2Q2Q0YxWQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "paura_amore",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "PA1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T04:33:18.333107+00:00",
+    "publish_at": "2026-12-11T12:17:00+00:00",
+    "timestamp": "2026-12-11T12:17:00+00:00"
+  },
+  {
+    "id": "83540c091861",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RY3BJdlNxN1dyT1RjUzRiSmpiWXRKSFFrRC1ISG92ZlFVM0FfSE9OakRsZnFac0JMUVFFQ1hUejh2ZG1UQVk4UkRldGthaUVXbEpmRVU0Q1JPT1VXaENJNW9idEhocXFtaWc4R3VfMFlyWi1NbGVGc2RueTB2TU0?oc=5\nウクライナは経済の破壊に重きを置く戦術を採り、ロシア側が国内外でその痛手を実感しているという。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 国際(World)",
+    "source_title": "経済の破壊に重きを置くウクライナの戦術、ロシアは国内外で痛みを実感 - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RY3BJdlNxN1dyT1RjUzRiSmpiWXRKSFFrRC1ISG92ZlFVM0FfSE9OakRsZnFac0JMUVFFQ1hUejh2ZG1UQVk4UkRldGthaUVXbEpmRVU0Q1JPT1VXaENJNW9idEhocXFtaWc4R3VfMFlyWi1NbGVGc2RueTB2TU0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "D3.40",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T03:41:57.694416+00:00",
+    "publish_at": "2026-12-11T09:17:00+00:00",
+    "timestamp": "2026-12-11T09:17:00+00:00"
+  },
+  {
+    "id": "61af415ef9dd",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UeGhXWE9GcjJBeF9aSTUtQ3pYeGZwSTBENDhIVk5aTHJvQ3EtM096UUpRTk00ckJPTDVuSGV6bERIb1BiN1NaSVlIQmtvR0VLb01zck5ObGZJWlpGcVJSM3V3?oc=5\nウクライナ軍はロシアの無人機製造工場を攻撃し、地元当局は商業用工場と主張した結果、14人が死亡して70人が負傷しているという。\n「戦において、好機を見抜き、それをつかむことほど役立つものはない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 20,
+    "source": "Google News 国際(World)",
+    "source_title": "ウクライナ軍「ロシアの無人機製造工場を攻撃」、地元当局は商業用工場と主張…１４人死亡し７０人負傷 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UeGhXWE9GcjJBeF9aSTUtQ3pYeGZwSTBENDhIVk5aTHJvQ3EtM096UUpRTk00ckJPTDVuSGV6bERIb1BiN1NaSVlIQmtvR0VLb01zck5ObGZJWlpGcVJSM3V3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG4",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T03:26:15.288226+00:00",
+    "publish_at": "2026-12-11T06:17:00+00:00",
+    "timestamp": "2026-12-11T06:17:00+00:00"
+  },
+  {
     "id": "26bbcbb10cd9",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uWkZ6YWVQei03M0Z0Ung2NHdBQkNwY2ZlSEhTZ056SkNDdTFCdFkzZEtqU2N6YXc2MkVnS0V3ZDhyYlRDRDVib18wOXlaQzBydk54REl2bHFKNTNIdHNB?oc=5\n防衛力強化が進む佐世保において、市民団体は自衛隊に関する勉強会を開いたという。\n「不意の出来事には手当てが難しいが、予期していた出来事にはたやすく手当てできる。」\n『戦争の技法 lib.VII』",
     "theme": "armi_proprie",
@@ -592,128 +715,5 @@
     "generated_at": "2026-12-06T17:18:50.187543+00:00",
     "publish_at": "2026-12-07T12:17:00+00:00",
     "timestamp": "2026-12-07T12:17:00+00:00"
-  },
-  {
-    "id": "dcc36b925d08",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wZV8tdFpzWlB2b3pDXzhMZnFEWXhlZWdsVFZyeExaRTVXakhyR3ZlOEpDQ0hqU0Z6bzItQnBiSXhheEw2YzNCemZRTU5iOVlhMVpWeTRBNXpVOXd3MHJjT3kzRkYyTW1uelVUcA?oc=5\nイスラエルがハマスの軍事トップを殺害し、ネタニヤフ氏は報いを受けさせると述べた。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
-    "theme": "guerra",
-    "score": 21,
-    "source": "Google News 国際(World)",
-    "source_title": "イスラエル、ハマス軍事トップを殺害 ネタニヤフ氏「報い受けさせる」 - 日本経済新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wZV8tdFpzWlB2b3pDXzhMZnFEWXhlZWdsVFZyeExaRTVXakhyR3ZlOEpDQ0hqU0Z6bzItQnBiSXhheEw2YzNCemZRTU5iOVlhMVpWeTRBNXpVOXd3MHJjT3kzRkYyTW1uelVUcA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "imperi_declino",
-      "economia",
-      "fortuna_virtu"
-    ],
-    "quote_id": "FV2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T17:07:40.374170+00:00",
-    "publish_at": "2026-12-07T09:17:00+00:00",
-    "timestamp": "2026-12-07T09:17:00+00:00"
-  },
-  {
-    "id": "9e73a4744807",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wcXczWUIwbXcxcWVra1I3aFZCM21nX1FoQnNUQTRNMjl2WFl4d0xaazhYeWhYaEk1elc1T3BuUmlOaEhwSV92dmcydV8zSEpTdC04eEFHd2Z1djlTVjBJ?oc=5\n欧州で『放火の報酬80万円』というロシアからの発注による攻撃が増加している。\n「戦において、好機を見抜き、それをつかむことほど役立つものはない。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 11,
-    "source": "Google News 国際(World)",
-    "source_title": "「放火の報酬80万円」“ロシア発注”の攻撃 欧州で増加 - ライブドアニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wcXczWUIwbXcxcWVra1I3aFZCM21nX1FoQnNUQTRNMjl2WFl4d0xaazhYeWhYaEk1elc1T3BuUmlOaEhwSV92dmcydV8zSEpTdC04eEFHd2Z1djlTVjBJ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG4",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T07:50:00.702514+00:00",
-    "publish_at": "2026-12-07T06:17:00+00:00",
-    "timestamp": "2026-12-07T06:17:00+00:00"
-  },
-  {
-    "id": "28ba0321563a",
-    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50bnJONWVRSHVmWVpOYXduQUUwY04yUVNlaWRLekpEWWRnVmxsa0RWOW9pWGMtZm1NamgwaFhWQnZOazc0THJVQ3VoQ3RfalFY?oc=5\nイラン革命防衛隊はホルムズ海峡でタンカー5隻が爆発・炎上したと発表した。\n「尋常な手段では決して得られぬものも、勢いと大胆さによってしばしば得られる。」\n『リウィウス論 III.44』",
-    "theme": "guerra",
-    "score": 15,
-    "source": "Google News 国際(World)",
-    "source_title": "ホルムズ海峡でタンカー5隻が爆発・炎上 イラン革命防衛隊発表 - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50bnJONWVRSHVmWVpOYXduQUUwY04yUVNlaWRLekpEWWRnVmxsa0RWOW9pWGMtZm1NamgwaFhWQnZOazc0THJVQ3VoQ3RfalFY?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "D3.44",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T07:38:20.661523+00:00",
-    "publish_at": "2026-12-07T03:17:00+00:00",
-    "timestamp": "2026-12-07T03:17:00+00:00"
-  },
-  {
-    "id": "aa8d22481959",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44S0cxc25SeUZFQk8xWUNRM29ZV2VUYzlzcXZuZ2VGRmJrVHY3QUk4ZVFNeDk2UmNOYWppSGFacjBrck1JaVNwcFBVNVdFMU1xMHB2c2VuRGpacTVRdnFzMzA1S1pZT2NfSlZSZVRLQTA1ZlFMWEE?oc=5\n中国船が尖閣周辺の領海に侵入し、日本漁船に接近しようとした。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "尖閣周辺の領海に中国船2隻侵入 11月27日以来、26年21日目 日本漁船に接近図る - 産経ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44S0cxc25SeUZFQk8xWUNRM29ZV2VUYzlzcXZuZ2VGRmJrVHY3QUk4ZVFNeDk2UmNOYWppSGFacjBrck1JaVNwcFBVNVdFMU1xMHB2c2VuRGpacTVRdnFzMzA1S1pZT2NfSlZSZVRLQTA1ZlFMWEE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AP2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T00:45:27.954454+00:00",
-    "publish_at": "2026-12-07T00:17:00+00:00",
-    "timestamp": "2026-12-07T00:17:00+00:00"
-  },
-  {
-    "id": "bcb28dc9bb64",
-    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPaTZuV0Eza29Xc2xuNVRHOFRjdHloSUZaOE1sbzdGOFhJOHlKV2xRWXpkX05wWkItMTlRVkpYWEMxS3ZZbUNMdnlRQVZ2Mjh6VkHSAVRBVV95cUxPUXlnVmgtdGRrXzJfWGFWbkpQN014aExsTUFFdW50V1JtYmZweDNTNXpvWUlINmQ0TFJzNmJNVmVlanQ5SXRhRjlxWEFfNzJfUXl0S2I?oc=5\nNATO事務総長はロシアに敵対行為をやめるよう警告し、われわれの方が強いと述べたという。\n「あらゆる人間の行い、とりわけ訴え出る法廷のない君主の行いにおいては、人は結果を見る。」\n『君主論 cap.XVIII』",
-    "theme": "guerra",
-    "score": 15,
-    "source": "Google News 国際(World)",
-    "source_title": "NATO事務総長、ロシアに敵対行為やめるよう警告「われわれの方が強い」 - AFPBB News",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPaTZuV0Eza29Xc2xuNVRHOFRjdHloSUZaOE1sbzdGOFhJOHlKV2xRWXpkX05wWkItMTlRVkpYWEMxS3ZZbUNMdnlRQVZ2Mjh6VkHSAVRBVV95cUxPUXlnVmgtdGRrXzJfWGFWbkpQN014aExsTUFFdW50V1JtYmZweDNTNXpvWUlINmQ0TFJzNmJNVmVlanQ5SXRhRjlxWEFfNzJfUXl0S2I?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "inganno_simulazione",
-      "consiglio"
-    ],
-    "quote_id": "P18d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T00:17:47.981541+00:00",
-    "publish_at": "2026-12-06T21:17:00+00:00",
-    "timestamp": "2026-12-06T21:17:00+00:00"
-  },
-  {
-    "id": "4a8e2581e32d",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTGVTa1V1bTFiQ05fVFlfaHNRS2YzbGFyNGM2blhCb013U3RlRDVZQl9UeHBFUkR3bVlpSlZkU2FOTUd3ZnA5M1U0dE9VNVJHYUJjSU9KYmNkb3Bvc0RaSkg1S091RWYyM1lKb1FmcXZBaW5IcV9CQXZWMHFFcFU?oc=5\n米軍がホルムズ海峡で機雷を敷設していたイランの無人艇を攻撃し、これは1週間以内に起きた2回目の事件である。\n「敵に読まれたと気づいたなら、策を変えよ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 国際(World)",
-    "source_title": "米軍、ホルムズ海峡で機雷敷設のイラン無人艇攻撃 1週間で2度目 | ロイター - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTGVTa1V1bTFiQ05fVFlfaHNRS2YzbGFyNGM2blhCb013U3RlRDVZQl9UeHBFUkR3bVlpSlZkU2FOTUd3ZnA5M1U0dE9VNVJHYUJjSU9KYmNkb3Bvc0RaSkg1S091RWYyM1lKb1FmcXZBaW5IcV9CQXZWMHFFcFU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "inganno_simulazione"
-    ],
-    "quote_id": "AG9",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T00:13:00.955156+00:00",
-    "publish_at": "2026-12-06T18:17:00+00:00",
-    "timestamp": "2026-12-06T18:17:00+00:00"
   }
 ]
