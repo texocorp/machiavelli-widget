@@ -1,5 +1,87 @@
 [
   {
+    "id": "cbfc79529be3",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JSVJRaFdLUkUwYXhHN1FaR3puSDJTYTdmVnRlaDFwTWg4T1kyWXhLTl85Q21uSGVkV2Iya1hZTXY2TW4zY2p3ZzdQNllvc2M2VGtpWGtRcU9yZFk0RlVhdVVab1R6SkNrVm9EYnhaX1E1SWs5M1VGYVVLY1BPa3M?oc=5\nバムは井上尚弥との交渉決裂をめぐり謝罪し、『すべての人々にお詫びしたい』と表明したという。\n「高い地位にある人は三重の下僕である。君主あるいは国家の下僕、評判の下僕、そして仕事の下僕である。」\n『随筆集』第11篇「高い地位について」",
+    "original": "Men in great place are thrice servants: servants of the sovereign or state; servants of fame; and servants of business.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "井上尚弥VSバムの交渉決裂報道の翌日…バムがSNSで謝罪「すべての人々にお詫びしたい」 長文で声明「自分の口から説明したい」「私から断ったことは一度もない」（THE ANSWER） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JSVJRaFdLUkUwYXhHN1FaR3puSDJTYTdmVnRlaDFwTWg4T1kyWXhLTl85Q21uSGVkV2Iya1hZTXY2TW4zY2p3ZzdQNllvc2M2VGtpWGtRcU9yZFk0RlVhdVVab1R6SkNrVm9EYnhaX1E1SWs5M1VGYVVLY1BPa3M?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E11a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T10:45:15.336359+00:00",
+    "publish_at": "2026-12-12T08:17:00+00:00",
+    "timestamp": "2026-12-12T08:17:00+00:00"
+  },
+  {
+    "id": "0c4e94a1bb9c",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuSW1OUjZEMFRYU29USFNvMGJIcXlYaFpLRHQ0cXozWGhRM2NPT0NGcWtMRld2aEJleDFVd1BzWUVMTHlLT0lIZzhPX3AtXzA?oc=5\n『攻略法は無い』という注意喚起で、メーカー公式が誤情報への警戒を呼びかけたという。\n「人間の知性をすでに占拠し、そこに深く根を張ったイドラと誤った観念は、人の心を包囲して、真理への入口を狭く険しいものにする。」\n『ノヴム・オルガヌム』第1巻 アフォリズム38",
+    "original": "Idola et notiones falsae, quae intellectum humanum jam occuparunt atque in eo alte haerent, non solum mentes hominum ita obsident, ut veritati aditus difficilis pateat …",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "「攻略法は無い」！「Ｌアサルトリリィ」変則押しに関する注意喚起 メーカー公式が誤情報への警戒呼びかけ - パチンコ・パチスロ情報島＋",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuSW1OUjZEMFRYU29USFNvMGJIcXlYaFpLRHQ0cXozWGhRM2NPT0NGcWtMRld2aEJleDFVd1BzWUVMTHlLT0lIZzhPX3AtXzA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio"
+    ],
+    "quote_id": "NO1.38",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T10:38:25.693619+00:00",
+    "publish_at": "2026-12-12T05:17:00+00:00",
+    "timestamp": "2026-12-12T05:17:00+00:00"
+  },
+  {
+    "id": "6e97324b03e7",
+    "text": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNV0NfZ1RicHJfNXlTd0xBWXZweHM1cWZYdUVud3RWbVJpLXlLbGVrZjZPRFhxSzNKNFdZSHVEdGtteHMyOU1JUjRXWlZHeDZuTDYyRUNfQWw1RjExak1qdEl1d3RsRUt5amhLTFR6RXhoRk9PT25PQkhydjdtaURuTTlmLVFJWlhXSUNWelA0aG9mWXVaaGdBM2g3RDRrY1VBc1JjSHNwOUFVV2dhcVhlY3NXdnhaM3JwWGRGbmwyTi10ZnlWNU9IVHk1OGdPRTduaGpDNXlsSGlRSzFkSER0TjZqQ2J0bWVYcml2QWxaakoybC1kMHVpaUNZR0Y2SGl4eklV?oc=5\n放送メディア通信委員会が偽情報対策のために国際会議を開いたという。\n「迅速さを、会議に座っていた時間で測るな。仕事の進み具合で測れ。」\n『随筆集』第25篇「迅速について」",
+    "original": "Measure not dispatch, by the times of sitting, but by the advancement of the business.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "放送メディア通信委員会、偽情報対策で国際会議 - 디지털투데이",
+    "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNV0NfZ1RicHJfNXlTd0xBWXZweHM1cWZYdUVud3RWbVJpLXlLbGVrZjZPRFhxSzNKNFdZSHVEdGtteHMyOU1JUjRXWlZHeDZuTDYyRUNfQWw1RjExak1qdEl1d3RsRUt5amhLTFR6RXhoRk9PT25PQkhydjdtaURuTTlmLVFJWlhXSUNWelA0aG9mWXVaaGdBM2g3RDRrY1VBc1JjSHNwOUFVV2dhcVhlY3NXdnhaM3JwWGRGbmwyTi10ZnlWNU9IVHk1OGdPRTduaGpDNXlsSGlRSzFkSER0TjZqQ2J0bWVYcml2QWxaakoybC1kMHVpaUNZR0Y2SGl4eklV?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "E25b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T10:34:24.744985+00:00",
+    "publish_at": "2026-12-12T02:17:00+00:00",
+    "timestamp": "2026-12-12T02:17:00+00:00"
+  },
+  {
+    "id": "8fae36808fdf",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMbGxrNEtYRVlXMTltYWVTc1ZtMnlUcjc5eTJkcnZGaUZBdFMzZHJKQWNkQU5SVzE0RGhfMG54QXVXam1qcVFIMlBFSzNRelFTLXpWWGhPbEpnQlM0Zk9r?oc=5\nDr.TAKAはSNSのデマに対して警鐘を鳴らしているという。\n「迷信を避けることのうちにも迷信がある。かつて受け容れられていた迷信から最も遠ざかれば最善だと、人が考えるときである。」\n『随筆集』第17篇「迷信について」",
+    "original": "There is a superstition in avoiding superstition, when men think to do best, if they go furthest from the superstition, formerly received …",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "薬は飲むなって本当？内科医Dr.TAKAがSNSのデマに警鐘 - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMbGxrNEtYRVlXMTltYWVTc1ZtMnlUcjc5eTJkcnZGaUZBdFMzZHJKQWNkQU5SVzE0RGhfMG54QXVXam1qcVFIMlBFSzNRelFTLXpWWGhPbEpnQlM0Zk9r?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E17c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T10:27:34.416043+00:00",
+    "publish_at": "2026-12-11T23:17:00+00:00",
+    "timestamp": "2026-12-11T23:17:00+00:00"
+  },
+  {
     "id": "9fadf23a8011",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RbndiTlgtTlpsMWN6MmlUVDhnRl9LMmxmaml1ZEh0RFlxblhEeUlEemt0M2s5Rmowa01RRXNQSEFiZVRwaG8xTXd3bXN2TU55MF9MS1pMbWpJNnlLcjVDVXFRZlhDUnhvR3ByaVJvRFJETlQ1Xy1yT2xYYTdremM?oc=5\n生成AIが領収書などを偽造し、20代の市職員が病気休暇を不正取得する事態が起きたという。\n「最後に、学問や技術が悪意や奢侈などへと堕落させられると異を唱える者がいても、それに心を動かされる必要はない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
     "original": "Postremo, siquis depravationem scientiarum et artium ad malitiam et luxuriam et similia objecerit; id neminem moveat.",
@@ -716,88 +798,5 @@
     "generated_at": "2026-12-06T19:52:47.257304+00:00",
     "publish_at": "2026-12-07T17:17:00+00:00",
     "timestamp": "2026-12-07T17:17:00+00:00"
-  },
-  {
-    "id": "ce0ac1764d1f",
-    "text": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeUdfM2hZQ1RNbEJXVkZ0VTdmdjlibFJiQmpMT3NVWG5xRENFQkVtS05UTzVFTUpJWVFVVFQyZHl0eG5ORUNHaXhuS1JOUEZQajBUb2pRZ2ZRRkh1VUxqZWdHZzdrV25CR2pXUTItckxIWlI2N2hwcWFkQ1E0RzZxSUNMVms?oc=5\ntheLetterは「安保三文書『有識者会議』が推進する『認知戦』と、分かれていく研究者」と報じた。\n「さもないと助言者たちは風向きを読むばかりで、自由な助言をする代わりに、ご機嫌取りの歌を歌うだろう。」\n『随筆集』第20篇「助言について」",
-    "original": "… for else counsellors will but take the wind of him, and instead of giving free counsel, sing him a song of placebo.",
-    "original_lang": "en",
-    "theme": "theatri",
-    "score": 12,
-    "source": "Google News 印象操作・情報戦",
-    "source_title": "安保三文書「有識者会議」が推進する「認知戦」と、分かれていく研究者 - theLetter",
-    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeUdfM2hZQ1RNbEJXVkZ0VTdmdjlibFJiQmpMT3NVWG5xRENFQkVtS05UTzVFTUpJWVFVVFQyZHl0eG5ORUNHaXhuS1JOUEZQajBUb2pRZ2ZRRkh1VUxqZWdHZzdrV25CR2pXUTItckxIWlI2N2hwcWFkQ1E0RzZxSUNMVms?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "theatri",
-      "studium"
-    ],
-    "quote_id": "E20a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T19:40:11.504357+00:00",
-    "publish_at": "2026-12-07T14:17:00+00:00",
-    "timestamp": "2026-12-07T14:17:00+00:00"
-  },
-  {
-    "id": "44fccc9e009b",
-    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzVjM0RlBKeFlrOFA2OC04NVhqNXdDYkVSSFlrMVU2S2Z6TUEyVGt0am9hZUF2dzJXd1RwcklsaVJCSWhJVk9NVGRxZmJsRTVFRndRTFd0dWw3ZE1KV1B2bGp6MlcySTZKT0RKRENacGkxY2J5?oc=5\n華碩と仁寶は、AIサーバー出荷停止の噂に対して日曜に緊急声明を出して否定したという。\n「それゆえ賢明な為政者はみな、行動や計画そのものに対するのと同じほど、風評にも目を光らせ、心を配るべきである。」\n『随筆集』断章「風評について」",
-    "original": "Therefore let all wise governors have as great a watch and care over fames, as they have of the actions and designs themselves.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News 風評・噂",
-    "source_title": "NVIDIAのAIサーバー出荷停止の噂、華碩と仁寶が日曜に緊急声明で否定 - BigGo ファイナンス",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzVjM0RlBKeFlrOFA2OC04NVhqNXdDYkVSSFlrMVU2S2Z6TUEyVGt0am9hZUF2dzJXd1RwcklsaVJCSWhJVk9NVGRxZmJsRTVFRndRTFd0dWw3ZE1KV1B2bGp6MlcySTZKT0RKRENacGkxY2J5?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "E59b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T19:28:01.525315+00:00",
-    "publish_at": "2026-12-07T11:17:00+00:00",
-    "timestamp": "2026-12-07T11:17:00+00:00"
-  },
-  {
-    "id": "5a9f4d76ad34",
-    "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xWlBiZlo2aHFSZkJ2Yk1ZaHYzVkc0VWFyS01PV2lhS2xWb0FnZDZuSWNiOXpQQS1meEJySDVnc3p2d19tcXBBNVF3?oc=5\nカブアンドの運営元が『株主のため退会不可』という警告をSNSで発したことが炎上し、運営元は謝罪して対応する方針を示した。\n「そして嫉妬は、噂と評判によっていつも倍加する。」\n『随筆集』第9篇「嫉妬について」",
-    "original": "… and envy ever redoubleth from speech and fame.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News SNS・報道",
-    "source_title": "カブアンド「株主のため退会不可」警告がSNSで炎上、運営元が謝罪し対応へ - ゴゴ通信",
-    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xWlBiZlo2aHFSZkJ2Yk1ZaHYzVkc0VWFyS01PV2lhS2xWb0FnZDZuSWNiOXpQQS1meEJySDVnc3p2d19tcXBBNVF3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E9a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T10:36:22.116189+00:00",
-    "publish_at": "2026-12-07T08:17:00+00:00",
-    "timestamp": "2026-12-07T08:17:00+00:00"
-  },
-  {
-    "id": "f242c5e56cf0",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zSE5zaDdrb3Q5bkdGdWVtMzFEZERFYmpEZDhIelhMYm1GUzFuQU9OZmhFcEtjcWhiOWRFbUo4TFNTYkc4dVVvYjZXSUU2VEE3UndNQ1ZIdVN1cUk1RlRFbTBIOVFFSHdPVWpoamliZzNZcjJVSHNKYkZTOWVSUXc?oc=5\nビジネス＋ITは「OpenAI『P=BQP証明』説で量子株・ビットコイン急落、研究者は否定」と報じた。\n「運は市場のようなものだ。しばしば、少し待つことができれば値は下がる。」\n『随筆集』第21篇「遅延について」",
-    "original": "Fortune is like the market; where many times if you can stay a little, the price will fall.",
-    "original_lang": "en",
-    "theme": "potentia",
-    "score": 12,
-    "source": "Google News テクノロジー",
-    "source_title": "OpenAI「P=BQP証明」説で量子株・ビットコイン急落、研究者は否定（ビジネス＋IT） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zSE5zaDdrb3Q5bkdGdWVtMzFEZERFYmpEZDhIelhMYm1GUzFuQU9OZmhFcEtjcWhiOWRFbUo4TFNTYkc4dVVvYjZXSUU2VEE3UndNQ1ZIdVN1cUk1RlRFbTBIOVFFSHdPVWpoamliZzNZcjJVSHNKYkZTOWVSUXc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "studium"
-    ],
-    "quote_id": "E21a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T10:28:22.699711+00:00",
-    "publish_at": "2026-12-07T05:17:00+00:00",
-    "timestamp": "2026-12-07T05:17:00+00:00"
   }
 ]
