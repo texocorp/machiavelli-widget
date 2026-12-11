@@ -1,5 +1,102 @@
 [
   {
+    "id": "e8963c3ac7cc",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDN2tpMks1SHZ5TGdrODVpeHM0b1M5dTJVclNoLTR0YU9GTFhnbzBWQU51UkhVTXloT2Jnd2lFdzdrZUMzVzdoRVZqWGxYOG01LUQ1bDQ0czVUTzMtNTEwTm5CRWVCMmM?oc=5\nネタニヤフ首相が退陣することで中東が平和になるかどうか、またイランとガザにおける戦火の行方が問われている。\n「いかなる国家も、常に安全な道を選べると思ってはならぬ。賢慮とは、災いの性質を見分け、より害の少ないものを善として選ぶことにある。」\n『君主論 cap.XXI』",
+    "theme": "necessita",
+    "score": 8,
+    "source": "Google News 検索 中東",
+    "source_title": "ネタニヤフ首相退陣で中東は平和になるか イランとガザ、戦火の行方 - 朝日新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDN2tpMks1SHZ5TGdrODVpeHM0b1M5dTJVclNoLTR0YU9GTFhnbzBWQU51UkhVTXloT2Jnd2lFdzdrZUMzVzdoRVZqWGxYOG01LUQ1bDQ0czVUTzMtNTEwTm5CRWVCMmM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "P21b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T22:29:38.652020+00:00",
+    "publish_at": "2026-12-12T12:17:00+00:00",
+    "timestamp": "2026-12-12T12:17:00+00:00"
+  },
+  {
+    "id": "3884b9fe2591",
+    "text": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6M3ZrTkw0Y094RE1SbnkwTW5FcVlzZUw3aFkwcUwtVHlNakg3R3h6MS1sTEw4Mk5ieHN1eG5HOTZIdm5leDd1V19EdHhWUGFLamVLLTVvSDZ5Sm5XdGtqLU10RnhLSkFBTEQ2LVlXZ285U2s?oc=5\n防衛省は、北朝鮮から弾道ミサイルの可能性があるものが発射されたことを示した。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "北朝鮮から弾道ミサイルの可能性があるものが発射 防衛省 - テレ朝NEWS",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6M3ZrTkw0Y094RE1SbnkwTW5FcVlzZUw3aFkwcUwtVHlNakg3R3h6MS1sTEw4Mk5ieHN1eG5HOTZIdm5leDd1V19EdHhWUGFLamVLLTVvSDZ5Sm5XdGtqLU10RnhLSkFBTEQ2LVlXZ285U2s?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T21:28:19.122664+00:00",
+    "publish_at": "2026-12-12T09:17:00+00:00",
+    "timestamp": "2026-12-12T09:17:00+00:00"
+  },
+  {
+    "id": "2be4d5f2cda5",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjYjJndnVLTEpvdGZ4Q3RWSTRhU1dFa1ZxQlA2aktWTlp1TU04THZxOWlvTEN6b0RZR3RMS2k4eUpEeThXaVVOb0hTbi1EblhDMzF1b1p1b1pvVXl0ZUsw?oc=5\n北朝鮮のキム・ヨジョン氏が核保有の意志を不変だと述べ、米国と韓国が反発した。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
+    "theme": "guerra",
+    "score": 11,
+    "source": "Google News 国際(World)",
+    "source_title": "北朝鮮キム・ヨジョン氏“核保有の意志は不変” 米韓に反発 - NHKニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjYjJndnVLTEpvdGZ4Q3RWSTRhU1dFa1ZxQlA2aktWTlp1TU04THZxOWlvTEN6b0RZR3RMS2k4eUpEeThXaVVOb0hTbi1EblhDMzF1b1p1b1pvVXl0ZUsw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "P19a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T21:14:34.583457+00:00",
+    "publish_at": "2026-12-12T06:17:00+00:00",
+    "timestamp": "2026-12-12T06:17:00+00:00"
+  },
+  {
+    "id": "4211b8ae884d",
+    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yLUc2OFdIM3VZNVhGb0piM2ZLd0hhN1VCaFllZGZOY0xDcl9HSzhxWWJ0eWRUV3FtMFprSTJFcEt0MTJ3Y2YwQzJUS2FpbHJ0aU1aVER1MENaR0VkVTRCQ9IBZkFVX3lxTE5LRENuTjRIUTRja2pLZldFbEFSZTNYNWZYVFppM0FqZ1NhQXcxUnNmUDd4Qk1neG53b205UDFXYUxTY2FwbndSVzRhZThXb0xRYTA3SnpJSE04WFIwUEgxcU1iSk9rZw?oc=5\nウクライナは南部タガンログというロシアの都市を攻撃し、その結果として14人が死亡したという。\n「尋常な手段では決して得られぬものも、勢いと大胆さによってしばしば得られる。」\n『リウィウス論 III.44』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "ウクライナがロシア都市を攻撃、14人死亡　南部タガンログ - BBC",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yLUc2OFdIM3VZNVhGb0piM2ZLd0hhN1VCaFllZGZOY0xDcl9HSzhxWWJ0eWRUV3FtMFprSTJFcEt0MTJ3Y2YwQzJUS2FpbHJ0aU1aVER1MENaR0VkVTRCQ9IBZkFVX3lxTE5LRENuTjRIUTRja2pLZldFbEFSZTNYNWZYVFppM0FqZ1NhQXcxUnNmUDd4Qk1neG53b205UDFXYUxTY2FwbndSVzRhZThXb0xRYTA3SnpJSE04WFIwUEgxcU1iSk9rZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D3.44",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T21:01:37.228554+00:00",
+    "publish_at": "2026-12-12T03:17:00+00:00",
+    "timestamp": "2026-12-12T03:17:00+00:00"
+  },
+  {
+    "id": "b4fbb2008974",
+    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95VEFXOVNCMjQyQWJ2dElqNHpXUzVnVUphUkk2Q2VyQ244WG1GRDFRZmNEeXBEeS0yY3J5MHVCV1UzRUk4NTlVbEZockRtaE9VbTNWczIyNDVoanVnM09OYVlRQ0ZfVlRwQWNjWVNn0gFzQVVfeXFMT0RxVG5fMlcwM2tGTmJQV0t4ODROMWE3YXRhMUN2ZEs5dURSSmRraGZUQ0lNWlNNTnU1c25tZnBHdTdtVktveE41akJ0U3hrLUFiWktCLVNJV3I3dXdvVndERE9MdFRzNWQ1bVo4OTZQTHgxOA?oc=5\nウクライナ侵攻の件でロシアが年末年始の停戦に合意したが、トランプ大統領が発表した内容である。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "ウクライナ侵攻　ロシアが年末年始の停戦で合意　トランプ大統領が発表　12月31日から開始　プーチン大統領との協議で - ｄメニューニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95VEFXOVNCMjQyQWJ2dElqNHpXUzVnVUphUkk2Q2VyQ244WG1GRDFRZmNEeXBEeS0yY3J5MHVCV1UzRUk4NTlVbEZockRtaE9VbTNWczIyNDVoanVnM09OYVlRQ0ZfVlRwQWNjWVNn0gFzQVVfeXFMT0RxVG5fMlcwM2tGTmJQV0t4ODROMWE3YXRhMUN2ZEs5dURSSmRraGZUQ0lNWlNNTnU1c25tZnBHdTdtVktveE41akJ0U3hrLUFiWktCLVNJV3I3dXdvVndERE9MdFRzNWQ1bVo4OTZQTHgxOA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "AG3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-11T20:54:40.388387+00:00",
+    "publish_at": "2026-12-12T00:17:00+00:00",
+    "timestamp": "2026-12-12T00:17:00+00:00"
+  },
+  {
     "id": "d4d38378c1d9",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1waExuZGw2azUtTURUOTYtYjFyZnZqZlFhYm56MjdKaXNDX1BCaTRYRDBvZ1MyWkhBejhENUN6OTJWMnhQa1lfSGc2ZGVVTWxYdUNXV1FQYURZdnMyZU1MYk9VaUx2ODhBdl83cmxDTUdPTHUtWEY2a1BZVVJmbkk?oc=5\n北朝鮮は2日連続で短距離弾道ミサイル発射を実施し、米韓側は非核化目標を再確認しているという。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
     "theme": "guerra",
@@ -599,121 +696,5 @@
     "generated_at": "2026-12-07T08:38:39.975565+00:00",
     "publish_at": "2026-12-08T06:17:00+00:00",
     "timestamp": "2026-12-08T06:17:00+00:00"
-  },
-  {
-    "id": "829642106168",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KTDBuVVZvcUUxOVJJWTJmM0N4d1NFMEh0bDFkalhOOTFBcktMcWRDSU5mUEtROEIya3RXVDJjSVVYS0tDbXB5cDA4R21qSmtHYUdWdXJHNjFneXNDQl9peUFpdWFXaW84R1ExR0JqRWpmZ0V1eFN2MlpsZ1N5WTA?oc=5\nイスラエルはハマス軍事部門トップを殺害し、ガザ停戦は薄氷の上にあるという状況だ。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 中東",
-    "source_title": "イスラエル、ハマス軍事部門トップを殺害、5人目…ガザ停戦「薄氷の上」（中央日報日本語版） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KTDBuVVZvcUUxOVJJWTJmM0N4d1NFMEh0bDFkalhOOTFBcktMcWRDSU5mUEtROEIya3RXVDJjSVVYS0tDbXB5cDA4R21qSmtHYUdWdXJHNjFneXNDQl9peUFpdWFXaW84R1ExR0JqRWpmZ0V1eFN2MlpsZ1N5WTA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "AG3",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T08:20:52.045700+00:00",
-    "publish_at": "2026-12-08T03:17:00+00:00",
-    "timestamp": "2026-12-08T03:17:00+00:00"
-  },
-  {
-    "id": "abd6fab6262a",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wc29uMzZqcHVnRU5Fb2hxWkF3VklfNGxZUDdNUjVWS2lDLTZmdElHSHQzZG9YQmxuOF9aazI1ZHI1a1lJNWZFVTNLNFRqeXE4dE1kWURCNA?oc=5\nイスラエルはイスラム組織ハマス幹部を殺害し軍事成果を強調したが、これによりパレスチナ自治区ガザで子どもを含む6人が死亡したという。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 検索 中東",
-    "source_title": "イスラエル・ネタニヤフ首相“イスラム組織ハマス幹部を殺害” パレスチナ自治区ガザを攻撃 子ども含む6人死亡 軍事成果強調で政権交代をけん制か - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wc29uMzZqcHVnRU5Fb2hxWkF3VklfNGxZUDdNUjVWS2lDLTZmdElHSHQzZG9YQmxuOF9aazI1ZHI1a1lJNWZFVTNLNFRqeXE4dE1kWURCNA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "imperi_declino"
-    ],
-    "quote_id": "D2.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T08:07:55.182463+00:00",
-    "publish_at": "2026-12-08T00:17:00+00:00",
-    "timestamp": "2026-12-08T00:17:00+00:00"
-  },
-  {
-    "id": "6becc321669a",
-    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMYVU4UWxCSGhvMGlLSEJOOVpOSlFLZmtHd1AzM3oxVDZiN2dNUjJGVnpaaWhsdFFNOHRYbGFKdE9OblEwamg2SXJNaVBEbE4xR3RIVm9ZQmdnenlRNXc?oc=5\n中国船2隻が尖閣周辺の領海に出ており、これは今年22日目の侵入であるという。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "中国船２隻が領海出る 尖閣周辺、侵入今年２２日目 | 全国のニュース - 福井新聞社",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMYVU4UWxCSGhvMGlLSEJOOVpOSlFLZmtHd1AzM3oxVDZiN2dNUjJGVnpaaWhsdFFNOHRYbGFKdE9OblEwamg2SXJNaVBEbE4xR3RIVm9ZQmdnenlRNXc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG13",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T23:55:25.230767+00:00",
-    "publish_at": "2026-12-07T21:17:00+00:00",
-    "timestamp": "2026-12-07T21:17:00+00:00"
-  },
-  {
-    "id": "3d52faeceb74",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yOWpfQV9DbGlQaU50b3ZUVnJubGJvcmdoN29TeXQ5enRlc19SYWRmZ3pCZERKcERHckt6YzlxQ3FRUjFPaGtEbV9sQ2dYckp0aDhGaUZlaENtNkd4OEhz?oc=5\n中国海警局船が日本領海に侵入した事実があり、その後離れる動きを見せたという。\n「敗走する敵を無秩序に追う者は、勝者から敗者に転じようとしているに等しい。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "沖縄 尖閣諸島沖 日本領海に侵入の中国海警局船2隻離れる - NHKニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yOWpfQV9DbGlQaU50b3ZUVnJubGJvcmdoN29TeXQ5enRlc19SYWRmZ3pCZERKcERHckt6YzlxQ3FRUjFPaGtEbV9sQ2dYckp0aDhGaUZlaENtNkd4OEhz?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG15",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T23:52:55.391399+00:00",
-    "publish_at": "2026-12-07T18:17:00+00:00",
-    "timestamp": "2026-12-07T18:17:00+00:00"
-  },
-  {
-    "id": "90c28cae7e53",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yMHZRemYwUmhkc3MyQmFkeWxjMm1zaDYySjJoRGJ5ODMzY29Wb1J0eVY3ZWd6Z0JXM0M2R1dDSll4aUgyT05EbVB3UGtGYXRuZDU0VnFkZ1E5aTRhRU9FS1VNYmNTc0N2cGViQWpkeTdmQ0dmUUNPLTVZYVhINWs?oc=5\nアフリカにおけるロシアの軍事プレゼンスについて、ウクライナがその弱点を突いた。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "アフリカにおけるロシアの軍事プレゼンス、ウクライナが突いたその弱点とは（CNN.co.jp） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yMHZRemYwUmhkc3MyQmFkeWxjMm1zaDYySjJoRGJ5ODMzY29Wb1J0eVY3ZWd6Z0JXM0M2R1dDSll4aUgyT05EbVB3UGtGYXRuZDU0VnFkZ1E5aTRhRU9FS1VNYmNTc0N2cGViQWpkeTdmQ0dmUUNPLTVZYVhINWs?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG6",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T17:39:25.628878+00:00",
-    "publish_at": "2026-12-07T15:17:00+00:00",
-    "timestamp": "2026-12-07T15:17:00+00:00"
-  },
-  {
-    "id": "e7f4309480a7",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GTGdCRmJLYkdxZ2tESl92OFZFTFpnM1dWNzVHU3V0OG9PV214dlJqNE1IM0RxQ2RYMWFLRThtWi04MHhtdk85NVV6Mm5sR3pKVTRQTU1xekkzVWxCbEQtUDlpZXBxOEpuZV9jTUZ2akNobnlMSDktVk13eHl3MTA?oc=5\n戦況が厳冬期に近づく中、ウクライナは創意工夫とテクノロジーによって稀有な勝利を収めているという。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 国際(World)",
-    "source_title": "厳冬期に近づく戦場、創意工夫とテクノロジーがウクライナに稀有な勝利をもたらす（CNN.co.jp） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GTGdCRmJLYkdxZ2tESl92OFZFTFpnM1dWNzVHU3V0OG9PV214dlJqNE1IM0RxQ2RYMWFLRThtWi04MHhtdk85NVV6Mm5sR3pKVTRQTU1xekkzVWxCbEQtUDlpZXBxOEpuZV9jTUZ2akNobnlMSDktVk13eHl3MTA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG7",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T17:18:50.187543+00:00",
-    "publish_at": "2026-12-07T12:17:00+00:00",
-    "timestamp": "2026-12-07T12:17:00+00:00"
   }
 ]
