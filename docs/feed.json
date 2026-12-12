@@ -1,5 +1,87 @@
 [
   {
+    "id": "4f9bd1a5b7de",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hR0k4d0RvcUZJSk5GTjR6Z0ROOTJ3amJxeFYwV3F6TkU4d2FkV3lLWmhLQTVIYTYzd3JnbHllbURBRldhODZrWkFMSDNPNWxJNlh6R1A5dEE3bEJwWDVv?oc=5\n日本は安全保障環境を現実的に捉え、防衛費のあり方について米国防総省当局者が語ったという。\n「新旧を問わず、あらゆる国家の主たる土台は、良き法と良き軍備である。」\n『君主論 cap.XII』",
+    "theme": "armi_proprie",
+    "score": 10,
+    "source": "Google News 検索 安全保障",
+    "source_title": "米国防総省当局者“日本が安全保障環境を現実的に”防衛費巡り - NHKニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hR0k4d0RvcUZJSk5GTjR6Z0ROOTJ3amJxeFYwV3F6TkU4d2FkV3lLWmhLQTVIYTYzd3JnbHllbURBRldhODZrWkFMSDNPNWxJNlh6R1A5dEE3bEJwWDVv?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "armi_proprie"
+    ],
+    "quote_id": "P12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T11:58:59.769512+00:00",
+    "publish_at": "2026-12-13T00:17:00+00:00",
+    "timestamp": "2026-12-13T00:17:00+00:00"
+  },
+  {
+    "id": "0e0231cafc57",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SZDB1Q25PMW1Pa0VtMGl4MEhMeDRKTjFvejBnM2pPeFZ1ZWhTQ3FpX3JSVm1DbVlXZ05abVE3bmtZVGFsRWdLRm9rNTN2Q0syRHEwVXNsMk9TaGhNc1habXpUWUwzOTlhWXBPMFNkYkR5SXJQeUM4WFg1cG9uOW8?oc=5\nイランは医薬品不足とインフルエンザ対策に直面する中、トランプ政権からの支援提案も拒否されたという。\n「大物の間では、新たな恩恵が古い恨みを忘れさせると信じる者は、思い違いをしている。」\n『君主論 cap.VII』",
+    "theme": "alleanze_dipendenza",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ政権 インフルエンザ対策＆医薬品不足に直面するイランに支援提案も拒否される - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SZDB1Q25PMW1Pa0VtMGl4MEhMeDRKTjFvejBnM2pPeFZ1ZWhTQ3FpX3JSVm1DbVlXZ05abVE3bmtZVGFsRWdLRm9rNTN2Q0syRHEwVXNsMk9TaGhNc1habXpUWUwzOTlhWXBPMFNkYkR5SXJQeUM4WFg1cG9uOW8?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "inganno_simulazione"
+    ],
+    "quote_id": "P07",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T11:55:16.016084+00:00",
+    "publish_at": "2026-12-12T21:17:00+00:00",
+    "timestamp": "2026-12-12T21:17:00+00:00"
+  },
+  {
+    "id": "1795d4d0da60",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yNXdvZWdScXo3eWEtY29LOFotbkVvQTFNbmZycTZ1UHktWDVEa0t5dzBobFI5NEhLRGxROUpiZU4zWmVwdUZIZHlFZzdlN1NXWEJ3VGd6aWNHNmlEbGNEdFlYQWczSVFQMWl3VFVNSmllMmdweHE1LWkzelpyRlE?oc=5\n駐米イスラエル大使はネタニヤフ氏の退陣を受け、入植地拡大推進派として辞任を表明したという。\n「為すべきことについては多くの者に諮り、実際に為そうとすることは少数の者にだけ打ち明けよ。」\n『戦争の技法 lib.VII』",
+    "theme": "inganno_simulazione",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "駐米イスラエル大使が辞任表明、ネタニヤフ氏退陣受け 入植地拡大推進派（ＡＦＰ＝時事） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yNXdvZWdScXo3eWEtY29LOFotbkVvQTFNbmZycTZ1UHktWDVEa0t5dzBobFI5NEhLRGxROUpiZU4zWmVwdUZIZHlFZzdlN1NXWEJ3VGd6aWNHNmlEbGNEdFlYQWczSVFQMWl3VFVNSmllMmdweHE1LWkzelpyRlE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "inganno_simulazione",
+      "consiglio"
+    ],
+    "quote_id": "AG10",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T11:52:47.761281+00:00",
+    "publish_at": "2026-12-12T18:17:00+00:00",
+    "timestamp": "2026-12-12T18:17:00+00:00"
+  },
+  {
+    "id": "7cad0975c1a0",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtT1VETG5ad1BPMmZaTUN6UC1OMm8xXzJXTlhwanlkN253cHlfajU4TXFSU0NQeW1jUDR6X3JWeklrajdrRGg1SFhCMUM1bkI5X21IeEdOOXRCUHUxdmhkbWlKaUV1NGNhOHdENkNJY096NHRMU2w5ZDV6ZF9faW8?oc=5\nイランは燃料不足やインフルエンザ感染拡大を受け、公共機関や学校を閉鎖するという対応に踏み切ったという。\n「弱い国家は決断が下手で、熟慮することができぬ。何かを選ぶとしても、それは自らの選択ではなく、必要に迫られてのことである。」\n『リウィウス論 I.38』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 国際(World)",
+    "source_title": "イラン、公共機関や学校閉鎖 燃料不足やインフル感染拡大で（ロイター） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtT1VETG5ad1BPMmZaTUN6UC1OMm8xXzJXTlhwanlkN253cHlfajU4TXFSU0NQeW1jUDR6X3JWeklrajdrRGg1SFhCMUM1bkI5X21IeEdOOXRCUHUxdmhkbWlKaUV1NGNhOHdENkNJY096NHRMU2w5ZDV6ZF9faW8?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "economia",
+      "consiglio",
+      "necessita"
+    ],
+    "quote_id": "D1.38",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T11:05:25.204518+00:00",
+    "publish_at": "2026-12-12T15:17:00+00:00",
+    "timestamp": "2026-12-12T15:17:00+00:00"
+  },
+  {
     "id": "e8963c3ac7cc",
     "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDN2tpMks1SHZ5TGdrODVpeHM0b1M5dTJVclNoLTR0YU9GTFhnbzBWQU51UkhVTXloT2Jnd2lFdzdrZUMzVzdoRVZqWGxYOG01LUQ1bDQ0czVUTzMtNTEwTm5CRWVCMmM?oc=5\nネタニヤフ首相が退陣することで中東が平和になるかどうか、またイランとガザにおける戦火の行方が問われている。\n「いかなる国家も、常に安全な道を選べると思ってはならぬ。賢慮とは、災いの性質を見分け、より害の少ないものを善として選ぶことにある。」\n『君主論 cap.XXI』",
     "theme": "necessita",
@@ -619,82 +701,5 @@
     "generated_at": "2026-12-08T07:42:44.283204+00:00",
     "publish_at": "2026-12-08T18:17:00+00:00",
     "timestamp": "2026-12-08T18:17:00+00:00"
-  },
-  {
-    "id": "52e99b8bd75e",
-    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16S3dvWGU1Xy13eERycFNTRHNJQzRtai11RGg4MVpWYi1pNkZibllNN1QwRHlQbHZiTHlpTjZqenhtdEYybGhyeUZLWFp0U2lKQ1AwZFl6TlBJWktKeVE?oc=5\n首相は消費減税に伴う影響はないとして、参院特別委において防衛費に関する詰めの作業を加速させているという。\n「新旧を問わず、あらゆる国家の主たる土台は、良き法と良き軍備である。」\n『君主論 cap.XII』",
-    "theme": "armi_proprie",
-    "score": 8,
-    "source": "Google News 検索 安全保障",
-    "source_title": "消費減税 国防影響せず 首相 参院特別委で 防衛費 詰めの作業加速 - 沖縄タイムス社",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16S3dvWGU1Xy13eERycFNTRHNJQzRtai11RGg4MVpWYi1pNkZibllNN1QwRHlQbHZiTHlpTjZqenhtdEYybGhyeUZLWFp0U2lKQ1AwZFl6TlBJWktKeVE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "armi_proprie"
-    ],
-    "quote_id": "P12a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T23:35:32.537152+00:00",
-    "publish_at": "2026-12-08T15:17:00+00:00",
-    "timestamp": "2026-12-08T15:17:00+00:00"
-  },
-  {
-    "id": "38cf57eae6d0",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVVheW1OMWFrelBpTWwybG9qNlJkWjI0cDhsYXJybkE1UnJEMWRCTG84MGtvN0xkR2VydVFMZGdrQ0Q5SmpxQVVReVNZZlRXb1F1TjFVX0x4RlZib0VlZGJkQ25IeGRPU243bGdEOVd1c1U0Nm8wYmxGRWx1Y0NncEhkakNRdEExUVlBN1JR?oc=5\nロシア国内から『北朝鮮空軍の攻撃機をウクライナに投入しよう』という提案が出されたという。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "「北朝鮮空軍の攻撃機をウクライナに投入しよう」ロシア国内から提案(高英起)へのコメント - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVVheW1OMWFrelBpTWwybG9qNlJkWjI0cDhsYXJybkE1UnJEMWRCTG84MGtvN0xkR2VydVFMZGdrQ0Q5SmpxQVVReVNZZlRXb1F1TjFVX0x4RlZib0VlZGJkQ25IeGRPU243bGdEOVd1c1U0Nm8wYmxGRWx1Y0NncEhkakNRdEExUVlBN1JR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T23:00:38.860973+00:00",
-    "publish_at": "2026-12-08T12:17:00+00:00",
-    "timestamp": "2026-12-08T12:17:00+00:00"
-  },
-  {
-    "id": "cc16250ea0c9",
-    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5X3EzWlJXaW1pbDZxZUd6QWtsVGh6VkIzTHEzSzFBTXRGN1hqZWNDcTcxTUd5MWwtTVVpLTNTOVI2dFotLTZzdU1zLS16SFpzcHFFSE5feHVLT0hlZE50TDEtdFc?oc=5\nロシアの攻撃が欧州諸国に拡大する可能性があり、日本語の怪文書が話題を呼び、米政権内で和平交渉について意見が分かれている。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシアの攻撃が欧州諸国に拡大？ 日本語の“怪文書”に波紋も 米政権内は和平交渉で食い違い - Infoseek",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5X3EzWlJXaW1pbDZxZUd6QWtsVGh6VkIzTHEzSzFBTXRGN1hqZWNDcTcxTUd5MWwtTVVpLTNTOVI2dFotLTZzdU1zLS16SFpzcHFFSE5feHVLT0hlZE50TDEtdFc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D1.46",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T22:53:44.619480+00:00",
-    "publish_at": "2026-12-08T09:17:00+00:00",
-    "timestamp": "2026-12-08T09:17:00+00:00"
-  },
-  {
-    "id": "274de2b834e4",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3p0eUt4akcweTB5djRENzZjQTZWaVctZ2ZYakpXdGRob2hTdU41Smt5alpmcVlTdzNidEtfUVNpdW0zckVDaE9GdkVTUU5iMjJ6c0ZBUjRQdWNldzJwcGZEdENTa0RNYnNwWUR2RGJScmlMc2ZYRFoyM2xNQlpVMkJrN3RIQQ?oc=5\nロシアは国境付近で軍事施設の急拡張を進め、衛星画像でもその状況が確認できているという。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 国際(World)",
-    "source_title": "焦点：ロシア、ＮＡＴＯ諸国との国境付近で軍事施設急拡張 衛星画像で確認 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3p0eUt4akcweTB5djRENzZjQTZWaVctZ2ZYakpXdGRob2hTdU41Smt5alpmcVlTdzNidEtfUVNpdW0zckVDaE9GdkVTUU5iMjJ6c0ZBUjRQdWNldzJwcGZEdENTa0RNYnNwWUR2RGJScmlMc2ZYRFoyM2xNQlpVMkJrN3RIQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "P19a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T08:38:39.975565+00:00",
-    "publish_at": "2026-12-08T06:17:00+00:00",
-    "timestamp": "2026-12-08T06:17:00+00:00"
   }
 ]
