@@ -1,5 +1,170 @@
 [
   {
+    "id": "13b3f8c460a5",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xTUpkYnpyeHlHcExaVzYtVXBUXy1uTVBtSFpBUGlSeVpqM2R0RVJULXU1bDBhSHNuYlpHZlllYlVfSUVSeV8wa3ZZUDdJekpNZVhTem1WdDFyc2hOa0RnYWhiNlNMSGxyWGR6RDhjSHRvT0ZlOXc?oc=5\n産経ニュースは「『トランプ氏移民政策は犯罪的』民主党に回帰するヒスパニック有権者の『裏切られた思い』 国際情勢分析」と報じた。\n「政治の事柄においては、よい方への変化でさえ、混乱を招くゆえに疑われる。政治は論証にではなく、権威と同意と評判と意見とに拠って立つからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム90",
+    "original": "Verum in rebus civilibus mutatio etiam in melius suspecta est ob perturbationem; cum civilia authoritate, consensu, fama, et opinione, non demonstratione, nitantur.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 7,
+    "source": "Google News 国際(World)",
+    "source_title": "「トランプ氏移民政策は犯罪的」民主党に回帰するヒスパニック有権者の「裏切られた思い」 国際情勢分析 - 産経ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xTUpkYnpyeHlHcExaVzYtVXBUXy1uTVBtSFpBUGlSeVpqM2R0RVJULXU1bDBhSHNuYlpHZlllYlVfSUVSeV8wa3ZZUDdJekpNZVhTem1WdDFyc2hOa0RnYWhiNlNMSGxyWGR6RDhjSHRvT0ZlOXc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "experientia",
+      "tribus"
+    ],
+    "quote_id": "NO1.90",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T20:59:02.393260+00:00",
+    "publish_at": "2026-12-13T20:17:00+00:00",
+    "timestamp": "2026-12-13T20:17:00+00:00"
+  },
+  {
+    "id": "b4c06254ee96",
+    "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Cbk5FOUxYNzlFZ09tTnQ2dV95VVAyTlg4UTd0SjVhLVJOamdQOWhDeFl1Ukp2cUFaQnU4Q1JfdzFDZ214amwwaklB?oc=5\nへずま市議がパワハラ認定を公表したが、調査段階では疑問視もされ、報告書で明かされた過激発言が物議を醸したという。\n「言葉はまさしく知性に暴力を加え、すべてをかき乱し、人々を空しく果てしない論争と作り話へと導く。」\n『ノヴム・オルガヌム』第1巻 アフォリズム43",
+    "original": "Sed verba plane vim faciunt intellectui, et omnia turbant; et homines ad inanes et innumeras controversias et commenta deducunt.",
+    "original_lang": "la",
+    "theme": "fori",
+    "score": 7,
+    "source": "Google News 検索 職場",
+    "source_title": "「隠すのも嫌だし」パワハラ認定を公表したへずま市議 調査段階では疑問視も…報告書で明かされた“過激発言”が物議 - 女性自身",
+    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Cbk5FOUxYNzlFZ09tTnQ2dV95VVAyTlg4UTd0SjVhLVJOamdQOWhDeFl1Ukp2cUFaQnU4Q1JfdzFDZ214amwwaklB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fori"
+    ],
+    "quote_id": "NO1.43b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T20:54:55.130228+00:00",
+    "publish_at": "2026-12-13T17:17:00+00:00",
+    "timestamp": "2026-12-13T17:17:00+00:00"
+  },
+  {
+    "id": "ac5094eb790c",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS3JjV0VnVGlQa29waXpNRDR2TmFUU3NRckJrcUZZTjVlRUh2TWc5eXZhaFBveUxUYk02TWR5aGE3c1h2ZkxnRHZCZmJCSURwV2JfMktpRXBKdl9NNk80NjMtV1FjbWVoaW5wcFRMWXlhZ0RkNjZ4RTNRdVNPSkZkNXItTHIwSnduTG5kaUVn?oc=5\nENCOUNTは「BD初参戦のRIZINファイター、計量失敗匂わせで謝罪も… “疑惑”にSNS波紋『プロとして恥ずかしい』『多分嘘やろ』」と報じた。\n「知ることが少ないことほど、人に多くを疑わせるものはない。」\n『随筆集』第31篇「疑惑について」",
+    "original": "There is nothing makes a man suspect much, more than to know little …",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 7,
+    "source": "Google News 撤回・謝罪・誤認",
+    "source_title": "BD初参戦のRIZINファイター、計量失敗匂わせで謝罪も… “疑惑”にSNS波紋「プロとして恥ずかしい」「多分嘘やろ」 (ENCOUNT) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS3JjV0VnVGlQa29waXpNRDR2TmFUU3NRckJrcUZZTjVlRUh2TWc5eXZhaFBveUxUYk02TWR5aGE3c1h2ZkxnRHZCZmJCSURwV2JfMktpRXBKdl9NNk80NjMtV1FjbWVoaW5wcFRMWXlhZ0RkNjZ4RTNRdVNPSkZkNXItTHIwSnduTG5kaUVn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E31b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T20:47:51.283477+00:00",
+    "publish_at": "2026-12-13T14:17:00+00:00",
+    "timestamp": "2026-12-13T14:17:00+00:00"
+  },
+  {
+    "id": "8d7745ce399e",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd1EzU3hGLVlnY2t5MHRMSm5iVnV3MVRIemFBTlBxQTRZSXdmZi0yNzZNSlZOblVQRzFXYnNDSTN5Vlh2aVpGR1g4Q0lzTGpuamRsRHE3LTNxQ1JWeTliUWxSMi15WUFVZFBZZFdUUWV3RFJSS29SUnpaUHZjZUVsU2ROZWVZMDFyTm51eEd3?oc=5\nダリオ・アモデイ氏は、従来型テック企業のリーダーがAIの安全性を誤解していると指摘しているという。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 8,
+    "source": "Google News 生成AIの論争",
+    "source_title": "ダリオ・アモデイ氏、従来型テック企業のリーダーはAIの安全性を誤解していると指摘 - Unite.AI",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd1EzU3hGLVlnY2t5MHRMSm5iVnV3MVRIemFBTlBxQTRZSXdmZi0yNzZNSlZOblVQRzFXYnNDSTN5Vlh2aVpGR1g4Q0lzTGpuamRsRHE3LTNxQ1JWeTliUWxSMi15WUFVZFBZZFdUUWV3RFJSS29SUnpaUHZjZUVsU2ROZWVZMDFyTm51eEd3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "tribus"
+    ],
+    "quote_id": "NO1.129b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T20:38:38.926562+00:00",
+    "publish_at": "2026-12-13T11:17:00+00:00",
+    "timestamp": "2026-12-13T11:17:00+00:00"
+  },
+  {
+    "id": "a68429bee12f",
+    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvMS1zTUpaNW1yMjZjaklVTHFtUWkwLTM5ckcwLWRUUkZiZDIzMTQ4Nl9PMnJqZFlhMFRVcVlCX0ptT2VqbUdfVXZzQXUtbVUxV292Nm9VYUZjZzd2dnc?oc=5\n井上尚弥との交渉決裂報道から翌日、バムは自身のSNSで長文の声明を発表したという。\n「心がおのずから集める疑惑は羽音にすぎない。だが他人の作り話や囁きによって人為的に育てられ、頭に吹き込まれた疑惑には、針がある。」\n『随筆集』第31篇「疑惑について」",
+    "original": "Suspicions that the mind of itself gathers, are but buzzes; but suspicions that are artificially nourished, and put into men's heads, by the tales and whisperings of others, have stings.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 8,
+    "source": "Google News SNS・報道",
+    "source_title": "井上尚弥との交渉決裂報道の翌日、バムが自身のSNSで長文の声明 (2026年12月11日掲載) - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvMS1zTUpaNW1yMjZjaklVTHFtUWkwLTM5ckcwLWRUUkZiZDIzMTQ4Nl9PMnJqZFlhMFRVcVlCX0ptT2VqbUdfVXZzQXUtbVUxV292Nm9VYUZjZzd2dnc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E31c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T20:31:24.437533+00:00",
+    "publish_at": "2026-12-13T08:17:00+00:00",
+    "timestamp": "2026-12-13T08:17:00+00:00"
+  },
+  {
+    "id": "91a627104799",
+    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40dGF3VFoxM2VqbGh3WlVFN2pVNjBhZksxaDJ6Nm1YMnhtNldvekJGQkNqYjRvdlVpODVESzEtbUxaVGtoQ3gwcG5wOHZkeEtT?oc=5\nENCOUNTは「乃木坂46、日向坂46、櫻坂46の坂道3グループ、メンバーへの誹謗中傷に声明 発信者情報開示の手続も報告『投稿者の特定が進んでいる案件も』」と報じた。\n「自分の内に徳を持たない者は、常に他人の徳を妬む。」\n『随筆集』第9篇「嫉妬について」",
+    "original": "A man that hath no virtue in himself, ever envieth virtue in others.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "乃木坂46、日向坂46、櫻坂46の坂道3グループ、メンバーへの誹謗中傷に声明 発信者情報開示の手続も報告「投稿者の特定が進んでいる案件も」 - ENCOUNT",
+    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40dGF3VFoxM2VqbGh3WlVFN2pVNjBhZksxaDJ6Nm1YMnhtNldvekJGQkNqYjRvdlVpODVESzEtbUxaVGtoQ3gwcG5wOHZkeEtT?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E9c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T20:02:19.652821+00:00",
+    "publish_at": "2026-12-13T05:17:00+00:00",
+    "timestamp": "2026-12-13T05:17:00+00:00"
+  },
+  {
+    "id": "e72ecf79da5b",
+    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hLWh0a3ViUVVPSWQ1SVN0b0NITHA4Y0ZCV29PdGRjTzRpeVFicXRpYkczVklPbThfRUNVRmZ0Zl9KU0NFRGhOa3dlZjNNWDRIQVZadmpn?oc=5\nJBpressは「政府広報に『おもしろいコンテンツ』は作れない！陰謀論YouTuber起用で炎上、来年度予算は10倍増へ、問われる役割」と報じた。\n「それゆえ賢明な為政者はみな、行動や計画そのものに対するのと同じほど、風評にも目を光らせ、心を配るべきである。」\n『随筆集』断章「風評について」",
+    "original": "Therefore let all wise governors have as great a watch and care over fames, as they have of the actions and designs themselves.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "政府広報に「おもしろいコンテンツ」は作れない！陰謀論YouTuber起用で炎上、来年度予算は10倍増へ、問われる役割 - JBpress",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hLWh0a3ViUVVPSWQ1SVN0b0NITHA4Y0ZCV29PdGRjTzRpeVFicXRpYkczVklPbThfRUNVRmZ0Zl9KU0NFRGhOa3dlZjNNWDRIQVZadmpn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E59b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T19:52:42.050443+00:00",
+    "publish_at": "2026-12-13T02:17:00+00:00",
+    "timestamp": "2026-12-13T02:17:00+00:00"
+  },
+  {
+    "id": "085bbc4d86dc",
+    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XN1FEUlVaT04xS0lQMmpLWk9PbG5nWDVXa3VDcHlMckNCY0pCcUFzVENHQW5iNzJaeTZ3QVJoaUhqWHd0Z2dXTTgwb1M5dnc0TDdDRkNfSlZZUDFMNHQ5Tnd0eVU?oc=5\nKagitは「Xでaespaウィンターの妊娠説が拡散 自撮り背景の『ピンクの箱』にファン反発『完全なデマ』」と報じた。\n「人間の知性は、その性質から、事物のうちに実際に見出す以上の秩序と均整を、たやすく想定してしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム45",
+    "original": "Intellectus humanus ex proprietate sua facile supponit majorem ordinem et aequalitatem in rebus, quam invenit …",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 14,
+    "source": "Google News 偽情報・言説",
+    "source_title": "Xでaespaウィンターの妊娠説が拡散 自撮り背景の「ピンクの箱」にファン反発「完全なデマ」 - Kagit",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XN1FEUlVaT04xS0lQMmpLWk9PbG5nWDVXa3VDcHlMckNCY0pCcUFzVENHQW5iNzJaeTZ3QVJoaUhqWHd0Z2dXTTgwb1M5dnc0TDdDRkNfSlZZUDFMNHQ5Tnd0eVU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "NO1.45",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T19:48:34.816916+00:00",
+    "publish_at": "2026-12-12T23:17:00+00:00",
+    "timestamp": "2026-12-12T23:17:00+00:00"
+  },
+  {
     "id": "8f38609229ac",
     "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wUVM3MmxLdjF3UF91b2FTY2RPc0hnbjl0ZEV4dlVRelRUbXpmRl9kazZpUGNhT3UxUTdNdHZZTG54ejR0b1ppVzVMVTFCYkhuOVAxZw?oc=5\nニコニコニュースは「世論操作系報道ノベルゲーム『コメンテーター』Nintendo」と報じた。\n「迷信の主人は民衆であり、あらゆる迷信において、賢者が愚者に従う。」\n『随筆集』第17篇「迷信について」",
     "original": "The master of superstition, is the people; and in all superstition, wise men follow fools …",
@@ -623,135 +788,5 @@
     "generated_at": "2026-12-08T13:18:45.228942+00:00",
     "publish_at": "2026-12-09T05:17:00+00:00",
     "timestamp": "2026-12-09T05:17:00+00:00"
-  },
-  {
-    "id": "51f4f1aca9ca",
-    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTEI1ZlF3V2NlbU5KQ3F1aklFTnQ0RjdGV25weEd5VnlEVDRfcjNiRVhZTzRjS3lZTElrWFYyeE5BdmVaYTNjeGJvdF9EWkp1SDhGMEhLSVBFb0hp?oc=5\n『自転車転倒で顔に大ケガ』という滝川クリステルの投稿に対し、陰謀論が唱えられているという。\n「第二に、もっともらしい推測や曖昧な言い伝えが、しばしば予言へと姿を変える。」\n『随筆集』第35篇「予言について」",
-    "original": "The second is, that probable conjectures, or obscure traditions, many times turn themselves into prophecies …",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "滝川クリステル「自転車転倒で顔に大ケガ」インスタ投稿に浮上する“陰謀論” まさかの言説が唱えられる背景に“義父・小泉純一郎”の存在《2026年12月Choice》 - 週刊女性PRIME",
-    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTEI1ZlF3V2NlbU5KQ3F1aklFTnQ0RjdGV25weEd5VnlEVDRfcjNiRVhZTzRjS3lZTElrWFYyeE5BdmVaYTNjeGJvdF9EWkp1SDhGMEhLSVBFb0hp?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E35b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T03:01:21.428045+00:00",
-    "publish_at": "2026-12-09T02:17:00+00:00",
-    "timestamp": "2026-12-09T02:17:00+00:00"
-  },
-  {
-    "id": "3337b90f13a7",
-    "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jbG10akFSN2hIQlIzUFg0M2xwSGtlME5zSmIwbFlRZHhxSkx4Sk5INFAzOGI3eTFFMEV3M01MYVJfN2h5MS14aDdRbHY?oc=5\n偽情報が火種となり、SNSで増幅されて民族対立を招いたパプア騒乱が発生したという。\n「心がおのずから集める疑惑は羽音にすぎない。だが他人の作り話や囁きによって人為的に育てられ、頭に吹き込まれた疑惑には、針がある。」\n『随筆集』第31篇「疑惑について」",
-    "original": "Suspicions that the mind of itself gathers, are but buzzes; but suspicions that are artificially nourished, and put into men's heads, by the tales and whisperings of others, have stings.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "パプア騒乱 偽情報が火種—ＳＮＳで増幅する民族対立 - Jakarta Nippo",
-    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jbG10akFSN2hIQlIzUFg0M2xwSGtlME5zSmIwbFlRZHhxSkx4Sk5INFAzOGI3eTFFMEV3M01MYVJfN2h5MS14aDdRbHY?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "E31c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T02:45:07.309669+00:00",
-    "publish_at": "2026-12-08T23:17:00+00:00",
-    "timestamp": "2026-12-08T23:17:00+00:00"
-  },
-  {
-    "id": "bbe3d58953ca",
-    "text": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LWnVTRkJfLTlvZ1VnazhxbWoxdnIzX1p4RVZaYVRkR0ZxSzVXejdMcHE4OUJsOXJfcllFNlBoTFdoV29ISVJXLUgxc1hjVUhZcXA0ZWlWT1kxOG40ekxTbTRTQm9tUWRrQ050UGQzNktRZDc4aDB0N2VHTQ?oc=5\nニコニコニュースは「大学内での生成AI活用、約87％が『セキュリティ上の懸念』 教職員の生成AI活用を『個人』から『組織』へ」と報じた。\n「ひとりで離れて働く習慣の力が大きいとすれば、結びつき、寄り合い、集団をなした習慣の力は、はるかに大きい。」\n『随筆集』第39篇「習慣と教育について」",
-    "original": "But if the force of custom simple and separate, be great, the force of custom copulate and conjoined and collegiate, is far greater.",
-    "original_lang": "en",
-    "theme": "potentia",
-    "score": 11,
-    "source": "Google News AI・研究政策",
-    "source_title": "大学内での生成AI活用、約87％が「セキュリティ上の懸念」 教職員の生成AI活用を「個人」から「組織」へ - ニコニコニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LWnVTRkJfLTlvZ1VnazhxbWoxdnIzX1p4RVZaYVRkR0ZxSzVXejdMcHE4OUJsOXJfcllFNlBoTFdoV29ISVJXLUgxc1hjVUhZcXA0ZWlWT1kxOG40ekxTbTRTQm9tUWRrQ050UGQzNktRZDc4aDB0N2VHTQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "studium",
-      "tribus"
-    ],
-    "quote_id": "E39b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T02:36:16.260312+00:00",
-    "publish_at": "2026-12-08T20:17:00+00:00",
-    "timestamp": "2026-12-08T20:17:00+00:00"
-  },
-  {
-    "id": "bbce4d8a17c4",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ySHFSei1hdkg1LWpPTWkwSmFtTFZSQlRHZjJsZXJ5cGZldFczNW5LTlBrekctZEMzc3hHLWtNQjlzYWlWU0kxWGxTMlF6TndLZl9vMnpPcHdZS0NwYk4yNDN4bmpTbk9h?oc=5\n教員たちが授業で生成AIをどのように扱うかについて期待と懸念を抱きながら模索している。\n「反駁し論破するために読むな。信じ込み、鵜呑みにするためでもなく、話の種を見つけるためでもなく、量り、考えるために読め。」\n『随筆集』第50篇「学問について」",
-    "original": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
-    "original_lang": "en",
-    "theme": "potentia",
-    "score": 11,
-    "source": "Google News AI・研究政策",
-    "source_title": "教育のいま：授業で生成AIどう扱う？ 期待と懸念抱き、模索する教員たち - 毎日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ySHFSei1hdkg1LWpPTWkwSmFtTFZSQlRHZjJsZXJ5cGZldFczNW5LTlBrekctZEMzc3hHLWtNQjlzYWlWU0kxWGxTMlF6TndLZl9vMnpPcHdZS0NwYk4yNDN4bmpTbk9h?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "studium",
-      "tribus"
-    ],
-    "quote_id": "E50a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T02:24:22.656746+00:00",
-    "publish_at": "2026-12-08T17:17:00+00:00",
-    "timestamp": "2026-12-08T17:17:00+00:00"
-  },
-  {
-    "id": "723ea425f32e",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWlqRVFRQUF6YjEwNDMtdkF5U3gtcURPNkZ5aFM0WmhFYjlxcklZdTF5Y3NDQmI5UDJrd2p3Wk1TcGNiUGF1SHRzQTAwNmx4N2o4ZVN4cHhoX3A1Z0hwQjh4OHo1SUxOdFpmcGNoS3MwWUptekNJT3NsSHNWMWxEeXZXYkJkS0FUN0hjUEtn?oc=5\nYahoo!ニュースは「選挙におけるデマ、誹謗中傷拡散への歯止めとなるのか。立花孝志被告に対し神戸地裁が異例の厳しい判決下す」と報じた。\n「国家に対する誹謗と放縦な言説が頻繁かつ公然と行われるとき、また同様に、国家に不利な偽りの知らせがしばしば飛び交い、性急に受け容れられるとき、それは騒乱の兆しの一つである。」\n『随筆集』第15篇「騒乱と動揺について」",
-    "original": "Libels and licentious discourses against the state, when they are frequent and open; and in like sort, false news often running up and down, to the disadvantage of the state, and hastily embraced; are amongst the signs of troubles.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 16,
-    "source": "Google News 偽情報・言説",
-    "source_title": "選挙におけるデマ、誹謗中傷拡散への歯止めとなるのか。立花孝志被告に対し神戸地裁が異例の厳しい判決下す - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWlqRVFRQUF6YjEwNDMtdkF5U3gtcURPNkZ5aFM0WmhFYjlxcklZdTF5Y3NDQmI5UDJrd2p3Wk1TcGNiUGF1SHRzQTAwNmx4N2o4ZVN4cHhoX3A1Z0hwQjh4OHo1SUxOdFpmcGNoS3MwWUptekNJT3NsSHNWMWxEeXZXYkJkS0FUN0hjUEtn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E15a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T02:07:34.211637+00:00",
-    "publish_at": "2026-12-08T14:17:00+00:00",
-    "timestamp": "2026-12-08T14:17:00+00:00"
-  },
-  {
-    "id": "7547a0be045a",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRklOZDFGR19UQ2JUSGV0eU9MVUhIVWNGNnFGaGNjUkJiY1NubXQzYUQweUpXUDhzUFpNSzZsWldLM0tGblpjWEctS0R1UkMxLTVJVWpBVTUyOUswOXpBX0o4V1JPckJxcXByaFRGX2xLSExHZTdZVHRiSzJaZEZFVU5CTXo2dHB4?oc=5\nYahoo!ニュースは「『AIが論文を書きAIが審査する混沌』成田悠輔が懸念した未来に、マルクス・ガブリエルが“楽観的”でいられる根拠」と報じた。\n「真理は、移ろいやすいある時代の幸運にではなく、永遠なる自然と経験の光に求められねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム56",
-    "original": "… veritas autem non a felicitate temporis alicujus, quae res varia est; sed a lumine naturae et experientiae, quod aeternum est, petenda est.",
-    "original_lang": "la",
-    "theme": "experientia",
-    "score": 11,
-    "source": "Google News 科学",
-    "source_title": "「AIが論文を書きAIが審査する混沌」成田悠輔が懸念した未来に、マルクス・ガブリエルが“楽観的”でいられる根拠 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRklOZDFGR19UQ2JUSGV0eU9MVUhIVWNGNnFGaGNjUkJiY1NubXQzYUQweUpXUDhzUFpNSzZsWldLM0tGblpjWEctS0R1UkMxLTVJVWpBVTUyOUswOXpBX0o4V1JPckJxcXByaFRGX2xLSExHZTdZVHRiSzJaZEZFVU5CTXo2dHB4?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "experientia",
-      "potentia",
-      "studium",
-      "tribus"
-    ],
-    "quote_id": "NO1.56b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T12:19:45.971851+00:00",
-    "publish_at": "2026-12-08T11:17:00+00:00",
-    "timestamp": "2026-12-08T11:17:00+00:00"
   }
 ]
