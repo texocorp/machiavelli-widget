@@ -1,5 +1,119 @@
 [
   {
+    "id": "9f5ddcb49abd",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa3E2eWFTMGZ1UnM1RDB1bTN1VnpseUlmQjQ4TjJadlVqT0FRNlpmQkllX1V3alJ6aGNXbFNVWTM0N1ZQVFNmMnZYS19SMXBIUHJydWJTX3JweFRabVI5QzdFUm5Va3E4aS1RNnpuR1lXUlR3cURSNFRmQmNXQWxBajJ6S1pzOUQy?oc=5\n『怪しい治療』を笑っていた心の専門家は、最後にはなぜ自分まで癒やされてしまったのかという。\n「学問の手前にある、いろはの無知があり、学問の後に来る、博士の無知がある、と言ってもよさそうだ。後者は学問そのものが作り出し、生み出す無知である。」\n『エセー I.54「むなしい精緻さについて」』",
+    "theme": "medecine",
+    "score": 2,
+    "source": "Google News 科学",
+    "source_title": "「怪しい治療」を笑っていた心の専門家は、最後にはなぜ自分まで癒やされてしまったのか（文春オンライン） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa3E2eWFTMGZ1UnM1RDB1bTN1VnpseUlmQjQ4TjJadlVqT0FRNlpmQkllX1V3alJ6aGNXbFNVWTM0N1ZQVFNmMnZYS19SMXBIUHJydWJTX3JweFRabVI5QzdFUm5Va3E4aS1RNnpuR1lXUlR3cURSNFRmQmNXQWxBajJ6S1pzOUQy?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "savoir"
+    ],
+    "quote_id": "I.54",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T03:38:55.684549+00:00",
+    "publish_at": "2026-12-13T01:17:00+00:00",
+    "timestamp": "2026-12-13T01:17:00+00:00"
+  },
+  {
+    "id": "abe839739201",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdkpublJOUzYzTk9GMFhXcVAyeWFXZUhGZHdsbGFNTEJaV2N5MUVuNHpSUUNVMEIwQTYtSTJnc0E1c2taQVhGT1UzOEN6c2U0bXJWbkl3YW5MRnFuZElsVHFwM1RaU0NDUnI4VVdWWU9zcnNRNmNFdFhtcWZSaHhfZHNGbTJncWhhenFqSlBR?oc=5\nスタバのクマ型カップが『これ本当にいる？』『可愛すぎる！』と言われ、転売が続出するという。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
+    "theme": "autrui",
+    "score": 4,
+    "source": "Google News 検索 世相",
+    "source_title": "「これ本当にいる？（笑）」「可愛すぎる！」売り切れ転売続出・スタバの“クマ型カップ”に「専用カーシート 」登場でファン歓喜 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdkpublJOUzYzTk9GMFhXcVAyeWFXZUhGZHdsbGFNTEJaV2N5MUVuNHpSUUNVMEIwQTYtSTJnc0E1c2taQVhGT1UzOEN6c2U0bXJWbkl3YW5MRnFuZElsVHFwM1RaU0NDUnI4VVdWWU9zcnNRNmNFdFhtcWZSaHhfZHNGbTJncWhhenFqSlBR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "autrui",
+      "profit"
+    ],
+    "quote_id": "II.15",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T03:37:21.703856+00:00",
+    "publish_at": "2026-12-12T22:17:00+00:00",
+    "timestamp": "2026-12-12T22:17:00+00:00"
+  },
+  {
+    "id": "d1a8d131fc69",
+    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GWkVrY01GclI5ZU9ySmx0dkRRbjBBU1N2cVR2NG9tVmhBT2FMRlNtMER2cFBGQWNZVEx4d2ZfTlktYjFNSXFYeVNucGVwVzRaT19JVFdfb0RrZw?oc=5\n札幌市の除雪センターは、人手不足やカスハラ対策のため、夜間休日の電話応答をＡＩ化したという。\n「我々はひどく愚かだ。『あの人は無為に一生を過ごした』『今日は何もしなかった』などと言う。何だって、あなたは生きたではないか。それこそあなたの務めのうちで、最も根本的であるばかりか、最も輝かしいものなのだ。」\n『エセー III.13「経験について」』",
+    "theme": "presomption",
+    "score": 4,
+    "source": "Google News 検索 職場",
+    "source_title": "札幌市の除雪センター 夜間休日の電話応答をＡＩに 人手不足やカスハラ対策 - 北海道新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GWkVrY01GclI5ZU9ySmx0dkRRbjBBU1N2cVR2NG9tVmhBT2FMRlNtMER2cFBGQWNZVEx4d2ZfTlktYjFNSXFYeVNucGVwVzRaT19JVFdfb0RrZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "presomption"
+    ],
+    "quote_id": "III.13q",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T03:35:51.338283+00:00",
+    "publish_at": "2026-12-12T19:17:00+00:00",
+    "timestamp": "2026-12-12T19:17:00+00:00"
+  },
+  {
+    "id": "130c3efe18ef",
+    "text": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmtIX2FHbC1fa2ZqcVVrQlduSjlweVlFSlhHUWZTNHFPSGp3am80dEZjUVlmZ3lKa1dqSFZQMTN6cndHWUFhY2ZpSWhhQnQ3b2g4aDMtYnlxTlh4Z3VJaWxNYjRoNk5RQTBYdndKaFNGX2czejRoRWZPc2JvZktjOE9rNHpYWGU0UnJTWmpGeFlKT00?oc=5\nパンチくんが天国へ向かう中で、育児放棄との関連はどうか動物研究家が解説しているという。\n「私が猫と戯れているとき、私が猫で暇をつぶしている以上に、猫のほうが私で暇をつぶしていないと、誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
+    "theme": "savoir",
+    "score": 6,
+    "source": "Google News 科学",
+    "source_title": "パンチくん天国へ…育児放棄との関連は？動物研究家が解説「他のサルと抱き合えていたかどうか気になる」 - スポニチ Sponichi Annex",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmtIX2FHbC1fa2ZqcVVrQlduSjlweVlFSlhHUWZTNHFPSGp3am80dEZjUVlmZ3lKa1dqSFZQMTN6cndHWUFhY2ZpSWhhQnQ3b2g4aDMtYnlxTlh4Z3VJaWxNYjRoNk5RQTBYdndKaFNGX2czejRoRWZPc2JvZktjOE9rNHpYWGU0UnJTWmpGeFlKT00?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "autrui"
+    ],
+    "quote_id": "II.12e",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T03:32:30.814382+00:00",
+    "publish_at": "2026-12-12T16:17:00+00:00",
+    "timestamp": "2026-12-12T16:17:00+00:00"
+  },
+  {
+    "id": "7da98422248f",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yYmxrMWxHb1Iybzl2VjVXN1ZHd1c0MnpxdVU3al8tWnBNeFhqeUkyODVtbnZzRHBxTWQtVXd0MU9JYkdLNmdPQ0diaEQ2Y1ZVNlhtTE9GZFVuYVU2UG9qTlJDS204amlUcG5wX2FkNEVmVlFIT0VKSkdvYlBBZjg?oc=5\n現場の隊員が『いじめ、リンチのようだった』と訴えた後、指導役は『警察沙汰になる』と言って病院に連れて行ったという。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
+    "theme": "cruaute",
+    "score": 8,
+    "source": "Google News 検索 教育",
+    "source_title": "現場にいた隊員「いじめ、リンチのようだった」“私的訓練”後、指導役“病院に連れていったら警察沙汰になる” 傷害致死の疑い視野に捜査（日テレNEWS NNN） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yYmxrMWxHb1Iybzl2VjVXN1ZHd1c0MnpxdVU3al8tWnBNeFhqeUkyODVtbnZzRHBxTWQtVXd0MU9JYkdLNmdPQ0diaEQ2Y1ZVNlhtTE9GZFVuYVU2UG9qTlJDS204amlUcG5wX2FkNEVmVlFIT0VKSkdvYlBBZjg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "medecine"
+    ],
+    "quote_id": "II.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T03:30:03.047040+00:00",
+    "publish_at": "2026-12-12T13:17:00+00:00",
+    "timestamp": "2026-12-12T13:17:00+00:00"
+  },
+  {
+    "id": "a893aae27a71",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ScFVzNHFKOTNmN0VMa1RKejd5N08takl1bE9RdVNQMk9XU1c2UTZLUzdmM1RZb1pvamJoSzkzb01HTDA2ZGVOTnhGcWVHNzNjZGRBSkI1NFVZQzBab3lPUGdLY0ludGRhN3dqQUhsbnU5cjY2SVBvWU9CUFVnWk0?oc=5\n20代の自衛官が死亡した『私的な訓練』は、頭に袋をかぶせて尋問に耐えるために拷問に模した訓練であったという。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
+    "theme": "cruaute",
+    "score": 10,
+    "source": "Google News 検索 教育",
+    "source_title": "「いじめのようだった」“私的な訓練”に居合わせた隊員 20代の自衛官が死亡「頭に袋をかぶせて尋問に耐えるために拷問に模した訓練」 体調不良の隊員は病院に連れて行かず、松本駐屯地で休ませる（NBS長野放送） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ScFVzNHFKOTNmN0VMa1RKejd5N08takl1bE9RdVNQMk9XU1c2UTZLUzdmM1RZb1pvamJoSzkzb01HTDA2ZGVOTnhGcWVHNzNjZGRBSkI1NFVZQzBab3lPUGdLY0ludGRhN3dqQUhsbnU5cjY2SVBvWU9CUFVnWk0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "mort",
+      "medecine"
+    ],
+    "quote_id": "II.11",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T03:26:31.790056+00:00",
+    "publish_at": "2026-12-12T10:17:00+00:00",
+    "timestamp": "2026-12-12T10:17:00+00:00"
+  },
+  {
     "id": "ce942a4f8711",
     "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oY2lQVVRlTjU2SGRmM21KbXYtbVhNbDNNVS1yc1RxWUYxX1ZROEZ1ZW40YjNzTWZaYlpvVWg1d2xGaHFRM2hfT2V5cw?oc=5\n彼は老後資金2千万円を注ぎ込み、無人島での孤立生活を送るという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
     "theme": "nouveaute",
@@ -590,111 +704,5 @@
     "generated_at": "2026-12-07T11:49:20.587193+00:00",
     "publish_at": "2026-12-08T10:17:00+00:00",
     "timestamp": "2026-12-08T10:17:00+00:00"
-  },
-  {
-    "id": "b5e668be8729",
-    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjRXdFd1JiY2txbFRnRlhvMk1BcG1tYzlxRDFrTWdCa3FYNDRlbVRCalN0cmphcDZmMTRBX25NSXQ2Y281S001b19CX0FLOV9LcDNXaDA3NFVPcHlZ?oc=5\n富山市長は人口水増し問題について、前例踏襲からの脱却やコンプライアンス強化、高い規範意識と倫理観を持つよう訓示した。\n「自然から生まれると我々が言う良心の掟は、実は慣習から生まれる。」\n『エセー I.23「慣習について」』",
-    "theme": "vanite",
-    "score": 0,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "「前例踏襲からの脱却を」人口水増し問題で富山市長が訓示「高い規範意識と倫理観もって」コンプライアンス強化も | TBS NEWS DIG - TBS NEWS DIG",
-    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjRXdFd1JiY2txbFRnRlhvMk1BcG1tYzlxRDFrTWdCa3FYNDRlbVRCalN0cmphcDZmMTRBX25NSXQ2Y281S001b19CX0FLOV9LcDNXaDA3NFVPcHlZ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "vanite",
-      "coutume"
-    ],
-    "quote_id": "I.23b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T11:46:44.092405+00:00",
-    "publish_at": "2026-12-08T07:17:00+00:00",
-    "timestamp": "2026-12-08T07:17:00+00:00"
-  },
-  {
-    "id": "063281ad0400",
-    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CWHhwNmZZeTdvdndTWGJxQ0NabEpaeENiTEZ4V05Fc3Jna3hYSE1GZFRTS2o4aXRWUlJOQkJoZUVvelFMT3FackE0MkZjdlZoZHpxcjAwSDU?oc=5\n川田翔子市長が産休中にボーナス満額を受け取ったことに対し『税金泥棒』と批判され、弁護士が特別職のルールの不公平感を指摘した。\n「平等は、公正の第一の要素である。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "vanite",
-    "score": 1,
-    "source": "Google News 国内",
-    "source_title": "京都府八幡市・川田翔子市長、3か月超の産休も〈ボーナス満額190万円〉に「税金泥棒」と批判噴出、弁護士が指摘する“特別職のルール”と不公平感の正体（3ページ目） - 週刊女性PRIME",
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CWHhwNmZZeTdvdndTWGJxQ0NabEpaeENiTEZ4V05Fc3Jna3hYSE1GZFRTS2o4aXRWUlJOQkJoZUVvelFMT3FackE0MkZjdlZoZHpxcjAwSDU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "vanite"
-    ],
-    "quote_id": "I.20g",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T11:43:30.679419+00:00",
-    "publish_at": "2026-12-08T04:17:00+00:00",
-    "timestamp": "2026-12-08T04:17:00+00:00"
-  },
-  {
-    "id": "80af43f724fe",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tOXhtREdpdl9EV0w5Z3BnR3pnaHpEVnVVcmM2aEZyampFbDExeUtTRWY2Q0QwRk1pc2dqYlJOYkJWU3l2ZnJ6VjFTRjRiWEowMkpoSExR?oc=5\n福岡県議会の海外活動公文書偽造事件で、忖度や慣例を超えた一線が踏み越えられたという。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "「議員の機嫌損なうと…」「蔵内さんへ請求できず」忖度、慣例…越えた一線 福岡県議会の海外活動公文書偽造 - 西日本新聞me",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tOXhtREdpdl9EV0w5Z3BnR3pnaHpEVnVVcmM2aEZyampFbDExeUtTRWY2Q0QwRk1pc2dqYlJOYkJWU3l2ZnJ6VjFTRjRiWEowMkpoSExR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "I.39b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T02:05:07.105678+00:00",
-    "publish_at": "2026-12-08T01:17:00+00:00",
-    "timestamp": "2026-12-08T01:17:00+00:00"
-  },
-  {
-    "id": "bad01b1ea042",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12SFRTR1ZaaGg3TkNJVHdOOFRwNlR0NnpYSUlCTGxqNFl4WmpVQVY4by0xM2h2YWxoTTd3TnNuYk1jNzNmaXJhQm0wWGhyOXVpYzd4SGo2OHhFenlDME42T004LWRyRzEwTlN5RHVn?oc=5\n年末年始の社会的時差ボケ対策として、睡眠休養感を落とさないよう心がけるという。\n「病には通り道を与えてやるべきだ。好きにさせておく私のところでは、病はあまり長居しないように思う。」\n『エセー III.13「経験について」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 健康",
-    "source_title": "「睡眠休養感」を落とさない！年末年始の社会的時差ボケ対策 - au Webポータル",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12SFRTR1ZaaGg3TkNJVHdOOFRwNlR0NnpYSUlCTGxqNFl4WmpVQVY4by0xM2h2YWxoTTd3TnNuYk1jNzNmaXJhQm0wWGhyOXVpYzd4SGo2OHhFenlDME42T004LWRyRzEwTlN5RHVn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "III.13i",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T02:01:10.495908+00:00",
-    "publish_at": "2026-12-07T22:17:00+00:00",
-    "timestamp": "2026-12-07T22:17:00+00:00"
-  },
-  {
-    "id": "ba147be8015d",
-    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCNjM0RXhjSVJGSVRLaXpBV0VvU28wM2psVU03dks4Yklob2lFc2lDXzJDSms1dDhXNC1YVWxBSlFmUERpVHEtSkI2bjNEYVE3d0FPNHVNUFA?oc=5\n徳川家の子孫も参加する『寛永行幸』の行列で、伝統技術によって装束を復元したという。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
-    "theme": "presomption",
-    "score": 4,
-    "source": "Google News 検索 世相",
-    "source_title": "いよいよ開催「寛永行幸」行列、見どころは？どこを通る？◇徳川家子孫も参加◇伝統技術で装束復元 - 京都新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCNjM0RXhjSVJGSVRLaXpBV0VvU28wM2psVU03dks4Yklob2lFc2lDXzJDSms1dDhXNC1YVWxBSlFmUERpVHEtSkI2bjNEYVE3d0FPNHVNUFA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "presomption",
-      "coutume"
-    ],
-    "quote_id": "II.15",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T19:28:08.950087+00:00",
-    "publish_at": "2026-12-07T19:17:00+00:00",
-    "timestamp": "2026-12-07T19:17:00+00:00"
-  },
-  {
-    "id": "43273cd26199",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeVRGNVgxQU1fVzY5QzlTMkh2NW9oVWVkcFBEakV1OWs4V1g3REhhR3BIU3Rpc2JJTzR4N1h3M0dadDl3Uy1LZTVyYjlKcEVXYl9XaWNzdUsybzFQa2h2ZktzTGJnU0VXb0NoT21LNE41N0t5OUxPbmlpcVJxZ210UGo1SWdYQ2M?oc=5\n若狭神宮寺のお水送りでは長さ7メートルの竹を運び出す大変だった伝統行事が続いているという。\n「民にその古い慣わしを侮らせるのはたやすい。それを企てて成し遂げなかった者はいない。だが壊したものの代わりに、より良い状態を打ち立てることとなると、企てた者の多くが徒労に終わった。」\n『エセー II.17「うぬぼれについて」』",
-    "theme": "coutume",
-    "score": 4,
-    "source": "Google News 検索 世相",
-    "source_title": "「大変だった」伝統行事お水送り 松明（たいまつ）行列で使用の竹の掘り起こし作業 保存会や児童が汗 小浜市・若狭神宮寺 長さ7メートルの竹を運び出す - 日テレNEWS NNN",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeVRGNVgxQU1fVzY5QzlTMkh2NW9oVWVkcFBEakV1OWs4V1g3REhhR3BIU3Rpc2JJTzR4N1h3M0dadDl3Uy1LZTVyYjlKcEVXYl9XaWNzdUsybzFQa2h2ZktzTGJnU0VXb0NoT21LNE41N0t5OUxPbmlpcVJxZ210UGo1SWdYQ2M?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "coutume"
-    ],
-    "quote_id": "II.17c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T19:24:18.662752+00:00",
-    "publish_at": "2026-12-07T16:17:00+00:00",
-    "timestamp": "2026-12-07T16:17:00+00:00"
   }
 ]
