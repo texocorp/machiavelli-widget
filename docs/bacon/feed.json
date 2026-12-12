@@ -1,5 +1,89 @@
 [
   {
+    "id": "8f38609229ac",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wUVM3MmxLdjF3UF91b2FTY2RPc0hnbjl0ZEV4dlVRelRUbXpmRl9kazZpUGNhT3UxUTdNdHZZTG54ejR0b1ppVzVMVTFCYkhuOVAxZw?oc=5\nニコニコニュースは「世論操作系報道ノベルゲーム『コメンテーター』Nintendo」と報じた。\n「迷信の主人は民衆であり、あらゆる迷信において、賢者が愚者に従う。」\n『随筆集』第17篇「迷信について」",
+    "original": "The master of superstition, is the people; and in all superstition, wise men follow fools …",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "世論操作系報道ノベルゲーム『コメンテーター』Nintendo - ニコニコニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wUVM3MmxLdjF3UF91b2FTY2RPc0hnbjl0ZEV4dlVRelRUbXpmRl9kazZpUGNhT3UxUTdNdHZZTG54ejR0b1ppVzVMVTFCYkhuOVAxZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E17b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T05:13:40.834927+00:00",
+    "publish_at": "2026-12-12T20:17:00+00:00",
+    "timestamp": "2026-12-12T20:17:00+00:00"
+  },
+  {
+    "id": "5c2e68417f91",
+    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wV1RXdTdRUVE0M0UyYmpOZ25kSzZHdUlmMkNHOWpiWGNvMHY5Q3hMSTIxek1Lby16d25aVUw5M0FKX3lHbW0wczB0NHNtblB4MXZ6Tm51Q0lzUEcxOTZVRnhFR0NoSzJtMnhCY0R2VVF2UdIBVEFVX3lxTE5qcW93UGsydXJNQU9MVkkxYlJQVWliYk0zUXF4RXpCMUJhQldDa0JQX3JIY3d3RDllZHRrVnY3S0FpeW1oVVpOcG9VX2JGLVhpYWhpbg?oc=5\n韓国の税理士試験の首席合格者は生成AIで不正を行ったため処分され、その合格は取り消されて5年間受験停止となったという。\n「そしてたしかに、狡猾な人と賢い人の間には大きな違いがある。誠実さの点だけでなく、能力の点においても。」\n『随筆集』第22篇「狡猾について」",
+    "original": "And certainly there is a great difference, between a cunning man, and a wise man; not only in point of honesty, but in point of ability.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News AI・研究政策",
+    "source_title": "韓国の税理士試験、生成AIで不正の首席合格者を処分…合格取り消し、5年間受験停止 - AFPBB News",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wV1RXdTdRUVE0M0UyYmpOZ25kSzZHdUlmMkNHOWpiWGNvMHY5Q3hMSTIxek1Lby16d25aVUw5M0FKX3lHbW0wczB0NHNtblB4MXZ6Tm51Q0lzUEcxOTZVRnhFR0NoSzJtMnhCY0R2VVF2UdIBVEFVX3lxTE5qcW93UGsydXJNQU9MVkkxYlJQVWliYk0zUXF4RXpCMUJhQldDa0JQX3JIY3d3RDllZHRrVnY3S0FpeW1oVVpOcG9VX2JGLVhpYWhpbg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "experientia",
+      "potentia"
+    ],
+    "quote_id": "E22c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T05:02:56.453500+00:00",
+    "publish_at": "2026-12-12T17:17:00+00:00",
+    "timestamp": "2026-12-12T17:17:00+00:00"
+  },
+  {
+    "id": "8bf18d70d998",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nMUdDTUcyOHpKUzV6UzUxbFdBZDFhc1FpS3A0MWt3Tllyei03Zi1USXl6Qk9hZVBDZU5lQ1hpU3lWWEZtUjVnSXlnU2t0MHRPSC0yN3RxMEVxcFFXUklPQ0FwcFlKV1I2dDlXRTJjRjdfMGZET1B6SXZuOXJ0c2M?oc=5\n小園海斗が『反省していない』とSNSで発信して炎上したが、高校時代を知る記者は意外な横顔を明かすという。\n「順境は悪徳をいちばんよく露わにし、逆境は美徳をいちばんよく露わにする。」\n『随筆集』第5篇「逆境について」",
+    "original": "Prosperity doth best discover vice, but adversity doth best discover virtue.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "ロッテ“電撃入団”の小園海斗「反省していない」とSNSで炎上も…高校時代を知る記者が明かす意外な横顔「真夏の酷暑の下で、後輩たちの姿を…」（Number Web） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nMUdDTUcyOHpKUzV6UzUxbFdBZDFhc1FpS3A0MWt3Tllyei03Zi1USXl6Qk9hZVBDZU5lQ1hpU3lWWEZtUjVnSXlnU2t0MHRPSC0yN3RxMEVxcFFXUklPQ0FwcFlKV1I2dDlXRTJjRjdfMGZET1B6SXZuOXJ0c2M?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E5",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T04:31:21.145831+00:00",
+    "publish_at": "2026-12-12T14:17:00+00:00",
+    "timestamp": "2026-12-12T14:17:00+00:00"
+  },
+  {
+    "id": "f8111d6284e1",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JZHBwcFoxcDN1Uk5RVGhiNFN1M21ub3IzV0tiRkE2MVpVUDJQcUhPTVRtTUg5VUFpT0l5ckdXUDdBeVhGSmp5VFpaYWUzVDR3YzNmU0NsNDlfMHdjbE13eDAtUE9sTjhNdzdDRGNmSk90VHRJbHc?oc=5\n産経ニュースは「仙台の専門学校で『外国人100人乱闘』 SNS炎上でお詫び 投稿者『隠蔽体質』と批判」と報じた。\n「ある人々はひどく秘密主義で、自分の品物を薄暗い明かりの下でしか見せず、いつも何かを隠し持っているように見せかける。」\n『随筆集』第26篇「賢く見えることについて」",
+    "original": "Some are so close and reserved, as they will not show their wares, but by a dark light; and seem always to keep back somewhat …",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 13,
+    "source": "Google News SNS・報道",
+    "source_title": "仙台の専門学校で「外国人100人乱闘」 SNS炎上でお詫び 投稿者「隠蔽体質」と批判 - 産経ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JZHBwcFoxcDN1Uk5RVGhiNFN1M21ub3IzV0tiRkE2MVpVUDJQcUhPTVRtTUg5VUFpT0l5ckdXUDdBeVhGSmp5VFpaYWUzVDR3YzNmU0NsNDlfMHdjbE13eDAtUE9sTjhNdzdDRGNmSk90VHRJbHc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama",
+      "studium"
+    ],
+    "quote_id": "E26b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-12T04:15:59.236211+00:00",
+    "publish_at": "2026-12-12T11:17:00+00:00",
+    "timestamp": "2026-12-12T11:17:00+00:00"
+  },
+  {
     "id": "cbfc79529be3",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JSVJRaFdLUkUwYXhHN1FaR3puSDJTYTdmVnRlaDFwTWg4T1kyWXhLTl85Q21uSGVkV2Iya1hZTXY2TW4zY2p3ZzdQNllvc2M2VGtpWGtRcU9yZFk0RlVhdVVab1R6SkNrVm9EYnhaX1E1SWs5M1VGYVVLY1BPa3M?oc=5\nバムは井上尚弥との交渉決裂をめぐり謝罪し、『すべての人々にお詫びしたい』と表明したという。\n「高い地位にある人は三重の下僕である。君主あるいは国家の下僕、評判の下僕、そして仕事の下僕である。」\n『随筆集』第11篇「高い地位について」",
     "original": "Men in great place are thrice servants: servants of the sovereign or state; servants of fame; and servants of business.",
@@ -669,134 +753,5 @@
     "generated_at": "2026-12-07T12:19:45.971851+00:00",
     "publish_at": "2026-12-08T11:17:00+00:00",
     "timestamp": "2026-12-08T11:17:00+00:00"
-  },
-  {
-    "id": "4089c14b7b51",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Ykk2dU5FT2pMOW1KUFQyZWlhMTNyekpyT05DS3ZzeElrdFFCZTNJR2NhbXRkQjZ2dTdXNVVmbjQzam9RS1NhUjRhVDdJUmZRSjAyUUo3T2RaWHRXZmdR?oc=5\nライブドアニュースは「『東日本大震災を“人工地震”としたことも』 なぜ官邸は陰謀論者を起用した？ 広報官は過去にも炎上」と報じた。\n「迷信の主人は民衆であり、あらゆる迷信において、賢者が愚者に従う。」\n『随筆集』第17篇「迷信について」",
-    "original": "The master of superstition, is the people; and in all superstition, wise men follow fools …",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "「東日本大震災を“人工地震”としたことも」 なぜ官邸は陰謀論者を起用した？ 広報官は過去にも炎上 - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Ykk2dU5FT2pMOW1KUFQyZWlhMTNyekpyT05DS3ZzeElrdFFCZTNJR2NhbXRkQjZ2dTdXNVVmbjQzam9RS1NhUjRhVDdJUmZRSjAyUUo3T2RaWHRXZmdR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E17b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T12:12:31.941661+00:00",
-    "publish_at": "2026-12-08T08:17:00+00:00",
-    "timestamp": "2026-12-08T08:17:00+00:00"
-  },
-  {
-    "id": "559c9ac50325",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CUXNMVlBXdG5LX2VqeDFnY0JqTmN5YXc2UE5XNUs5UWJPdURtWDNFSG1paTd0Vm9RdmtON2RoOGI4UEtXLUV6YXpFMVlZLTdNQmxvc2dyWEVSUQ?oc=5\nnoteは「『どこが差別的なんですか？』『ファクトだと思います。』と開き直った、小池都知事発言のデマ部分を徹底検証。｜木村知」と報じた。\n「ところが学者たちは、まことに怠惰で安易にも、経験についての噂、いわばその風評やそよ風を、自説を打ち立て裏づけるために取り込み、しかもそれに正規の証言の重みを与えてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム98",
-    "original": "Sed contra homines docti (supini sane et faciles) rumores quosdam experientiae, et quasi famas et auras ejus, ad philosophiam suam vel constituendam vel confirmandam exceperunt, atque illis nihilominus pondus legitimi testimonii attribuerunt.",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "「どこが差別的なんですか？」「ファクトだと思います。」と開き直った、小池都知事発言のデマ部分を徹底検証。｜木村知 - note",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CUXNMVlBXdG5LX2VqeDFnY0JqTmN5YXc2UE5XNUs5UWJPdURtWDNFSG1paTd0Vm9RdmtON2RoOGI4UEtXLUV6YXpFMVlZLTdNQmxvc2dyWEVSUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fori",
-      "experientia"
-    ],
-    "quote_id": "NO1.98",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T12:06:13.737484+00:00",
-    "publish_at": "2026-12-08T05:17:00+00:00",
-    "timestamp": "2026-12-08T05:17:00+00:00"
-  },
-  {
-    "id": "e17ce37fd443",
-    "text": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BZWt2VHBNNzJEcV8tRWxDSHhYLTFyZFBsbE5PSWFaZHk3amx0NVZwODVyM01NMTU1MEtveDd2Q3k4b1NYb1dlUVIwZ3EyZGMxMFNqcy14elJPRi10aHFOclBheWRDX01aTlBFMl84dkJkajjSAXhBVV95cUxQc1BzS3BlbkQ1NjBXek0wenBsR21zTjRmTVUtR0RKMFBteEpwRHc5ZllPQV83VmNxNGVodEZxa0hGNkVzSlJyeXVrUjdmc2I3OG4wZmMtMzlqRGpRTjdsY2luQ3c5aUJsbmg0OUhaeDNMS3VHRGhITkc?oc=5\nEUが性的なAIディープフェイクの禁止令を発効させ、米IT大手に対して情報提供を求めた。\n「ある人々はひどく秘密主義で、自分の品物を薄暗い明かりの下でしか見せず、いつも何かを隠し持っているように見せかける。」\n『随筆集』第26篇「賢く見えることについて」",
-    "original": "Some are so close and reserved, as they will not show their wares, but by a dark light; and seem always to keep back somewhat …",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "EU、性的なAIディープフェイク禁止令が発効　米IT大手に情報提供要求 - Infoseek",
-    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BZWt2VHBNNzJEcV8tRWxDSHhYLTFyZFBsbE5PSWFaZHk3amx0NVZwODVyM01NMTU1MEtveDd2Q3k4b1NYb1dlUVIwZ3EyZGMxMFNqcy14elJPRi10aHFOclBheWRDX01aTlBFMl84dkJkajjSAXhBVV95cUxQc1BzS3BlbkQ1NjBXek0wenBsR21zTjRmTVUtR0RKMFBteEpwRHc5ZllPQV83VmNxNGVodEZxa0hGNkVzSlJyeXVrUjdmc2I3OG4wZmMtMzlqRGpRTjdsY2luQ3c5aUJsbmg0OUhaeDNMS3VHRGhITkc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "E26b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T11:53:32.267235+00:00",
-    "publish_at": "2026-12-08T02:17:00+00:00",
-    "timestamp": "2026-12-08T02:17:00+00:00"
-  },
-  {
-    "id": "93b5f5cc06f3",
-    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04NlF1clMyNzc1a0ZFNHc4VW1SMk1iRk9jNnlWVk84TXNjSVdKbG4xeVBPNFFwSkhsUHU0UWdWd3c2V0dLRHhlMjRpMWpwZnFvWnhDWFVNbkk3djNpWUZSN2NfcS1KNkdYYWJJ?oc=5\nBBSSが、AIを活用したSNS誹謗中傷対策・分析サービスを提供開始したという。\n「素手も、放任された知性も、大したことはできない。事は道具と補助によって成し遂げられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム2",
-    "original": "Nec manus nuda, nec intellectus sibi permissus, multum valet; instrumentis et auxiliis res perficitur …",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 14,
-    "source": "Google News SNS・報道",
-    "source_title": "AIを活用したSNS誹謗中傷対策・分析サービス「BODYGUARD」、BBSSが提供開始 - INTERNET Watch",
-    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04NlF1clMyNzc1a0ZFNHc4VW1SMk1iRk9jNnlWVk84TXNjSVdKbG4xeVBPNFFwSkhsUHU0UWdWd3c2V0dLRHhlMjRpMWpwZnFvWnhDWFVNbkk3djNpWUZSN2NfcS1KNkdYYWJJ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "experientia",
-      "potentia"
-    ],
-    "quote_id": "NO1.2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T02:06:00.788373+00:00",
-    "publish_at": "2026-12-07T23:17:00+00:00",
-    "timestamp": "2026-12-07T23:17:00+00:00"
-  },
-  {
-    "id": "1fee8cb550ce",
-    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiZ1pXV2JZUVYtak9HT2txNEJpa3g2bXQxRG4xMTQ4NzN6bTJES1VZMGNVNzFXYjkxUlVzVTQydkZpLTVRT1VubzBJVDIzWEpxUXpfQXdiRXFKZ2tF?oc=5\n7月の熊本地震に関連して、デマや悪質なAI画像が100件を超えたことについて、熊本県警は根拠のない情報を鵜呑みにしないよう呼びかけた。\n「人間の知性はとめどなく膨らみ、立ち止まることも落ち着くこともできず、さらに先を求める。だが、それは空しい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム48",
-    "original": "Gliscit intellectus humanus, neque consistere aut acquiescere potis est, sed ulterius petit; at frustra.",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "7月の熊本地震でデマや悪質なAI画像が100件超 熊本県警「根拠のない情報を鵜呑みにしないで」 | TBS NEWS DIG - TBS NEWS DIG",
-    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiZ1pXV2JZUVYtak9HT2txNEJpa3g2bXQxRG4xMTQ4NzN6bTJES1VZMGNVNzFXYjkxUlVzVTQydkZpLTVRT1VubzBJVDIzWEpxUXpfQXdiRXFKZ2tF?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "experientia",
-      "potentia"
-    ],
-    "quote_id": "NO1.48",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-07T01:54:58.038763+00:00",
-    "publish_at": "2026-12-07T20:17:00+00:00",
-    "timestamp": "2026-12-07T20:17:00+00:00"
-  },
-  {
-    "id": "713310403785",
-    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lT3V0eXBpYVBSNFV0LTVCRHQwWEc4eW5YYmJ4MnRyMmE4WlltSGU0THUwZ2RrZGY0YkhMMU1iWnRpREQ2bFp5dUFFMndHOThJQW5xdGdDOER5c0t6Mzh2TUhramZNcGZCcGczalkzN3dXZw?oc=5\nスマイリーキクチさんが、毎日1000件の殺害予告を受けたり、殺人事件の犯人だとする事実無根の誹謗中傷を経験したりしたとして、『デマは一度広がると永遠に拡散』であると語った。\n「人間の知性をすでに占拠し、そこに深く根を張ったイドラと誤った観念は、人の心を包囲して、真理への入口を狭く険しいものにする。」\n『ノヴム・オルガヌム』第1巻 アフォリズム38",
-    "original": "Idola et notiones falsae, quae intellectum humanum jam occuparunt atque in eo alte haerent, non solum mentes hominum ita obsident, ut veritati aditus difficilis pateat …",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 12,
-    "source": "Google News ネットの騒動",
-    "source_title": "スマイリーキクチさん「殺害予告が毎日1000件きた」…殺人事件の犯人だとする事実無根の誹謗中傷を経験「デマは一度広がると永遠に拡散」 - 読売新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lT3V0eXBpYVBSNFV0LTVCRHQwWEc4eW5YYmJ4MnRyMmE4WlltSGU0THUwZ2RrZGY0YkhMMU1iWnRpREQ2bFp5dUFFMndHOThJQW5xdGdDOER5c0t6Mzh2TUhramZNcGZCcGczalkzN3dXZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "NO1.38",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-06T19:52:47.257304+00:00",
-    "publish_at": "2026-12-07T17:17:00+00:00",
-    "timestamp": "2026-12-07T17:17:00+00:00"
   }
 ]
