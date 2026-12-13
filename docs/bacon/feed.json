@@ -1,5 +1,90 @@
 [
   {
+    "id": "8684eb3f0513",
+    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jQ2FzZzVnR2ZNRlhvNVc1N1F4dk9JcGc2d0VrN0FwVEZNT2xjaEc3ZGdmY1JwTE9YdEpKZXBCazF3RUR2cU1taC02bEZ3OGNDVVlIUGVlYkFwaGhFOFg3SWpHN3pzWWhHV19KRlNoOVJ4blJ4dGd3?oc=5\nAUTOMATONは「世界滅亡が予言された1999年、人はなぜ幻想に救いを求めるのか。若者たちの孤独と実存的不安を描くADV『世界滅亡共有幻想マミヤ』を今こそ遊んでみよう」と報じた。\n「第一に、人は当たったときには気に留め、外れたときには決して気に留めない。」\n『随筆集』第35篇「予言について」",
+    "original": "First, that men mark when they hit, and never mark when they miss …",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 8,
+    "source": "Google News 風評・噂",
+    "source_title": "世界滅亡が予言された1999年、人はなぜ幻想に救いを求めるのか。若者たちの孤独と実存的不安を描くADV『世界滅亡共有幻想マミヤ』を今こそ遊んでみよう - AUTOMATON",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jQ2FzZzVnR2ZNRlhvNVc1N1F4dk9JcGc2d0VrN0FwVEZNT2xjaEc3ZGdmY1JwTE9YdEpKZXBCazF3RUR2cU1taC02bEZ3OGNDVVlIUGVlYkFwaGhFOFg3SWpHN3pzWWhHV19KRlNoOVJ4blJ4dGd3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "specus",
+      "tribus"
+    ],
+    "quote_id": "E35a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T09:42:50.607501+00:00",
+    "publish_at": "2026-12-14T08:17:00+00:00",
+    "timestamp": "2026-12-14T08:17:00+00:00"
+  },
+  {
+    "id": "2c9019283c1d",
+    "text": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JdVVJcEQySklhZ2w3cEJ2WWlHM2dFaGZCQ3dkVGVtck4tRjlUcEJBNEUtaUxCME5IMGpwNkZtN3h3VDh3VWJYWQ?oc=5\n陰謀論や追放騒動、編集合戦といったウィキペディアの独自文化を扱った新書が刊行された。\n「舞台のための作り話は、歴史に基づく真の話よりも整って優美であり、人が望むとおりのものになっている。」\n『ノヴム・オルガヌム』第1巻 アフォリズム62",
+    "original": "… ut narrationes fictae ad scenam narrationibus ex historia veris concinniores sint et elegantiores, et quales quis magis vellet.",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 8,
+    "source": "Google News 偽情報・言説",
+    "source_title": "陰謀論、追放騒動、編集合戦──ウィキペディアの知られざる独自文化に迫る新書が刊行 - KAI-YOU",
+    "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JdVVJcEQySklhZ2w3cEJ2WWlHM2dFaGZCQ3dkVGVtck4tRjlUcEJBNEUtaUxCME5IMGpwNkZtN3h3VDh3VWJYWQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio"
+    ],
+    "quote_id": "NO1.62",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T09:27:30.637978+00:00",
+    "publish_at": "2026-12-14T05:17:00+00:00",
+    "timestamp": "2026-12-14T05:17:00+00:00"
+  },
+  {
+    "id": "2319c4ee3cc3",
+    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xdzhHR0NtQk9lZ19rekRYZU5JRXpQakhLakZxMVVqYXYxSFkweTNqaktqb1dHSnpzQkxfdU1qdmo3c05LTTVNQkRqaWpYQkxheHp5SThBSUR6WUhoV3lNaC1iWEZsMmV4R2pUOUJ0MDh5OTZJSmtZ?oc=5\n日本ファクトチェックセンター (JFC)は「JR馬喰町事件をめぐる偽情報/JFC記事・動画や関連記事」と報じた。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
+    "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "JR馬喰町事件をめぐる偽情報/JFC記事・動画や関連記事 - 日本ファクトチェックセンター (JFC)",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xdzhHR0NtQk9lZ19rekRYZU5JRXpQakhLakZxMVVqYXYxSFkweTNqaktqb1dHSnpzQkxfdU1qdmo3c05LTTVNQkRqaWpYQkxheHp5SThBSUR6WUhoV3lNaC1iWEZsMmV4R2pUOUJ0MDh5OTZJSmtZ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "E1b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T08:58:34.808608+00:00",
+    "publish_at": "2026-12-14T02:17:00+00:00",
+    "timestamp": "2026-12-14T02:17:00+00:00"
+  },
+  {
+    "id": "30a1f4d7372d",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zSzcwb2VqdHVTSU5iekt5RDc3NlZ5c0gxTHJPWl9lN1p4UGJUcDJ2TWI3dmxpNzhzWVVzQlczc1RYeHNVNUQ1bGh0WFdJQ1lac0tOS0xUQzk4WHAzeFpncnRIOTQwMnJOS2VKWW5QTk9vN0cyY2c?oc=5\n日米共同世論調査で、日本のＡＩ開発に対する態度は推進であり、米国のそれは規制であると示された。\n「真理は、移ろいやすいある時代の幸運にではなく、永遠なる自然と経験の光に求められねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム56",
+    "original": "… veritas autem non a felicitate temporis alicujus, quae res varia est; sed a lumine naturae et experientiae, quod aeternum est, petenda est.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 17,
+    "source": "Google News 生成AIの論争",
+    "source_title": "ＡＩ開発 態度対照的 日本「推進」 米国は「規制」…日米共同世論調査 - 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zSzcwb2VqdHVTSU5iekt5RDc3NlZ5c0gxTHJPWl9lN1p4UGJUcDJ2TWI3dmxpNzhzWVVzQlczc1RYeHNVNUQ1bGh0WFdJQ1lac0tOS0xUQzk4WHAzeFpncnRIOTQwMnJOS2VKWW5QTk9vN0cyY2c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "NO1.56b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T08:39:42.552283+00:00",
+    "publish_at": "2026-12-13T23:17:00+00:00",
+    "timestamp": "2026-12-13T23:17:00+00:00"
+  },
+  {
     "id": "13b3f8c460a5",
     "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xTUpkYnpyeHlHcExaVzYtVXBUXy1uTVBtSFpBUGlSeVpqM2R0RVJULXU1bDBhSHNuYlpHZlllYlVfSUVSeV8wa3ZZUDdJekpNZVhTem1WdDFyc2hOa0RnYWhiNlNMSGxyWGR6RDhjSHRvT0ZlOXc?oc=5\n産経ニュースは「『トランプ氏移民政策は犯罪的』民主党に回帰するヒスパニック有権者の『裏切られた思い』 国際情勢分析」と報じた。\n「政治の事柄においては、よい方への変化でさえ、混乱を招くゆえに疑われる。政治は論証にではなく、権威と同意と評判と意見とに拠って立つからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム90",
     "original": "Verum in rebus civilibus mutatio etiam in melius suspecta est ob perturbationem; cum civilia authoritate, consensu, fama, et opinione, non demonstratione, nitantur.",
@@ -704,89 +789,5 @@
     "generated_at": "2026-12-09T01:00:40.378199+00:00",
     "publish_at": "2026-12-09T17:17:00+00:00",
     "timestamp": "2026-12-09T17:17:00+00:00"
-  },
-  {
-    "id": "b926be878bcd",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UX04zZUhoNTZvcTBGZnl4dmVlNEVnRWwtczJOeU0tSE1kay1BdzVCZUJqWXJIMHg5cjlmN3FYc2RvQ0RINFVVZlpia2F2V0lxOTl6MzdaNUJhX0hhTy1ESEtyMHdmUzNyS3kzMF9uVXczNGJ0ODdvdFlobGdWaE0?oc=5\n毎日新聞は「『気持ち悪い』『不自然』 炎上しない生成AI画像を作るには」と報じた。\n「言葉はまさしく知性に暴力を加え、すべてをかき乱し、人々を空しく果てしない論争と作り話へと導く。」\n『ノヴム・オルガヌム』第1巻 アフォリズム43",
-    "original": "Sed verba plane vim faciunt intellectui, et omnia turbant; et homines ad inanes et innumeras controversias et commenta deducunt.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News AI・研究政策",
-    "source_title": "「気持ち悪い」「不自然」 炎上しない生成AI画像を作るには（毎日新聞） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UX04zZUhoNTZvcTBGZnl4dmVlNEVnRWwtczJOeU0tSE1kay1BdzVCZUJqWXJIMHg5cjlmN3FYc2RvQ0RINFVVZlpia2F2V0lxOTl6MzdaNUJhX0hhTy1ESEtyMHdmUzNyS3kzMF9uVXczNGJ0ODdvdFlobGdWaE0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "NO1.43b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T00:46:37.335708+00:00",
-    "publish_at": "2026-12-09T14:17:00+00:00",
-    "timestamp": "2026-12-09T14:17:00+00:00"
-  },
-  {
-    "id": "2ef714a93b87",
-    "text": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Mc3hLaFlpeC10QWlnMkEyVjVkV0g1NWc2ZFl3eVNGOGFWanc1MGh1S1hBMjVCVmt6LXFOVVJ6bGhrSmV1Y2c?oc=5\nNNAアジアは「〔泡沫無限〕取り付け騒ぎに備えよ！ＡＩ 偽情報に警戒」と報じた。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
-    "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "〔泡沫無限〕取り付け騒ぎに備えよ！ＡＩ 偽情報に警戒 - NNAアジア",
-    "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Mc3hLaFlpeC10QWlnMkEyVjVkV0g1NWc2ZFl3eVNGOGFWanc1MGh1S1hBMjVCVmt6LXFOVVJ6bGhrSmV1Y2c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "E1b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T13:33:46.251264+00:00",
-    "publish_at": "2026-12-09T11:17:00+00:00",
-    "timestamp": "2026-12-09T11:17:00+00:00"
-  },
-  {
-    "id": "b162b7c537c7",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZbnRGQkI1X3lzZjBPeDJNdmc1WFpVZi0yZUQ4WVBRZmQwelhlZlFBUDNUVG11NjVZQ1J1UGdzdDhaalk3VE5VaDdmU0FvdTY0bUNDWnNnZFltdw?oc=5\n専門家が進化するディープフェイクを見抜く鍵が『不自然さ』から『出来の良さ』へと移ったと解説した。\n「彼らは野心と気取りをもってそれを示し、仮面をかぶせたように形を整えて人々の前に出す。あたかもあらゆる点で完全で、完成に至っているかのように。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
-    "original": "Illi enim ea ambitione et affectatione eas proponunt, atque in eum modum efformatas ac veluti personatas in hominum conspectum producunt, ac si illae omni ex parte perfectae essent et ad exitum perductae.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 14,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "進化するディープフェイク、見抜く鍵は「不自然さ」から「出来の良さ」へ 専門家が解説 - Forbes JAPAN",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZbnRGQkI1X3lzZjBPeDJNdmc1WFpVZi0yZUQ4WVBRZmQwelhlZlFBUDNUVG11NjVZQ1J1UGdzdDhaalk3VE5VaDdmU0FvdTY0bUNDWnNnZFltdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "theatri"
-    ],
-    "quote_id": "NO1.86a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T13:23:51.565982+00:00",
-    "publish_at": "2026-12-09T08:17:00+00:00",
-    "timestamp": "2026-12-09T08:17:00+00:00"
-  },
-  {
-    "id": "96ae4e8bafb8",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mNU9odlZ5UzJmZ3lnOGswTGZUMldUcEM0VTFqVk8yWkUyX0hZUHFvbmJqU3p3bVBLaE9iOG9wS3d1TGdHUktTYmxqV2UwRmNBZk52N0VDMDJndw?oc=5\n\"外国人窃盗\"の偽情報が拡散しており、SNSで過去の動画が流用されているという。\n「人間の知性は、一挙に、しかも突然に心を打ち、入り込んでくるものによって最も動かされる。想像力はそうしたものによって満たされ、膨らまされるのが常である。」\n『ノヴム・オルガヌム』第1巻 アフォリズム47",
-    "original": "Intellectus humanus illis, quae simul et subito mentem ferire et subire possunt, maxime movetur; a quibus phantasia impleri et inflari consuevit …",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "「外国人窃盗」の偽情報が拡散 ＳＮＳで、過去の動画流用 - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mNU9odlZ5UzJmZ3lnOGswTGZUMldUcEM0VTFqVk8yWkUyX0hZUHFvbmJqU3p3bVBLaE9iOG9wS3d1TGdHUktTYmxqV2UwRmNBZk52N0VDMDJndw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "NO1.47",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T13:18:45.228942+00:00",
-    "publish_at": "2026-12-09T05:17:00+00:00",
-    "timestamp": "2026-12-09T05:17:00+00:00"
   }
 ]
