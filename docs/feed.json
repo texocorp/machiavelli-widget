@@ -1,5 +1,66 @@
 [
   {
+    "id": "2e6f29c972e6",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByb2d5SE1vOWg5RjUwVTlEX3pRWmZ2ejFTNmhnaDNEdHo0TTduVEx1cWNHaUp6UmN1SkpscFlidVJhZENqYjF1ZnBEemdkR3Y5M09BMnMtSlVEVkVSdnM3ZEMxVFNickhPYnNQQjZHTFpYVzVHQjliU01xQXB0UE0?oc=5\nドイツでは戦後初の極右州政権発足を受け、全土でその抗議を示すデモが行われているという。\n「民衆は、偽りの善の見かけに欺かれて、しばしば自らの破滅を望む。大きな希望と威勢のよい約束は、たやすく民衆を動かす。」\n『リウィウス論 I.53』",
+    "theme": "alleanze_dipendenza",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "ドイツ全土で極右に抗議するデモ 戦後初の極右州政権発足受け（ＡＦＰ＝時事） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByb2d5SE1vOWg5RjUwVTlEX3pRWmZ2ejFTNmhnaDNEdHo0TTduVEx1cWNHaUp6UmN1SkpscFlidVJhZENqYjF1ZnBEemdkR3Y5M09BMnMtSlVEVkVSdnM3ZEMxVFNickhPYnNQQjZHTFpYVzVHQjliU01xQXB0UE0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "popolo_principe",
+      "consiglio"
+    ],
+    "quote_id": "D1.53",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T19:01:04.784350+00:00",
+    "publish_at": "2026-12-13T21:17:00+00:00",
+    "timestamp": "2026-12-13T21:17:00+00:00"
+  },
+  {
+    "id": "590fced8191b",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtTlBHVGhBVDJJQkk5LWZVc2d0SjdKNkUxN3JKNGljdjFnMGM3M0xwZFFsVjRzTko3dm1YejZXVTNHb3pnVkVBVEw4Q2s5TWtTTHlwVWR3b05mMk03VVhwRzUzbTBuX0RFOHVMM3pYUnk4Zkp2X3dpTktOZmFuR2s?oc=5\n北朝鮮が北海道への長射程ミサイル配備に反発し、自衛隊の配備先を重要標的とした。\n「敵が是が非でも決戦を挑んでくるとき、指揮官はそれを避けることはできぬ。」\n『リウィウス論 III.10』",
+    "theme": "guerra",
+    "score": 11,
+    "source": "Google News 検索 安全保障",
+    "source_title": "北朝鮮、北海道への長射程ミサイル配備に反発…自衛隊の配備先を「重要標的に」（KOREA WAVE） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtTlBHVGhBVDJJQkk5LWZVc2d0SjdKNkUxN3JKNGljdjFnMGM3M0xwZFFsVjRzTko3dm1YejZXVTNHb3pnVkVBVEw4Q2s5TWtTTHlwVWR3b05mMk03VVhwRzUzbTBuX0RFOHVMM3pYUnk4Zkp2X3dpTktOZmFuR2s?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D3.10",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T18:14:51.170348+00:00",
+    "publish_at": "2026-12-13T18:17:00+00:00",
+    "timestamp": "2026-12-13T18:17:00+00:00"
+  },
+  {
+    "id": "cdc35ab2086e",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CR3hmd1Z0Y2o3Vm9WMUFUTGxpb2ZSd1BmcThqQXU3aG93ZGVRdUxsbVNfeEF4RDFyRUdtaDVFNFJjdGo0bVR0QTVQRGpvZVI3M0Y5TENFb2F0ZTkwdlp3Rk13?oc=5\nトランプ氏は電話を通じてゼレンスキー氏に対し、モスクワを訪れてプーチン氏と直接交渉するよう促したという。\n「衆愚は常に、見かけと結果にのみ捕らわれる。」\n『君主論 cap.XVIII』",
+    "theme": "inganno_simulazione",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ氏、ゼレンスキー氏に電話で「モスクワを訪れプーチン氏と直接交渉を」…ロシア寄り姿勢鮮明 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CR3hmd1Z0Y2o3Vm9WMUFUTGxpb2ZSd1BmcThqQXU3aG93ZGVRdUxsbVNfeEF4RDFyRUdtaDVFNFJjdGo0bVR0QTVQRGpvZVI3M0Y5TENFb2F0ZTkwdlp3Rk13?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "PP2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T18:06:38.355971+00:00",
+    "publish_at": "2026-12-13T18:06:38.355971+00:00",
+    "timestamp": "2026-12-13T18:06:38.355971+00:00"
+  },
+  {
     "id": "a2f5c43f2a14",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41OGdsWk9oSmJtZk9fWXhPLUtGVjJqcTRTbzN6VWNSUzlkaEFEMU1HWkdTSWJKaWxsel9FZUI5Tl9JRllCVHBtVEtCRTViZGxNTVVhZURXOVZzb3NhUGRB?oc=5\n北朝鮮は北海道を核ミサイルの標的に示唆しており、日本の長射程ミサイル配備に対して反発しているという。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
     "theme": "guerra",
@@ -561,83 +622,5 @@
     "generated_at": "2026-12-09T06:29:22.023878+00:00",
     "publish_at": "2026-12-10T00:17:00+00:00",
     "timestamp": "2026-12-10T00:17:00+00:00"
-  },
-  {
-    "id": "daf047060ba8",
-    "text": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss\nエイラティ投資と安全保障パートナーシップにより、UAEはアフリカにおける役割を拡大させ、同盟を再編するとともに国家主権に関する疑問を提起した。\n「自前の軍備を持たぬ君主国に安全はない。それどころか、すべてを運命に委ねることになる。」\n『君主論 cap.XIII』",
-    "theme": "alleanze_dipendenza",
-    "score": 10,
-    "source": "Al Jazeera",
-    "source_title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
-    "source_title_ja": "ポート、金、電力：UAE のアフリカにおける拡大する役割の内側",
-    "source_url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "economia"
-    ],
-    "quote_id": "P13a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T06:19:59.588873+00:00",
-    "publish_at": "2026-12-09T21:17:00+00:00",
-    "timestamp": "2026-12-09T21:17:00+00:00"
-  },
-  {
-    "id": "a11500e85ba4",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTm12bjNyYmJETEFNdkJSX21lRkdvNGhDNDhZaWdQbC0zQlJXbjFRbDNBWTNseTdxQjRtT2RLUXUtNk9XX0xSMEtKOEdrZzVLQzI4ZUdlOWpkNVg1dXhqVjFwQkRXZnBhczllR2dyRUY3WkhCRkxxWG9Kby1laV96OUhtQUZVWm8x?oc=5\nウクライナは遅いプロペラ型ドローンで速いジェット型を撃墜するヘッドオン迎撃に成功したという。\n「賢明な指揮官は、味方の兵には戦わざるを得ぬ必要を課し、敵の兵からはそれを取り除くべきである。」\n『リウィウス論 III.12』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナがドローンのヘッドオン迎撃に成功、遅いプロペラ型で速いジェット型を撃墜可能にする技術（JSF） - エキスパート - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTm12bjNyYmJETEFNdkJSX21lRkdvNGhDNDhZaWdQbC0zQlJXbjFRbDNBWTNseTdxQjRtT2RLUXUtNk9XX0xSMEtKOEdrZzVLQzI4ZUdlOWpkNVg1dXhqVjFwQkRXZnBhczllR2dyRUY3WkhCRkxxWG9Kby1laV96OUhtQUZVWm8x?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D3.12",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T05:47:23.163171+00:00",
-    "publish_at": "2026-12-09T18:17:00+00:00",
-    "timestamp": "2026-12-09T18:17:00+00:00"
-  },
-  {
-    "id": "9e9fdfaa433e",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PeDJlZG1Sc0FOckJkRHFaOW53R3NKUlF4bE5qZGdubmNNcnBsT3hhU0xPek1DeWJTMmFGeVVnVVBQdDVfT2RXNmFsZFRXR2VPSG1ydXgyVHpTX1NzUEZz?oc=5\n中国海警局の船4隻が沖縄の尖閣諸島沖で日本の領海に侵入した。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "沖縄 中国海警局の船4隻が尖閣諸島沖で日本の領海に侵入 - NHKニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PeDJlZG1Sc0FOckJkRHFaOW53R3NKUlF4bE5qZGdubmNNcnBsT3hhU0xPek1DeWJTMmFGeVVnVVBQdDVfT2RXNmFsZFRXR2VPSG1ydXgyVHpTX1NzUEZz?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "P03c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T21:00:53.833266+00:00",
-    "publish_at": "2026-12-09T15:17:00+00:00",
-    "timestamp": "2026-12-09T15:17:00+00:00"
-  },
-  {
-    "id": "256534710ead",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wQmpFVW9XWFRla2dabEMxMDhPbzVERDFxcVNGYmNRSVhKSXVhUVd5NWRieXN3eFFOMUkwaXIyMy1OVF9vNktzRWgxT0JwVWY0eFVBVTB0SWQ3WnJGbDJtWl9RRDdRMGN2dV9OR1Zn?oc=5\nイラン革命防衛隊は無許可航路の航行を行い、ホルムズ海峡でタンカーが爆発・炎上したという。\n「祖国は、恥辱をもってであれ栄光をもってであれ守らねばならぬ。いかなる仕方であれ、守られればそれでよい。」\n『リウィウス論 III.41』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 国際(World)",
-    "source_title": "ホルムズ海峡でタンカー3隻爆発・炎上、無許可航路航行とイラン革命防衛隊｜Infoseekニュース - Infoseek",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wQmpFVW9XWFRla2dabEMxMDhPbzVERDFxcVNGYmNRSVhKSXVhUVd5NWRieXN3eFFOMUkwaXIyMy1OVF9vNktzRWgxT0JwVWY0eFVBVTB0SWQ3WnJGbDJtWl9RRDdRMGN2dV9OR1Zn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia"
-    ],
-    "quote_id": "NE1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T20:46:36.917807+00:00",
-    "publish_at": "2026-12-09T12:17:00+00:00",
-    "timestamp": "2026-12-09T12:17:00+00:00"
   }
 ]
