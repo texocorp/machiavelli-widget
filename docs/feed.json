@@ -1,5 +1,68 @@
 [
   {
+    "id": "a2f5c43f2a14",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41OGdsWk9oSmJtZk9fWXhPLUtGVjJqcTRTbzN6VWNSUzlkaEFEMU1HWkdTSWJKaWxsel9FZUI5Tl9JRllCVHBtVEtCRTViZGxNTVVhZURXOVZzb3NhUGRB?oc=5\n北朝鮮は北海道を核ミサイルの標的に示唆しており、日本の長射程ミサイル配備に対して反発しているという。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
+    "theme": "guerra",
+    "score": 11,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "「北海道を核ミサイルの標的に」北朝鮮が示唆…日本の長射程ミサイル配備に反発 - 千葉テレビ放送株式会社",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41OGdsWk9oSmJtZk9fWXhPLUtGVjJqcTRTbzN6VWNSUzlkaEFEMU1HWkdTSWJKaWxsel9FZUI5Tl9JRllCVHBtVEtCRTViZGxNTVVhZURXOVZzb3NhUGRB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore"
+    ],
+    "quote_id": "D1.46",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T03:26:39.058690+00:00",
+    "publish_at": "2026-12-13T09:17:00+00:00",
+    "timestamp": "2026-12-13T09:17:00+00:00"
+  },
+  {
+    "id": "775a7387ae74",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTkpJMllZMC1jQUtyU3VmR2NrUjZkYmkxb0FIUmNfTm5KQ0pUa29DdWk1OUVJdTFrTF9zUUdXTVI3aXpfVkhTcU9nR01Ia29jZmxKQndNUVhtaG5ZdlVwOE9jN1Z4cENZSGlmaVhEZm9PNU93OW16QXlzN1FYRFZiUXpUQmZtc21U?oc=5\n北朝鮮は北海道を核ミサイルの標的とすることにし、日本に対する威嚇行動を行っているという。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "「北海道を核ミサイルの標的に」北朝鮮が日本を威嚇…ロシアの主張を側面支援（金賢） - エキスパート - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTkpJMllZMC1jQUtyU3VmR2NrUjZkYmkxb0FIUmNfTm5KQ0pUa29DdWk1OUVJdTFrTF9zUUdXTVI3aXpfVkhTcU9nR01Ia29jZmxKQndNUVhtaG5ZdlVwOE9jN1Z4cENZSGlmaVhEZm9PNU93OW16QXlzN1FYRFZiUXpUQmZtc21U?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "ID2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T03:12:35.786894+00:00",
+    "publish_at": "2026-12-13T06:17:00+00:00",
+    "timestamp": "2026-12-13T06:17:00+00:00"
+  },
+  {
+    "id": "50d69ab37304",
+    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14V1FKWkhsMUpkby1MWGh6TmN5cDZhT281WG01dnh6VWhSWmpMQS1FMDc2NUZFU0ZULWV2ZnRzVHU1SlAwUFpvWUxES2JBXzFqMXRuUmJn?oc=5\n米国の米軍の海外撤退示唆は、日本の安全保障を左右する同盟の非対称性を浮き彫りにしているという。\n「国家も君主も、自らが窮地に陥る時まで、人々に恩恵を施すのを先延ばしにしてはならぬ。」\n『リウィウス論 I.32』",
+    "theme": "alleanze_dipendenza",
+    "score": 21,
+    "source": "Google News 検索 安全保障",
+    "source_title": "米軍の海外撤退示唆と日本への防衛費増額要求、日米の報道の温度差が映し出す同盟のもう一つの非対称性 日本の安全保障を左右する米国の国内政治と軍事資源の配分、対日政策だけでは見えない同盟の構造(1/7) - JBpress",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14V1FKWkhsMUpkby1MWGh6TmN5cDZhT281WG01dnh6VWhSWmpMQS1FMDc2NUZFU0ZULWV2ZnRzVHU1SlAwUFpvWUxES2JBXzFqMXRuUmJn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "popolo_principe",
+      "economia",
+      "armi_proprie"
+    ],
+    "quote_id": "D1.32",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T02:53:24.585673+00:00",
+    "publish_at": "2026-12-13T03:17:00+00:00",
+    "timestamp": "2026-12-13T03:17:00+00:00"
+  },
+  {
     "id": "4f9bd1a5b7de",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hR0k4d0RvcUZJSk5GTjR6Z0ROOTJ3amJxeFYwV3F6TkU4d2FkV3lLWmhLQTVIYTYzd3JnbHllbURBRldhODZrWkFMSDNPNWxJNlh6R1A5dEE3bEJwWDVv?oc=5\n日本は安全保障環境を現実的に捉え、防衛費のあり方について米国防総省当局者が語ったという。\n「新旧を問わず、あらゆる国家の主たる土台は、良き法と良き軍備である。」\n『君主論 cap.XII』",
     "theme": "armi_proprie",
@@ -576,130 +639,5 @@
     "generated_at": "2026-12-08T20:46:36.917807+00:00",
     "publish_at": "2026-12-09T12:17:00+00:00",
     "timestamp": "2026-12-09T12:17:00+00:00"
-  },
-  {
-    "id": "52ebfddc28b6",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nLWhrZ3VRSHNBS0lEVnJEMUpQa1pNQy1keURFX0JFYzdUdW9jaU9aUGJPOUFNRzluZERQQ2VvOWZsWUxpMjBLdTRQVmNZTUxpYUUxRHFMMUg0QkRqR1VvWDdBcXJWcDhTNXo0SGlCTnBkZEJtZDJKRmhxZUdjM1k?oc=5\nベッセント長官が対イラン制裁の強化を警告し、攻撃に対しては壊滅的な報復を行うと述べた。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
-    "theme": "guerra",
-    "score": 25,
-    "source": "Google News 国際(World)",
-    "source_title": "ベッセント長官、対イラン制裁の強化警告-攻撃なら「壊滅的な報復」（TBS CROSS DIG with Bloomberg） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nLWhrZ3VRSHNBS0lEVnJEMUpQa1pNQy1keURFX0JFYzdUdW9jaU9aUGJPOUFNRzluZERQQ2VvOWZsWUxpMjBLdTRQVmNZTUxpYUUxRHFMMUg0QkRqR1VvWDdBcXJWcDhTNXo0SGlCTnBkZEJtZDJKRmhxZUdjM1k?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "alleanze_dipendenza",
-      "economia",
-      "consiglio",
-      "necessita"
-    ],
-    "quote_id": "ID2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T20:26:04.879907+00:00",
-    "publish_at": "2026-12-09T09:17:00+00:00",
-    "timestamp": "2026-12-09T09:17:00+00:00"
-  },
-  {
-    "id": "6cebbf13fb66",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CVGN3amVPVkVfX1ZGdUhtQlJCX05abFVlRHZzNk52NTBhUHhHcjVXY1poS3cyaGJreGdQOVRVRzVCZTM4YjNtZFZ1UktFVFVGMVBVeW11UGNuUV9MemY1Y2k0T3dIMlAxNGt6dnhUazBkbE5IU1E?oc=5\n中国は独自の主張を示しつつ尖閣周辺で4日間連続して日本領海に侵入し、日本漁船に接近した。\n「必要とする者にとって戦は正しく、武器のほかに望みなき者にとって武器は神聖である。」\n『君主論 cap.XXVI』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "中国船が領海侵入 尖閣周辺で4日連続 独自の主張をしながら日本漁船に接近 - 産経ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CVGN3amVPVkVfX1ZGdUhtQlJCX05abFVlRHZzNk52NTBhUHhHcjVXY1poS3cyaGJreGdQOVRVRzVCZTM4YjNtZFZ1UktFVFVGMVBVeW11UGNuUV9MemY1Y2k0T3dIMlAxNGt6dnhUazBkbE5IU1E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "P26",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T09:10:15.671135+00:00",
-    "publish_at": "2026-12-09T06:17:00+00:00",
-    "timestamp": "2026-12-09T06:17:00+00:00"
-  },
-  {
-    "id": "54a11cd02a47",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15Zi1LeEhRQUcyeGY5c1laNV9CVm0tRnhWaWFjSllqOW02eW1KS1YxRTVUQVF3djk2bDdoTGl4dHRtUWRtLXdFZDNKRTA3eU9fbjB4YUJRb0F1VUdwMEVN?oc=5\n中国海警局の船2隻が沖縄の尖閣諸島沖で日本領海に再び侵入した。\n「秩序が整わず、ローマ人の力量に倣わぬ国家にとって、領土の獲得は栄達ではなく破滅のもととなる。」\n『リウィウス論 II.19』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "中国海警局の船2隻 沖縄 尖閣諸島沖で日本領海に再び侵入 - NHKニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15Zi1LeEhRQUcyeGY5c1laNV9CVm0tRnhWaWFjSllqOW02eW1KS1YxRTVUQVF3djk2bDdoTGl4dHRtUWRtLXdFZDNKRTA3eU9fbjB4YUJRb0F1VUdwMEVN?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D2.19",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T08:42:20.498154+00:00",
-    "publish_at": "2026-12-09T03:17:00+00:00",
-    "timestamp": "2026-12-09T03:17:00+00:00"
-  },
-  {
-    "id": "5f53aaae7335",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OVkI2M0FYXzhtdU8yekduTHlmcUtXUXAyWE9rc2xPTW1Za1MwVVlQUXh4SDRqRW1BUXYxb1dUWUozajMzMVBTVHRUeXhSbEItVWVTVmNwRTdnQnhjSS1XQVNUeldib3UtQjRIOUpObmdMU0F3V3dvLU1RcFFZOVU?oc=5\nプーチンはここにきて戦争拡大の行方を示唆し、容易に停戦に応じないスタンスを崩さないという。\n「敵が是が非でも決戦を挑んでくるとき、指揮官はそれを避けることはできぬ。」\n『リウィウス論 III.10』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ここにきて戦争拡大が懸念されるロシア・ウクライナ戦争の行方を舛添要一氏が解説「スターリンの手法を引き継ぐプーチンは容易に停戦には応じない」（NEWSポストセブン） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OVkI2M0FYXzhtdU8yekduTHlmcUtXUXAyWE9rc2xPTW1Za1MwVVlQUXh4SDRqRW1BUXYxb1dUWUozajMzMVBTVHRUeXhSbEItVWVTVmNwRTdnQnhjSS1XQVNUeldib3UtQjRIOUpObmdMU0F3V3dvLU1RcFFZOVU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D3.10",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T08:13:48.072318+00:00",
-    "publish_at": "2026-12-09T00:17:00+00:00",
-    "timestamp": "2026-12-09T00:17:00+00:00"
-  },
-  {
-    "id": "674e5d637a9d",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DVTQ0WTdnT3pFWmp1ZXdhX1I2QURKRDVGaTNPbXNuMTBNak5fZ3NZRERyTFBfMVJMUHJqXzZ0aS11WkZXeUFNaWZhVWVtLTg?oc=5\n朝鮮中央テレビは、日本人に知られざる金正恩の中国滞在記を全解説し、その内容を伝えたという。\n「人は懐柔するか、さもなくば抹殺するかのどちらかでなければならぬ。軽い危害には報復できても、重い危害には報復できぬからである。」\n『君主論 cap.III』",
-    "theme": "paura_amore",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "朝鮮中央テレビが伝えた「日本人が知らない金正恩の中国滞在記」全解説 - 現代ビジネス",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DVTQ0WTdnT3pFWmp1ZXdhX1I2QURKRDVGaTNPbXNuMTBNak5fZ3NZRERyTFBfMVJMUHJqXzZ0aS11WkZXeUFNaWZhVWVtLTg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "paura_amore",
-      "inganno_simulazione",
-      "economia"
-    ],
-    "quote_id": "P03a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T07:48:10.911941+00:00",
-    "publish_at": "2026-12-08T21:17:00+00:00",
-    "timestamp": "2026-12-08T21:17:00+00:00"
-  },
-  {
-    "id": "d2c00ebdef25",
-    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQzJZMzV4X2NXMG1LclotMXRJV1J0a1paQ0xkNm41MGIxeFpJbG15VG14UDVvVExsMWhTdVJ1ZlN6ZkJCX29NeW1SR3RfQ1hRc3duVGdMTFFSWmVDNVgtVlIyNlpzbFRWSHoxS3dSV1RuSG1hLWpKQnZJUWY2X05TNk43NWg5NmFxRjNIOA?oc=5\n米副大統領はイランへの大規模攻撃に消極姿勢を示しており、CIA長官も原油歳入が月内に枯渇すると述べているという。\n「敵は剣よりも飢えによって打ち負かす方がよい。剣による勝利には、力量よりも運命の働きがはるかに大きいからである。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 15,
-    "source": "Google News 国際(World)",
-    "source_title": "米副大統領、イラン大規模攻撃に消極姿勢 CIA長官「原油歳入が月内に枯渇」 - 産経ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQzJZMzV4X2NXMG1LclotMXRJV1J0a1paQ0xkNm41MGIxeFpJbG15VG14UDVvVExsMWhTdVJ1ZlN6ZkJCX29NeW1SR3RfQ1hRc3duVGdMTFFSWmVDNVgtVlIyNlpzbFRWSHoxS3dSV1RuSG1hLWpKQnZJUWY2X05TNk43NWg5NmFxRjNIOA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "economia",
-      "consiglio"
-    ],
-    "quote_id": "AG2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T07:42:44.283204+00:00",
-    "publish_at": "2026-12-08T18:17:00+00:00",
-    "timestamp": "2026-12-08T18:17:00+00:00"
   }
 ]
