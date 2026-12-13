@@ -1,5 +1,80 @@
 [
   {
+    "id": "91f996b6e114",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dVhJZ09MbmpLVlFPWUNIR210YklWODdWOVBYam83ZjROcENWMVpFdHVEcFQ5ajlOMWl0UUpkaXI1WG9RSlIwYmZRLTBaV18wRnEtRWVWdGtuRHoyX2FtMG5yOUotdEFIazFvaW1NYlFWaXBOTFNNN3FrTGxReEE?oc=5\nNASAの探査機が捉えた太陽圏の新しい構造は、太陽風が生み出す渦で形作られているのかという。\n「知りたいという欲望ほど、自然な欲望はない。」\n『エセー III.13「経験について」』",
+    "theme": "presomption",
+    "score": 2,
+    "source": "Google News 科学",
+    "source_title": "NASA探査機「IMAP」が捉えた太陽圏の新構造 太陽風が生み出す渦で形作られている？（sorae 宇宙へのポータルサイト） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dVhJZ09MbmpLVlFPWUNIR210YklWODdWOVBYam83ZjROcENWMVpFdHVEcFQ5ajlOMWl0UUpkaXI1WG9RSlIwYmZRLTBaV18wRnEtRWVWdGtuRHoyX2FtMG5yOUotdEFIazFvaW1NYlFWaXBOTFNNN3FrTGxReEE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "presomption"
+    ],
+    "quote_id": "III.13h",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T08:53:15.162462+00:00",
+    "publish_at": "2026-12-14T07:17:00+00:00",
+    "timestamp": "2026-12-14T07:17:00+00:00"
+  },
+  {
+    "id": "e2de047b168d",
+    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JSXZWOVRLb3Y2R01TODhDdGtSNUxJanJRb3lTTDhfVkxEYnk4MFh0Sk8wRGJUU21FR1RtNHZKeUFvUEJZd1NoOE9YNA?oc=5\nエヌビディアが去り、AIの勢力図を覆す推論5大銘柄が登場したという。\n「そこから何を学ぶべきか。二つの説のどちらが正しいかに心を煩わすには及ばぬ、ということではないか。千年後に第三の説が現れて、先の二つを覆さぬと誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
+    "theme": "presomption",
+    "score": 4,
+    "source": "Google News 検索 学説・未知",
+    "source_title": "エヌビディア・コーポレーション（NVIDIA）が去り…AIの勢力図を覆す推論5大銘柄が登場 - 매일경제",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JSXZWOVRLb3Y2R01TODhDdGtSNUxJanJRb3lTTDhfVkxEYnk4MFh0Sk8wRGJUU21FR1RtNHZKeUFvUEJZd1NoOE9YNA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "presomption"
+    ],
+    "quote_id": "II.12f",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T08:47:58.111387+00:00",
+    "publish_at": "2026-12-14T04:17:00+00:00",
+    "timestamp": "2026-12-14T04:17:00+00:00"
+  },
+  {
+    "id": "5dcc6ce48e92",
+    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tV25yUnJnNlhTQ1IwTV9nem5JX1RzNjVqblBMQ2YydFNhaGRRMllTTFJXNXFYbnhScTd1REZCRzFpRFBiTkRuVXVMNkVpMFZtdDNmWGpvQTFnUEU?oc=5\n経営者向け美容医療ビジネスが成長する中、見た目の若さは経営に影響するのかという点が論点になっているという。\n「医者は病気を支配下に置くだけでは満足せず、健康までも病気にしてしまう。いつ何時も、人が自分たちの権威から逃れられぬようにするためである。」\n『エセー II.37「子が父に似ることについて」』",
+    "theme": "lois",
+    "score": 6,
+    "source": "Google News 検索 医療",
+    "source_title": "「見た目の若さ」は経営に影響するのか…経営者向け美容医療ビジネスの成長と規制の論点 - ビジネスジャーナル",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tV25yUnJnNlhTQ1IwTV9nem5JX1RzNjVqblBMQ2YydFNhaGRRMllTTFJXNXFYbnhScTd1REZCRzFpRFBiTkRuVXVMNkVpMFZtdDNmWGpvQTFnUEU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "medecine",
+      "profit"
+    ],
+    "quote_id": "II.37",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T08:43:08.047480+00:00",
+    "publish_at": "2026-12-14T01:17:00+00:00",
+    "timestamp": "2026-12-14T01:17:00+00:00"
+  },
+  {
+    "id": "979390c1710d",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GZmpvTi1sSUc2ekdvUE9ETTFibGlYWjU1Q3U4SFhCU2EtTE93aG1DSE9pZGQxcDBDNDlKN2poNUZKQmVGZTNNTHNWdjN5SFpxZjNaSlRnM3RzdHkta3gyTk5fVUNCZTg?oc=5\n川崎市で差別に投票しないという集会が開かれ、選挙へのヘイトに対抗する条例が制定されたという。\n「法はしばしば愚か者によって作られる。さらにしばしば、平等を憎むあまり公正を欠く人々によって作られる。」\n『エセー III.13「経験について」』",
+    "theme": "lois",
+    "score": 6,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "選挙ヘイトに対抗を 川崎市罰則条例制定７年で集会 時代の正体 差別に投票しない - カナロコ",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GZmpvTi1sSUc2ekdvUE9ETTFibGlYWjU1Q3U4SFhCU2EtTE93aG1DSE9pZGQxcDBDNDlKN2poNUZKQmVGZTNNTHNWdjN5SFpxZjNaSlRnM3RzdHkta3gyTk5fVUNCZTg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "autrui"
+    ],
+    "quote_id": "III.13b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-13T08:38:26.769461+00:00",
+    "publish_at": "2026-12-13T22:17:00+00:00",
+    "timestamp": "2026-12-13T22:17:00+00:00"
+  },
+  {
     "id": "991be3451984",
     "text": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQM09jNVNVUEVGbnlTWFRvMVEzbnQxdkp1ZTdZaUlfZ2MyVTgwSWpoV3ZUcExlb193cjFmZVlXV01SaW5vMFVBVW4wcTIzT0ZsS1N3aWZRcU9Hb2w4ZmRza3BSMDdnWTFBVUVhZHpvVDJFSldxb2pvbi1FaHlUdDhzOVYzeDd4Uzh0RElhMk9uSGlQSnpoWU85eW5mWlE5X3FJeUVkWmNNT3VFUlY4TkJSOWd6d0wydWpyajhlbkU5Tm4xbEtKV2dWbnlaQ2ZaLUdqZ1duNXhTdjdIRDJKb2ZPWHdCX19YTlc3QVh2RDlZR2o5Ym9KbjQtY19KWGJDRm1XazNyTFQ3bjZXNE1SX1Qxa3otTWlMOTZOay1wVkpGbU5QMGVHQlE5VE1yLXdEM2tTTDFIZXMzV1VaQlB1cUlETmNWV0tfblltSHF4eWcyQU4yZkNCck9BZA?oc=5\n『ポリティカルパン』の矢野聖人が、忖度のないフリーランス記者役になった。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
     "theme": "inconstance",
@@ -629,81 +704,5 @@
     "generated_at": "2026-12-09T00:18:34.955066+00:00",
     "publish_at": "2026-12-09T16:17:00+00:00",
     "timestamp": "2026-12-09T16:17:00+00:00"
-  },
-  {
-    "id": "a8ceb6c164a9",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYzI1RElpRTJhaE00a0U0dUdjODlEaGpqNmV3b21wcy1zZVpjdnZuRFJXb0JLc3Q0SndKemh0b25fSnlQUjdQdXBwNlhlekVfTmZCTDZnRjNzZk1DSDZNQUpielp3d3M?oc=5\n捜査が『経済安保』という大義名分によってゆがめられ、冤罪事件が起きたという。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "「経済安保」という大義名分がゆがめた捜査 大川原化工機冤罪の教訓 - 朝日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYzI1RElpRTJhaE00a0U0dUdjODlEaGpqNmV3b21wcy1zZVpjdnZuRFJXb0JLc3Q0SndKemh0b25fSnlQUjdQdXBwNlhlekVfTmZCTDZnRjNzZk1DSDZNQUpielp3d3M?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "III.11a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T13:40:13.304921+00:00",
-    "publish_at": "2026-12-09T13:17:00+00:00",
-    "timestamp": "2026-12-09T13:17:00+00:00"
-  },
-  {
-    "id": "9003be842fc1",
-    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wSVhuNzRXODh5dkwwbHBXd3l6T0ZwRERvN1FUNkhFQVA4X1VUZzEwdVVDM2JzaGhkRnNBdzJNMUpINHgtT0RKZjZ4Sl9rMHJBb1NPQQ?oc=5\n大阪・海遊館にはラッコグッズが続々と並び、中には全国的に珍しいアイテムもあるという。\n「物事の大きさよりも、その目新しさのほうが、我々をその原因の探究へと駆り立てる。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
-    "theme": "lois",
-    "score": 5,
-    "source": "Google News 国内",
-    "source_title": "大阪・海遊館に「ラッコ」グッズ続々…「全国的に珍しい」アイテムも - Lmaga.jp",
-    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wSVhuNzRXODh5dkwwbHBXd3l6T0ZwRERvN1FUNkhFQVA4X1VUZzEwdVVDM2JzaGhkRnNBdzJNMUpINHgtT0RKZjZ4Sl9rMHJBb1NPQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "medecine",
-      "autrui"
-    ],
-    "quote_id": "I.27b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T13:36:47.575616+00:00",
-    "publish_at": "2026-12-09T10:17:00+00:00",
-    "timestamp": "2026-12-09T10:17:00+00:00"
-  },
-  {
-    "id": "5e30e79c3608",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOYXBRbV9nRHU4bm9SdENtOEJRcWpGVDU0bUZMQWI2dFJLZ2JWNTVSX2VWZkpjSjQtcXlYYkNtQ2ZfejVRTENnbTZldml1SVRzNWRBSWZVZllNY19YM19ud2t4VXVZUVlfSy13MmxCdWctMmNNSGlJaFBjdlpTeXM?oc=5\n奥田交番襲撃事件で、一審の無期懲役から一転、死刑判決が下された理由について差し戻し審が行われたという。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
-    "theme": "lois",
-    "score": 8,
-    "source": "Google News 検索 世相",
-    "source_title": "奥田交番襲撃の差し戻し審 一審の無期懲役から一転、死刑判決が下された理由（富山テレビ） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOYXBRbV9nRHU4bm9SdENtOEJRcWpGVDU0bUZMQWI2dFJLZ2JWNTVSX2VWZkpjSjQtcXlYYkNtQ2ZfejVRTENnbTZldml1SVRzNWRBSWZVZllNY19YM19ud2t4VXVZUVlfSy13MmxCdWctMmNNSGlJaFBjdlpTeXM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "inconstance"
-    ],
-    "quote_id": "II.11b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T13:29:34.699212+00:00",
-    "publish_at": "2026-12-09T07:17:00+00:00",
-    "timestamp": "2026-12-09T07:17:00+00:00"
-  },
-  {
-    "id": "23f2e352de6c",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZUlxX1N4aWV0OHd0cXlmZDg4d0NXcU1aa1dyMG1pUW9HaGtuVnIwUUlFZUpBVzhFUEVOQkI0OHpjX1pZWUZlOTNEdk15b193UEpJSjNsV19ZSnctNUc1YVoxV2NzQXJW?oc=5\n神戸の6歳児虐待死事件で主犯の叔父が懲役30年求刑され、『もはや拷問』と言われた。\n「死んだ人間を食うより、生きた人間を食うほうがよほど野蛮だと私は思う。」\n『エセー I.31「人食い人種について」』",
-    "theme": "cruaute",
-    "score": 8,
-    "source": "Google News 国内",
-    "source_title": "「もはや拷問」 神戸6歳児虐待死、主犯の叔父に懲役30年求刑 - 毎日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZUlxX1N4aWV0OHd0cXlmZDg4d0NXcU1aa1dyMG1pUW9HaGtuVnIwUUlFZUpBVzhFUEVOQkI0OHpjX1pZWUZlOTNEdk15b193UEpJSjNsV19ZSnctNUc1YVoxV2NzQXJW?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "lois"
-    ],
-    "quote_id": "I.31c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-08T13:18:31.633212+00:00",
-    "publish_at": "2026-12-09T04:17:00+00:00",
-    "timestamp": "2026-12-09T04:17:00+00:00"
   }
 ]
