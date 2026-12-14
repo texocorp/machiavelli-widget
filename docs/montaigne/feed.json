@@ -1,5 +1,111 @@
 [
   {
+    "id": "42d99b889b31",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sVTJ6X3E2cWY4WHJlLXczTGIycFIxZjRUeEY4UzY3N2xzc09Sc2gyMThlUTY1Y0gzWjNWQ3p5dW81dHVGd3QwM1IyeHh5Tld6X0lNMXNwNWpqaWpIdExj?oc=5\n山梨県の県立高校入試で、再来年度から出願手続きなどの手続きをオンライン化するという。\n「我々のフランスには、世界のほかの国々を全部合わせたより多くの法がある。」\n『エセー III.13「経験について」』",
+    "theme": "savoir",
+    "score": 0,
+    "source": "Google News 検索 教育",
+    "source_title": "県立高校入試 再来年度から出願手続きなどオンライン化 山梨 - NHKニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sVTJ6X3E2cWY4WHJlLXczTGIycFIxZjRUeEY4UzY3N2xzc09Sc2gyMThlUTY1Y0gzWjNWQ3p5dW81dHVGd3QwM1IyeHh5Tld6X0lNMXNwNWpqaWpIdExj?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "III.13e",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T01:40:47.238742+00:00",
+    "publish_at": "2026-12-15T01:17:00+00:00",
+    "timestamp": "2026-12-15T01:17:00+00:00"
+  },
+  {
+    "id": "0fcdcc466737",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZG9ncmgxa2hKQkkxQTF2STkyX2FIR2ZlMy0zUElGTHJ2T09NSTJTWEZhb29wbjNLWFlfUmlYX24tbV9FZklZSGNaX0lCOE1ZVFNWNkNPUk9aZVN6SWxzanNCaVM4VWllVTYtbG9YNjV3eXBmU2lPcnVPbFJQSjJnMGd2REtvRVJxeGdncGp3?oc=5\nGACKTが魔女に会ったことでネットがざわつき、『恐るべし』『翻弄される様子が目に浮かぶ』と言われているという。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
+    "theme": "lois",
+    "score": 0,
+    "source": "Google News 検索 裁き",
+    "source_title": "GACKT「魔女に会った」 衝撃の“取り調べ”にネットざわつく「恐るべし！」「翻弄される様子が目に浮かぶ」 (ENCOUNT) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZG9ncmgxa2hKQkkxQTF2STkyX2FIR2ZlMy0zUElGTHJ2T09NSTJTWEZhb29wbjNLWFlfUmlYX24tbV9FZklZSGNaX0lCOE1ZVFNWNkNPUk9aZVN6SWxzanNCaVM4VWllVTYtbG9YNjV3eXBmU2lPcnVPbFJQSjJnMGd2REtvRVJxeGdncGp3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "opinion"
+    ],
+    "quote_id": "II.5",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T01:37:09.059796+00:00",
+    "publish_at": "2026-12-14T22:17:00+00:00",
+    "timestamp": "2026-12-14T22:17:00+00:00"
+  },
+  {
+    "id": "2d09b8f24582",
+    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EOFhjMGVCTnhPZG5oeF9yLW1ERGlvVjUxWHA0dTllWnBEbGo0dHpxZ2xkUW9DTGpKUGgwOXA4S3Vqd3lhaXdKdGoyY3VDbFJoS2c?oc=5\n欧州で排外主義伸長し国を揺るがす中、極右勢力に追い風が吹いているという。\n「私はすべての人間を同胞と思い、フランス人を抱擁するようにポーランド人をも抱擁する。国民としての絆を、普遍的で共通の絆より後に置くのだ。」\n『エセー III.9「むなしさについて」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "排外主義伸長、国揺るがす 欧州極右勢力に追い風も - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EOFhjMGVCTnhPZG5oeF9yLW1ERGlvVjUxWHA0dTllWnBEbGo0dHpxZ2xkUW9DTGpKUGgwOXA4S3Vqd3lhaXdKdGoyY3VDbFJoS2c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "III.9b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T01:25:51.866020+00:00",
+    "publish_at": "2026-12-14T19:17:00+00:00",
+    "timestamp": "2026-12-14T19:17:00+00:00"
+  },
+  {
+    "id": "3e3e2dc9eebc",
+    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXcTRZWm8yenpuc2c5UmI5eWlBMDgtWG00TWxoOWJ2TVd1SUNsWUJkOERXWVY4SG5MZVpKSkZnVlg2Vk1EM2l2OXVuQmh5RC02dlZlMm5Ld3BvT2Vval9ST2xJMDJsdw?oc=5\n９４歳の三浦雄一郎さんが仲間と冒険共有しながら札幌の手稲山に登り、目標は氷河での滑走という。\n「世界は探究の学校にすぎない。的を射止めた者ではなく、最も見事な走りを見せた者が勝つのだ。」\n『エセー III.8「談論の術について」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 国内",
+    "source_title": "三浦雄一郎さん９４歳の挑戦、誕生日祝い杖つき札幌・手稲山登山…仲間と「冒険共有」し目標は氷河滑走 - 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXcTRZWm8yenpuc2c5UmI5eWlBMDgtWG00TWxoOWJ2TVd1SUNsWUJkOERXWVY4SG5MZVpKSkZnVlg2Vk1EM2l2OXVuQmh5RC02dlZlMm5Ld3BvT2Vval9ST2xJMDJsdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "III.8c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T01:22:12.587598+00:00",
+    "publish_at": "2026-12-14T16:17:00+00:00",
+    "timestamp": "2026-12-14T16:17:00+00:00"
+  },
+  {
+    "id": "6688f74750d0",
+    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaXlfUXhLeWN5MUVGeGd6MWw2VDJUQ2ZWa2pmYjBIU1pwTEZGb0M2Q1VtOWl2b0pjQURORTdOYk85VWJ5di1KcmlrUnlaZHpjdG9WTW5FZzF4Wmh5eG56Qi1DM3lTU3B5SElOTFYyLWJqQQ?oc=5\n現場の隊員は、自衛官死亡事件の訓練をいじめのようだといい、頭に袋や拷問模した訓練と述べるという。\n「死んだ人間を食うより、生きた人間を食うほうがよほど野蛮だと私は思う。」\n『エセー I.31「人食い人種について」』",
+    "theme": "cruaute",
+    "score": 6,
+    "source": "Google News 検索 教育",
+    "source_title": "現場に居合わせた隊員「いじめのようだった。頭に袋、拷問模した訓練」 自衛官死亡 - テレ朝NEWS",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaXlfUXhLeWN5MUVGeGd6MWw2VDJUQ2ZWa2pmYjBIU1pwTEZGb0M2Q1VtOWl2b0pjQURORTdOYk85VWJ5di1KcmlrUnlaZHpjdG9WTW5FZzF4Wmh5eG56Qi1DM3lTU3B5SElOTFYyLWJqQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "mort"
+    ],
+    "quote_id": "I.31c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T01:07:14.760215+00:00",
+    "publish_at": "2026-12-14T13:17:00+00:00",
+    "timestamp": "2026-12-14T13:17:00+00:00"
+  },
+  {
+    "id": "259ae6dda925",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zekgzUmRBOVo5TDNIQ0duSVZNeGZuMU9tMTRqV0planoyaDkwdTNtVUR0a2QwUlBPQXJTNE1Pb0VIR3lFRnBLeUlJM0EzdGZmbzNLRFBpWEFVeGVwZlFnSDVFVHR3Skls?oc=5\n死刑を求められた被告が『ボス』とされた事件は、まるで『ワンピース』と正反対で、司法のリアルという。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
+    "theme": "lois",
+    "score": 12,
+    "source": "Google News 国内",
+    "source_title": "裁判Plus 司法のリアル：まるで「ワンピース」と正反対 死刑求刑で「ボス」とされた被告 - 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zekgzUmRBOVo5TDNIQ0duSVZNeGZuMU9tMTRqV0planoyaDkwdTNtVUR0a2QwUlBPQXJTNE1Pb0VIR3lFRnBLeUlJM0EzdGZmbzNLRFBpWEFVeGVwZlFnSDVFVHR3Skls?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "II.11b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T01:00:13.529733+00:00",
+    "publish_at": "2026-12-14T10:17:00+00:00",
+    "timestamp": "2026-12-14T10:17:00+00:00"
+  },
+  {
     "id": "91f996b6e114",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dVhJZ09MbmpLVlFPWUNIR210YklWODdWOVBYam83ZjROcENWMVpFdHVEcFQ5ajlOMWl0UUpkaXI1WG9RSlIwYmZRLTBaV18wRnEtRWVWdGtuRHoyX2FtMG5yOUotdEFIazFvaW1NYlFWaXBOTFNNN3FrTGxReEE?oc=5\nNASAの探査機が捉えた太陽圏の新しい構造は、太陽風が生み出す渦で形作られているのかという。\n「知りたいという欲望ほど、自然な欲望はない。」\n『エセー III.13「経験について」』",
     "theme": "presomption",
@@ -591,118 +697,5 @@
     "generated_at": "2026-12-09T12:10:29.335689+00:00",
     "publish_at": "2026-12-10T10:17:00+00:00",
     "timestamp": "2026-12-10T10:17:00+00:00"
-  },
-  {
-    "id": "98991dc6bb7e",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IX1IzT0tNbjRnM2d1bTVackJWbGtqb2hNRUJSc1FWRWQ5LXV3cXh0emo2RWxETEh1Z293RXl0Y3I4YTZZbUVONnpuRlRETGc0bFI2bkJVWEFwUkJacEJFbjRn?oc=5\n秋田で始動したエイジテックは、医療人材不足や健康寿命延伸といった多様な課題を逆手に事業化するという。\n「あなたの生のたえまない営みは、死を築くことにほかならない。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "秋田で始動「エイジテック」 医療人材不足・健康寿命延伸…多様な課題逆手に事業化 - 秋田魁新報電子版",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IX1IzT0tNbjRnM2d1bTVackJWbGtqb2hNRUJSc1FWRWQ5LXV3cXh0emo2RWxETEh1Z293RXl0Y3I4YTZZbUVONnpuRlRETGc0bFI2bkJVWEFwUkJacEJFbjRn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine"
-    ],
-    "quote_id": "I.20c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T11:55:52.532823+00:00",
-    "publish_at": "2026-12-10T07:17:00+00:00",
-    "timestamp": "2026-12-10T07:17:00+00:00"
-  },
-  {
-    "id": "275064da07b7",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zLTkxTGxRXzRUQ0tad3Rsc1VJNDg3aTlScmYwRVBMRkx6ekltdndTcWt0akZnVmRSSHFKX1JXdHh1eWRodUl6cmdyMWJNaDFTWEdjbnB4c1VhYmp1ZHhXa2hhdw?oc=5\n小中学校で教職員の長時間労働などの課題があり、津山市総合教育会議で意見交換を行ったという。\n「人は自分を賃貸しする。その能力は自分のためではなく、仕える相手のためにある。」\n『エセー III.10「自分の意志を節約することについて」』",
-    "theme": "savoir",
-    "score": 8,
-    "source": "Google News 検索 職場",
-    "source_title": "教職員の長時間労働など 小中学校の課題巡り意見交換 津山市総合教育会議 - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zLTkxTGxRXzRUQ0tad3Rsc1VJNDg3aTlScmYwRVBMRkx6ekltdndTcWt0akZnVmRSSHFKX1JXdHh1eWRodUl6cmdyMWJNaDFTWEdjbnB4c1VhYmp1ZHhXa2hhdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "soi"
-    ],
-    "quote_id": "III.10c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T11:35:45.319851+00:00",
-    "publish_at": "2026-12-10T04:17:00+00:00",
-    "timestamp": "2026-12-10T04:17:00+00:00"
-  },
-  {
-    "id": "d210dde0fc6f",
-    "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kejN1UXh4Rkk1UE1CQVVBOEJFSTBEbzlxN2drWnBrd0Mydy03cDJGM3BpNVl1YUpPQlBfWm1ieEpTSXRoNVlTcmxVT2VjaXNDTkNiUnVaQjZaaWpmeVh4MHdNSThRRmZlTDd5T2gtREQ?oc=5\n上田市で理学療法士だった指導員が、高齢者の運転について『リハビリ』『終活』という選択肢を提案したという。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 8,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "高齢者の運転「リハビリ」「終活」という選択肢 理学療法士だった上田市の指導員の提案 - 信濃毎日新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kejN1UXh4Rkk1UE1CQVVBOEJFSTBEbzlxN2drWnBrd0Mydy03cDJGM3BpNVl1YUpPQlBfWm1ieEpTSXRoNVlTcmxVT2VjaXNDTkNiUnVaQjZaaWpmeVh4MHdNSThRRmZlTDd5T2gtREQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "soi"
-    ],
-    "quote_id": "I.20d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T11:30:58.665631+00:00",
-    "publish_at": "2026-12-10T01:17:00+00:00",
-    "timestamp": "2026-12-10T01:17:00+00:00"
-  },
-  {
-    "id": "db7475491cd4",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YT1Z2YVZvWnktSHBpVjVGSFFaaFdzWHo4QkZqcWxfdXl4c0VpQVUwSThNc2F2S01JbzdVQTNEdFRXSWNoRm9KczBwVmViS1VDcGN5cFktTUFGMFV4cFpPYVFOLUd3M19rRHRpTGpia2NXM3V3cmc?oc=5\n社説は不登校による子供の孤立を放置するなと訴えているという。\n「奇跡とは、自然の在り方によるのではなく、自然についての我々の無知によるものである。慣れは、我々の判断の目を眠らせる。」\n『エセー I.23「慣習について」』",
-    "theme": "soi",
-    "score": 4,
-    "source": "Google News 国内",
-    "source_title": "＜主張＞不登校 子供の孤立を放置するな 社説 - 産経ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YT1Z2YVZvWnktSHBpVjVGSFFaaFdzWHo4QkZqcWxfdXl4c0VpQVUwSThNc2F2S01JbzdVQTNEdFRXSWNoRm9KczBwVmViS1VDcGN5cFktTUFGMFV4cFpPYVFOLUd3M19rRHRpTGpia2NXM3V3cmc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "I.23d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T00:27:09.059560+00:00",
-    "publish_at": "2026-12-09T22:17:00+00:00",
-    "timestamp": "2026-12-09T22:17:00+00:00"
-  },
-  {
-    "id": "4093465e0d74",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnOVJUU2NxVGdQRnpXT2JvQy0wV1ZLdXAwQmJsY1RaeEZuRmNNRXlnQ2FwQkQ4SlczWWhlSFpweExuVjVNRXVHSnRiZUpvc0oyQWZkMlJwWnJ1U3RXV0REWGNqWlF2b1pzZjBQb0FRa3pDdlZTc3kyRUNWb0Vwbm8?oc=5\n入試が変われば教育が変わるという考えから、内田洋行と電気通信大学は次世代CBTの共同研究講座を開設した。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
-    "theme": "savoir",
-    "score": 8,
-    "source": "Google News 検索 教育",
-    "source_title": "入試が変われば教育が変わる、内田洋行と電気通信大学が次世代CBTの共同研究講座を開設（こどもとIT） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnOVJUU2NxVGdQRnpXT2JvQy0wV1ZLdXAwQmJsY1RaeEZuRmNNRXlnQ2FwQkQ4SlczWWhlSFpweExuVjVNRXVHSnRiZUpvc0oyQWZkMlJwWnJ1U3RXV0REWGNqWlF2b1pzZjBQb0FRa3pDdlZTc3kyRUNWb0Vwbm8?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "I.26a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T00:22:11.638432+00:00",
-    "publish_at": "2026-12-09T19:17:00+00:00",
-    "timestamp": "2026-12-09T19:17:00+00:00"
-  },
-  {
-    "id": "8f1c6adbb63a",
-    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXb0U2Tk5MMTJYX25uRzZKY1dMZllWZzhZcFJwMzhfeVFJR0ZHSGpRekhCNDlGMzhtdEh2OGpMekRYZkxISGNyWjNreDFmV3pOMGdVcXdjNVRoV3F3VEE?oc=5\n冤罪被害者救う改正を訴え、再審無罪となった前川さんらがデモを行っているという。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
-    "theme": "lois",
-    "score": 8,
-    "source": "Google News 検索 裁き",
-    "source_title": "「冤罪被害者救う改正を」訴え 再審無罪の前川さんらデモ - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXb0U2Tk5MMTJYX25uRzZKY1dMZllWZzhZcFJwMzhfeVFJR0ZHSGpRekhCNDlGMzhtdEh2OGpMekRYZkxISGNyWjNreDFmV3pOMGdVcXdjNVRoV3F3VEE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "nouveaute",
-      "peur"
-    ],
-    "quote_id": "II.5",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T00:18:34.955066+00:00",
-    "publish_at": "2026-12-09T16:17:00+00:00",
-    "timestamp": "2026-12-09T16:17:00+00:00"
   }
 ]
