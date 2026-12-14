@@ -1,5 +1,111 @@
 [
   {
+    "id": "1482a0e09c35",
+    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ieFVGWklVVU9iRUotZkZHZk9TVVd1MlFZbUs5Q1FOOWFlOVdIa2Zybkw2RDVISWtCUFJvNG1HeWtjcXJ4N2FKd1Z1aEF4dEQtelJWQVlMcWo5dGlBTjhXcQ?oc=5\n東京新聞は「『導入が強引』と猛反発…韓国『AI教科書』が教育資料に格下げ 揺れる子どものAI活用」と報じた。\n「古いものの上に新しいものを継ぎ足し、接ぎ木しても、学問の大きな進展は空しく待たれるだけである。根底からの建て直しがなされねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム31",
+    "original": "Frustra magnum expectatur augmentum in scientiis ex superinductione et insitione novorum super vetera; sed instauratio facienda est ab imis fundamentis …",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 8,
+    "source": "Google News 生成AIの論争",
+    "source_title": "「導入が強引」と猛反発…韓国「AI教科書」が教育資料に格下げ 揺れる子どものAI活用 - 東京新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ieFVGWklVVU9iRUotZkZHZk9TVVd1MlFZbUs5Q1FOOWFlOVdIa2Zybkw2RDVISWtCUFJvNG1HeWtjcXJ4N2FKd1Z1aEF4dEQtelJWQVlMcWo5dGlBTjhXcQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "studium",
+      "novitas"
+    ],
+    "quote_id": "NO1.31",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T01:43:57.253179+00:00",
+    "publish_at": "2026-12-14T23:17:00+00:00",
+    "timestamp": "2026-12-14T23:17:00+00:00"
+  },
+  {
+    "id": "721967580f76",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1dwUjA0c0x5U1RnWHNwanUxLTYtUG1oSmZTemx6MjB3MldUbFhTMVpJZGxEaUlXMHVSTndKSnhXcG1VQkJTTUVKMzN0aG1VU3Z6dThiWkFGZ3VmSzh5c29RamdiWUdmTFZUMUQ5d0g1NDRGUmlUWFlZcHpGcWNVQmlOMmJpMXNvN0gxUVhR?oc=5\nラーメン二郎府中店はSNS上で高圧的な対応が招いた炎上騒動に巻き込まれ、謝罪に追い込まれたという。\n「厳格さは恐れを生むが、粗暴さは憎しみを生む。」\n『随筆集』第11篇「高い地位について」",
+    "original": "Severity breedeth fear, but roughness breedeth hate.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 8,
+    "source": "Google News 撤回・謝罪・誤認",
+    "source_title": "ラーメン二郎府中店はなぜ謝罪に追い込まれたのか？ SNSでの高圧的な対応が招いた炎上騒動 #エキスパートトピ - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1dwUjA0c0x5U1RnWHNwanUxLTYtUG1oSmZTemx6MjB3MldUbFhTMVpJZGxEaUlXMHVSTndKSnhXcG1VQkJTTUVKMzN0aG1VU3Z6dThiWkFGZ3VmSzh5c29RamdiWUdmTFZUMUQ5d0g1NDRGUmlUWFlZcHpGcWNVQmlOMmJpMXNvN0gxUVhR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E11c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T01:38:46.118897+00:00",
+    "publish_at": "2026-12-14T20:17:00+00:00",
+    "timestamp": "2026-12-14T20:17:00+00:00"
+  },
+  {
+    "id": "feb89acc3d6d",
+    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aa05haWM4TlBxV2tnVDlKU25YRmkzVTl0TS1kM25KQ0F6c2JueDBlcGM3dnh0OW5ORFZXSzFhSk1UMHNCNkJuTXlZcC1DMHpsX0JROEI5Y2hYUVVp?oc=5\nnoteは「二度の熊本地震が問いかけるもの（下）～災害報道に求められる三つの転換｜ジャーナリズム研究会」と報じた。\n「そうした進歩は大多数の人々の理解を超えており、世俗の意見の風にたやすく吹き倒され、かき消されてしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム91",
+    "original": "Sunt enim illi supra captum maximae partis hominum, et ab opinionum vulgarium ventis facile obruuntur et extinguuntur.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 8,
+    "source": "Google News 偽情報・言説",
+    "source_title": "二度の熊本地震が問いかけるもの（下）～災害報道に求められる三つの転換｜ジャーナリズム研究会 - note",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aa05haWM4TlBxV2tnVDlKU25YRmkzVTl0TS1kM25KQ0F6c2JueDBlcGM3dnh0OW5ORFZXSzFhSk1UMHNCNkJuTXlZcC1DMHpsX0JROEI5Y2hYUVVp?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "studium"
+    ],
+    "quote_id": "NO1.91",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T01:25:28.596972+00:00",
+    "publish_at": "2026-12-14T17:17:00+00:00",
+    "timestamp": "2026-12-14T17:17:00+00:00"
+  },
+  {
+    "id": "ffdade65a4bf",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXJYNG5ZYWpHQzNOWXlINXhkbUxTNmRkSVByNDVnMEpZYzZjWVF1aHJPbV8wTjJQYjJnWGR5RnBEZ2kyRHJxV1VLX0xHYzE1c09fUkZKbGNrRGxiVnJJQmJXNDl6cTJPLWtrMTlhd280U0tVYjFWaGZSUkNzSE5VbjhSRkR1RzV6Y3NjZWZn?oc=5\n陰謀論や追放騒動、編集合戦といった独自文化があるインターネット百科事典『Wikipedia』について新書が刊行されたという。\n「思考の中の疑惑は、鳥の中の蝙蝠のようなもので、いつも薄明かりの中を飛ぶ。」\n『随筆集』第31篇「疑惑について」",
+    "original": "Suspicions amongst thoughts, are like bats amongst birds, they ever fly by twilight.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 8,
+    "source": "Google News 偽情報・言説",
+    "source_title": "陰謀論、追放騒動、編集合戦──インターネット百科事典「Wikipedia」の知られざる独自文化に迫る新書が刊行、著者はベテランウィキペディアン (KAI-YOU) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXJYNG5ZYWpHQzNOWXlINXhkbUxTNmRkSVByNDVnMEpZYzZjWVF1aHJPbV8wTjJQYjJnWGR5RnBEZ2kyRHJxV1VLX0xHYzE1c09fUkZKbGNrRGxiVnJJQmJXNDl6cTJPLWtrMTlhd280U0tVYjFWaGZSUkNzSE5VbjhSRkR1RzV6Y3NjZWZn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E31a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T01:19:51.625452+00:00",
+    "publish_at": "2026-12-14T14:17:00+00:00",
+    "timestamp": "2026-12-14T14:17:00+00:00"
+  },
+  {
+    "id": "af3279e03221",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UjhPZ0hpeXRWZ3RHdGc2OXpabzlRWlQ2SW8yTWRLQ2s2Tkl1OXZXMk9TRi1CcXh5NVdxYXZxdVdTVk5FcW1yN19wNzFBZDVJaVpua2lxalE4a2FTTWYzRERITVYyMG9oTGJFTQ?oc=5\n金融庁は、不正発見のために人手への頼みを見直し、AI統括検査官を全面導入する方針を示したという。\n「彼らは野心と気取りをもってそれを示し、仮面をかぶせたように形を整えて人々の前に出す。あたかもあらゆる点で完全で、完成に至っているかのように。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
+    "original": "Illi enim ea ambitione et affectatione eas proponunt, atque in eum modum efformatas ac veluti personatas in hominum conspectum producunt, ac si illae omni ex parte perfectae essent et ad exitum perductae.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News テクノロジー",
+    "source_title": "金融庁、「AI統括検査官」を全面導入へ 不正発見へ人手頼みを見直し - 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UjhPZ0hpeXRWZ3RHdGc2OXpabzlRWlQ2SW8yTWRLQ2s2Tkl1OXZXMk9TRi1CcXh5NVdxYXZxdVdTVk5FcW1yN19wNzFBZDVJaVpua2lxalE4a2FTTWYzRERITVYyMG9oTGJFTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "NO1.86a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T01:00:51.169972+00:00",
+    "publish_at": "2026-12-14T11:17:00+00:00",
+    "timestamp": "2026-12-14T11:17:00+00:00"
+  },
+  {
     "id": "8684eb3f0513",
     "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jQ2FzZzVnR2ZNRlhvNVc1N1F4dk9JcGc2d0VrN0FwVEZNT2xjaEc3ZGdmY1JwTE9YdEpKZXBCazF3RUR2cU1taC02bEZ3OGNDVVlIUGVlYkFwaGhFOFg3SWpHN3pzWWhHV19KRlNoOVJ4blJ4dGd3?oc=5\nAUTOMATONは「世界滅亡が予言された1999年、人はなぜ幻想に救いを求めるのか。若者たちの孤独と実存的不安を描くADV『世界滅亡共有幻想マミヤ』を今こそ遊んでみよう」と報じた。\n「第一に、人は当たったときには気に留め、外れたときには決して気に留めない。」\n『随筆集』第35篇「予言について」",
     "original": "First, that men mark when they hit, and never mark when they miss …",
@@ -684,110 +790,5 @@
     "generated_at": "2026-12-09T13:14:15.425031+00:00",
     "publish_at": "2026-12-10T08:17:00+00:00",
     "timestamp": "2026-12-10T08:17:00+00:00"
-  },
-  {
-    "id": "e04ea1a8b100",
-    "text": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0lCQVQ0SlFOMEN0LVc0cFg1NE8zZmNlMjY3VEtxWl9fZHJ6dlh3TFRIS2Q4MEVtaWJoR0pKaS11cHBweF9rNTFrOGVMTV9qVEQ0cm93QVNRajNzSTYyZGlTcHk3R1c5aG5nSHl5STMySGFNUV93RjNQOUFkSWRPWHBzVnlqclBzWXZYTVFWc09GamZ2VjRLcHZ6SnJMSU1wQ3lUQnRRaW5fNGI5Q0kyREVCbw?oc=5\n디지털투데이は「YouTube、顔のディープフェイク検知を一般ユーザーに拡大」と報じた。\n「古いものの上に新しいものを継ぎ足し、接ぎ木しても、学問の大きな進展は空しく待たれるだけである。根底からの建て直しがなされねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム31",
-    "original": "Frustra magnum expectatur augmentum in scientiis ex superinductione et insitione novorum super vetera; sed instauratio facienda est ab imis fundamentis …",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "YouTube、顔のディープフェイク検知を一般ユーザーに拡大 - 디지털투데이",
-    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0lCQVQ0SlFOMEN0LVc0cFg1NE8zZmNlMjY3VEtxWl9fZHJ6dlh3TFRIS2Q4MEVtaWJoR0pKaS11cHBweF9rNTFrOGVMTV9qVEQ0cm93QVNRajNzSTYyZGlTcHk3R1c5aG5nSHl5STMySGFNUV93RjNQOUFkSWRPWHBzVnlqclBzWXZYTVFWc09GamZ2VjRLcHZ6SnJMSU1wQ3lUQnRRaW5fNGI5Q0kyREVCbw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio"
-    ],
-    "quote_id": "NO1.31",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T13:09:02.681109+00:00",
-    "publish_at": "2026-12-10T05:17:00+00:00",
-    "timestamp": "2026-12-10T05:17:00+00:00"
-  },
-  {
-    "id": "f3c37474a420",
-    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YcUo4alpEM3FQSFV2Tk5ZMWpodXBLOGVjLXpNZHJneFUzYnVCWlZUUWQ1U0NTcjBxVXNHdnpXdzdrS0VaQnF6QzUzVkV1VUFB?oc=5\n規制庁が中部電力浜岡原発のデータ改ざん問題を『最も深刻なレベル』と評価し、不正評価の方針を示したという。\n「一つの不正な判決は、多くの悪い実例よりも大きな害をなす。悪い実例は流れを汚すだけだが、不正な判決は泉そのものを汚すからである。」\n『随筆集』第56篇「裁判について」",
-    "original": "One foul sentence doth more hurt, than many foul examples. For these do but corrupt the stream, the other corrupteth the fountain.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News テクノロジー",
-    "source_title": "中部電力浜岡原発データ改ざん問題 「最も深刻なレベル」 規制庁が不正評価の方針示す - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YcUo4alpEM3FQSFV2Tk5ZMWpodXBLOGVjLXpNZHJneFUzYnVCWlZUUWQ1U0NTcjBxVXNHdnpXdzdrS0VaQnF6QzUzVkV1VUFB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "experientia",
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "E56b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T13:02:36.064591+00:00",
-    "publish_at": "2026-12-10T02:17:00+00:00",
-    "timestamp": "2026-12-10T02:17:00+00:00"
-  },
-  {
-    "id": "5c02e97cf1ea",
-    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CWndDT1JwaU9XYzNpRWFLU25fYUJKcWFXOE9oNGtXM2tUcmhLR2puQ0NxR1lRMllrUFkybnBzOGRoaUdpSF8xMTBGT3dITmNONDk5azNOZy0wUG1pVG9KY1lCM0Q5ZWlJWHlzUjBMVmdqNUpH?oc=5\nBBSSはSNS誹謗中傷対策・分析クラウドサービス『BODYGUARD』を販売するという。\n「復讐とは一種の野生の正義である。人の本性がそれに走れば走るほど、法はそれを抜き取らねばならない。」\n『随筆集』第4篇「復讐について」",
-    "original": "Revenge is a kind of wild justice; which the more man's nature runs to, the more ought law to weed it out.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "BBSS、SNS誹謗中傷対策・分析クラウドサービス「BODYGUARD」を販売 - 週刊BCN＋",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CWndDT1JwaU9XYzNpRWFLU25fYUJKcWFXOE9oNGtXM2tUcmhLR2puQ0NxR1lRMllrUFkybnBzOGRoaUdpSF8xMTBGT3dITmNONDk5azNOZy0wUG1pVG9KY1lCM0Q5ZWlJWHlzUjBMVmdqNUpH?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "experientia"
-    ],
-    "quote_id": "E4",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T01:15:11.544372+00:00",
-    "publish_at": "2026-12-09T23:17:00+00:00",
-    "timestamp": "2026-12-09T23:17:00+00:00"
-  },
-  {
-    "id": "693982883c1c",
-    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zM1NIMUxzbm1RYTkxUzZCcDh5U3BKcEZ5VlpQbHdlQ25vWnZNYVZfUjNuWnY3dFdQQXFUaGhfUGpBdXJGMEhfX04yZjU0dTRf?oc=5\nSNS上で炎上している小園海斗について、記者がその思いを語った。\n「まことに評判は川のようなもので、軽く膨れたものを浮かべ、重く堅固なものを沈める。」\n『随筆集』第53篇「称賛について」",
-    "original": "Certainly fame is like a river, that beareth up things light and swoln, and drowns things weighty and solid.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "SNSで炎上の小園海斗 記者の思い - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zM1NIMUxzbm1RYTkxUzZCcDh5U3BKcEZ5VlpQbHdlQ25vWnZNYVZfUjNuWnY3dFdQQXFUaGhfUGpBdXJGMEhfX04yZjU0dTRf?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E53",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T01:09:07.452437+00:00",
-    "publish_at": "2026-12-09T20:17:00+00:00",
-    "timestamp": "2026-12-09T20:17:00+00:00"
-  },
-  {
-    "id": "a777507c798d",
-    "text": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRWRwU1U1MnQ0TEhobHdsa2Y1RHFQX3FFSmdxdFVDMnhPZXVJUmVGLXVIWFZlSXVFMTh3SURlOFp3dzhYSkIzSm1mTG9HZXBNYUZEdHdpZXZVakZ1aEhQNzR1NUhVRnJkNENfM3pSRUdFTFdiUThfV0ZEZDZuMlZDdzZNT2d3NEs3QjJn?oc=5\n総務省は熊本地震を受け、インターネット上の偽・誤情報への注意喚起とともにチェック項目を提示したという。\n「思考の中の疑惑は、鳥の中の蝙蝠のようなもので、いつも薄明かりの中を飛ぶ。」\n『随筆集』第31篇「疑惑について」",
-    "original": "Suspicions amongst thoughts, are like bats amongst birds, they ever fly by twilight.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "総務省、熊本地震受け「インターネット上の偽・誤情報」への注意喚起 チェック項目も - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRWRwU1U1MnQ0TEhobHdsa2Y1RHFQX3FFSmdxdFVDMnhPZXVJUmVGLXVIWFZlSXVFMTh3SURlOFp3dzhYSkIzSm1mTG9HZXBNYUZEdHdpZXZVakZ1aEhQNzR1NUhVRnJkNENfM3pSRUdFTFdiUThfV0ZEZDZuMlZDdzZNT2d3NEs3QjJn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "E31a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T01:00:40.378199+00:00",
-    "publish_at": "2026-12-09T17:17:00+00:00",
-    "timestamp": "2026-12-09T17:17:00+00:00"
   }
 ]
