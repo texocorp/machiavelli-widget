@@ -1,5 +1,139 @@
 [
   {
+    "id": "fdfac4a10dc2",
+    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc25wRGpCWWNybGNGdWt5Q00zeElfUHJEeGUxRzVaZ0tIWXJDbk8xQV91LUdObzc1bW1Ub1BrZ3ZWdV9GRDZZQy1jWDFDV3VDR3dZYmN3MVdZN1ZrQ0JSb2M4WUc5Mld0WnNrcHduOEw1Z0djR1FpR1cySnZkZlFrc3Q0YkZmUQ?oc=5\nゼレンスキー氏がロシアの攻撃激化に留意するよう訴え、外交接触をけん制した。\n「敵に読まれたと気づいたなら、策を変えよ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシアの攻撃激化に留意を、ゼレンスキー氏が訴え 外交接触けん制 - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc25wRGpCWWNybGNGdWt5Q00zeElfUHJEeGUxRzVaZ0tIWXJDbk8xQV91LUdObzc1bW1Ub1BrZ3ZWdV9GRDZZQy1jWDFDV3VDR3dZYmN3MVdZN1ZrQ0JSb2M4WUc5Mld0WnNrcHduOEw1Z0djR1FpR1cySnZkZlFrc3Q0YkZmUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "AG9",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T08:54:56.346164+00:00",
+    "publish_at": "2026-12-15T00:17:00+00:00",
+    "timestamp": "2026-12-15T00:17:00+00:00"
+  },
+  {
+    "id": "f7f8fb6d4d4e",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZbWF1OTZmREtZSm9HZHFDcnhQS0o5U0pyeE9RODJ1T2ZTdERwSDEyY1ROVXJqLVZCSE5XTTM2MGNMbUNKMlg0ZUVVTEpRUU56dXBFbHVSeTdFZGRrTlVjYTctQ3JJbjV0ZEJCU3doXzMwSU1TYTIyRTYzdnNVc1k?oc=5\nウクライナが反撃を繰り広げ、ロシアの進撃を鈍化させた一方で、市民生活は空爆により厳しい状況が続いているという。\n「秩序が整わず、ローマ人の力量に倣わぬ国家にとって、領土の獲得は栄達ではなく破滅のもととなる。」\n『リウィウス論 II.19』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ウクライナ、反撃でロシアの進撃鈍化 市民生活は空爆で厳しさ続く（ロイター） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZbWF1OTZmREtZSm9HZHFDcnhQS0o5U0pyeE9RODJ1T2ZTdERwSDEyY1ROVXJqLVZCSE5XTTM2MGNMbUNKMlg0ZUVVTEpRUU56dXBFbHVSeTdFZGRrTlVjYTctQ3JJbjV0ZEJCU3doXzMwSU1TYTIyRTYzdnNVc1k?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D2.19",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T08:50:52.464806+00:00",
+    "publish_at": "2026-12-14T21:17:00+00:00",
+    "timestamp": "2026-12-14T21:17:00+00:00"
+  },
+  {
+    "id": "9e10aacc8377",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPT2xLcVZpbXVtWUxnVEYyZnZ1d3Y3dmdtb2ttVlZfSVROTm8ydFh6NWc5VUxpbFRZX0JFaUc0aTVOMEZsaHVMZ3g4TjBDTzFFamU4Vll0TzgwXzVMYmQ0?oc=5\n小泉防衛相が陸上自衛隊隊員の死亡事件を受け、特別防衛監察の実施を指示する方針を示した。\n「弱い国家は決断において常に曖昧であり、遅い決断は常に有害である。」\n『リウィウス論 II.15』",
+    "theme": "necessita",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "小泉防衛相 陸自隊員死亡事件受け特別防衛監察の実施指示へ | NHKニュース | 防衛省・自衛隊、事件・事故 - NHKニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPT2xLcVZpbXVtWUxnVEYyZnZ1d3Y3dmdtb2ttVlZfSVROTm8ydFh6NWc5VUxpbFRZX0JFaUc0aTVOMEZsaHVMZ3g4TjBDTzFFamU4Vll0TzgwXzVMYmQ0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "D2.15",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T08:36:51.063650+00:00",
+    "publish_at": "2026-12-14T18:17:00+00:00",
+    "timestamp": "2026-12-14T18:17:00+00:00"
+  },
+  {
+    "id": "1d2588f6c3ed",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vcUlOa0VLM2ZHOW9IY2ZlSGM3a3JWMGMwVmVCckRDc3RraEhNNjl2LXNvNUdRNU01SzFCTmgtb3ZWUWp6MHNJTlV2V1Fac2c?oc=5\nウクライナは12月25日のクリスマス停戦を発表したが、緊張が最高潮に達しているという。\n「あらゆる面で善人として振る舞おうとする者は、善人ならざる多くの者の間にあって、滅びるほかない。」\n『君主論 cap.XV』",
+    "theme": "inganno_simulazione",
+    "score": 9,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシアは1月7日、ウクライナは12月25日…クリスマス停戦発表でも緊張が最高潮に達している理由は - 매일경제",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vcUlOa0VLM2ZHOW9IY2ZlSGM3a3JWMGMwVmVCckRDc3RraEhNNjl2LXNvNUdRNU01SzFCTmgtb3ZWUWp6MHNJTlV2V1Fac2c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "inganno_simulazione"
+    ],
+    "quote_id": "P15b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T08:35:23.458329+00:00",
+    "publish_at": "2026-12-14T15:17:00+00:00",
+    "timestamp": "2026-12-14T15:17:00+00:00"
+  },
+  {
+    "id": "52cccf959906",
+    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0dKWU1SYmttVDYzeU9WYmtPSmpmdHdoeTRWQlZhdnE2Qjg5U1dWZW56Zk9IZDFZbjBNTnd3WEVVVUNWaFNabGxBM1R2UVVlRkZITVlXTnBaNGVjd0xzalJ1TkZYVFhPNzMtbFBVME12by1vbTA4WTFJZGpEejZZNDlmc2dqMzQ?oc=5\nイラン革命防衛隊が、クウェートにある米国のドローン通信施設を攻撃したことを表明した。\n「祖国は、恥辱をもってであれ栄光をもってであれ守らねばならぬ。いかなる仕方であれ、守られればそれでよい。」\n『リウィウス論 III.41』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中東",
+    "source_title": "イラン革命防衛隊、クウェートの米ドローン通信施設攻撃と表明 - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0dKWU1SYmttVDYzeU9WYmtPSmpmdHdoeTRWQlZhdnE2Qjg5U1dWZW56Zk9IZDFZbjBNTnd3WEVVVUNWaFNabGxBM1R2UVVlRkZITVlXTnBaNGVjd0xzalJ1TkZYVFhPNzMtbFBVME12by1vbTA4WTFJZGpEejZZNDlmc2dqMzQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "NE1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T08:27:52.606428+00:00",
+    "publish_at": "2026-12-14T12:17:00+00:00",
+    "timestamp": "2026-12-14T12:17:00+00:00"
+  },
+  {
+    "id": "a0bf15a39856",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QOXJyT1lRNU1VTnJaSENLWklVVmYtU2hjai1UamI0aDh6dlZXQWwyc3ptVjFaZFMxLTJ4eWdBOC1CdW8zOFFSY1NRNTBZMUJ1ejFpQ0JWb2xYWTc1U2pDeUVvTjNmZ1NWTXhydXR5Yjg5MG4zcFZmU2dLeWM5N2s?oc=5\nトランプ大統領は、イスラエル新首相との初会談へ向かうという。\n「必要から戦う理由がなくなれば、人は野心のために戦う。」\n『リウィウス論 I.37』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中東",
+    "source_title": "トランプ大統領、イスラエル新首相と初会談へ…イラン戦争の分岐点に（中央日報日本語版） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QOXJyT1lRNU1VTnJaSENLWklVVmYtU2hjai1UamI0aDh6dlZXQWwyc3ptVjFaZFMxLTJ4eWdBOC1CdW8zOFFSY1NRNTBZMUJ1ejFpQ0JWb2xYWTc1U2pDeUVvTjNmZ1NWTXhydXR5Yjg5MG4zcFZmU2dLeWM5N2s?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D1.37b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T08:25:49.810322+00:00",
+    "publish_at": "2026-12-14T09:17:00+00:00",
+    "timestamp": "2026-12-14T09:17:00+00:00"
+  },
+  {
+    "id": "ce9494e48de7",
+    "text": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZd21sN2JMY3ZwNkMyeGZ3S1BKOEZjVFllZ2ZYdmhPakpFVHYyWVZPVFl5bktsdGs5SVNHVnJrUmZHcjJfTXFiRHpTQWNBM292M3NGM2IwQmVYZGtHUEFKQmJKRFl2aWNpMjRQdkpzM1BHOVNjV2x5N05McnpUZ9IBgwFBVV95cUxOODZNNnpJNFdKRmgxaEdsWUZwRFQwTHpMODRUcG9BOFpuN0E4czI4MnIwUlIxYlBuVzJ4aXowYnJIV0xtN2NqMHhZUG9ZSEtVMWpqWHhBRVJiQ2N5Yl9zTmRZUXFQR2hBTXdweU80S2p6MkNTaDlvQUs4eDRjdk0tbzF1QQ?oc=5\nトランプ氏は対イラン軍事行動の制限を含んだ法案に対し、拒否権も行使する考えを示したという。\n「君主たる者、やむを得ぬ場合を除き、他国を攻めるために己より強大な者と手を組んではならぬ。勝てば、汝はその者の虜囚となるからだ。」\n『君主論 cap.XXI』",
+    "theme": "guerra",
+    "score": 17,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ氏、国防権限法案に拒否権も　対イラン軍事行動制限なら - ｄメニューニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZd21sN2JMY3ZwNkMyeGZ3S1BKOEZjVFllZ2ZYdmhPakpFVHYyWVZPVFl5bktsdGs5SVNHVnJrUmZHcjJfTXFiRHpTQWNBM292M3NGM2IwQmVYZGtHUEFKQmJKRFl2aWNpMjRQdkpzM1BHOVNjV2x5N05McnpUZ9IBgwFBVV95cUxOODZNNnpJNFdKRmgxaEdsWUZwRFQwTHpMODRUcG9BOFpuN0E4czI4MnIwUlIxYlBuVzJ4aXowYnJIV0xtN2NqMHhZUG9ZSEtVMWpqWHhBRVJiQ2N5Yl9zTmRZUXFQR2hBTXdweU80S2p6MkNTaDlvQUs4eDRjdk0tbzF1QQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "armi_proprie"
+    ],
+    "quote_id": "AD1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T07:55:58.565268+00:00",
+    "publish_at": "2026-12-14T07:55:58.565268+00:00",
+    "timestamp": "2026-12-14T07:55:58.565268+00:00"
+  },
+  {
     "id": "2e6f29c972e6",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByb2d5SE1vOWg5RjUwVTlEX3pRWmZ2ejFTNmhnaDNEdHo0TTduVEx1cWNHaUp6UmN1SkpscFlidVJhZENqYjF1ZnBEemdkR3Y5M09BMnMtSlVEVkVSdnM3ZEMxVFNickhPYnNQQjZHTFpYVzVHQjliU01xQXB0UE0?oc=5\nドイツでは戦後初の極右州政権発足を受け、全土でその抗議を示すデモが行われているという。\n「民衆は、偽りの善の見かけに欺かれて、しばしば自らの破滅を望む。大きな希望と威勢のよい約束は、たやすく民衆を動かす。」\n『リウィウス論 I.53』",
     "theme": "alleanze_dipendenza",
@@ -584,43 +718,5 @@
     "generated_at": "2026-12-09T06:44:49.842042+00:00",
     "publish_at": "2026-12-10T06:17:00+00:00",
     "timestamp": "2026-12-10T06:17:00+00:00"
-  },
-  {
-    "id": "042f9337e449",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zam5jMVR5MmdGaTYtVU5TQ0QxZG9QSGsxM1dqaG9yOHlpeV8xSXNfSkJUUVFIcEhma05HN3o5d20ySlBXSERMSk1WUk1VdG1ZdVZnUlNvNXRhV2VjcXhJ?oc=5\n政府が防衛費の財源として当面は増税しない見通しを示す案を検討しているとした。\n「頼むに足り、確かで、長続きする防衛とは、汝自身と汝の力量にのみ拠るものである。」\n『君主論 cap.XXIV』",
-    "theme": "armi_proprie",
-    "score": 8,
-    "source": "Google News 検索 安全保障",
-    "source_title": "防衛費の財源 当面は増税せず見通しつける案 政府検討 | NHKニュース | 防衛、安全保障関連3文書 - NHKニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zam5jMVR5MmdGaTYtVU5TQ0QxZG9QSGsxM1dqaG9yOHlpeV8xSXNfSkJUUVFIcEhma05HN3o5d20ySlBXSERMSk1WUk1VdG1ZdVZnUlNvNXRhV2VjcXhJ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "armi_proprie"
-    ],
-    "quote_id": "P24b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T06:42:26.275309+00:00",
-    "publish_at": "2026-12-10T03:17:00+00:00",
-    "timestamp": "2026-12-10T03:17:00+00:00"
-  },
-  {
-    "id": "9fd2e5bf35e4",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVA0Z1NmcjlvVmVtMzlLTWE5WjN2dTdVM0R5bFZCdmNFNTRYSWJiaWFkbkFUdG5HZUVvaF9iZnVhYjQ3cXFVTFpKdWM2bXNzanJuLU5BUDJRM1FxREtGSGY1RU14QWdkUTZfNm0tVlotYjR6am55b0c2aXMzUVU5LTZmQjQ0Zw?oc=5\nロシアはウクライナでのエネルギー施設への攻撃を強化し、全域停電という新たな事態を起こしたという。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 9,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナ2都市で全域停電、ロシアがエネ施設攻撃強化 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVA0Z1NmcjlvVmVtMzlLTWE5WjN2dTdVM0R5bFZCdmNFNTRYSWJiaWFkbkFUdG5HZUVvaF9iZnVhYjQ3cXFVTFpKdWM2bXNzanJuLU5BUDJRM1FxREtGSGY1RU14QWdkUTZfNm0tVlotYjR6am55b0c2aXMzUVU5LTZmQjQ0Zw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG8",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T06:29:22.023878+00:00",
-    "publish_at": "2026-12-10T00:17:00+00:00",
-    "timestamp": "2026-12-10T00:17:00+00:00"
   }
 ]
