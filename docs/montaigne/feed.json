@@ -1,5 +1,76 @@
 [
   {
+    "id": "14eafa0aa0a0",
+    "text": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5hdGVDN3M5WFRJWDEtNDZaYjk3M1ZtaUxoaGI1OVNfQ09jTDlTYzFpR0hDVmxjTDlxb3k3Y3pKNFBMQ3pBdWc?oc=5\n理系の分かりやすさを求める一方で文系への『行間を読む』要求に対し、公平性が問われることが議論になっているという。\n「平等は、公正の第一の要素である。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "inconstance",
+    "score": 1,
+    "source": "Google News 科学",
+    "source_title": "理系に「分かりやすく説明せよ」と要求する一方で、文系の分かりにくさに対しては「行間を読めよ」はちょっと不公平ではないか？→文理は関係ある？「行間を読む」が議論に - Togetter",
+    "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5hdGVDN3M5WFRJWDEtNDZaYjk3M1ZtaUxoaGI1OVNfQ09jTDlTYzFpR0hDVmxjTDlxb3k3Y3pKNFBMQ3pBdWc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "I.20g",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T15:54:49.223628+00:00",
+    "publish_at": "2026-12-15T13:17:00+00:00",
+    "timestamp": "2026-12-15T13:17:00+00:00"
+  },
+  {
+    "id": "21af4cb27bbe",
+    "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fdk1TVDB2aGxHTW0zQnVUWU5vcmk0ZXlFNWVBU3Z4YWwxR21mNm1rWVB1SWZWN0NmbzFqU0EtLWNubm9IV3NrYjRGQ1I?oc=5\n終身雇用が崩壊したとされるが、日本人の働き方の常識を覆す衝撃データがあるという。\n「人は自分を賃貸しする。その能力は自分のためではなく、仕える相手のためにある。」\n『エセー III.10「自分の意志を節約することについて」』",
+    "theme": "coutume",
+    "score": 2,
+    "source": "Google News 検索 学説・未知",
+    "source_title": "「終身雇用が崩壊」「転職が当たり前の時代に」はウソ!?日本人の〈働き方の常識〉を覆す衝撃データ - ダイヤモンド・オンライン",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fdk1TVDB2aGxHTW0zQnVUWU5vcmk0ZXlFNWVBU3Z4YWwxR21mNm1rWVB1SWZWN0NmbzFqU0EtLWNubm9IV3NrYjRGQ1I?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "coutume",
+      "soi"
+    ],
+    "quote_id": "III.10c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T15:51:50.962771+00:00",
+    "publish_at": "2026-12-15T10:17:00+00:00",
+    "timestamp": "2026-12-15T10:17:00+00:00"
+  },
+  {
+    "id": "777fdcefbd7d",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91RWVTLVdEYWNWcjlJUVlick1ocVFIVDFYNUlWeGQycFpfVHNTTGdrUUhnSmJPYmtHREk1VHU1MFRsRWpNeVVxT3BEOXdfdEQzQ2poRDJjYy1mWEo4Q2JTV1NzVHNFaDMxd0l5OEZ5Z3Uwc0xkM2ZSenZfM05PcUU?oc=5\n日南市の中学校では、高校入試に向けた面接の作法を学ぶ授業があり、高校生が講師を務めているという。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "高校入試に向けて 日南市の中学校で面接の作法を学ぶ授業 高校生が講師を務める（MRT宮崎放送） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91RWVTLVdEYWNWcjlJUVlick1ocVFIVDFYNUlWeGQycFpfVHNTTGdrUUhnSmJPYmtHREk1VHU1MFRsRWpNeVVxT3BEOXdfdEQzQ2poRDJjYy1mWEo4Q2JTV1NzVHNFaDMxd0l5OEZ5Z3Uwc0xkM2ZSenZfM05PcUU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "I.26a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T15:48:24.628912+00:00",
+    "publish_at": "2026-12-15T07:17:00+00:00",
+    "timestamp": "2026-12-15T07:17:00+00:00"
+  },
+  {
+    "id": "15a04a7b4318",
+    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LQURpTkd0OTEtNEo1SklsNEt5TmVKSEhyd2JYVkc3dTN4VXBVcjNKUVJYeUJaN2k0UEtjQkpTS2VPSE40ems2TndJcUFsY28zVGthdlhib3hQbzQ?oc=5\n宮城・栗原の住職が『今をどう生きるか』について終活のあり方を語るという。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "「今をどう生きるか」住職が終活のあり方語る 宮城・栗原 - 河北新報オンライン",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LQURpTkd0OTEtNEo1SklsNEt5TmVKSEhyd2JYVkc3dTN4VXBVcjNKUVJYeUJaN2k0UEtjQkpTS2VPSE40ems2TndJcUFsY28zVGthdlhib3hQbzQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort"
+    ],
+    "quote_id": "I.20d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-14T15:43:54.991797+00:00",
+    "publish_at": "2026-12-15T04:17:00+00:00",
+    "timestamp": "2026-12-15T04:17:00+00:00"
+  },
+  {
     "id": "42d99b889b31",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sVTJ6X3E2cWY4WHJlLXczTGIycFIxZjRUeEY4UzY3N2xzc09Sc2gyMThlUTY1Y0gzWjNWQ3p5dW81dHVGd3QwM1IyeHh5Tld6X0lNMXNwNWpqaWpIdExj?oc=5\n山梨県の県立高校入試で、再来年度から出願手続きなどの手続きをオンライン化するという。\n「我々のフランスには、世界のほかの国々を全部合わせたより多くの法がある。」\n『エセー III.13「経験について」』",
     "theme": "savoir",
@@ -621,81 +692,5 @@
     "generated_at": "2026-12-10T03:26:19.995151+00:00",
     "publish_at": "2026-12-10T22:17:00+00:00",
     "timestamp": "2026-12-10T22:17:00+00:00"
-  },
-  {
-    "id": "0847490b353b",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PRjdwbjBQVHNxNWdBaW5Cd0ZGZ0Z5NjlwbzFHdmVyRHVOQUx5bE03YXU5YjdtUzF2TDg3SDEwMFgwUGFyb09uZ1IwNkdHS00?oc=5\n『ドンカン』と呼ばれ、孤独に弱く、無類の寂しがり屋だった少年の素顔が、実弟によって明らかにされたという。\n「我々は皆つぎはぎでできている。その組み立てはまことに不定形でまちまちだから、どの切れ端も、どの瞬間も、それぞれ勝手に振る舞う。」\n『エセー II.1「我々の行為の一貫しなさについて」』",
-    "theme": "profit",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "「“ドンカン”と呼ばれ、内向的で大人しい少年だった」孤独に弱く、無類の寂しがり屋…実弟が明かす「アントニオ猪木」の素顔 - 現代ビジネス",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PRjdwbjBQVHNxNWdBaW5Cd0ZGZ0Z5NjlwbzFHdmVyRHVOQUx5bE03YXU5YjdtUzF2TDg3SDEwMFgwUGFyb09uZ1IwNkdHS00?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "profit",
-      "soi"
-    ],
-    "quote_id": "II.1a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-10T03:22:41.526690+00:00",
-    "publish_at": "2026-12-10T19:17:00+00:00",
-    "timestamp": "2026-12-10T19:17:00+00:00"
-  },
-  {
-    "id": "a7c49fee5b36",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQ0tZQm9TTWhsNEtsQVlfYTFIa002dnI4bnctcHYtSVlMVE9nOThmSlNJbkFWXzhXUkxlYmlZWTFlUFRWMnhzOC1BZnNDclBZVVdLbjFCZVoyTVZETUpxazZlSjJNdW1MUm5hWkgtdWpIcF9mX1oydzZtelFINTQ?oc=5\n最新研究が、睡眠不足が意思決定にどう関わるかを示しているという。\n「踊るときは踊り、眠るときは眠る。」\n『エセー III.13「経験について」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 健康",
-    "source_title": "最新研究が示す睡眠不足と意思決定の関わり（ヨガジャーナルオンライン） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQ0tZQm9TTWhsNEtsQVlfYTFIa002dnI4bnctcHYtSVlMVE9nOThmSlNJbkFWXzhXUkxlYmlZWTFlUFRWMnhzOC1BZnNDclBZVVdLbjFCZVoyTVZETUpxazZlSjJNdW1MUm5hWkgtdWpIcF9mX1oydzZtelFINTQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "III.13r",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-10T03:19:46.970416+00:00",
-    "publish_at": "2026-12-10T16:17:00+00:00",
-    "timestamp": "2026-12-10T16:17:00+00:00"
-  },
-  {
-    "id": "610058e13116",
-    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lQXY4VWJOSWJmUEY5SlRURENwM2loNl9Hd1pkem9aUDBBalpQVXp6cmhsWlFOeEl3V1FxQ0xfa1MyUmdBSk50TWV1NjVmd9IBTkFVX3lxTE9lQXY4VWJOSWJmUEY5SlRURENwM2loNl9Hd1pkem9aUDBBalpQVXp6cmhsWlFOeEl3V1FxQ0xfa1MyUmdBSk50TWV1NjVmdw?oc=5\n自民・終末期医療PTの宮﨑座長は、患者と家族が孤立しない社会を目指すという。\n「だが私の考えでは、死はたしかに生の終わりではあっても、生の目的ではない。生の果て、その末端ではあっても、目指すところではない。」\n『エセー III.12「人相について」』",
-    "theme": "medecine",
-    "score": 12,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "「患者と家族が孤立しない社会目指す」 自民・終末期医療PT、宮﨑座長 - MEDIFAX web",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lQXY4VWJOSWJmUEY5SlRURENwM2loNl9Hd1pkem9aUDBBalpQVXp6cmhsWlFOeEl3V1FxQ0xfa1MyUmdBSk50TWV1NjVmd9IBTkFVX3lxTE9lQXY4VWJOSWJmUEY5SlRURENwM2loNl9Hd1pkem9aUDBBalpQVXp6cmhsWlFOeEl3V1FxQ0xfa1MyUmdBSk50TWV1NjVmdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "soi"
-    ],
-    "quote_id": "III.12c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-10T03:10:26.112681+00:00",
-    "publish_at": "2026-12-10T13:17:00+00:00",
-    "timestamp": "2026-12-10T13:17:00+00:00"
-  },
-  {
-    "id": "9c41ecf6535c",
-    "text": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVZOREE0clIyVVVvc1pCM0Z3SzJ5T2gySlFzTnVjTkI5OHpUSGpQUkZxNVYwSE9LTkFCMGJ3Sng3dEk2R19kWVlqeE9NUGhDYnB0cEVWWFByX3ZjNzQxUWpaYVExc1pZNFNvVUNOWHZ1U003Njg3WDcwUmh4N3pLQi1adHDSAYoBQVVfeXFMTWdTQ08zS0t4bG91VXN1Vy1zcnFwbVZWRWlUeUxJLWNtMDVvQ1RoeXVFdG5fVF9LbjFKejBmUmtqSEVmbHJtd2UxckVuRER5STl1WE51YktNX2JBQUNSdnUtWUhyNDZ5QzIwMTdSeWhuTE05MzdSUjlZWDBkbXhFVkx4bGdvRVk2Y0t3?oc=5\nクマより学習能力が低い前橋市が、脱走は『想定外』だとかいう安易な捕獲大作戦を行ったという。\n「自分に理解できないものを軽んじるのは、愚かな無謀さを伴うばかりか、重大な結果を招く危険な大胆さである。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "脱走は「想定外」だとか…クマより学習能力が低い、前橋市の安易な「捕獲大作戦」 - ｄメニューニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVZOREE0clIyVVVvc1pCM0Z3SzJ5T2gySlFzTnVjTkI5OHpUSGpQUkZxNVYwSE9LTkFCMGJ3Sng3dEk2R19kWVlqeE9NUGhDYnB0cEVWWFByX3ZjNzQxUWpaYVExc1pZNFNvVUNOWHZ1U003Njg3WDcwUmh4N3pLQi1adHDSAYoBQVVfeXFMTWdTQ08zS0t4bG91VXN1Vy1zcnFwbVZWRWlUeUxJLWNtMDVvQ1RoeXVFdG5fVF9LbjFKejBmUmtqSEVmbHJtd2UxckVuRER5STl1WE51YktNX2JBQUNSdnUtWUhyNDZ5QzIwMTdSeWhuTE05MzdSUjlZWDBkbXhFVkx4bGdvRVk2Y0t3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "presomption",
-      "autrui"
-    ],
-    "quote_id": "I.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-09T12:10:29.335689+00:00",
-    "publish_at": "2026-12-10T10:17:00+00:00",
-    "timestamp": "2026-12-10T10:17:00+00:00"
   }
 ]
