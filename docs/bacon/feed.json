@@ -1,5 +1,69 @@
 [
   {
+    "id": "760c23a8bf07",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpaVJ1NTNLWUMzbGZXZFJWV3RVSnFsTmF5ZUxxejRJR2VuSnE1dDhHT2tuREc2QjZWZ09JUGoxLUNyR05TWFJVdzhRZmx4dFVxQjQzYmw0WQ?oc=5\n総務省が、選挙中に広がりかねないSNS偽情報対策の指針を公表したという。\n「最も危険な不満とは、実際の痛みよりも恐れのほうが大きい不満である。」\n『随筆集』第15篇「騒乱と動揺について」",
+    "original": "… for they are the most dangerous discontentments, where the fear is greater than the feeling.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "選挙中のSNS偽情報対策 総務省が指針公表 - TBS NEWS DIG",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpaVJ1NTNLWUMzbGZXZFJWV3RVSnFsTmF5ZUxxejRJR2VuSnE1dDhHT2tuREc2QjZWZ09JUGoxLUNyR05TWFJVdzhRZmx4dFVxQjQzYmw0WQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "E15c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-15T14:15:56.614467+00:00",
+    "publish_at": "2026-12-15T23:17:00+00:00",
+    "timestamp": "2026-12-15T23:17:00+00:00"
+  },
+  {
+    "id": "494289c08efe",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVUswcDV5RGpIdG5vRXR0ZEVHclZnS3pPOTZvRkx2ZDZMb0E1X2tsZTJUMzJjUjRJVUxNaVlURDk0MTZPUmVOUnlVUVFiclFXMXVZbGFCNUpNVi1YOEwzZTZrcTkwcC1s?oc=5\n毎日新聞は「トランプ政権,生成AI：AI規制巡り懸念の声噴出 経済成長重視の『トランプ流』に誤算」と報じた。\n「生き物が生まれたばかりのときは不格好であるように、時の産み落とす子であるあらゆる革新もまた、初めは不格好である。」\n『随筆集』第24篇「革新について」",
+    "original": "As the births of living creatures, at first are ill-shapen, so are all innovations, which are the births of time.",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 11,
+    "source": "Google News AI・研究政策",
+    "source_title": "トランプ政権,生成AI：AI規制巡り懸念の声噴出 経済成長重視の「トランプ流」に誤算 - 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVUswcDV5RGpIdG5vRXR0ZEVHclZnS3pPOTZvRkx2ZDZMb0E1X2tsZTJUMzJjUjRJVUxNaVlURDk0MTZPUmVOUnlVUVFiclFXMXVZbGFCNUpNVi1YOEwzZTZrcTkwcC1s?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "novitas",
+      "tribus"
+    ],
+    "quote_id": "E24a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-15T13:50:45.066965+00:00",
+    "publish_at": "2026-12-15T20:17:00+00:00",
+    "timestamp": "2026-12-15T20:17:00+00:00"
+  },
+  {
+    "id": "ddc5e0aaafff",
+    "text": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWI0MDhlZktoWHpLVU45LUN3MFhrZXlPZDl0dTlTNUN2bHNxaVFNdmNGLUUwQ1lGVVFRS1NHQUNLRjlscmhFZlhHZ1RuRzdDTlZ1TmpvMmFvUTMwNjd6dDk2ejhSaC01TFpBN3JENVNabmExSkFVSF93MVdVRmQzQWNFOE82LXYzcktyb1VDaGdRcXRLdjBLcWRzdEI0Q1h1OGNMNExnbmVXWUXSAacBQVVfeXFMTlR2ak5GVzl0ajFpM2dvLTVjSTc2ZFEwbzR0bzB3cXlYMTNCQ0VuMjdoVkl3bXRXZVVyVDZiMW9CVThvSkRfTXd3bGxtckhqSng4c0JPazloY2gwMm9wV25SVDJCNW5hSkQyTE9jblRQclpJRFRtZ2hnN2ZMWHRaUW9lZW9BTHdMRlZKMm85VU9FOWVPdE5EV05IOFI3Rjk5bjRYem5DTmc?oc=5\n米中間選挙でAI広告が拡大しており、対立候補を揶揄するディープフェイクも問題になるという。\n「総じて、事物の本性を考察する者は誰でも、自分の知性を最も強く捉えて離さないものを、何であれ疑わしいものとみなすべきである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム58",
+    "original": "Generaliter autem pro suspecto habendum unicuique rerum naturam contemplanti quicquid intellectum suum potissimum capit et detinet …",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "米中間選挙で拡大する「AI広告」。対立候補を揶揄するディープフェイクも。何が、どこから問題になるのか - ｄメニューニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWI0MDhlZktoWHpLVU45LUN3MFhrZXlPZDl0dTlTNUN2bHNxaVFNdmNGLUUwQ1lGVVFRS1NHQUNLRjlscmhFZlhHZ1RuRzdDTlZ1TmpvMmFvUTMwNjd6dDk2ejhSaC01TFpBN3JENVNabmExSkFVSF93MVdVRmQzQWNFOE82LXYzcktyb1VDaGdRcXRLdjBLcWRzdEI0Q1h1OGNMNExnbmVXWUXSAacBQVVfeXFMTlR2ak5GVzl0ajFpM2dvLTVjSTc2ZFEwbzR0bzB3cXlYMTNCQ0VuMjdoVkl3bXRXZVVyVDZiMW9CVThvSkRfTXd3bGxtckhqSng4c0JPazloY2gwMm9wV25SVDJCNW5hSkQyTE9jblRQclpJRFRtZ2hnN2ZMWHRaUW9lZW9BTHdMRlZKMm85VU9FOWVPdE5EV05IOFI3Rjk5bjRYem5DTmc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "NO1.58",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-15T13:05:03.701523+00:00",
+    "publish_at": "2026-12-15T17:17:00+00:00",
+    "timestamp": "2026-12-15T17:17:00+00:00"
+  },
+  {
     "id": "48c195caa559",
     "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51YUwtMVVmNnc2LUZmRENGYmxjV2RBSFVvRUJiLWpWbWNPR01jSzRTYUFmYzlNdThUSk52aXhfSkxVRktaVFktTHNlSlVBNzg?oc=5\ncokiは「技能実習生にドリルを向けるSNS動画で悠興業が炎上 企業SNS運用の難しさ」と報じた。\n「人間の知性は、一挙に、しかも突然に心を打ち、入り込んでくるものによって最も動かされる。想像力はそうしたものによって満たされ、膨らまされるのが常である。」\n『ノヴム・オルガヌム』第1巻 アフォリズム47",
     "original": "Intellectus humanus illis, quae simul et subito mentem ferire et subire possunt, maxime movetur; a quibus phantasia impleri et inflari consuevit …",
@@ -647,150 +711,5 @@
     "generated_at": "2026-12-10T21:02:07.859260+00:00",
     "publish_at": "2026-12-11T20:17:00+00:00",
     "timestamp": "2026-12-11T20:17:00+00:00"
-  },
-  {
-    "id": "7dd40b052625",
-    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MTjVDb2VaQUw1R25oZ0ZSYWU2cEY5U3FhSWZGWURTSy1QUnIwcU1SN29Wdkxtc2ZhZU5rSDJUZm9JQ1kyOFBnR2xUWm04OXRDSUlGVkJZQUx3a1JsTzNHYzFfekZ0cWg2ZDM4?oc=5\n中国の音楽配信サービスにおいて、梁傑財さんを誹謗中傷したとされる米国のラッパーが排除される動きがあるとして中国メディアが報じた。\n「最も危険な不満とは、実際の痛みよりも恐れのほうが大きい不満である。」\n『随筆集』第15篇「騒乱と動揺について」",
-    "original": "… for they are the most dangerous discontentments, where the fear is greater than the feeling.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "中国の音楽配信サービスで梁傑財さんを誹謗中傷した米ラッパー排除の動き―中国メディア｜Infoseekニュース - Infoseek",
-    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MTjVDb2VaQUw1R25oZ0ZSYWU2cEY5U3FhSWZGWURTSy1QUnIwcU1SN29Wdkxtc2ZhZU5rSDJUZm9JQ1kyOFBnR2xUWm04OXRDSUlGVkJZQUx3a1JsTzNHYzFfekZ0cWg2ZDM4?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E15c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-10T20:55:47.965216+00:00",
-    "publish_at": "2026-12-11T17:17:00+00:00",
-    "timestamp": "2026-12-11T17:17:00+00:00"
-  },
-  {
-    "id": "0d2e3f057eb3",
-    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81WkdjRkVlLUNRTnRYVng0TTFfRmt3UERpX1psV1NpNVpYM0hWUktHaVdnbXF1a3o2bVg5bEsyRGFxWC14NDRkeVdiVkcwSVRQUmtZMQ?oc=5\nABEMA TIMESは「『食事と家事以外はほぼ一日中』大谷翔平の動画から陰謀論にも…60代母に家族が抱く不安と“ドパ高齢者”問題 脳科学者『何でドーパミンを出すかで自分が変わる』趣味と依存の境界線とは」と報じた。\n「習慣は人の生活を司る第一の為政者であるから、人はあらゆる手を尽くして、よい習慣を身につけるよう努めるべきである。」\n『随筆集』第39篇「習慣と教育について」",
-    "original": "Therefore, since custom is the principal magistrate of man's life, let men by all means endeavor, to obtain good customs.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "「食事と家事以外はほぼ一日中」大谷翔平の動画から陰謀論にも…60代母に家族が抱く不安と“ドパ高齢者”問題 脳科学者「何でドーパミンを出すかで自分が変わる」趣味と依存の境界線とは - ABEMA TIMES",
-    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81WkdjRkVlLUNRTnRYVng0TTFfRmt3UERpX1psV1NpNVpYM0hWUktHaVdnbXF1a3o2bVg5bEsyRGFxWC14NDRkeVdiVkcwSVRQUmtZMQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "specus",
-      "tribus"
-    ],
-    "quote_id": "E39a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-10T20:35:49.568899+00:00",
-    "publish_at": "2026-12-11T14:17:00+00:00",
-    "timestamp": "2026-12-11T14:17:00+00:00"
-  },
-  {
-    "id": "66b2982b749a",
-    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yNHVaWG5IeVBPamlXeVlGazMtSVBGOEJSQjZLekRZQ2g4VHd3VTZFMUxmb0NZZTVoek9OeXh0b2tfRnBSY25tVXpHM3RFWWFsUUVvVw?oc=5\n世論操作系報道ノベルゲーム『コメンテーター』が、自らの発言によって社会の動向を左右する内容でリリースされた。\n「人間の本性には、概して賢者よりも愚者の部分が多い。それゆえ人の心の愚かな部分をとらえる能力こそ、最も強力なのである。」\n『随筆集』第12篇「大胆について」",
-    "original": "There is in human nature generally, more of the fool than of the wise; and therefore those faculties, by which the foolish part of men's minds is taken, are most potent.",
-    "original_lang": "en",
-    "theme": "fori",
-    "score": 12,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "自らの発言によって社会の動向を左右する世論操作系報道ノベルゲーム「コメンテーター」がリリース！ - Gamer",
-    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yNHVaWG5IeVBPamlXeVlGazMtSVBGOEJSQjZLekRZQ2g4VHd3VTZFMUxmb0NZZTVoek9OeXh0b2tfRnBSY25tVXpHM3RFWWFsUUVvVw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fori",
-      "fama"
-    ],
-    "quote_id": "E12a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-10T20:06:33.809828+00:00",
-    "publish_at": "2026-12-11T11:17:00+00:00",
-    "timestamp": "2026-12-11T11:17:00+00:00"
-  },
-  {
-    "id": "a5d5e4a8b6de",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KSkF6YndObW91OS1LUkhFdWJxWmc3RzhoLXR0aURaSE9CczJUNXVFaEMwbU95VG5McFUyeTdIOVhJYUNZbHlBMEF0TVY0d25FQXFVUGY5cFVJRE05bzN2Zm9DcE9rczhPTnY4REVfS3ZmdVhVNW1Pa2xBZkFhYzg?oc=5\n生成AIで医療機関の領収書を捏造し、病気休暇を不正取得した喜多方市の20代職員が懲戒免職となったという。\n「学問におけるほとんどあらゆる禍の原因と根はただ一つ、人間の知性の力を誤って讃え持ち上げるあまり、知性の真の助けを求めないことにある。」\n『ノヴム・オルガヌム』第1巻 アフォリズム9",
-    "original": "Causa vero et radix fere omnium malorum in scientiis ea una est; quod dum mentis humanae vires falso miramur et extollimus, vera ejus auxilia non quaeramus.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 14,
-    "source": "Google News AI・研究政策",
-    "source_title": "生成AIで医療機関の領収書を捏造 病気休暇を不正取得の喜多方市20代職員を懲戒免職（ふくしまNEWS -KFBデジタル-） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KSkF6YndObW91OS1LUkhFdWJxWmc3RzhoLXR0aURaSE9CczJUNXVFaEMwbU95VG5McFUyeTdIOVhJYUNZbHlBMEF0TVY0d25FQXFVUGY5cFVJRE05bzN2Zm9DcE9rczhPTnY4REVfS3ZmdVhVNW1Pa2xBZkFhYzg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "NO1.9",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-10T19:56:49.067902+00:00",
-    "publish_at": "2026-12-11T08:17:00+00:00",
-    "timestamp": "2026-12-11T08:17:00+00:00"
-  },
-  {
-    "id": "604b7a60e637",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hQjIwMnBDQnpJY1lONWZham56a0lnRHNBeXVVV1FBNTN6ZWZSZ3FYd0gyZ2Zsa3BLQ2V3ZW92RFVqRDJpbkdXTGx1RmJmeVh4NDBsNGN2V2lxdGhZem9DWmRFbGRicldHVDI2dnhn?oc=5\nAI写真アプリには、ディープフェイクだけではないあまり知られていないセキュリティリスクが潜んでいるという。\n「それゆえ考察はほとんど目に見えるところで止まり、目に見えないものは、わずかしか、あるいはまったく観察されない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム50",
-    "original": "Itaque contemplatio fere desinit cum aspectu; adeo ut rerum invisibilium exigua aut nulla sit observatio.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "ディープフェイクだけではない：AI写真アプリに潜む、あまり知られていないセキュリティリスク - Unite.AI",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hQjIwMnBDQnpJY1lONWZham56a0lnRHNBeXVVV1FBNTN6ZWZSZ3FYd0gyZ2Zsa3BLQ2V3ZW92RFVqRDJpbkdXTGx1RmJmeVh4NDBsNGN2V2lxdGhZem9DWmRFbGRicldHVDI2dnhn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "NO1.50",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-10T19:50:50.032798+00:00",
-    "publish_at": "2026-12-11T05:17:00+00:00",
-    "timestamp": "2026-12-11T05:17:00+00:00"
-  },
-  {
-    "id": "e5dce3041ac9",
-    "text": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsVFFzUXBHdU1ZbXFYUjZNSWFMeHBFdVkzRmVieUdEZ0ZKb3lleGU4aGRfeFVlR0ZtLVM0MlFyTjVWckwy?oc=5\n@DIME アットダイムは「ラーメン店のSNSはなぜ荒れる？相次ぐ炎上騒動にみる『ルールの伝え方』の難しさ」と報じた。\n「不平と不満が蒸発するよう適度な自由を与えることは、度を越した傲慢や虚勢を伴わない限り、安全なやり方である。」\n『随筆集』第15篇「騒乱と動揺について」",
-    "original": "To give moderate liberty for griefs and discontentments to evaporate (so it be without too great insolency or bravery), is a safe way.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "ラーメン店のSNSはなぜ荒れる？相次ぐ炎上騒動にみる「ルールの伝え方」の難しさ - @DIME アットダイム",
-    "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsVFFzUXBHdU1ZbXFYUjZNSWFMeHBFdVkzRmVieUdEZ0ZKb3lleGU4aGRfeFVlR0ZtLVM0MlFyTjVWckwy?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E15d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-10T04:54:19.925770+00:00",
-    "publish_at": "2026-12-11T02:17:00+00:00",
-    "timestamp": "2026-12-11T02:17:00+00:00"
-  },
-  {
-    "id": "7683faf29e26",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TejFnTHZjdnRtVXZncXNzYVI0cGh2dGU0NGxVSXJYTUtxZGZSdDBEVXR5OHhaOVJnM0lqb1ducnZMT0x3dmVNYlZOMkZ1bUlPdXhDaDI3eFB0ekxkbzN4RDFLNA?oc=5\n『デマだ！』と断言した編集長が一転して謝罪し、選挙ドットコムの信用失墜を招いたという。\n「セネカはよく言った。怒りは崩れ落ちる建物のようなもので、落ちかかった相手の上で自らも砕ける、と。」\n『随筆集』第57篇「怒りについて」",
-    "original": "Seneca saith well, That anger is like ruin, which breaks itself upon that it falls.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "「デマだ！」と断言した編集長が一転謝罪――選挙ドットコムの信用失墜と選挙ビジネスの闇 - SAMEJIMA TIMES",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TejFnTHZjdnRtVXZncXNzYVI0cGh2dGU0NGxVSXJYTUtxZGZSdDBEVXR5OHhaOVJnM0lqb1ducnZMT0x3dmVNYlZOMkZ1bUlPdXhDaDI3eFB0ekxkbzN4RDFLNA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio"
-    ],
-    "quote_id": "E57a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-10T04:50:13.720494+00:00",
-    "publish_at": "2026-12-10T23:17:00+00:00",
-    "timestamp": "2026-12-10T23:17:00+00:00"
   }
 ]
