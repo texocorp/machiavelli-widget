@@ -1,5 +1,77 @@
 [
   {
+    "id": "4b4a4bbf6245",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mazJMODhaS2NvbVduR2RlLWdiUDdRRU9FaTR6U3l4MmdDeEQ2RmtTSDA1S1VTaXQ2X0s4c1ZZM1E0MkZoU0dac0YwcXl1ZkF2OTZ4aXNFSWpBb1QxQW9MVzZ1TzZIcnR3cmRXN05vbWxCS2JJWkdjcEM4NllvMU0?oc=5\nなだぎ武さんの講演で、つらい過去や思いは変えられると語られ、痛みや挫折も力に変わるという。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "つらい過去、思いは変えられる いじめ、ひきこもり経験 なだぎ武さん講演 痛みや挫折が力に（神戸新聞NEXT） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mazJMODhaS2NvbVduR2RlLWdiUDdRRU9FaTR6U3l4MmdDeEQ2RmtTSDA1S1VTaXQ2X0s4c1ZZM1E0MkZoU0dac0YwcXl1ZkF2OTZ4aXNFSWpBb1QxQW9MVzZ1TzZIcnR3cmRXN05vbWxCS2JJWkdjcEM4NllvMU0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute"
+    ],
+    "quote_id": "II.11",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T18:12:29.116225+00:00",
+    "publish_at": "2026-12-17T16:17:00+00:00",
+    "timestamp": "2026-12-17T16:17:00+00:00"
+  },
+  {
+    "id": "82225f82e802",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55N0lSRnBKRUx4Ny0wYjAtNElfQ2xQS2hLOVoxdHJuRDBhejNLSnF4VGxnY09lQm52UEZRQmVMN3NKV3JfcEg3amVNU2lfTng2WHQtaGdUUlFBemtmdDlJYzJMZS1jUFY3TEZvZUNlQndnOU40VmpCRDJtdU9NVGM?oc=5\n終活をしても彩りが感じられないという、シニア女性のセカンドライフを描き出すという。\n「死をあらかじめ思うことは、自由をあらかじめ思うことである。死ぬことを学んだ者は、隷従することを忘れたのだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "終活したけど彩りがない！おざわゆきがシニア女性のセカンドライフを描き出す1巻（コミックナタリー） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55N0lSRnBKRUx4Ny0wYjAtNElfQ2xQS2hLOVoxdHJuRDBhejNLSnF4VGxnY09lQm52UEZRQmVMN3NKV3JfcEg3amVNU2lfTng2WHQtaGdUUlFBemtmdDlJYzJMZS1jUFY3TEZvZUNlQndnOU40VmpCRDJtdU9NVGM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort"
+    ],
+    "quote_id": "I.20b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T18:08:38.388513+00:00",
+    "publish_at": "2026-12-17T13:17:00+00:00",
+    "timestamp": "2026-12-17T13:17:00+00:00"
+  },
+  {
+    "id": "66a27c6b28ee",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03M2lCWjJnT3RKMndxeC05aWd4ZDVpajVWUU1GQU1oU19IRkhvcHdkY1NKSExGbEt1VTRpSWg1Y2k4Y1FiMU1hc0trVmZFbGdfamozel85TERIRE1iWHJ6ckp4SFFtRVp6aGtqaw?oc=5\n大阪で起きたビル放火事件は、出所後に『孤立』が招く事件であるという。\n「人間ほど人づきあいを損ない、しかも人づきあいを求めるものはない。前者はその悪徳により、後者はその本性による。」\n『エセー I.39「孤独について」』",
+    "theme": "soi",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "大阪ビル放火5年 出所後「孤立」が招く事件、住居確保で再犯防ぐ - 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03M2lCWjJnT3RKMndxeC05aWd4ZDVpajVWUU1GQU1oU19IRkhvcHdkY1NKSExGbEt1VTRpSWg1Y2k4Y1FiMU1hc0trVmZFbGdfamozel85TERIRE1iWHJ6ckp4SFFtRVp6aGtqaw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "I.39c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T18:06:23.597668+00:00",
+    "publish_at": "2026-12-17T10:17:00+00:00",
+    "timestamp": "2026-12-17T10:17:00+00:00"
+  },
+  {
+    "id": "24db3cd00715",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TNlBhV1VOV1JMaVRUVjFtX2VzaTE2Wm1RQlR2Y0JNRFV2Q3NHVjYwOVpWcndrNVpUTF82UjJBZlZQYW9LMThZY2R5ejA2YmdSaFJpWFh2QXVlWml1dGc2RDFCczlPbjE0SEJGQmdKQV9nN2NvUGViOThGZ2dRVGc?oc=5\n謎の所持金13万4000円の出所を語らないまま、帝銀事件の平沢貞通は18回の再審請求を経て95歳で亡くなった。\n「自分に理解できないものを軽んじるのは、愚かな無謀さを伴うばかりか、重大な結果を招く危険な大胆さである。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "謎の所持金13万4000円の出所は語らないまま…｢帝銀事件｣平沢貞通が18回の再審請求の末に迎えた95歳の最期 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TNlBhV1VOV1JMaVRUVjFtX2VzaTE2Wm1RQlR2Y0JNRFV2Q3NHVjYwOVpWcndrNVpUTF82UjJBZlZQYW9LMThZY2R5ejA2YmdSaFJpWFh2QXVlWml1dGc2RDFCczlPbjE0SEJGQmdKQV9nN2NvUGViOThGZ2dRVGc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "I.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T18:04:25.506928+00:00",
+    "publish_at": "2026-12-17T07:17:00+00:00",
+    "timestamp": "2026-12-17T07:17:00+00:00"
+  },
+  {
     "id": "500c16f70db7",
     "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DRElEcFowaHliV1ZyenZHaHZvZTdpbmh4ZTNZWlJOdUhlMHdlSUxHUTFCbDRHN1VDTGN5ajZpT1B0c3Q3b0dEWllWdWhUeTNCdTNJ?oc=5\nポジティブな終活で、最期見つめ今を大事にする中で、入棺を体験したという。\n「死に方を知らなくとも、気にすることはない。その時になれば、自然がすっかり十分に教えてくれる。」\n『エセー III.12「人相について」』",
     "theme": "mort",
@@ -621,80 +693,5 @@
     "generated_at": "2026-12-12T03:38:55.684549+00:00",
     "publish_at": "2026-12-13T01:17:00+00:00",
     "timestamp": "2026-12-13T01:17:00+00:00"
-  },
-  {
-    "id": "abe839739201",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdkpublJOUzYzTk9GMFhXcVAyeWFXZUhGZHdsbGFNTEJaV2N5MUVuNHpSUUNVMEIwQTYtSTJnc0E1c2taQVhGT1UzOEN6c2U0bXJWbkl3YW5MRnFuZElsVHFwM1RaU0NDUnI4VVdWWU9zcnNRNmNFdFhtcWZSaHhfZHNGbTJncWhhenFqSlBR?oc=5\nスタバのクマ型カップが『これ本当にいる？』『可愛すぎる！』と言われ、転売が続出するという。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
-    "theme": "autrui",
-    "score": 4,
-    "source": "Google News 検索 世相",
-    "source_title": "「これ本当にいる？（笑）」「可愛すぎる！」売り切れ転売続出・スタバの“クマ型カップ”に「専用カーシート 」登場でファン歓喜 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdkpublJOUzYzTk9GMFhXcVAyeWFXZUhGZHdsbGFNTEJaV2N5MUVuNHpSUUNVMEIwQTYtSTJnc0E1c2taQVhGT1UzOEN6c2U0bXJWbkl3YW5MRnFuZElsVHFwM1RaU0NDUnI4VVdWWU9zcnNRNmNFdFhtcWZSaHhfZHNGbTJncWhhenFqSlBR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "autrui",
-      "profit"
-    ],
-    "quote_id": "II.15",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T03:37:21.703856+00:00",
-    "publish_at": "2026-12-12T22:17:00+00:00",
-    "timestamp": "2026-12-12T22:17:00+00:00"
-  },
-  {
-    "id": "d1a8d131fc69",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GWkVrY01GclI5ZU9ySmx0dkRRbjBBU1N2cVR2NG9tVmhBT2FMRlNtMER2cFBGQWNZVEx4d2ZfTlktYjFNSXFYeVNucGVwVzRaT19JVFdfb0RrZw?oc=5\n札幌市の除雪センターは、人手不足やカスハラ対策のため、夜間休日の電話応答をＡＩ化したという。\n「我々はひどく愚かだ。『あの人は無為に一生を過ごした』『今日は何もしなかった』などと言う。何だって、あなたは生きたではないか。それこそあなたの務めのうちで、最も根本的であるばかりか、最も輝かしいものなのだ。」\n『エセー III.13「経験について」』",
-    "theme": "presomption",
-    "score": 4,
-    "source": "Google News 検索 職場",
-    "source_title": "札幌市の除雪センター 夜間休日の電話応答をＡＩに 人手不足やカスハラ対策 - 北海道新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GWkVrY01GclI5ZU9ySmx0dkRRbjBBU1N2cVR2NG9tVmhBT2FMRlNtMER2cFBGQWNZVEx4d2ZfTlktYjFNSXFYeVNucGVwVzRaT19JVFdfb0RrZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "presomption"
-    ],
-    "quote_id": "III.13q",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T03:35:51.338283+00:00",
-    "publish_at": "2026-12-12T19:17:00+00:00",
-    "timestamp": "2026-12-12T19:17:00+00:00"
-  },
-  {
-    "id": "130c3efe18ef",
-    "text": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmtIX2FHbC1fa2ZqcVVrQlduSjlweVlFSlhHUWZTNHFPSGp3am80dEZjUVlmZ3lKa1dqSFZQMTN6cndHWUFhY2ZpSWhhQnQ3b2g4aDMtYnlxTlh4Z3VJaWxNYjRoNk5RQTBYdndKaFNGX2czejRoRWZPc2JvZktjOE9rNHpYWGU0UnJTWmpGeFlKT00?oc=5\nパンチくんが天国へ向かう中で、育児放棄との関連はどうか動物研究家が解説しているという。\n「私が猫と戯れているとき、私が猫で暇をつぶしている以上に、猫のほうが私で暇をつぶしていないと、誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
-    "theme": "savoir",
-    "score": 6,
-    "source": "Google News 科学",
-    "source_title": "パンチくん天国へ…育児放棄との関連は？動物研究家が解説「他のサルと抱き合えていたかどうか気になる」 - スポニチ Sponichi Annex",
-    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmtIX2FHbC1fa2ZqcVVrQlduSjlweVlFSlhHUWZTNHFPSGp3am80dEZjUVlmZ3lKa1dqSFZQMTN6cndHWUFhY2ZpSWhhQnQ3b2g4aDMtYnlxTlh4Z3VJaWxNYjRoNk5RQTBYdndKaFNGX2czejRoRWZPc2JvZktjOE9rNHpYWGU0UnJTWmpGeFlKT00?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "autrui"
-    ],
-    "quote_id": "II.12e",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T03:32:30.814382+00:00",
-    "publish_at": "2026-12-12T16:17:00+00:00",
-    "timestamp": "2026-12-12T16:17:00+00:00"
-  },
-  {
-    "id": "7da98422248f",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yYmxrMWxHb1Iybzl2VjVXN1ZHd1c0MnpxdVU3al8tWnBNeFhqeUkyODVtbnZzRHBxTWQtVXd0MU9JYkdLNmdPQ0diaEQ2Y1ZVNlhtTE9GZFVuYVU2UG9qTlJDS204amlUcG5wX2FkNEVmVlFIT0VKSkdvYlBBZjg?oc=5\n現場の隊員が『いじめ、リンチのようだった』と訴えた後、指導役は『警察沙汰になる』と言って病院に連れて行ったという。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
-    "theme": "cruaute",
-    "score": 8,
-    "source": "Google News 検索 教育",
-    "source_title": "現場にいた隊員「いじめ、リンチのようだった」“私的訓練”後、指導役“病院に連れていったら警察沙汰になる” 傷害致死の疑い視野に捜査（日テレNEWS NNN） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yYmxrMWxHb1Iybzl2VjVXN1ZHd1c0MnpxdVU3al8tWnBNeFhqeUkyODVtbnZzRHBxTWQtVXd0MU9JYkdLNmdPQ0diaEQ2Y1ZVNlhtTE9GZFVuYVU2UG9qTlJDS204amlUcG5wX2FkNEVmVlFIT0VKSkdvYlBBZjg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "medecine"
-    ],
-    "quote_id": "II.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T03:30:03.047040+00:00",
-    "publish_at": "2026-12-12T13:17:00+00:00",
-    "timestamp": "2026-12-12T13:17:00+00:00"
   }
 ]
