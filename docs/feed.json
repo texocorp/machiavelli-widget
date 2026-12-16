@@ -1,5 +1,183 @@
 [
   {
+    "id": "3848401af909",
+    "text": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDTVlWMUwtUUoyWWplSkFhLUhLbzFCTW9fVEtlMExSbGh0QWhSNk9yU2hLVFM3SG1qQVZWUVQ0UFZ1VXZYZDlB?oc=5\nホンダは自衛隊への小型ジェット納入を辞退しており、中国のレアアース規制以外のビジネス上の現実があるという。\n「人は、やむを得ぬ必要から動くか、自らの選択によって動くかのいずれかである。」\n『リウィウス論 I.1』",
+    "theme": "necessita",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "ホンダが「自衛隊への小型ジェット納入」を辞退した裏事情。中国のレアアース規制だけではない“ビジネス上の現実”とは - MSRweb",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDTVlWMUwtUUoyWWplSkFhLUhLbzFCTW9fVEtlMExSbGh0QWhSNk9yU2hLVFM3SG1qQVZWUVQ0UFZ1VXZYZDlB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "D1.1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T02:46:11.027933+00:00",
+    "publish_at": "2026-12-17T00:17:00+00:00",
+    "timestamp": "2026-12-17T00:17:00+00:00"
+  },
+  {
+    "id": "0f3a19bb797e",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lai1EUDdJc05BcmRBRkxpa3hsWll0Qml1NzNpcHJ1d3M1RjRXaXBVX2Q1M2NiR0M0NVVxWVdTVjZOTUpObi1Tbjd6c3FDSXFXMS1vTjRkaw?oc=5\n高市総理が自衛隊の私的な訓練について、防衛省でしっかり反省し改善するよう指示した。\n「よく治まった国家は市民に賞と罰を定め、決して一方を他方で相殺することはない。」\n『リウィウス論 I.24』",
+    "theme": "necessita",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "自衛隊“私的な訓練”に高市総理「防衛省でしっかり反省し改善を」 - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lai1EUDdJc05BcmRBRkxpa3hsWll0Qml1NzNpcHJ1d3M1RjRXaXBVX2Q1M2NiR0M0NVVxWVdTVjZOTUpObi1Tbjd6c3FDSXFXMS1vTjRkaw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "D1.24",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T02:39:27.309513+00:00",
+    "publish_at": "2026-12-16T21:17:00+00:00",
+    "timestamp": "2026-12-16T21:17:00+00:00"
+  },
+  {
+    "id": "af1d8762ecb9",
+    "text": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uemprZGE4bXAwdVlxN2RLZ0o2a2JpNFRHUlU4UnZia2FldUdiQzBhNHlUdkE0UEtwcDV4b1E5b3BldWlHME9XajNlTUt4OHQ0ODZfREFDVEJZM2RXZ1ZGUFY5RDdXOHlIS1ZBUEp6ZWNUdVRIclc0TmFQbHNZUdIBgwFBVV95cUxONXF0SHdrUTZGMzVlT2V3UTBHem5ZRDVldkc5dnJrWGcxRzZhT0hJQnhSTURDaUViSk94eW55QmNjc2dQNE9fMVdIOXhidXRqYmdQalNSN09CeXd5ajBCdWJrWklnVlZyV0hSTnA4Z3hOUmxxUkUzRzJsNVZ5R1Y2SGdYYw?oc=5\nフーシ派がサウジアラビアの複数の拠点を攻撃したと主張し、その標的として首都の製油所や高層ビルなどを挙げた。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "フーシ派、サウジの複数拠点攻撃と主張　首都の製油所や高層ビルなど標的 - ｄメニューニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uemprZGE4bXAwdVlxN2RLZ0o2a2JpNFRHUlU4UnZia2FldUdiQzBhNHlUdkE0UEtwcDV4b1E5b3BldWlHME9XajNlTUt4OHQ0ODZfREFDVEJZM2RXZ1ZGUFY5RDdXOHlIS1ZBUEp6ZWNUdVRIclc0TmFQbHNZUdIBgwFBVV95cUxONXF0SHdrUTZGMzVlT2V3UTBHem5ZRDVldkc5dnJrWGcxRzZhT0hJQnhSTURDaUViSk94eW55QmNjc2dQNE9fMVdIOXhidXRqYmdQalNSN09CeXd5ajBCdWJrWklnVlZyV0hSTnA4Z3hOUmxxUkUzRzJsNVZ5R1Y2SGdYYw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "AG3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T02:21:53.527180+00:00",
+    "publish_at": "2026-12-16T18:17:00+00:00",
+    "timestamp": "2026-12-16T18:17:00+00:00"
+  },
+  {
+    "id": "8c2a527a0b24",
+    "text": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNRS1nOG9TcnlrRHdhd1M4MC0ydTNydFBEcTh6Sm9WbGUxVG02cUZRNGJncFEybmZZYUJ0T05CMHBzRzlOZk5TS1B4Qm14QjIwWGlJbDZiUXpqQ0liNDc1NVltd3hIZDZkUERJY21FRUthLUdXTi1kc3VqTW94TkhZbnZMLV9HdDFCMFNvYWxYNkxIMDBZN0hETlVxcThJQWROUnpCSnl0ODlfWEN1UjdrT3dpbThSRmYtcjduajJzUU8tZTZMX09sMkJNa3VIcXdObUp6YlA4NzdXcVp0UWJaV2JuT29IS21qRUd1TEtSaTF5dmtVVEdrZnpQdktfZFFGUFJaUnJKS0pNSnd3S0w2V3ZvSHlCeWxRc0RkTTJLWkpIVDNDTS1GOVlCU2RXcC1qS1lTNmYtQVVoVzZIZ05Ma2ZjY3cxemEwcElkaER3?oc=5\n軍事支援で制裁対象となったロシア船が北朝鮮の羅先港に寄港した。\n「真に強い国家や君主は、友誼を金で買わず、力量と武力の評判によって得る。」\n『リウィウス論 II.30』",
+    "theme": "alleanze_dipendenza",
+    "score": 10,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "軍事支援で制裁対象となったロシア船が北朝鮮の羅先港に寄港 - NK News",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNRS1nOG9TcnlrRHdhd1M4MC0ydTNydFBEcTh6Sm9WbGUxVG02cUZRNGJncFEybmZZYUJ0T05CMHBzRzlOZk5TS1B4Qm14QjIwWGlJbDZiUXpqQ0liNDc1NVltd3hIZDZkUERJY21FRUthLUdXTi1kc3VqTW94TkhZbnZMLV9HdDFCMFNvYWxYNkxIMDBZN0hETlVxcThJQWROUnpCSnl0ODlfWEN1UjdrT3dpbThSRmYtcjduajJzUU8tZTZMX09sMkJNa3VIcXdObUp6YlA4NzdXcVp0UWJaV2JuT29IS21qRUd1TEtSaTF5dmtVVEdrZnpQdktfZFFGUFJaUnJKS0pNSnd3S0w2V3ZvSHlCeWxRc0RkTTJLWkpIVDNDTS1GOVlCU2RXcC1qS1lTNmYtQVVoVzZIZ05Ma2ZjY3cxemEwcElkaER3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "economia",
+      "necessita"
+    ],
+    "quote_id": "D2.30",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T01:58:48.860359+00:00",
+    "publish_at": "2026-12-16T15:17:00+00:00",
+    "timestamp": "2026-12-16T15:17:00+00:00"
+  },
+  {
+    "id": "1bbedc406b0a",
+    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRzJ3dWRSZEs5ejFYMmtJdGNtaUM5SEdaUC1uS3lQY1hzQ2hiaWZVZnRSaGx5eXVOY3lLb29KS19Wa2dfOUNQS1BvZ0xDNUtHaGMxSnpmOTJfOW5jRlhQT29SdkdSOThqODQ1Ulh5S1hhRG04XzVfQUd2OUpFSXRmLUhjS2dIY2s?oc=5\nイランは米国による海上封鎖を突破するよう軍に命令し、一定距離まで接近した場合は攻撃を行うと安保トップが示唆しているという。\n「賢明な指揮官は、味方の兵には戦わざるを得ぬ必要を課し、敵の兵からはそれを取り除くべきである。」\n『リウィウス論 III.12』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "イラン、米海上封鎖突破へ軍に命令 一定距離接近なら攻撃＝安保トップ - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRzJ3dWRSZEs5ejFYMmtJdGNtaUM5SEdaUC1uS3lQY1hzQ2hiaWZVZnRSaGx5eXVOY3lLb29KS19Wa2dfOUNQS1BvZ0xDNUtHaGMxSnpmOTJfOW5jRlhQT29SdkdSOThqODQ1Ulh5S1hhRG04XzVfQUd2OUpFSXRmLUhjS2dIY2s?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "D3.12",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T01:46:16.429130+00:00",
+    "publish_at": "2026-12-16T12:17:00+00:00",
+    "timestamp": "2026-12-16T12:17:00+00:00"
+  },
+  {
+    "id": "0f7f8078622a",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mcnFRbTZDdVJCOVdRR2l3Uk0tYklfOUs4QmxOeF9ZY2pYVEVSbXoxM0R1bEc4RTRHZDJ0eE1tdnRZamM4UFlITm9nVUdBZEduWmpXTWJ4eWJvUmZaQUNXNkR3?oc=5\nロシアは英エネルギー部門へのサイバー攻撃を実行し、英国は資産凍結などの制裁を発表しているという。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 11,
+    "source": "Google News 国際(World)",
+    "source_title": "英エネルギー部門にサイバー攻撃、ロシアが実行「ほぼ確実」…資産凍結など制裁発表 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mcnFRbTZDdVJCOVdRR2l3Uk0tYklfOUs4QmxOeF9ZY2pYVEVSbXoxM0R1bEc4RTRHZDJ0eE1tdnRZamM4UFlITm9nVUdBZEduWmpXTWJ4eWJvUmZaQUNXNkR3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia",
+      "consiglio",
+      "necessita"
+    ],
+    "quote_id": "AG13",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T01:41:01.087283+00:00",
+    "publish_at": "2026-12-16T09:17:00+00:00",
+    "timestamp": "2026-12-16T09:17:00+00:00"
+  },
+  {
+    "id": "c8c806cf6fd0",
+    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sNFZLRWNkRkQwVkJrS25CTnRNVTdnblhndUczVWJDY0wyd3pCTk42a1dYZ195SnpSUFpTOWVVem1UOEowVHVtOUdTcGFuV2hC?oc=5\n台湾有事への備えは軍事力だけではないとし、元米海軍トップの劉煥彦がウクライナの4つの教訓を語った。\n「災いが国家の内に、あるいは国家に対して大きく育ってしまったなら、正面からぶつかるより、時間を稼いで凌ぐ方が賢明である。」\n『リウィウス論 I.33』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "台湾有事への備えは軍事力だけではない 元米海軍トップが語るウクライナの4つの教訓 | 劉煥彦（リュウ・カンゲン） | ニュース - 風傳媒",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sNFZLRWNkRkQwVkJrS25CTnRNVTdnblhndUczVWJDY0wyd3pCTk42a1dYZ195SnpSUFpTOWVVem1UOEowVHVtOUdTcGFuV2hC?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D1.33",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T01:28:29.750644+00:00",
+    "publish_at": "2026-12-16T06:17:00+00:00",
+    "timestamp": "2026-12-16T06:17:00+00:00"
+  },
+  {
+    "id": "996149aa964b",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlWTBwTDZBTFRGcml2cVoxazJXNVFxNXZQUm8zQ2k2cXNPRDJDOTA2NWg2eTdQN0pPeVAzcVBNbVNFeFBNMV9nX3hCM1p0R2R1S01fZk9lNA?oc=5\nイランの軍事当局が米軍の海上封鎖を打破するよう作戦命令を出し、緊張が高まるおそれが示された。\n「必要とする者にとって戦は正しく、武器のほかに望みなき者にとって武器は神聖である。」\n『君主論 cap.XXVI』",
+    "theme": "guerra",
+    "score": 15,
+    "source": "Google News 検索 中東",
+    "source_title": "イラン「米軍の海上封鎖を打破へ」 軍事当局に作戦命令 緊張高まるおそれ - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlWTBwTDZBTFRGcml2cVoxazJXNVFxNXZQUm8zQ2k2cXNPRDJDOTA2NWg2eTdQN0pPeVAzcVBNbVNFeFBNMV9nX3hCM1p0R2R1S01fZk9lNA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "P26",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T01:15:05.884970+00:00",
+    "publish_at": "2026-12-16T03:17:00+00:00",
+    "timestamp": "2026-12-16T03:17:00+00:00"
+  },
+  {
+    "id": "a81d87efa839",
+    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TM0pzSldIcHVHVGVWclBMNThOYlRNd0ZxeVMyTklYazlETWdUSzVvVUlRQ3pfRjFBaUl0ajQ0MkRhZnlpUEdCYWxRUFd5VjAz?oc=5\n日本は台湾有事への備えが十分かと問われる中、2027年を前に円安の壁や防衛力強化、米軍の弾薬備蓄について考えざるを得ない状況にあるという。\n「不意の出来事には手当てが難しいが、予期していた出来事にはたやすく手当てできる。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "台湾有事に日米の備えは十分か 2027年を前に浮かぶ円安の壁、 日本の防衛力強化と米軍の弾薬備蓄 - 風傳媒",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TM0pzSldIcHVHVGVWclBMNThOYlRNd0ZxeVMyTklYazlETWdUSzVvVUlRQ3pfRjFBaUl0ajQ0MkRhZnlpUEdCYWxRUFd5VjAz?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "armi_proprie"
+    ],
+    "quote_id": "AG12",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T01:10:47.880374+00:00",
+    "publish_at": "2026-12-16T01:10:47.880374+00:00",
+    "timestamp": "2026-12-16T01:10:47.880374+00:00"
+  },
+  {
     "id": "53b22a193d3e",
     "text": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNRkJiTGdrMHJWMjEyTk14RWZWQXNWdmNSTFFMNXE0WURLRS1GenhtLWwta2psUlpvVDJoLW4xMW9nbG9OLWZDb2Mxa2phSU0xbHo5RVdPd0R6Skx6c05XR1FydVVfXzhPY0NrQmRZbm9xWV9jbFdNRVdBWFdFaS1xWVJwZWs5UGtKVUlJTE9mVTRZSTctVTREcS1sbGJyN3B1MGpfQUJkeFg3WHRxZWpuRUt4ME1aQktfQVB0dk5hZVVEU3EwY2x6bElLWFZJZGxiaUR2aEw3RGlhRHV4bkpXaFJxVmFkcXZ5UWZ0RDJtamdLR3JCWWhhYjBYb3JlV2xCeDVJVXlWQmttSXE1VGQ5eVJrbGtVblJyRVNNSFMwbDBOLUVTWmUzSlJ4YlczS2haMDN3?oc=5\n北朝鮮は脅威を理由に核防衛体制を再設定する方針を打ち出したという。\n「宗派であれ共和国であれ、長く存続させようとするならば、しばしばその原点へと立ち返らせることが必要である。」\n『リウィウス論 III.1』",
     "theme": "paura_amore",
@@ -578,66 +756,5 @@
     "generated_at": "2026-12-11T04:48:23.576579+00:00",
     "publish_at": "2026-12-11T15:17:00+00:00",
     "timestamp": "2026-12-11T15:17:00+00:00"
-  },
-  {
-    "id": "86373b75a5cf",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ERFY1ZmFPa2hCU2d2X3BYT1NuZFF2d1htLThyZXNpeEF5dEpEUGRrTzRiVWhTUnRPcmFWY3h2WWw5LUlaQjM0WEFRQ3hLM3J0aVBkdzd2Z1NMSkVaa2Q2Q0YxWQ?oc=5\n北朝鮮は核保有の意思を繰り返し表明し、米韓間の拡大抑止に関する会合に反発を示しているという。\n「愛されるより恐れられる方が、はるかに安全である。両者を同時に得られぬのであれば。」\n『君主論 cap.XVII』",
-    "theme": "paura_amore",
-    "score": 11,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "北朝鮮、核保有の意思を重ねて表明 米韓の拡大抑止会合に反発 - 時事ドットコム",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ERFY1ZmFPa2hCU2d2X3BYT1NuZFF2d1htLThyZXNpeEF5dEpEUGRrTzRiVWhTUnRPcmFWY3h2WWw5LUlaQjM0WEFRQ3hLM3J0aVBkdzd2Z1NMSkVaa2Q2Q0YxWQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "paura_amore",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "PA1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T04:33:18.333107+00:00",
-    "publish_at": "2026-12-11T12:17:00+00:00",
-    "timestamp": "2026-12-11T12:17:00+00:00"
-  },
-  {
-    "id": "83540c091861",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RY3BJdlNxN1dyT1RjUzRiSmpiWXRKSFFrRC1ISG92ZlFVM0FfSE9OakRsZnFac0JMUVFFQ1hUejh2ZG1UQVk4UkRldGthaUVXbEpmRVU0Q1JPT1VXaENJNW9idEhocXFtaWc4R3VfMFlyWi1NbGVGc2RueTB2TU0?oc=5\nウクライナは経済の破壊に重きを置く戦術を採り、ロシア側が国内外でその痛手を実感しているという。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 国際(World)",
-    "source_title": "経済の破壊に重きを置くウクライナの戦術、ロシアは国内外で痛みを実感 - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RY3BJdlNxN1dyT1RjUzRiSmpiWXRKSFFrRC1ISG92ZlFVM0FfSE9OakRsZnFac0JMUVFFQ1hUejh2ZG1UQVk4UkRldGthaUVXbEpmRVU0Q1JPT1VXaENJNW9idEhocXFtaWc4R3VfMFlyWi1NbGVGc2RueTB2TU0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "inganno_simulazione",
-      "economia"
-    ],
-    "quote_id": "D3.40",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T03:41:57.694416+00:00",
-    "publish_at": "2026-12-11T09:17:00+00:00",
-    "timestamp": "2026-12-11T09:17:00+00:00"
-  },
-  {
-    "id": "61af415ef9dd",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UeGhXWE9GcjJBeF9aSTUtQ3pYeGZwSTBENDhIVk5aTHJvQ3EtM096UUpRTk00ckJPTDVuSGV6bERIb1BiN1NaSVlIQmtvR0VLb01zck5ObGZJWlpGcVJSM3V3?oc=5\nウクライナ軍はロシアの無人機製造工場を攻撃し、地元当局は商業用工場と主張した結果、14人が死亡して70人が負傷しているという。\n「戦において、好機を見抜き、それをつかむことほど役立つものはない。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 20,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナ軍「ロシアの無人機製造工場を攻撃」、地元当局は商業用工場と主張…１４人死亡し７０人負傷 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UeGhXWE9GcjJBeF9aSTUtQ3pYeGZwSTBENDhIVk5aTHJvQ3EtM096UUpRTk00ckJPTDVuSGV6bERIb1BiN1NaSVlIQmtvR0VLb01zck5ObGZJWlpGcVJSM3V3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG4",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T03:26:15.288226+00:00",
-    "publish_at": "2026-12-11T06:17:00+00:00",
-    "timestamp": "2026-12-11T06:17:00+00:00"
   }
 ]
