@@ -1,5 +1,49 @@
 [
   {
+    "id": "21e620a4fb5f",
+    "text": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQaXVoczU0NUlMeWRJckU3aXdZV1lUdnRjdzd6VkZ1U0NSY2dISnlSVTVLWVhUbzV1N1JHMHlSVENtU1dzeEoxV0RFcUJjYUhkTmVrVFJXLUtneURaTkNvclBoMk1FLWUyVUdqVGNiWlBqMXlFODhEeXZnVng4eDhvWTN3aXZiSmtrbjJDOFhoeVYyTWZCSHNldmNzQTVWY21NUzBGTVA2YTFGcUgwbHNmVGp4OGphZ01jUXh3RXhJVGg2VjJfWUNzY1RFV1JER0E2MjQ4b2VmNWNzZnRPWHlKdXk5MllyVER2eDJ5cTRfcU9PS3A2TVI0UG0tU2NOV3RoVnM0RmpqMTFTY2ozcmNsX0xqX0QwVDhZdk45M3FZMU1hdkhKa1FPWnJWZVFyblYzbExnbnNaQVlCbHdiRGR0R3hpVllsMkpqSGVNMENDSC1HSWozTUthb19tUENKR2lLQW1kWjVLQWNYM3QxYmdFeEJrSG5heUYxdHpSNHRWMjQ5NWc?oc=5\nイラン軍幹部は、米艦船への攻撃を実施する可能性について警告したという。\n「公に対してであれ私人に対してであれ、加えられた侮辱に報いぬことは、国家にとってかくも危険である。」\n『リウィウス論 II.28』",
+    "theme": "guerra",
+    "score": 11,
+    "source": "Google News 検索 中東",
+    "source_title": "イラン軍幹部、海上封鎖を実施する米艦船への攻撃を警告 - アラブニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQaXVoczU0NUlMeWRJckU3aXdZV1lUdnRjdzd6VkZ1U0NSY2dISnlSVTVLWVhUbzV1N1JHMHlSVENtU1dzeEoxV0RFcUJjYUhkTmVrVFJXLUtneURaTkNvclBoMk1FLWUyVUdqVGNiWlBqMXlFODhEeXZnVng4eDhvWTN3aXZiSmtrbjJDOFhoeVYyTWZCSHNldmNzQTVWY21NUzBGTVA2YTFGcUgwbHNmVGp4OGphZ01jUXh3RXhJVGg2VjJfWUNzY1RFV1JER0E2MjQ4b2VmNWNzZnRPWHlKdXk5MllyVER2eDJ5cTRfcU9PS3A2TVI0UG0tU2NOV3RoVnM0RmpqMTFTY2ozcmNsX0xqX0QwVDhZdk45M3FZMU1hdkhKa1FPWnJWZVFyblYzbExnbnNaQVlCbHdiRGR0R3hpVllsMkpqSGVNMENDSC1HSWozTUthb19tUENKR2lLQW1kWjVLQWNYM3QxYmdFeEJrSG5heUYxdHpSNHRWMjQ5NWc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore"
+    ],
+    "quote_id": "D2.28",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T22:07:41.511028+00:00",
+    "publish_at": "2026-12-17T12:17:00+00:00",
+    "timestamp": "2026-12-17T12:17:00+00:00"
+  },
+  {
+    "id": "87ed62c151d9",
+    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LY1A4eVo2OGFOR2pabTdwU3BWSDFkaG5pcG53NU52RnVURnFxZUVYX3dUNlBnUTVpLXRSU0dKdW5mMHh0c3g1OWJzbkJ6NnlKMEZMT0FvMFhYVVducW9GV1ppNFFEUE1uWGNxdnEyWkt0Ukplb05FTFJn?oc=5\nトランプ氏はキューバに究極の2択を突き付け、高まる攻撃の可能性やG20で感じた諦めの空気があるという。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ氏がキューバに突き付ける“究極の2択” 高まる攻撃の可能性、G20に感じた「諦め」の空気 - テレ朝NEWS",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LY1A4eVo2OGFOR2pabTdwU3BWSDFkaG5pcG53NU52RnVURnFxZUVYX3dUNlBnUTVpLXRSU0dKdW5mMHh0c3g1OWJzbkJ6NnlKMEZMT0FvMFhYVVducW9GV1ppNFFEUE1uWGNxdnEyWkt0Ukplb05FTFJn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "imperi_declino",
+      "economia"
+    ],
+    "quote_id": "D3.40",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T21:48:21.391606+00:00",
+    "publish_at": "2026-12-17T09:17:00+00:00",
+    "timestamp": "2026-12-17T09:17:00+00:00"
+  },
+  {
     "id": "5ea0aa44b828",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwem9ITmxZSS1MVVRrcy1BZ2lYZkU2OFV2TlBIX19NN2EyWW1TdmJSYlEzaEV0d3VvcjdZb1RJXzdQRTBBRVl4TGY1QUtIN2w5c0Q3OUU4QTVQZmRmMkRPYm90UFhGU3hER2pvdHVDS2N1VHk4ckNUSmp4OTlnVm8?oc=5\n米中首脳会談の前、北朝鮮の金正恩委員長は核施設を訪問し、核態勢強化のための追加措置を取ったという。\n「ローマ人は、従属する者たちを裁かねばならぬ事態に際し、中途半端な道を避けた。」\n『リウィウス論 II.23』",
     "theme": "paura_amore",
@@ -653,64 +697,5 @@
     "generated_at": "2026-12-11T22:29:38.652020+00:00",
     "publish_at": "2026-12-12T12:17:00+00:00",
     "timestamp": "2026-12-12T12:17:00+00:00"
-  },
-  {
-    "id": "3884b9fe2591",
-    "text": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6M3ZrTkw0Y094RE1SbnkwTW5FcVlzZUw3aFkwcUwtVHlNakg3R3h6MS1sTEw4Mk5ieHN1eG5HOTZIdm5leDd1V19EdHhWUGFLamVLLTVvSDZ5Sm5XdGtqLU10RnhLSkFBTEQ2LVlXZ285U2s?oc=5\n防衛省は、北朝鮮から弾道ミサイルの可能性があるものが発射されたことを示した。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "北朝鮮から弾道ミサイルの可能性があるものが発射 防衛省 - テレ朝NEWS",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6M3ZrTkw0Y094RE1SbnkwTW5FcVlzZUw3aFkwcUwtVHlNakg3R3h6MS1sTEw4Mk5ieHN1eG5HOTZIdm5leDd1V19EdHhWUGFLamVLLTVvSDZ5Sm5XdGtqLU10RnhLSkFBTEQ2LVlXZ285U2s?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T21:28:19.122664+00:00",
-    "publish_at": "2026-12-12T09:17:00+00:00",
-    "timestamp": "2026-12-12T09:17:00+00:00"
-  },
-  {
-    "id": "2be4d5f2cda5",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjYjJndnVLTEpvdGZ4Q3RWSTRhU1dFa1ZxQlA2aktWTlp1TU04THZxOWlvTEN6b0RZR3RMS2k4eUpEeThXaVVOb0hTbi1EblhDMzF1b1p1b1pvVXl0ZUsw?oc=5\n北朝鮮のキム・ヨジョン氏が核保有の意志を不変だと述べ、米国と韓国が反発した。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
-    "theme": "guerra",
-    "score": 11,
-    "source": "Google News 国際(World)",
-    "source_title": "北朝鮮キム・ヨジョン氏“核保有の意志は不変” 米韓に反発 - NHKニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjYjJndnVLTEpvdGZ4Q3RWSTRhU1dFa1ZxQlA2aktWTlp1TU04THZxOWlvTEN6b0RZR3RMS2k4eUpEeThXaVVOb0hTbi1EblhDMzF1b1p1b1pvVXl0ZUsw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "P19a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T21:14:34.583457+00:00",
-    "publish_at": "2026-12-12T06:17:00+00:00",
-    "timestamp": "2026-12-12T06:17:00+00:00"
-  },
-  {
-    "id": "4211b8ae884d",
-    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yLUc2OFdIM3VZNVhGb0piM2ZLd0hhN1VCaFllZGZOY0xDcl9HSzhxWWJ0eWRUV3FtMFprSTJFcEt0MTJ3Y2YwQzJUS2FpbHJ0aU1aVER1MENaR0VkVTRCQ9IBZkFVX3lxTE5LRENuTjRIUTRja2pLZldFbEFSZTNYNWZYVFppM0FqZ1NhQXcxUnNmUDd4Qk1neG53b205UDFXYUxTY2FwbndSVzRhZThXb0xRYTA3SnpJSE04WFIwUEgxcU1iSk9rZw?oc=5\nウクライナは南部タガンログというロシアの都市を攻撃し、その結果として14人が死亡したという。\n「尋常な手段では決して得られぬものも、勢いと大胆さによってしばしば得られる。」\n『リウィウス論 III.44』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナがロシア都市を攻撃、14人死亡　南部タガンログ - BBC",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yLUc2OFdIM3VZNVhGb0piM2ZLd0hhN1VCaFllZGZOY0xDcl9HSzhxWWJ0eWRUV3FtMFprSTJFcEt0MTJ3Y2YwQzJUS2FpbHJ0aU1aVER1MENaR0VkVTRCQ9IBZkFVX3lxTE5LRENuTjRIUTRja2pLZldFbEFSZTNYNWZYVFppM0FqZ1NhQXcxUnNmUDd4Qk1neG53b205UDFXYUxTY2FwbndSVzRhZThXb0xRYTA3SnpJSE04WFIwUEgxcU1iSk9rZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D3.44",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T21:01:37.228554+00:00",
-    "publish_at": "2026-12-12T03:17:00+00:00",
-    "timestamp": "2026-12-12T03:17:00+00:00"
   }
 ]
