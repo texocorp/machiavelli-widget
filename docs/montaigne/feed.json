@@ -1,5 +1,117 @@
 [
   {
+    "id": "500c16f70db7",
+    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DRElEcFowaHliV1ZyenZHaHZvZTdpbmh4ZTNZWlJOdUhlMHdlSUxHUTFCbDRHN1VDTGN5ajZpT1B0c3Q3b0dEWllWdWhUeTNCdTNJ?oc=5\nポジティブな終活で、最期見つめ今を大事にする中で、入棺を体験したという。\n「死に方を知らなくとも、気にすることはない。その時になれば、自然がすっかり十分に教えてくれる。」\n『エセー III.12「人相について」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "ポジティブ終活いかが 最期見つめ今を大事に 入棺を体験 遺影、自分らしく - 東京新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DRElEcFowaHliV1ZyenZHaHZvZTdpbmh4ZTNZWlJOdUhlMHdlSUxHUTFCbDRHN1VDTGN5ajZpT1B0c3Q3b0dEWllWdWhUeTNCdTNJ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort"
+    ],
+    "quote_id": "III.12b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T06:53:43.586937+00:00",
+    "publish_at": "2026-12-17T04:17:00+00:00",
+    "timestamp": "2026-12-17T04:17:00+00:00"
+  },
+  {
+    "id": "4d9b24829fae",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZWNLVW5jbm9meEFLU3lRcXZNS2tWVGNsXy1VWDhka3FQYkpMc2RubjVrQXhURzMxMHgwQlJzWXpEckFYUE9lNXhGRDQ2YnRUUUlJSUxMd0ViNkNHeFp0QlBEYXBIY1FuSlF5YzA0aFNxSmlvLUd1aTgwdGVQZTg?oc=5\n78年ぶりに改正された再審の法律でも、検察による抗告は原則禁止されるが、えん罪被害者の闘いにとっての『壁』は残ったという。\n「罪そのものより罪深い有罪判決を、私はいくつ見てきたことか。」\n『エセー III.13「経験について」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "78年ぶりに改正された「再審」に関する法律 検察による「抗告」の原則禁止も再審請求に残る「壁」 えん罪被害者の闘いはこれからも続く（FBC 福井放送） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZWNLVW5jbm9meEFLU3lRcXZNS2tWVGNsXy1VWDhka3FQYkpMc2RubjVrQXhURzMxMHgwQlJzWXpEckFYUE9lNXhGRDQ2YnRUUUlJSUxMd0ViNkNHeFp0QlBEYXBIY1FuSlF5YzA0aFNxSmlvLUd1aTgwdGVQZTg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "nouveaute",
+      "peur"
+    ],
+    "quote_id": "III.13n",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T06:50:52.181277+00:00",
+    "publish_at": "2026-12-17T01:17:00+00:00",
+    "timestamp": "2026-12-17T01:17:00+00:00"
+  },
+  {
+    "id": "854a228855b4",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QOC1CMmp1VFAtSDFGT1lkbDZJdDFBMWIwWkRPR0QycmZmSm50ZjFuUGxjeDU5UTJmSWI3RGJiWWNNXzlBR2J2R0pzckI5TDVIR3VaREVJS092eFctTWJwanJETHpILVFNMXdYYy1yQWhZQjVHc1FLNHZkNDB6ZjA?oc=5\nインフルエンザの感染時でも『お風呂』に入ってもOKか医師が警告する。\n「もっともらしいことでも、絶対確実だと押しつけられると、私はそれが嫌いになる。」\n『エセー III.11「足の不自由な人々について」』",
+    "theme": "medecine",
+    "score": 4,
+    "source": "Google News 健康",
+    "source_title": "インフル感染時、実は「お風呂」に入ってもOK？ 医師が警告する“絶対NGな入り方”とは（オトナンサー） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QOC1CMmp1VFAtSDFGT1lkbDZJdDFBMWIwWkRPR0QycmZmSm50ZjFuUGxjeDU5UTJmSWI3RGJiWWNNXzlBR2J2R0pzckI5TDVIR3VaREVJS092eFctTWJwanJETHpILVFNMXdYYy1yQWhZQjVHc1FLNHZkNDB6ZjA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine"
+    ],
+    "quote_id": "III.11d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T06:42:48.342912+00:00",
+    "publish_at": "2026-12-16T22:17:00+00:00",
+    "timestamp": "2026-12-16T22:17:00+00:00"
+  },
+  {
+    "id": "5b667937a338",
+    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13WVRDQTJJeTNzQi1DTm5OZDNEQllBZU5Fb3J1aUFaZVNzUm5tZ00wNW5ZVW0zREEyLUxKYWItSERYdHVJZDc5b2M0RWJXelU0b2fSAWRBVV95cUxPWTBNWGh1ak9veU45cWRIbVViNXRmX1BTTXFqQ0FwSzcxZlY3NFVhY04xbnlVVnRjUGVsbzhCQjJTaUVzV2xoSnVDQ1hJS1d0SFEtWGZvbndCdzJCYklqNS1IeHFP?oc=5\n大勢の前で『お前なんかいらん』と言った北名古屋市前教育長について、調査報告書がまとまったという。\n「役はきちんと演じねばならぬ。だが借り物の人物の役としてだ。仮面や外見を真の本質としてはならず、借り物を自分のものとしてはならぬ。」\n『エセー III.10「自分の意志を節約することについて」』",
+    "theme": "savoir",
+    "score": 5,
+    "source": "Google News 検索 職場",
+    "source_title": "大勢の前で「お前なんかいらん」、「資料壁に投げつけた」…北名古屋市前教育長パワハラ問題調査報告書 - 名古屋テレビ",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13WVRDQTJJeTNzQi1DTm5OZDNEQllBZU5Fb3J1aUFaZVNzUm5tZ00wNW5ZVW0zREEyLUxKYWItSERYdHVJZDc5b2M0RWJXelU0b2fSAWRBVV95cUxPWTBNWGh1ak9veU45cWRIbVViNXRmX1BTTXFqQ0FwSzcxZlY3NFVhY04xbnlVVnRjUGVsbzhCQjJTaUVzV2xoSnVDQ1hJS1d0SFEtWGZvbndCdzJCYklqNS1IeHFP?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "III.10b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T06:40:32.278988+00:00",
+    "publish_at": "2026-12-16T19:17:00+00:00",
+    "timestamp": "2026-12-16T19:17:00+00:00"
+  },
+  {
+    "id": "69d18c392a3e",
+    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56QVBwTzFrT1BRbWkyX0Q3eURkeGlTaGowbWZVMHNycWhTMHFsMDZNVTR1T1RCclprWm5RaFNQY2F2SVRQZXdlTlNkZkxfZw?oc=5\n無罪を勝ち取った女性が、往復6時間かけても面会はわずか30分しかできないという。\n「受け容れられてきた法を改めることに、それがどんな法であれ、揺り動かす害を上回るほどの明白な益があるかは、大いに疑わしい。」\n『エセー I.23「慣習について」』",
+    "theme": "lois",
+    "score": 6,
+    "source": "Google News 検索 裁き",
+    "source_title": "往復６時間かけて、面会はわずか３０分…無罪を勝ち取った女性が刑務所に通う理由 「再審制度の法改正は、誰のためですか？」給料の大半を注ぐ先は - 静岡新聞DIGITAL",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56QVBwTzFrT1BRbWkyX0Q3eURkeGlTaGowbWZVMHNycWhTMHFsMDZNVTR1T1RCclprWm5RaFNQY2F2SVRQZXdlTlNkZkxfZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "profit",
+      "nouveaute"
+    ],
+    "quote_id": "I.23c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T06:38:53.713448+00:00",
+    "publish_at": "2026-12-16T16:17:00+00:00",
+    "timestamp": "2026-12-16T16:17:00+00:00"
+  },
+  {
+    "id": "aad6b69706d2",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1acThXcjVld0U5blB3UmlOSDdZZ2xEUlM2S3otWGZZR3ZLdnNBelF0eEZkbW5sQ1lzT3VqNjJOWjFmNmxqdk5ncVRjbmRDNDVTUTQwRzJnZXdZdWNpWTJR?oc=5\n徳島県教育委員会は、学校へのカスハラに対して対応するマニュアルを策定するという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
+    "theme": "savoir",
+    "score": 8,
+    "source": "Google News 検索 職場",
+    "source_title": "学校へのカスハラ対応マニュアル策定 徳島県教育委員会 - NHKニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1acThXcjVld0U5blB3UmlOSDdZZ2xEUlM2S3otWGZZR3ZLdnNBelF0eEZkbW5sQ1lzT3VqNjJOWjFmNmxqdk5ncVRjbmRDNDVTUTQwRzJnZXdZdWNpWTJR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "III.8a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T06:36:36.505228+00:00",
+    "publish_at": "2026-12-16T13:17:00+00:00",
+    "timestamp": "2026-12-16T13:17:00+00:00"
+  },
+  {
     "id": "c2add0e04faf",
     "text": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5iRUYtNzFiWV9qOEd0UkxMZkdMdGtYQkhWLW56aGtIQVBaUXVKa1EwU1JnYzZmUmVWdEdYY3R4SWJuc3Bt?oc=5\n葬儀への参列でマナー違反とされる家族葬に呼ばれていないケースがあるという。\n「人はみな、自分の習慣にないものを野蛮と呼ぶ。」\n『エセー I.31「人食い人種について」』",
     "theme": "mort",
@@ -584,118 +696,5 @@
     "generated_at": "2026-12-12T03:30:03.047040+00:00",
     "publish_at": "2026-12-12T13:17:00+00:00",
     "timestamp": "2026-12-12T13:17:00+00:00"
-  },
-  {
-    "id": "a893aae27a71",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ScFVzNHFKOTNmN0VMa1RKejd5N08takl1bE9RdVNQMk9XU1c2UTZLUzdmM1RZb1pvamJoSzkzb01HTDA2ZGVOTnhGcWVHNzNjZGRBSkI1NFVZQzBab3lPUGdLY0ludGRhN3dqQUhsbnU5cjY2SVBvWU9CUFVnWk0?oc=5\n20代の自衛官が死亡した『私的な訓練』は、頭に袋をかぶせて尋問に耐えるために拷問に模した訓練であったという。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
-    "theme": "cruaute",
-    "score": 10,
-    "source": "Google News 検索 教育",
-    "source_title": "「いじめのようだった」“私的な訓練”に居合わせた隊員 20代の自衛官が死亡「頭に袋をかぶせて尋問に耐えるために拷問に模した訓練」 体調不良の隊員は病院に連れて行かず、松本駐屯地で休ませる（NBS長野放送） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ScFVzNHFKOTNmN0VMa1RKejd5N08takl1bE9RdVNQMk9XU1c2UTZLUzdmM1RZb1pvamJoSzkzb01HTDA2ZGVOTnhGcWVHNzNjZGRBSkI1NFVZQzBab3lPUGdLY0ludGRhN3dqQUhsbnU5cjY2SVBvWU9CUFVnWk0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "mort",
-      "medecine"
-    ],
-    "quote_id": "II.11",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T03:26:31.790056+00:00",
-    "publish_at": "2026-12-12T10:17:00+00:00",
-    "timestamp": "2026-12-12T10:17:00+00:00"
-  },
-  {
-    "id": "ce942a4f8711",
-    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oY2lQVVRlTjU2SGRmM21KbXYtbVhNbDNNVS1yc1RxWUYxX1ZROEZ1ZW40YjNzTWZaYlpvVWg1d2xGaHFRM2hfT2V5cw?oc=5\n彼は老後資金2千万円を注ぎ込み、無人島での孤立生活を送るという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
-    "theme": "nouveaute",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "老後資金2千万円を注ぎ込みナゼ無人島へ？定期船廃止…島で謎の孤立生活SP - TVer",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oY2lQVVRlTjU2SGRmM21KbXYtbVhNbDNNVS1yc1RxWUYxX1ZROEZ1ZW40YjNzTWZaYlpvVWg1d2xGaHFRM2hfT2V5cw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "nouveaute",
-      "soi"
-    ],
-    "quote_id": "I.3",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T10:08:35.086163+00:00",
-    "publish_at": "2026-12-12T07:17:00+00:00",
-    "timestamp": "2026-12-12T07:17:00+00:00"
-  },
-  {
-    "id": "1902147f0b7f",
-    "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94eThXUjIxd0c1Q25JR2hyOVJfTU0yRGpCaDBwRFpRNkJVN3B2X2pzWnJ4QjctZUNjbnVMc2gyUXVpMi1CaS1HeGd3R0bSAVJBVV95cUxOTXJrN0doWFptYnlCbUVyM0FtRlVaTUNUaGFqeXpHUHd3RFJsVEd5NUVfdm5uaFJ0cmJ2ZGVUUjZJajh1MmxiOEFBcDdwUDNIYVNn?oc=5\n東京医療センターの南修司郎科長は、難聴の早期対策が健康寿命にも影響すると言います。\n「自然の流れに逆らって来るものは、どれも厭わしいかもしれない。だが自然に従って来るものは、いつも快いはずである。」\n『エセー III.13「経験について」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "難聴は早期対策を～健康寿命にも影響（東京医療センター　南修司郎科長）～ - 時事メディカル",
-    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94eThXUjIxd0c1Q25JR2hyOVJfTU0yRGpCaDBwRFpRNkJVN3B2X2pzWnJ4QjctZUNjbnVMc2gyUXVpMi1CaS1HeGd3R0bSAVJBVV95cUxOTXJrN0doWFptYnlCbUVyM0FtRlVaTUNUaGFqeXpHUHd3RFJsVEd5NUVfdm5uaFJ0cmJ2ZGVUUjZJajh1MmxiOEFBcDdwUDNIYVNn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine"
-    ],
-    "quote_id": "III.13j",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T10:05:25.489132+00:00",
-    "publish_at": "2026-12-12T04:17:00+00:00",
-    "timestamp": "2026-12-12T04:17:00+00:00"
-  },
-  {
-    "id": "913e100d61b6",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IcFBSWnZBWkhieklPdXdUYXc4WGFfYU9QNkFuVmpOM2h5N256OVU3VTltbnFMdTlnVThLcC1xRHJuVHRkMzJfRzNhVzRWQjFWczA1NFlkdVBfNENJcXdZNG9fRFNscVdKa2VzZ0NHZ296SnRpZVIzRHhRNGo4Qlk?oc=5\n同じ苦しみを味わった人が、二度と同じことが起きないよう冤罪防止のために精力的に活動している。\n「罪そのものより罪深い有罪判決を、私はいくつ見てきたことか。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "同じ苦しみ、二度と 冤罪防止へ精力的活動（共同通信） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IcFBSWnZBWkhieklPdXdUYXc4WGFfYU9QNkFuVmpOM2h5N256OVU3VTltbnFMdTlnVThLcC1xRHJuVHRkMzJfRzNhVzRWQjFWczA1NFlkdVBfNENJcXdZNG9fRFNscVdKa2VzZ0NHZ296SnRpZVIzRHhRNGo4Qlk?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "III.13n",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T10:02:20.356568+00:00",
-    "publish_at": "2026-12-12T01:17:00+00:00",
-    "timestamp": "2026-12-12T01:17:00+00:00"
-  },
-  {
-    "id": "a42402124993",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1Y1owMHlzU0pHdWVPSlczNmJlUllIaVVvaGZSM2oyS2RVdEwtOTVrVjNsNmRud2hmdEJ3Ri00MHloNHBXbUJtMUVZWGxjbEg3OE9zODhIUHFHeUdyOGpvMzk3c2ZDb2c?oc=5\n『苦しまずに逝かせてやりたい』と、がんとの闘いから安楽死を選んだ愛猫の飼い主はそう願っているという。\n「死をあらかじめ思うことは、自由をあらかじめ思うことである。死ぬことを学んだ者は、隷従することを忘れたのだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 6,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "「苦しまずに逝かせてやりたい」がんと闘った14歳の愛猫 「安楽死」を選んだ飼い主の思い - Infoseek",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1Y1owMHlzU0pHdWVPSlczNmJlUllIaVVvaGZSM2oyS2RVdEwtOTVrVjNsNmRud2hmdEJ3Ri00MHloNHBXbUJtMUVZWGxjbEg3OE9zODhIUHFHeUdyOGpvMzk3c2ZDb2c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine"
-    ],
-    "quote_id": "I.20b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T09:57:09.922399+00:00",
-    "publish_at": "2026-12-11T22:17:00+00:00",
-    "timestamp": "2026-12-11T22:17:00+00:00"
-  },
-  {
-    "id": "9a9b3868ea71",
-    "text": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnNKWGRtQ040RmpLR1NaajVENFctdUZoTTVHcWhvdVlaMDFhM04wRG02aFBhVERYME41V3d0OGp4cUw4RjhWc1Bpd1lrdGFwMnI0RDFETllRSG5TeHQ3RXp3S3gta0xzTDVzMXZFUWVhVElCUWhIR3hpaWVuMHd1RmlONkFMNGJMTWpmeF8ta1dZUQ?oc=5\n『仮面を脱げる』ような場づくりに取り組んで、孤独や孤立の予防に努めている。\n「人間ほど人づきあいを損ない、しかも人づきあいを求めるものはない。前者はその悪徳により、後者はその本性による。」\n『エセー I.39「孤独について」』",
-    "theme": "soi",
-    "score": 8,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "“仮面を脱げる”場づくりで孤独・孤立の予防に取り組む - 神奈川県",
-    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnNKWGRtQ040RmpLR1NaajVENFctdUZoTTVHcWhvdVlaMDFhM04wRG02aFBhVERYME41V3d0OGp4cUw4RjhWc1Bpd1lrdGFwMnI0RDFETllRSG5TeHQ3RXp3S3gta0xzTDVzMXZFUWVhVElCUWhIR3hpaWVuMHd1RmlONkFMNGJMTWpmeF8ta1dZUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "I.39c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T09:50:56.524988+00:00",
-    "publish_at": "2026-12-11T19:17:00+00:00",
-    "timestamp": "2026-12-11T19:17:00+00:00"
   }
 ]
