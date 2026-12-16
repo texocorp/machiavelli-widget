@@ -1,5 +1,190 @@
 [
   {
+    "id": "8d984b95ab5c",
+    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80RFNyYm5oZkVsLXNkQ2tweEZMUFA2MlRtMFI5RkprQUxTak9DYzlpQ0tSM3JvN04xbnVuQzcyTlNnbkhZUHNMVUZxRGZ2MWhUcGwwdTBIVWd2Y0V3NDJhTmpVQXI?oc=5\nDosya Haberは「星乃珈琲店の炎上とコメダへの称賛、SNS時代の飲食店リスク」と報じた。\n「まことに評判は川のようなもので、軽く膨れたものを浮かべ、重く堅固なものを沈める。」\n『随筆集』第53篇「称賛について」",
+    "original": "Certainly fame is like a river, that beareth up things light and swoln, and drowns things weighty and solid.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "星乃珈琲店の炎上とコメダへの称賛、SNS時代の飲食店リスク - Dosya Haber",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80RFNyYm5oZkVsLXNkQ2tweEZMUFA2MlRtMFI5RkprQUxTak9DYzlpQ0tSM3JvN04xbnVuQzcyTlNnbkhZUHNMVUZxRGZ2MWhUcGwwdTBIVWd2Y0V3NDJhTmpVQXI?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E53",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T19:35:06.646196+00:00",
+    "publish_at": "2026-12-17T17:17:00+00:00",
+    "timestamp": "2026-12-17T17:17:00+00:00"
+  },
+  {
+    "id": "8ec583159ab0",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5admwtckhTUGtsN09BYjczS1pqaFVuRnc0RUtRNGJUTnF1VWxERGRfUnZpTE1Ra096X3RTUmRvOWQyWl9HYzl6ZDBUaGJXSjg?oc=5\nSNSでの告発で明らかになった不凍液事件に対し、新宿署副署長が報道拒否を示したという。\n「ある人々はひどく秘密主義で、自分の品物を薄暗い明かりの下でしか見せず、いつも何かを隠し持っているように見せかける。」\n『随筆集』第26篇「賢く見えることについて」",
+    "original": "Some are so close and reserved, as they will not show their wares, but by a dark light; and seem always to keep back somewhat …",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "SNS告発で明らかになった不凍液事件、新宿署副署長が「出さない」と報道拒否 - coki",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5admwtckhTUGtsN09BYjczS1pqaFVuRnc0RUtRNGJUTnF1VWxERGRfUnZpTE1Ra096X3RTUmRvOWQyWl9HYzl6ZDBUaGJXSjg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E26b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T19:28:41.858513+00:00",
+    "publish_at": "2026-12-17T14:17:00+00:00",
+    "timestamp": "2026-12-17T14:17:00+00:00"
+  },
+  {
+    "id": "7e1a899add20",
+    "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ONHcwalRoN05wSzJKOVVsRERKTGN0c0dxYlEtcXpONWFwa1VXaE8yUUYzczUxejNTa3VRR0lDNjd2aTVXRUtlWDFqeVlxOFJiZG5fay1SVzh2RTlTTV9vLTVEc19lUE5XaXc?oc=5\n山口県議会は、誹謗中傷対策やSNS活用拡大を含むHP改革について、検討協から答申されたという。\n「それゆえ賢明な為政者はみな、行動や計画そのものに対するのと同じほど、風評にも目を光らせ、心を配るべきである。」\n『随筆集』断章「風評について」",
+    "original": "Therefore let all wise governors have as great a watch and care over fames, as they have of the actions and designs themselves.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "山口県議会ＨＰ改革を答申/誹謗中傷対策やＳＮＳ活用拡大 改革検討協 - 山口新聞 電子版",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ONHcwalRoN05wSzJKOVVsRERKTGN0c0dxYlEtcXpONWFwa1VXaE8yUUYzczUxejNTa3VRR0lDNjd2aTVXRUtlWDFqeVlxOFJiZG5fay1SVzh2RTlTTV9vLTVEc19lUE5XaXc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E59b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T19:18:25.545493+00:00",
+    "publish_at": "2026-12-17T11:17:00+00:00",
+    "timestamp": "2026-12-17T11:17:00+00:00"
+  },
+  {
+    "id": "f840d4875d15",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FM2IxaDhCZzA3LWNyYUZCUkZLdTNDRFFEaVRTR3p2QlpMVnY3YlVmOERadjl5XzBxWUFQVDAtMGhVdHo4aWtKWXNwczZBTkRld1U2bVJ4TFYwWmFJRGJmMkNNbFhaNXN1UHk4WHZEWTVBQ2hEYkRrOVdpeTlhT3M?oc=5\nキンタローは、SNSでの炎上を恐れるため、『ものまねが気軽にできない』と述べたという。\n「高い地位にある人は三重の下僕である。君主あるいは国家の下僕、評判の下僕、そして仕事の下僕である。」\n『随筆集』第11篇「高い地位について」",
+    "original": "Men in great place are thrice servants: servants of the sovereign or state; servants of fame; and servants of business.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "キンタロー。SNSでの大炎上を恐れ「ものまねが気軽にできない」（テレビ朝日系（ANN）） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FM2IxaDhCZzA3LWNyYUZCUkZLdTNDRFFEaVRTR3p2QlpMVnY3YlVmOERadjl5XzBxWUFQVDAtMGhVdHo4aWtKWXNwczZBTkRld1U2bVJ4TFYwWmFJRGJmMkNNbFhaNXN1UHk4WHZEWTVBQ2hEYkRrOVdpeTlhT3M?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E11a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T19:10:53.848639+00:00",
+    "publish_at": "2026-12-17T08:17:00+00:00",
+    "timestamp": "2026-12-17T08:17:00+00:00"
+  },
+  {
+    "id": "77b745bdf072",
+    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jSkRabURXLUNIUXQ1T0w3Zk5YcThxSVNqa1gtV3ptMFV0VGtsMXZuODBHZGFITFFoQUpwdUlvWVNVcDdkQXM2SVlXV0lyMU9lUEZWZW85MktsMlNFVmc?oc=5\n佐賀新聞は「＜香山リカ てのひら診察室＞陰謀論ユーチューバーを起用した政府広報に疑問 | | エンタメニュース」と報じた。\n「人間の本性には、概して賢者よりも愚者の部分が多い。それゆえ人の心の愚かな部分をとらえる能力こそ、最も強力なのである。」\n『随筆集』第12篇「大胆について」",
+    "original": "There is in human nature generally, more of the fool than of the wise; and therefore those faculties, by which the foolish part of men's minds is taken, are most potent.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "＜香山リカ てのひら診察室＞陰謀論ユーチューバーを起用した政府広報に疑問 | | エンタメニュース - 佐賀新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jSkRabURXLUNIUXQ1T0w3Zk5YcThxSVNqa1gtV3ptMFV0VGtsMXZuODBHZGFITFFoQUpwdUlvWVNVcDdkQXM2SVlXV0lyMU9lUEZWZW85MktsMlNFVmc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T18:48:39.160364+00:00",
+    "publish_at": "2026-12-17T05:17:00+00:00",
+    "timestamp": "2026-12-17T05:17:00+00:00"
+  },
+  {
+    "id": "aae8c2ce8ddf",
+    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSckp4a1RlUXJlUzM2WUNET1JUY0FOTDEyQXFEUDJKcjZ6NjJxTGhjM2o3LWRPQ0NqdVRFQnhwb0UyeEpEd09wUjlNTWJyUXNyZGJtTHR1YzU?oc=5\n京都新聞デジタルは「総務省、ＳＮＳ偽情報対策の指針案決定」と報じた。\n「隠し立ては、弱々しい策略、あるいは知恵にすぎない。いつ真実を語るべきかを知り、それを実行するには、強い知恵と強い心がいるからである。」\n『随筆集』第6篇「偽装と隠し立てについて」",
+    "original": "Dissimulation is but a faint kind of policy, or wisdom; for it asketh a strong wit, and a strong heart, to know when to tell truth, and to do it.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "総務省、ＳＮＳ偽情報対策の指針案決定 - 京都新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSckp4a1RlUXJlUzM2WUNET1JUY0FOTDEyQXFEUDJKcjZ6NjJxTGhjM2o3LWRPQ0NqdVRFQnhwb0UyeEpEd09wUjlNTWJyUXNyZGJtTHR1YzU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "E6",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T18:35:34.552067+00:00",
+    "publish_at": "2026-12-17T02:17:00+00:00",
+    "timestamp": "2026-12-17T02:17:00+00:00"
+  },
+  {
+    "id": "87a2dc05d260",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GbldzTkg1cl9zb082NzZ2U1paSjJVM3RnYW9tZ2RtamZtV2NldVdYMU9YLW1pMkd3LUZuOWVxVFZWQk45b3ZpcmlBYlF4emRyenV2UHdpeFFqYkF3UFFfcXhpdDRiS09Va3JZWS1CVmU4VFhVazVXbGtGbHlUbEU?oc=5\n炎上の人気キャバ嬢となった芦田愛菜が『被害者面するな』と再批判されたという。\n「順境は悪徳をいちばんよく露わにし、逆境は美徳をいちばんよく露わにする。」\n『随筆集』第5篇「逆境について」",
+    "original": "Prosperity doth best discover vice, but adversity doth best discover virtue.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 11,
+    "source": "Google News SNS・報道",
+    "source_title": "「被害者面するな」と再批判、芦田愛菜の“なりきり投稿”で炎上の人気キャバ嬢、火に油を注いだ“騒動後のひと言” - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GbldzTkg1cl9zb082NzZ2U1paSjJVM3RnYW9tZ2RtamZtV2NldVdYMU9YLW1pMkd3LUZuOWVxVFZWQk45b3ZpcmlBYlF4emRyenV2UHdpeFFqYkF3UFFfcXhpdDRiS09Va3JZWS1CVmU4VFhVazVXbGtGbHlUbEU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E5",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T18:18:57.998888+00:00",
+    "publish_at": "2026-12-16T23:17:00+00:00",
+    "timestamp": "2026-12-16T23:17:00+00:00"
+  },
+  {
+    "id": "d2d535abca9f",
+    "text": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk1Lbkh2MHpDUXh2WnhuUGtDem42dlpPMkQ1cXgzMzhNTlk5N3lsc1loajJPSUVjR0VwVDN4OWVGVEVqUFpuNXB3VEE3d3BjR3VMRHlGQnJEb25BdVJCXzBic0VnUG9WQ3JWbkN4aG5LMHdMQVhVejl3RS1wUEwtTllKSUQ0QUhsUGVQdGFRZ1I?oc=5\nノーベル賞受賞者のベイカー氏が謝罪し、論文からAIが乱数を発見したことが明らかになった。\n「自然誌の中の多くの実験は、誤って信じられ受け入れられることがありうるが、それらは、原因と公理が見出されると、まもなく容易に消し去られ、退けられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム118",
+    "original": "… multa in historia naturali experimenta falso credi et recipi posse, quae paulo post a causis et axiomatibus inventis facile expunguntur et rejiciuntur.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 14,
+    "source": "Google News 研究不正・論文",
+    "source_title": "ノーベル賞のベイカー氏が謝罪、論文からAIが乱数を発見 - Pasquale Pillitteri",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk1Lbkh2MHpDUXh2WnhuUGtDem42dlpPMkQ1cXgzMzhNTlk5N3lsc1loajJPSUVjR0VwVDN4OWVGVEVqUFpuNXB3VEE3d3BjR3VMRHlGQnJEb25BdVJCXzBic0VnUG9WQ3JWbkN4aG5LMHdMQVhVejl3RS1wUEwtTllKSUQ0QUhsUGVQdGFRZ1I?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "studium",
+      "novitas"
+    ],
+    "quote_id": "NO1.118",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T18:07:26.911299+00:00",
+    "publish_at": "2026-12-16T20:17:00+00:00",
+    "timestamp": "2026-12-16T20:17:00+00:00"
+  },
+  {
+    "id": "b625c8961cf4",
+    "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WT0dfb0RFRFQyWEloaEs4ZDVBNVk1Q1dZd3ZVU3FSNHdpOVpoeFZCRmRMbkZ4RE5HcV9iU3FVajB5UzVHR096bnVR?oc=5\nディープフェイクAIメーカーの上位10社が2026年に発表された。\n「まことに、肉体に香具師がいるように、政体にも香具師がいる。大きな治療を請け負い、二、三度の試みではおそらく運がよかったが、学問の根拠を欠くために長続きしない者たちである。」\n『随筆集』第12篇「大胆について」",
+    "original": "Surely, as there are mountebanks for the natural body, so are there mountebanks for the politic body; men that undertake great cures, and perhaps have been lucky, in two or three experiments, but want the grounds of science, and therefore cannot hold out.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "ディープフェイクAIメーカー上位10社2026 - pando.life",
+    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WT0dfb0RFRFQyWEloaEs4ZDVBNVk1Q1dZd3ZVU3FSNHdpOVpoeFZCRmRMbkZ4RE5HcV9iU3FVajB5UzVHR096bnVR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "E12b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-16T18:00:48.030892+00:00",
+    "publish_at": "2026-12-16T18:00:48.030892+00:00",
+    "timestamp": "2026-12-16T18:00:48.030892+00:00"
+  },
+  {
     "id": "0a302869c88c",
     "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubkhGSDdKZzVoR21sOWRybWQ3eVVPYlQ3OWNXM3ZZUmlESjZqMHBHZEI3WUk5dlYwRi1rVWNDVWpSdmJUT1BMUGcydF90Y2ZaQUdSUTU1emlXdw?oc=5\n総務省が偽情報対策の指針を公表し、選挙に関するSNSの収益化を停止する内容を含めた。\n「一つの不正な判決は、多くの悪い実例よりも大きな害をなす。悪い実例は流れを汚すだけだが、不正な判決は泉そのものを汚すからである。」\n『随筆集』第56篇「裁判について」",
     "original": "One foul sentence doth more hurt, than many foul examples. For these do but corrupt the stream, the other corrupteth the fountain.",
@@ -607,69 +792,5 @@
     "generated_at": "2026-12-12T05:13:40.834927+00:00",
     "publish_at": "2026-12-12T20:17:00+00:00",
     "timestamp": "2026-12-12T20:17:00+00:00"
-  },
-  {
-    "id": "5c2e68417f91",
-    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wV1RXdTdRUVE0M0UyYmpOZ25kSzZHdUlmMkNHOWpiWGNvMHY5Q3hMSTIxek1Lby16d25aVUw5M0FKX3lHbW0wczB0NHNtblB4MXZ6Tm51Q0lzUEcxOTZVRnhFR0NoSzJtMnhCY0R2VVF2UdIBVEFVX3lxTE5qcW93UGsydXJNQU9MVkkxYlJQVWliYk0zUXF4RXpCMUJhQldDa0JQX3JIY3d3RDllZHRrVnY3S0FpeW1oVVpOcG9VX2JGLVhpYWhpbg?oc=5\n韓国の税理士試験の首席合格者は生成AIで不正を行ったため処分され、その合格は取り消されて5年間受験停止となったという。\n「そしてたしかに、狡猾な人と賢い人の間には大きな違いがある。誠実さの点だけでなく、能力の点においても。」\n『随筆集』第22篇「狡猾について」",
-    "original": "And certainly there is a great difference, between a cunning man, and a wise man; not only in point of honesty, but in point of ability.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 10,
-    "source": "Google News AI・研究政策",
-    "source_title": "韓国の税理士試験、生成AIで不正の首席合格者を処分…合格取り消し、5年間受験停止 - AFPBB News",
-    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wV1RXdTdRUVE0M0UyYmpOZ25kSzZHdUlmMkNHOWpiWGNvMHY5Q3hMSTIxek1Lby16d25aVUw5M0FKX3lHbW0wczB0NHNtblB4MXZ6Tm51Q0lzUEcxOTZVRnhFR0NoSzJtMnhCY0R2VVF2UdIBVEFVX3lxTE5qcW93UGsydXJNQU9MVkkxYlJQVWliYk0zUXF4RXpCMUJhQldDa0JQX3JIY3d3RDllZHRrVnY3S0FpeW1oVVpOcG9VX2JGLVhpYWhpbg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "experientia",
-      "potentia"
-    ],
-    "quote_id": "E22c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T05:02:56.453500+00:00",
-    "publish_at": "2026-12-12T17:17:00+00:00",
-    "timestamp": "2026-12-12T17:17:00+00:00"
-  },
-  {
-    "id": "8bf18d70d998",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nMUdDTUcyOHpKUzV6UzUxbFdBZDFhc1FpS3A0MWt3Tllyei03Zi1USXl6Qk9hZVBDZU5lQ1hpU3lWWEZtUjVnSXlnU2t0MHRPSC0yN3RxMEVxcFFXUklPQ0FwcFlKV1I2dDlXRTJjRjdfMGZET1B6SXZuOXJ0c2M?oc=5\n小園海斗が『反省していない』とSNSで発信して炎上したが、高校時代を知る記者は意外な横顔を明かすという。\n「順境は悪徳をいちばんよく露わにし、逆境は美徳をいちばんよく露わにする。」\n『随筆集』第5篇「逆境について」",
-    "original": "Prosperity doth best discover vice, but adversity doth best discover virtue.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "ロッテ“電撃入団”の小園海斗「反省していない」とSNSで炎上も…高校時代を知る記者が明かす意外な横顔「真夏の酷暑の下で、後輩たちの姿を…」（Number Web） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nMUdDTUcyOHpKUzV6UzUxbFdBZDFhc1FpS3A0MWt3Tllyei03Zi1USXl6Qk9hZVBDZU5lQ1hpU3lWWEZtUjVnSXlnU2t0MHRPSC0yN3RxMEVxcFFXUklPQ0FwcFlKV1I2dDlXRTJjRjdfMGZET1B6SXZuOXJ0c2M?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E5",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T04:31:21.145831+00:00",
-    "publish_at": "2026-12-12T14:17:00+00:00",
-    "timestamp": "2026-12-12T14:17:00+00:00"
-  },
-  {
-    "id": "f8111d6284e1",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JZHBwcFoxcDN1Uk5RVGhiNFN1M21ub3IzV0tiRkE2MVpVUDJQcUhPTVRtTUg5VUFpT0l5ckdXUDdBeVhGSmp5VFpaYWUzVDR3YzNmU0NsNDlfMHdjbE13eDAtUE9sTjhNdzdDRGNmSk90VHRJbHc?oc=5\n産経ニュースは「仙台の専門学校で『外国人100人乱闘』 SNS炎上でお詫び 投稿者『隠蔽体質』と批判」と報じた。\n「ある人々はひどく秘密主義で、自分の品物を薄暗い明かりの下でしか見せず、いつも何かを隠し持っているように見せかける。」\n『随筆集』第26篇「賢く見えることについて」",
-    "original": "Some are so close and reserved, as they will not show their wares, but by a dark light; and seem always to keep back somewhat …",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 13,
-    "source": "Google News SNS・報道",
-    "source_title": "仙台の専門学校で「外国人100人乱闘」 SNS炎上でお詫び 投稿者「隠蔽体質」と批判 - 産経ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JZHBwcFoxcDN1Uk5RVGhiNFN1M21ub3IzV0tiRkE2MVpVUDJQcUhPTVRtTUg5VUFpT0l5ckdXUDdBeVhGSmp5VFpaYWUzVDR3YzNmU0NsNDlfMHdjbE13eDAtUE9sTjhNdzdDRGNmSk90VHRJbHc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama",
-      "studium"
-    ],
-    "quote_id": "E26b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T04:15:59.236211+00:00",
-    "publish_at": "2026-12-12T11:17:00+00:00",
-    "timestamp": "2026-12-12T11:17:00+00:00"
   }
 ]
