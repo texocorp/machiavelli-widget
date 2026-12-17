@@ -1,5 +1,62 @@
 [
   {
+    "id": "cabc000dea5d",
+    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRkR2UTY3X1JMTHd5b2o4ZHpDS1JkU3lmMGE0dk5YQzVsN3J6elhWX2RYMER1NzN1bmhMeG80V0ZfNUxWVDRUM3ZOZWh5dG9mbGNBWVBXS0VlNWZkcGpYRTA0ek13LXNCTHE1Y0VkSm1DZ2pIWTJUS1otUmc0bHNVem5FWDRTckU?oc=5\n不正横行の福岡県議会では、元幹部が証言し、過剰な忖度の実態が明らかになったという。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
+    "theme": "lois",
+    "score": 2,
+    "source": "Google News 検索 慣習・同調",
+    "source_title": "事務局元幹部が証言「公文書偽造になるという感覚はなかった…感覚が麻痺していった」 不正横行の福岡県議会 事務局巻き込んだ“過剰な忖度”の実態 - 日テレNEWS NNN",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRkR2UTY3X1JMTHd5b2o4ZHpDS1JkU3lmMGE0dk5YQzVsN3J6elhWX2RYMER1NzN1bmhMeG80V0ZfNUxWVDRUM3ZOZWh5dG9mbGNBWVBXS0VlNWZkcGpYRTA0ek13LXNCTHE1Y0VkSm1DZ2pIWTJUS1otUmc0bHNVem5FWDRTckU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "I.39b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T23:00:42.555067+00:00",
+    "publish_at": "2026-12-18T22:17:00+00:00",
+    "timestamp": "2026-12-18T22:17:00+00:00"
+  },
+  {
+    "id": "b5f8cdc38048",
+    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NVlRaQ3RDVkNsTGkzMkctSVF3UzdVZHlzTzNtMjdGdXV5S0NIRDIzS2NMSDdPTzBXNXRGQzFjbFV6aV8zYUtuQndUeEdiRTdoUkVWLWlSRHg?oc=5\n京都府立医科大学の研究グループが開発した推定手法を用いて、京都府内の市町村間で健康寿命に6～8年の差があることが示された。\n「自然の流れに逆らって来るものは、どれも厭わしいかもしれない。だが自然に従って来るものは、いつも快いはずである。」\n『エセー III.13「経験について」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "「健康寿命」京都府内の市町村で6～8年の差 京都府立医科大学の研究グループが推定手法を開発 - 京都新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NVlRaQ3RDVkNsTGkzMkctSVF3UzdVZHlzTzNtMjdGdXV5S0NIRDIzS2NMSDdPTzBXNXRGQzFjbFV6aV8zYUtuQndUeEdiRTdoUkVWLWlSRHg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "medecine",
+      "savoir",
+      "presomption"
+    ],
+    "quote_id": "III.13j",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T22:56:17.153042+00:00",
+    "publish_at": "2026-12-18T19:17:00+00:00",
+    "timestamp": "2026-12-18T19:17:00+00:00"
+  },
+  {
+    "id": "849508d6f94f",
+    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LWTBFNVB6OWR2OXd2aEpiOUhGMWpJcGV2cUhQc212N3pKQW1lVGcyOF9LWTFRdUdSOXgwc0xPRHBsZzJUMGNQNUR5X2YzQnJlbjBHTGNkaDF6czlYeVNraGh1ZUZFSVppQUtZdkR3NjQ2Zw?oc=5\n埼玉県警の警察官が拳銃と実弾を駅ロッカーに置かせ、押収偽装を行なったという。\n「もし嘘が真実と同じく一つの顔しか持たないなら、事はもっと楽であろう。嘘つきの言うことの反対を確かなものと受け取ればよいのだから。だが真実の裏側には十万の姿があり、果てしない広がりがある。」\n『エセー I.9「嘘つきについて」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 国内",
+    "source_title": "埼玉県警警察官、拳銃と実弾を駅ロッカーに置かせ押収偽装…事件関係者と画策・捜査情報漏らした疑いも - 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LWTBFNVB6OWR2OXd2aEpiOUhGMWpJcGV2cUhQc212N3pKQW1lVGcyOF9LWTFRdUdSOXgwc0xPRHBsZzJUMGNQNUR5X2YzQnJlbjBHTGNkaDF6czlYeVNraGh1ZUZFSVppQUtZdkR3NjQ2Zw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "I.9",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T22:52:09.025200+00:00",
+    "publish_at": "2026-12-18T16:17:00+00:00",
+    "timestamp": "2026-12-18T16:17:00+00:00"
+  },
+  {
     "id": "5a6a6b2b6481",
     "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGMTZvR0J5NjBfcm1xNjFFNXUxZkN5ck9vZzl0OU1lU1lCeXJaTjF6am1MbDA3NW5Ielp5Y3gxblR5ZzRfdnZDZFhMQ1dwMHZKQ042dVI3NTlhQ2NIeGZjcFFRZDNXV1ZaYWFraw?oc=5\n地震で被害を受けたミスターマックス松橋店が営業を再開し、客は『ずっと待ってた』という。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
     "theme": "mort",
@@ -642,62 +699,5 @@
     "generated_at": "2026-12-13T08:53:15.162462+00:00",
     "publish_at": "2026-12-14T07:17:00+00:00",
     "timestamp": "2026-12-14T07:17:00+00:00"
-  },
-  {
-    "id": "e2de047b168d",
-    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JSXZWOVRLb3Y2R01TODhDdGtSNUxJanJRb3lTTDhfVkxEYnk4MFh0Sk8wRGJUU21FR1RtNHZKeUFvUEJZd1NoOE9YNA?oc=5\nエヌビディアが去り、AIの勢力図を覆す推論5大銘柄が登場したという。\n「そこから何を学ぶべきか。二つの説のどちらが正しいかに心を煩わすには及ばぬ、ということではないか。千年後に第三の説が現れて、先の二つを覆さぬと誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
-    "theme": "presomption",
-    "score": 4,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "エヌビディア・コーポレーション（NVIDIA）が去り…AIの勢力図を覆す推論5大銘柄が登場 - 매일경제",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JSXZWOVRLb3Y2R01TODhDdGtSNUxJanJRb3lTTDhfVkxEYnk4MFh0Sk8wRGJUU21FR1RtNHZKeUFvUEJZd1NoOE9YNA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "presomption"
-    ],
-    "quote_id": "II.12f",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T08:47:58.111387+00:00",
-    "publish_at": "2026-12-14T04:17:00+00:00",
-    "timestamp": "2026-12-14T04:17:00+00:00"
-  },
-  {
-    "id": "5dcc6ce48e92",
-    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tV25yUnJnNlhTQ1IwTV9nem5JX1RzNjVqblBMQ2YydFNhaGRRMllTTFJXNXFYbnhScTd1REZCRzFpRFBiTkRuVXVMNkVpMFZtdDNmWGpvQTFnUEU?oc=5\n経営者向け美容医療ビジネスが成長する中、見た目の若さは経営に影響するのかという点が論点になっているという。\n「医者は病気を支配下に置くだけでは満足せず、健康までも病気にしてしまう。いつ何時も、人が自分たちの権威から逃れられぬようにするためである。」\n『エセー II.37「子が父に似ることについて」』",
-    "theme": "lois",
-    "score": 6,
-    "source": "Google News 検索 医療",
-    "source_title": "「見た目の若さ」は経営に影響するのか…経営者向け美容医療ビジネスの成長と規制の論点 - ビジネスジャーナル",
-    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tV25yUnJnNlhTQ1IwTV9nem5JX1RzNjVqblBMQ2YydFNhaGRRMllTTFJXNXFYbnhScTd1REZCRzFpRFBiTkRuVXVMNkVpMFZtdDNmWGpvQTFnUEU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "medecine",
-      "profit"
-    ],
-    "quote_id": "II.37",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T08:43:08.047480+00:00",
-    "publish_at": "2026-12-14T01:17:00+00:00",
-    "timestamp": "2026-12-14T01:17:00+00:00"
-  },
-  {
-    "id": "979390c1710d",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GZmpvTi1sSUc2ekdvUE9ETTFibGlYWjU1Q3U4SFhCU2EtTE93aG1DSE9pZGQxcDBDNDlKN2poNUZKQmVGZTNNTHNWdjN5SFpxZjNaSlRnM3RzdHkta3gyTk5fVUNCZTg?oc=5\n川崎市で差別に投票しないという集会が開かれ、選挙へのヘイトに対抗する条例が制定されたという。\n「法はしばしば愚か者によって作られる。さらにしばしば、平等を憎むあまり公正を欠く人々によって作られる。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 6,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "選挙ヘイトに対抗を 川崎市罰則条例制定７年で集会 時代の正体 差別に投票しない - カナロコ",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GZmpvTi1sSUc2ekdvUE9ETTFibGlYWjU1Q3U4SFhCU2EtTE93aG1DSE9pZGQxcDBDNDlKN2poNUZKQmVGZTNNTHNWdjN5SFpxZjNaSlRnM3RzdHkta3gyTk5fVUNCZTg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "autrui"
-    ],
-    "quote_id": "III.13b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T08:38:26.769461+00:00",
-    "publish_at": "2026-12-13T22:17:00+00:00",
-    "timestamp": "2026-12-13T22:17:00+00:00"
   }
 ]
