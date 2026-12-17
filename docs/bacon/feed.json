@@ -1,5 +1,48 @@
 [
   {
+    "id": "c39a54475419",
+    "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wYWxVYXVWbkRFZ21aWm9qLTZYVW9rQWxCSUxWR1FRMFpLODNwUmdnZnk0Y3ZDdllaMlc2OEZfNlhETVJIdnAzRmRQSnE?oc=5\nレバテックは「ノーベル賞学者らの定説覆す？ 講義準備中に気づいた『分子センサーの表面だけ見る新理論』助教が2週間で論文化 教科書を書き換える発見か」と報じた。\n「真理は権威の娘ではなく、時の娘であると言われるのはもっともである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム84",
+    "original": "Recte enim Veritas Temporis filia dicitur, non Authoritatis.",
+    "original_lang": "la",
+    "theme": "theatri",
+    "score": 12,
+    "source": "Google News 検索 学説・未知",
+    "source_title": "ノーベル賞学者らの定説覆す？ 講義準備中に気づいた「分子センサーの表面だけ見る新理論」助教が2週間で論文化 教科書を書き換える発見か - レバテック",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wYWxVYXVWbkRFZ21aWm9qLTZYVW9rQWxCSUxWR1FRMFpLODNwUmdnZnk0Y3ZDdllaMlc2OEZfNlhETVJIdnAzRmRQSnE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "theatri",
+      "studium",
+      "novitas"
+    ],
+    "quote_id": "NO1.84b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T18:43:39.471225+00:00",
+    "publish_at": "2026-12-18T17:17:00+00:00",
+    "timestamp": "2026-12-18T17:17:00+00:00"
+  },
+  {
+    "id": "b6ea5b80e468",
+    "text": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdU5jV3E3X2lqcmM2b09BQnpUMVNHcFE2Mk16Uk5qeVVraWNBazJIWG9pZWU0ZlZNTjhnS1hnMXJTT3VKUTVCT3YyZ25zSWFaYTgwY3kwOXpHam1rNWVNaEN1RE9ZNjNGLV8zWm90Q2dHVWtwSGg4RjdHSk1XZFB0clRfcTVManJTSV9CczFpcUk?oc=5\n日本ファクトチェックセンター (JFC)は「滝川クリステル氏は免許が2025年10月に失効していた? 拡散した動画は根拠を示さず」と報じた。\n「真理は、移ろいやすいある時代の幸運にではなく、永遠なる自然と経験の光に求められねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム56",
+    "original": "… veritas autem non a felicitate temporis alicujus, quae res varia est; sed a lumine naturae et experientiae, quod aeternum est, petenda est.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 14,
+    "source": "Google News 偽情報・言説",
+    "source_title": "滝川クリステル氏は免許が2025年10月に失効していた? 拡散した動画は根拠を示さず - 日本ファクトチェックセンター (JFC)",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdU5jV3E3X2lqcmM2b09BQnpUMVNHcFE2Mk16Uk5qeVVraWNBazJIWG9pZWU0ZlZNTjhnS1hnMXJTT3VKUTVCT3YyZ25zSWFaYTgwY3kwOXpHam1rNWVNaEN1RE9ZNjNGLV8zWm90Q2dHVWtwSGg4RjdHSk1XZFB0clRfcTVManJTSV9CczFpcUk?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "experientia"
+    ],
+    "quote_id": "NO1.56b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T18:29:35.191813+00:00",
+    "publish_at": "2026-12-18T14:17:00+00:00",
+    "timestamp": "2026-12-18T14:17:00+00:00"
+  },
+  {
     "id": "811be3f51ee3",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaWlWa1RfeWQ4R0FpS2pZZGYwZmpWUjNVM2dqUkozUWo2dl9DUlFtZm5kM25aNU9vWGZjQ1FNNlBGRDdLaDI4ZGdBalFQVkhSQ05uNEdHdDNsYVYxeldKY0ZBdXFBTHc3RmpQVENzRy15NVdvd3lHY2R6VHVWZzA?oc=5\nディープフェイクを根絶しない『一掃ショー』というものがある。\n「空言を弄し空想にふける人々にも事欠かなかった。彼らは、一部は信じやすさから、一部は欺きから、人類を約束で押しつぶしてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム87",
     "original": "Neque enim defuerunt homines vaniloqui et phantastici, qui partim ex credulitate, partim ex impostura, genus humanum promissis onerarunt …",
@@ -756,45 +799,5 @@
     "generated_at": "2026-12-12T20:59:02.393260+00:00",
     "publish_at": "2026-12-13T20:17:00+00:00",
     "timestamp": "2026-12-13T20:17:00+00:00"
-  },
-  {
-    "id": "b4c06254ee96",
-    "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Cbk5FOUxYNzlFZ09tTnQ2dV95VVAyTlg4UTd0SjVhLVJOamdQOWhDeFl1Ukp2cUFaQnU4Q1JfdzFDZ214amwwaklB?oc=5\nへずま市議がパワハラ認定を公表したが、調査段階では疑問視もされ、報告書で明かされた過激発言が物議を醸したという。\n「言葉はまさしく知性に暴力を加え、すべてをかき乱し、人々を空しく果てしない論争と作り話へと導く。」\n『ノヴム・オルガヌム』第1巻 アフォリズム43",
-    "original": "Sed verba plane vim faciunt intellectui, et omnia turbant; et homines ad inanes et innumeras controversias et commenta deducunt.",
-    "original_lang": "la",
-    "theme": "fori",
-    "score": 7,
-    "source": "Google News 検索 職場",
-    "source_title": "「隠すのも嫌だし」パワハラ認定を公表したへずま市議 調査段階では疑問視も…報告書で明かされた“過激発言”が物議 - 女性自身",
-    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Cbk5FOUxYNzlFZ09tTnQ2dV95VVAyTlg4UTd0SjVhLVJOamdQOWhDeFl1Ukp2cUFaQnU4Q1JfdzFDZ214amwwaklB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fori"
-    ],
-    "quote_id": "NO1.43b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T20:54:55.130228+00:00",
-    "publish_at": "2026-12-13T17:17:00+00:00",
-    "timestamp": "2026-12-13T17:17:00+00:00"
-  },
-  {
-    "id": "ac5094eb790c",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS3JjV0VnVGlQa29waXpNRDR2TmFUU3NRckJrcUZZTjVlRUh2TWc5eXZhaFBveUxUYk02TWR5aGE3c1h2ZkxnRHZCZmJCSURwV2JfMktpRXBKdl9NNk80NjMtV1FjbWVoaW5wcFRMWXlhZ0RkNjZ4RTNRdVNPSkZkNXItTHIwSnduTG5kaUVn?oc=5\nENCOUNTは「BD初参戦のRIZINファイター、計量失敗匂わせで謝罪も… “疑惑”にSNS波紋『プロとして恥ずかしい』『多分嘘やろ』」と報じた。\n「知ることが少ないことほど、人に多くを疑わせるものはない。」\n『随筆集』第31篇「疑惑について」",
-    "original": "There is nothing makes a man suspect much, more than to know little …",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 7,
-    "source": "Google News 撤回・謝罪・誤認",
-    "source_title": "BD初参戦のRIZINファイター、計量失敗匂わせで謝罪も… “疑惑”にSNS波紋「プロとして恥ずかしい」「多分嘘やろ」 (ENCOUNT) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS3JjV0VnVGlQa29waXpNRDR2TmFUU3NRckJrcUZZTjVlRUh2TWc5eXZhaFBveUxUYk02TWR5aGE3c1h2ZkxnRHZCZmJCSURwV2JfMktpRXBKdl9NNk80NjMtV1FjbWVoaW5wcFRMWXlhZ0RkNjZ4RTNRdVNPSkZkNXItTHIwSnduTG5kaUVn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E31b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T20:47:51.283477+00:00",
-    "publish_at": "2026-12-13T14:17:00+00:00",
-    "timestamp": "2026-12-13T14:17:00+00:00"
   }
 ]
