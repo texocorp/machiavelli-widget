@@ -1,5 +1,44 @@
 [
   {
+    "id": "8c016d438b68",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XNWlFXzY2aFp6Yjd2TmZhUHRWSlctRVBlaWlJelNQZzJhWFJNbFpRUzZFRjliQmxMNzhBdEFsbm4xX2Vld3B4MkVVcDhHM2EtWUVjVWZ2djMxMWNpSG9uMWRNMjhGcHVtTnhQcmJVeFNIcGlRaEJZbHhaQW5JbFk?oc=5\nウクライナ軍がロシア軍の兵器や補給拠点を装甲車や地上無人ロボットなどで相次いで攻撃し、その戦闘映像が公開された。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "装甲車から地上無人ロボットまで...ウクライナ軍がロシア軍の兵器や補給拠点を相次いで攻撃、その戦闘映像 - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XNWlFXzY2aFp6Yjd2TmZhUHRWSlctRVBlaWlJelNQZzJhWFJNbFpRUzZFRjliQmxMNzhBdEFsbm4xX2Vld3B4MkVVcDhHM2EtWUVjVWZ2djMxMWNpSG9uMWRNMjhGcHVtTnhQcmJVeFNIcGlRaEJZbHhaQW5JbFk?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "armi_proprie"
+    ],
+    "quote_id": "AP2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T16:47:22.506577+00:00",
+    "publish_at": "2026-12-18T15:17:00+00:00",
+    "timestamp": "2026-12-18T15:17:00+00:00"
+  },
+  {
+    "id": "2fb894250761",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYR3NiVVJ3ZkJVbXF5Y3AwYVVnWThVVWd5a0tPTDl6enc1S25fb1pRWXBiUmxkeWJEZEZqVHNpaDZsOEtYZC04eG9kNV9OcXJSY0pzT2VtelF2S1lRcE5Z?oc=5\n小泉防衛相は陸上自衛隊の『私的訓練』で隊員が死亡した事件について、隊員の逮捕を巡り最大の危機感を示し責任逃れはないと述べた。\n「凪の時に嵐への備えを怠るのは、人間に共通の欠点である。」\n『君主論 cap.XXIV』",
+    "theme": "fortuna_virtu",
+    "score": 9,
+    "source": "Google News 検索 安全保障",
+    "source_title": "小泉防衛相「最大の危機感 責任逃れることない」隊員ら逮捕で | NHKニュース | 陸自“私的訓練”死亡事件、防衛省・自衛隊、防衛 - NHKニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYR3NiVVJ3ZkJVbXF5Y3AwYVVnWThVVWd5a0tPTDl6enc1S25fb1pRWXBiUmxkeWJEZEZqVHNpaDZsOEtYZC04eG9kNV9OcXJSY0pzT2VtelF2S1lRcE5Z?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fortuna_virtu"
+    ],
+    "quote_id": "P24a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T16:40:26.544220+00:00",
+    "publish_at": "2026-12-18T12:17:00+00:00",
+    "timestamp": "2026-12-18T12:17:00+00:00"
+  },
+  {
     "id": "31aacdbf4eea",
     "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDUkRVTHlpRXdqRDlseF91cEJKeUp3OEtqYkRWbDAwaXlOSWZncG1FZzN1S2cxWW5kT0lIQVdWUTBLMFJ4X2x2RkZ2M2ZiR3hsbndQa3hHOG4tWmxCcUNpLU4zaXNSNkZBQmtzNFM4QTM?oc=5\n北朝鮮は沈黙を続けているが、今月3度目の弾道ミサイル発射は報じられていないという。\n「優れた指揮官は、必要に迫られるか好機に招かれぬ限り、決して決戦に臨まぬ。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -710,46 +749,5 @@
     "generated_at": "2026-12-13T03:12:35.786894+00:00",
     "publish_at": "2026-12-13T06:17:00+00:00",
     "timestamp": "2026-12-13T06:17:00+00:00"
-  },
-  {
-    "id": "50d69ab37304",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14V1FKWkhsMUpkby1MWGh6TmN5cDZhT281WG01dnh6VWhSWmpMQS1FMDc2NUZFU0ZULWV2ZnRzVHU1SlAwUFpvWUxES2JBXzFqMXRuUmJn?oc=5\n米国の米軍の海外撤退示唆は、日本の安全保障を左右する同盟の非対称性を浮き彫りにしているという。\n「国家も君主も、自らが窮地に陥る時まで、人々に恩恵を施すのを先延ばしにしてはならぬ。」\n『リウィウス論 I.32』",
-    "theme": "alleanze_dipendenza",
-    "score": 21,
-    "source": "Google News 検索 安全保障",
-    "source_title": "米軍の海外撤退示唆と日本への防衛費増額要求、日米の報道の温度差が映し出す同盟のもう一つの非対称性 日本の安全保障を左右する米国の国内政治と軍事資源の配分、対日政策だけでは見えない同盟の構造(1/7) - JBpress",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14V1FKWkhsMUpkby1MWGh6TmN5cDZhT281WG01dnh6VWhSWmpMQS1FMDc2NUZFU0ZULWV2ZnRzVHU1SlAwUFpvWUxES2JBXzFqMXRuUmJn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "popolo_principe",
-      "economia",
-      "armi_proprie"
-    ],
-    "quote_id": "D1.32",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T02:53:24.585673+00:00",
-    "publish_at": "2026-12-13T03:17:00+00:00",
-    "timestamp": "2026-12-13T03:17:00+00:00"
-  },
-  {
-    "id": "4f9bd1a5b7de",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hR0k4d0RvcUZJSk5GTjR6Z0ROOTJ3amJxeFYwV3F6TkU4d2FkV3lLWmhLQTVIYTYzd3JnbHllbURBRldhODZrWkFMSDNPNWxJNlh6R1A5dEE3bEJwWDVv?oc=5\n日本は安全保障環境を現実的に捉え、防衛費のあり方について米国防総省当局者が語ったという。\n「新旧を問わず、あらゆる国家の主たる土台は、良き法と良き軍備である。」\n『君主論 cap.XII』",
-    "theme": "armi_proprie",
-    "score": 10,
-    "source": "Google News 検索 安全保障",
-    "source_title": "米国防総省当局者“日本が安全保障環境を現実的に”防衛費巡り - NHKニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hR0k4d0RvcUZJSk5GTjR6Z0ROOTJ3amJxeFYwV3F6TkU4d2FkV3lLWmhLQTVIYTYzd3JnbHllbURBRldhODZrWkFMSDNPNWxJNlh6R1A5dEE3bEJwWDVv?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "armi_proprie"
-    ],
-    "quote_id": "P12a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T11:58:59.769512+00:00",
-    "publish_at": "2026-12-13T00:17:00+00:00",
-    "timestamp": "2026-12-13T00:17:00+00:00"
   }
 ]
