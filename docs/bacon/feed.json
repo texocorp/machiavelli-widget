@@ -1,5 +1,47 @@
 [
   {
+    "id": "811be3f51ee3",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaWlWa1RfeWQ4R0FpS2pZZGYwZmpWUjNVM2dqUkozUWo2dl9DUlFtZm5kM25aNU9vWGZjQ1FNNlBGRDdLaDI4ZGdBalFQVkhSQ05uNEdHdDNsYVYxeldKY0ZBdXFBTHc3RmpQVENzRy15NVdvd3lHY2R6VHVWZzA?oc=5\nディープフェイクを根絶しない『一掃ショー』というものがある。\n「空言を弄し空想にふける人々にも事欠かなかった。彼らは、一部は信じやすさから、一部は欺きから、人類を約束で押しつぶしてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム87",
+    "original": "Neque enim defuerunt homines vaniloqui et phantastici, qui partim ex credulitate, partim ex impostura, genus humanum promissis onerarunt …",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "ディープフェイクを根絶しない「一掃ショー」 - Unite.AI",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaWlWa1RfeWQ4R0FpS2pZZGYwZmpWUjNVM2dqUkozUWo2dl9DUlFtZm5kM25aNU9vWGZjQ1FNNlBGRDdLaDI4ZGdBalFQVkhSQ05uNEdHdDNsYVYxeldKY0ZBdXFBTHc3RmpQVENzRy15NVdvd3lHY2R6VHVWZzA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "NO1.87",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T13:19:34.753179+00:00",
+    "publish_at": "2026-12-18T11:17:00+00:00",
+    "timestamp": "2026-12-18T11:17:00+00:00"
+  },
+  {
+    "id": "2b96346e0e43",
+    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54ZlZlOHFxWDM2VUt0Ymk4NTlqdmJaZ1haWklCNVJXelBtYkdjNDdSX1RoaFlJNnpWeG5qTHY2czFSZHR3b3BneVF0aTRPS2MtZGhmdnJ2SjlVR25pUTNzc3N4NA?oc=5\n時事ドットコムは「『陰謀論』配信者、不適切５割 政府広報に起用で―時事世論調査：時事ドットコム」と報じた。\n「人間の知性は、その性質から、事物のうちに実際に見出す以上の秩序と均整を、たやすく想定してしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム45",
+    "original": "Intellectus humanus ex proprietate sua facile supponit majorem ordinem et aequalitatem in rebus, quam invenit …",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 17,
+    "source": "Google News 偽情報・言説",
+    "source_title": "「陰謀論」配信者、不適切５割 政府広報に起用で―時事世論調査：時事ドットコム - 時事ドットコム",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54ZlZlOHFxWDM2VUt0Ymk4NTlqdmJaZ1haWklCNVJXelBtYkdjNDdSX1RoaFlJNnpWeG5qTHY2czFSZHR3b3BneVF0aTRPS2MtZGhmdnJ2SjlVR25pUTNzc3N4NA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "NO1.45",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T13:14:00.124873+00:00",
+    "publish_at": "2026-12-18T08:17:00+00:00",
+    "timestamp": "2026-12-18T08:17:00+00:00"
+  },
+  {
     "id": "466d3f7a724a",
     "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QVjhZOXR3d3ltcWp2QjQ5OFpST3QxcnRlSkpoZk1PS05mRUhXVDNnNzRKaV96cDZCVTgzNFJ1YXljS09LT29mNy1Gc1pHakFCV0NYU1lCRmlFS21PRlpPRWhOWHlkRzF4V0E?oc=5\n人間とAIの共生プロジェクト『ことほぎの郷』が宗教とAIで孤独や不安に向き合うために始動し、効果検証データブックも公開されているという。\n「しるしの中で、果実から取るしるしほど確かで高貴なものはない。果実と生み出された成果こそが、学説の真実の保証人のようなものだからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム73",
     "original": "Inter signa, nullum magis certum aut nobile est, quam quod ex fructibus. Fructus enim et opera inventa pro veritate philosophiarum velut sponsores et fidejussores sunt.",
@@ -754,46 +796,5 @@
     "generated_at": "2026-12-12T20:47:51.283477+00:00",
     "publish_at": "2026-12-13T14:17:00+00:00",
     "timestamp": "2026-12-13T14:17:00+00:00"
-  },
-  {
-    "id": "8d7745ce399e",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd1EzU3hGLVlnY2t5MHRMSm5iVnV3MVRIemFBTlBxQTRZSXdmZi0yNzZNSlZOblVQRzFXYnNDSTN5Vlh2aVpGR1g4Q0lzTGpuamRsRHE3LTNxQ1JWeTliUWxSMi15WUFVZFBZZFdUUWV3RFJSS29SUnpaUHZjZUVsU2ROZWVZMDFyTm51eEd3?oc=5\nダリオ・アモデイ氏は、従来型テック企業のリーダーがAIの安全性を誤解していると指摘しているという。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
-    "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 8,
-    "source": "Google News 生成AIの論争",
-    "source_title": "ダリオ・アモデイ氏、従来型テック企業のリーダーはAIの安全性を誤解していると指摘 - Unite.AI",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd1EzU3hGLVlnY2t5MHRMSm5iVnV3MVRIemFBTlBxQTRZSXdmZi0yNzZNSlZOblVQRzFXYnNDSTN5Vlh2aVpGR1g4Q0lzTGpuamRsRHE3LTNxQ1JWeTliUWxSMi15WUFVZFBZZFdUUWV3RFJSS29SUnpaUHZjZUVsU2ROZWVZMDFyTm51eEd3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "tribus"
-    ],
-    "quote_id": "NO1.129b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T20:38:38.926562+00:00",
-    "publish_at": "2026-12-13T11:17:00+00:00",
-    "timestamp": "2026-12-13T11:17:00+00:00"
-  },
-  {
-    "id": "a68429bee12f",
-    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvMS1zTUpaNW1yMjZjaklVTHFtUWkwLTM5ckcwLWRUUkZiZDIzMTQ4Nl9PMnJqZFlhMFRVcVlCX0ptT2VqbUdfVXZzQXUtbVUxV292Nm9VYUZjZzd2dnc?oc=5\n井上尚弥との交渉決裂報道から翌日、バムは自身のSNSで長文の声明を発表したという。\n「心がおのずから集める疑惑は羽音にすぎない。だが他人の作り話や囁きによって人為的に育てられ、頭に吹き込まれた疑惑には、針がある。」\n『随筆集』第31篇「疑惑について」",
-    "original": "Suspicions that the mind of itself gathers, are but buzzes; but suspicions that are artificially nourished, and put into men's heads, by the tales and whisperings of others, have stings.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 8,
-    "source": "Google News SNS・報道",
-    "source_title": "井上尚弥との交渉決裂報道の翌日、バムが自身のSNSで長文の声明 (2026年12月11日掲載) - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvMS1zTUpaNW1yMjZjaklVTHFtUWkwLTM5ckcwLWRUUkZiZDIzMTQ4Nl9PMnJqZFlhMFRVcVlCX0ptT2VqbUdfVXZzQXUtbVUxV292Nm9VYUZjZzd2dnc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E31c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T20:31:24.437533+00:00",
-    "publish_at": "2026-12-13T08:17:00+00:00",
-    "timestamp": "2026-12-13T08:17:00+00:00"
   }
 ]
