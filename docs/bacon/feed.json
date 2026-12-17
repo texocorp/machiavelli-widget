@@ -1,5 +1,48 @@
 [
   {
+    "id": "466d3f7a724a",
+    "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QVjhZOXR3d3ltcWp2QjQ5OFpST3QxcnRlSkpoZk1PS05mRUhXVDNnNzRKaV96cDZCVTgzNFJ1YXljS09LT29mNy1Gc1pHakFCV0NYU1lCRmlFS21PRlpPRWhOWHlkRzF4V0E?oc=5\n人間とAIの共生プロジェクト『ことほぎの郷』が宗教とAIで孤独や不安に向き合うために始動し、効果検証データブックも公開されているという。\n「しるしの中で、果実から取るしるしほど確かで高貴なものはない。果実と生み出された成果こそが、学説の真実の保証人のようなものだからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム73",
+    "original": "Inter signa, nullum magis certum aut nobile est, quam quod ex fructibus. Fructus enim et opera inventa pro veritate philosophiarum velut sponsores et fidejussores sunt.",
+    "original_lang": "la",
+    "theme": "experientia",
+    "score": 10,
+    "source": "Google News 陰謀論・スピリチュアル",
+    "source_title": "宗教×AIで孤独や不安に向き合う！ 人間とAIの共生プロジェクト『ことほぎの郷』が始動、効果検証データブックも公開 - AppBank",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QVjhZOXR3d3ltcWp2QjQ5OFpST3QxcnRlSkpoZk1PS05mRUhXVDNnNzRKaV96cDZCVTgzNFJ1YXljS09LT29mNy1Gc1pHakFCV0NYU1lCRmlFS21PRlpPRWhOWHlkRzF4V0E?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "experientia",
+      "potentia",
+      "tribus"
+    ],
+    "quote_id": "NO1.73",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T06:14:24.524870+00:00",
+    "publish_at": "2026-12-18T05:17:00+00:00",
+    "timestamp": "2026-12-18T05:17:00+00:00"
+  },
+  {
+    "id": "567722a6d1c7",
+    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOWm1jZlFoQm1NMWlmREdvLTlIQndieXFjSGRuOEIxYWdCUlg5TlpGdXIzNFdxRnlNMXl5czctcm1OUkJWQTU2ZkVEcHRnaWRjVnJ4TnNPUzJoU0RRaDVfS3hKNnpWajNjdkM5aWlMbG5QWjZvVlphdUVR?oc=5\nトランプ氏がAIは米国と中国が先行すると述べ、過剰規制を否定しつつ中国の対応次第とした上で半導体分野での合意の可能性を示した。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 12,
+    "source": "Google News 検索 米国の外交",
+    "source_title": "トランプ氏「AIは米中が先行」 過剰規制否定も「中国次第」 半導体分野で合意か - テレ朝NEWS",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOWm1jZlFoQm1NMWlmREdvLTlIQndieXFjSGRuOEIxYWdCUlg5TlpGdXIzNFdxRnlNMXl5czctcm1OUkJWQTU2ZkVEcHRnaWRjVnJ4TnNPUzJoU0RRaDVfS3hKNnpWajNjdkM5aWlMbG5QWjZvVlphdUVR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "NO1.129b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T06:00:32.366758+00:00",
+    "publish_at": "2026-12-18T02:17:00+00:00",
+    "timestamp": "2026-12-18T02:17:00+00:00"
+  },
+  {
     "id": "7606fdc92682",
     "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05R1RVSl9iWUV1Nkd4SHl4UnByNUFDNHREU0pVLVdoaFlvb19iZ0c0U20tV0lOX3JTRTliRVllUFBQZ3hZRW5TZDAxNDN3ak84SDlBY0V4NFQ?oc=5\n千葉日報オンラインは「生成ＡＩ、ＳＮＳの扱い知って 千葉工業高で体験型授業 ＮＴＴ東千葉事業部」と報じた。\n「読むことは充実した人をつくり、語り合うことは機敏な人をつくり、書くことは正確な人をつくる。」\n『随筆集』第50篇「学問について」",
     "original": "Reading maketh a full man; conference a ready man; and writing an exact man.",
@@ -752,46 +795,5 @@
     "generated_at": "2026-12-12T20:31:24.437533+00:00",
     "publish_at": "2026-12-13T08:17:00+00:00",
     "timestamp": "2026-12-13T08:17:00+00:00"
-  },
-  {
-    "id": "91a627104799",
-    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40dGF3VFoxM2VqbGh3WlVFN2pVNjBhZksxaDJ6Nm1YMnhtNldvekJGQkNqYjRvdlVpODVESzEtbUxaVGtoQ3gwcG5wOHZkeEtT?oc=5\nENCOUNTは「乃木坂46、日向坂46、櫻坂46の坂道3グループ、メンバーへの誹謗中傷に声明 発信者情報開示の手続も報告『投稿者の特定が進んでいる案件も』」と報じた。\n「自分の内に徳を持たない者は、常に他人の徳を妬む。」\n『随筆集』第9篇「嫉妬について」",
-    "original": "A man that hath no virtue in himself, ever envieth virtue in others.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "乃木坂46、日向坂46、櫻坂46の坂道3グループ、メンバーへの誹謗中傷に声明 発信者情報開示の手続も報告「投稿者の特定が進んでいる案件も」 - ENCOUNT",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40dGF3VFoxM2VqbGh3WlVFN2pVNjBhZksxaDJ6Nm1YMnhtNldvekJGQkNqYjRvdlVpODVESzEtbUxaVGtoQ3gwcG5wOHZkeEtT?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E9c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T20:02:19.652821+00:00",
-    "publish_at": "2026-12-13T05:17:00+00:00",
-    "timestamp": "2026-12-13T05:17:00+00:00"
-  },
-  {
-    "id": "e72ecf79da5b",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hLWh0a3ViUVVPSWQ1SVN0b0NITHA4Y0ZCV29PdGRjTzRpeVFicXRpYkczVklPbThfRUNVRmZ0Zl9KU0NFRGhOa3dlZjNNWDRIQVZadmpn?oc=5\nJBpressは「政府広報に『おもしろいコンテンツ』は作れない！陰謀論YouTuber起用で炎上、来年度予算は10倍増へ、問われる役割」と報じた。\n「それゆえ賢明な為政者はみな、行動や計画そのものに対するのと同じほど、風評にも目を光らせ、心を配るべきである。」\n『随筆集』断章「風評について」",
-    "original": "Therefore let all wise governors have as great a watch and care over fames, as they have of the actions and designs themselves.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "政府広報に「おもしろいコンテンツ」は作れない！陰謀論YouTuber起用で炎上、来年度予算は10倍増へ、問われる役割 - JBpress",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hLWh0a3ViUVVPSWQ1SVN0b0NITHA4Y0ZCV29PdGRjTzRpeVFicXRpYkczVklPbThfRUNVRmZ0Zl9KU0NFRGhOa3dlZjNNWDRIQVZadmpn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E59b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T19:52:42.050443+00:00",
-    "publish_at": "2026-12-13T02:17:00+00:00",
-    "timestamp": "2026-12-13T02:17:00+00:00"
   }
 ]
