@@ -1,5 +1,61 @@
 [
   {
+    "id": "5a6a6b2b6481",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGMTZvR0J5NjBfcm1xNjFFNXUxZkN5ck9vZzl0OU1lU1lCeXJaTjF6am1MbDA3NW5Ielp5Y3gxblR5ZzRfdnZDZFhMQ1dwMHZKQ042dVI3NTlhQ2NIeGZjcFFRZDNXV1ZaYWFraw?oc=5\n地震で被害を受けたミスターマックス松橋店が営業を再開し、客は『ずっと待ってた』という。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 世相",
+    "source_title": "「ずっと待ってた」 地震被害のミスターマックス松橋店が営業再開 家電などを求め長い行列 - KAB 熊本朝日放送",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGMTZvR0J5NjBfcm1xNjFFNXUxZkN5ck9vZzl0OU1lU1lCeXJaTjF6am1MbDA3NW5Ielp5Y3gxblR5ZzRfdnZDZFhMQ1dwMHZKQ042dVI3NTlhQ2NIeGZjcFFRZDNXV1ZaYWFraw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "peur"
+    ],
+    "quote_id": "II.15",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T13:20:26.168479+00:00",
+    "publish_at": "2026-12-18T13:17:00+00:00",
+    "timestamp": "2026-12-18T13:17:00+00:00"
+  },
+  {
+    "id": "e6bd383d3ad2",
+    "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9sd202VUZMRVIzaExGOXRXc1MxbmxTanBGZ3o3a3dtMlVXdjk1ZW1oUlVISXlpZDRHcVFnc29lSmpuZzV5dzU5X2ZR?oc=5\n県内唯一の薬学部は高いストレート合格率を持ち、偏差値だけでは測れない実力があるという。\n「誰がより多く知っているかではなく、誰がよりよく知っているかを問うべきであった。」\n『エセー I.25「衒学について」』",
+    "theme": "medecine",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "偏差値だけでは測れない薬学部の実力 県内唯一の薬学部、高いストレート合格率 高崎健康福祉大学薬学部長・松岡功氏に聞く - みんなの学校新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9sd202VUZMRVIzaExGOXRXc1MxbmxTanBGZ3o3a3dtMlVXdjk1ZW1oUlVISXlpZDRHcVFnc29lSmpuZzV5dzU5X2ZR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "savoir"
+    ],
+    "quote_id": "I.25b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T13:16:57.310908+00:00",
+    "publish_at": "2026-12-18T10:17:00+00:00",
+    "timestamp": "2026-12-18T10:17:00+00:00"
+  },
+  {
+    "id": "966b9a5a86ff",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uQ0RfazhRUUxZT0VKdHQ5Z1JUaUtYbEduYks2bTVtcDl0ZjBnRzNlb2huTkh1QXV6R2NRYnBLa09zWHpRR1Z2SWU5azE5T0QwRlVCa0VxcW96eG5fcm9vaTVMQjV6VXZM?oc=5\n甘えん坊の警察犬てっちゃんが初の不明者を見つけ、ネクタイ姿で感謝状を授かったという。\n「私が猫と戯れているとき、私が猫で暇をつぶしている以上に、猫のほうが私で暇をつぶしていないと、誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 国内",
+    "source_title": "甘えん坊警察犬てっちゃん、初の不明者発見 ネクタイ姿で感謝状 - 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uQ0RfazhRUUxZT0VKdHQ5Z1JUaUtYbEduYks2bTVtcDl0ZjBnRzNlb2huTkh1QXV6R2NRYnBLa09zWHpRR1Z2SWU5azE5T0QwRlVCa0VxcW96eG5fcm9vaTVMQjV6VXZM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "II.12e",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T13:14:46.215022+00:00",
+    "publish_at": "2026-12-18T07:17:00+00:00",
+    "timestamp": "2026-12-18T07:17:00+00:00"
+  },
+  {
     "id": "055042c9bd00",
     "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnp3UmtaSG16NVZTY0dqSVp3eF9CRmw3bWRqQUpUQzNuMHBwWjdhaVQ2azUtYm9GY1YtZndta2M4X3l4Q2p0RjhLVkZkc0JVeWlvS0Rsb1FqQlJzVWltX3h3WEE0N3hqNzZuU1p1dGlwTWhlUUJWTVBGaUsxVTJlNFZEcWdiSW81R3V1NEFn?oc=5\n老後資金や相続についての本が12冊あり、『老後不安』を解消するために読みたいという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
     "theme": "mort",
@@ -643,56 +699,5 @@
     "generated_at": "2026-12-13T08:38:26.769461+00:00",
     "publish_at": "2026-12-13T22:17:00+00:00",
     "timestamp": "2026-12-13T22:17:00+00:00"
-  },
-  {
-    "id": "991be3451984",
-    "text": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQM09jNVNVUEVGbnlTWFRvMVEzbnQxdkp1ZTdZaUlfZ2MyVTgwSWpoV3ZUcExlb193cjFmZVlXV01SaW5vMFVBVW4wcTIzT0ZsS1N3aWZRcU9Hb2w4ZmRza3BSMDdnWTFBVUVhZHpvVDJFSldxb2pvbi1FaHlUdDhzOVYzeDd4Uzh0RElhMk9uSGlQSnpoWU85eW5mWlE5X3FJeUVkWmNNT3VFUlY4TkJSOWd6d0wydWpyajhlbkU5Tm4xbEtKV2dWbnlaQ2ZaLUdqZ1duNXhTdjdIRDJKb2ZPWHdCX19YTlc3QVh2RDlZR2o5Ym9KbjQtY19KWGJDRm1XazNyTFQ3bjZXNE1SX1Qxa3otTWlMOTZOay1wVkpGbU5QMGVHQlE5VE1yLXdEM2tTTDFIZXMzV1VaQlB1cUlETmNWV0tfblltSHF4eWcyQU4yZkNCck9BZA?oc=5\n『ポリティカルパン』の矢野聖人が、忖度のないフリーランス記者役になった。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "『ポリティカルパン』矢野聖人、忖度ゼロのフリーランス記者役に - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQM09jNVNVUEVGbnlTWFRvMVEzbnQxdkp1ZTdZaUlfZ2MyVTgwSWpoV3ZUcExlb193cjFmZVlXV01SaW5vMFVBVW4wcTIzT0ZsS1N3aWZRcU9Hb2w4ZmRza3BSMDdnWTFBVUVhZHpvVDJFSldxb2pvbi1FaHlUdDhzOVYzeDd4Uzh0RElhMk9uSGlQSnpoWU85eW5mWlE5X3FJeUVkWmNNT3VFUlY4TkJSOWd6d0wydWpyajhlbkU5Tm4xbEtKV2dWbnlaQ2ZaLUdqZ1duNXhTdjdIRDJKb2ZPWHdCX19YTlc3QVh2RDlZR2o5Ym9KbjQtY19KWGJDRm1XazNyTFQ3bjZXNE1SX1Qxa3otTWlMOTZOay1wVkpGbU5QMGVHQlE5VE1yLXdEM2tTTDFIZXMzV1VaQlB1cUlETmNWV0tfblltSHF4eWcyQU4yZkNCck9BZA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "I.39b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T20:15:17.985898+00:00",
-    "publish_at": "2026-12-13T19:17:00+00:00",
-    "timestamp": "2026-12-13T19:17:00+00:00"
-  },
-  {
-    "id": "3cdb7e43f86b",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5d0x5NVA2MWc5VEQwR0tkQ1h6d3dNMmNQSjVhZFBZTV9zUFNOemlXQmpsQ1JvaVJXMzkxUklQYVVaNkxxc0N6U19sdnRHN2JoS0E5X2hB?oc=5\n関文科相の報告書には寄付金が記載されておらず、出納責任者が前例踏襲としたという。\n「まことに慣習とは、荒々しく、しかも裏切りに満ちた教師である。」\n『エセー I.23「慣習について」』",
-    "theme": "vanite",
-    "score": 0,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "報告書に寄付金不記載「出納責任者が前例踏襲」 関文科相(小松島市出身)、閣議後会見 - 徳島新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5d0x5NVA2MWc5VEQwR0tkQ1h6d3dNMmNQSjVhZFBZTV9zUFNOemlXQmpsQ1JvaVJXMzkxUklQYVVaNkxxc0N6U19sdnRHN2JoS0E5X2hB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "vanite",
-      "coutume"
-    ],
-    "quote_id": "I.23a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T20:11:26.982325+00:00",
-    "publish_at": "2026-12-13T16:17:00+00:00",
-    "timestamp": "2026-12-13T16:17:00+00:00"
-  },
-  {
-    "id": "4054616c9f51",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wakVpakFZMUluaFVJY3JOQ3FtSkxJdkFsaUJMRFQ1dy1CamNmWFdxbUdGMm5CQWttREtCcjdPczg3dWxVVnRjOUtwUDNaZWJmejhDVFJ5Vk9ocFhBcTFn?oc=5\n世帯年収が同じなのに支援金の対象外になる480万円の壁が、不公平感を強めるという。\n「(古い見解に言う)大きく正しくあろうとする者は細部で不正をなさざるをえず、大事で正義を貫こうとする者は小事で不公正をなさざるをえない。」\n『エセー III.13「経験について」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 科学",
-    "source_title": "新支援金｢世帯年収は同じなのに…｣｢1万円の差で対象外｣と不満が噴出…《480万円の壁》が不公平感を強める\"心理的背景\" - 東洋経済オンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wakVpakFZMUluaFVJY3JOQ3FtSkxJdkFsaUJMRFQ1dy1CamNmWFdxbUdGMm5CQWttREtCcjdPczg3dWxVVnRjOUtwUDNaZWJmejhDVFJ5Vk9ocFhBcTFn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "III.13o",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T20:07:02.622028+00:00",
-    "publish_at": "2026-12-13T13:17:00+00:00",
-    "timestamp": "2026-12-13T13:17:00+00:00"
   }
 ]
