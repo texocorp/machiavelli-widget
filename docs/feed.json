@@ -1,5 +1,43 @@
 [
   {
+    "id": "31aacdbf4eea",
+    "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDUkRVTHlpRXdqRDlseF91cEJKeUp3OEtqYkRWbDAwaXlOSWZncG1FZzN1S2cxWW5kT0lIQVdWUTBLMFJ4X2x2RkZ2M2ZiR3hsbndQa3hHOG4tWmxCcUNpLU4zaXNSNkZBQmtzNFM4QTM?oc=5\n北朝鮮は沈黙を続けているが、今月3度目の弾道ミサイル発射は報じられていないという。\n「優れた指揮官は、必要に迫られるか好機に招かれぬ限り、決して決戦に臨まぬ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 6,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "沈黙続ける北朝鮮 今月3度目の弾道ミサイル発射も報じず - 聯合ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDUkRVTHlpRXdqRDlseF91cEJKeUp3OEtqYkRWbDAwaXlOSWZncG1FZzN1S2cxWW5kT0lIQVdWUTBLMFJ4X2x2RkZ2M2ZiR3hsbndQa3hHOG4tWmxCcUNpLU4zaXNSNkZBQmtzNFM4QTM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG11",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T11:08:41.134653+00:00",
+    "publish_at": "2026-12-18T09:17:00+00:00",
+    "timestamp": "2026-12-18T09:17:00+00:00"
+  },
+  {
+    "id": "8f136c2a318c",
+    "text": "https://news.google.com/rss/articles/CBMirANBVV95cUxPbG1oQ2s5Z0VSZXQ3RXRhUW11N2pkNVVMT29seEYtbnViRWdIRmVEaGpiOVpTZ3RERUlNWVYzWm5ac3lKRXZ5WndxdEoxQXdMX3hqazFVWGs4QTdycjlrRHlRbVdfLXppNmtnYWVIaENCOXNMVENNbmNTM2NaZ0Qwd2VWQUJqdUJFdmRPTHZkRkV0ZE5lbUlSRi13Mk9NWWE3c0lZTkk1a2M5MzM4YXU4UEJkLTNpS3VVMmJaQ3BQMkNKSVhHeWtTeW8xeHJTMUJ3SDhWRzlQWWFueVRodTNEMW1vMDlodnJQUnhMR0pNX3AxemVOcXVpaUZFeGxiZEQ0NVptZlhlWDZLYWFrMEY1RWJURFR5M1NsN2ZkeDR4OS1NZ2FERm1OUTJNODBUYjVkMDlndE5USGwzR3B6YnluY0ZRdE1QbjJ3Y2M4Ti1JYUY1aDQydjVHYzRzUERKdkEyT0ZicTRJQlpIYzVadHlyblZ0Zmlma2lkSTh1UUdBaGNWTUJzNW9mQ3VDRGtxc21pOGxSbS1sU2hzclJqVXlDUENZSTVLMndEVXJYMw?oc=5\nガザ情勢への懸念から、PalantirのAI採用を見送るよう、抗議者らは防衛省に要求したという。\n「多数の民衆は、一人の君主よりも賢明であり、より一貫している。」\n『リウィウス論 I.58』",
+    "theme": "popolo_principe",
+    "score": 7,
+    "source": "Google News 検索 中東",
+    "source_title": "ガザ情勢への懸念から抗議者らが防衛省にPalantirのAI採用見送りを要求 - アラブニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMirANBVV95cUxPbG1oQ2s5Z0VSZXQ3RXRhUW11N2pkNVVMT29seEYtbnViRWdIRmVEaGpiOVpTZ3RERUlNWVYzWm5ac3lKRXZ5WndxdEoxQXdMX3hqazFVWGs4QTdycjlrRHlRbVdfLXppNmtnYWVIaENCOXNMVENNbmNTM2NaZ0Qwd2VWQUJqdUJFdmRPTHZkRkV0ZE5lbUlSRi13Mk9NWWE3c0lZTkk1a2M5MzM4YXU4UEJkLTNpS3VVMmJaQ3BQMkNKSVhHeWtTeW8xeHJTMUJ3SDhWRzlQWWFueVRodTNEMW1vMDlodnJQUnhMR0pNX3AxemVOcXVpaUZFeGxiZEQ0NVptZlhlWDZLYWFrMEY1RWJURFR5M1NsN2ZkeDR4OS1NZ2FERm1OUTJNODBUYjVkMDlndE5USGwzR3B6YnluY0ZRdE1QbjJ3Y2M4Ti1JYUY1aDQydjVHYzRzUERKdkEyT0ZicTRJQlpIYzVadHlyblZ0Zmlma2lkSTh1UUdBaGNWTUJzNW9mQ3VDRGtxc21pOGxSbS1sU2hzclJqVXlDUENZSTVLMndEVXJYMw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "popolo_principe"
+    ],
+    "quote_id": "PP3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T10:47:19.569156+00:00",
+    "publish_at": "2026-12-18T06:17:00+00:00",
+    "timestamp": "2026-12-18T06:17:00+00:00"
+  },
+  {
     "id": "80c252a8c7de",
     "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVHBqQkdpR2J6SUNKN2lIV0RyLTJYUE1LYjhvOUx6RURrLTQ4MGV2bHMxeXZsYVdpbUN0bVUyTksxTTNIYmFyb3FlUHM1NDEyazhmc1FyOS1lZw?oc=5\n北朝鮮は韓国への攻撃手段増強を検討しており、金与正氏は警告射撃に対抗すると主張しているという。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
     "theme": "guerra",
@@ -713,45 +751,5 @@
     "generated_at": "2026-12-12T11:58:59.769512+00:00",
     "publish_at": "2026-12-13T00:17:00+00:00",
     "timestamp": "2026-12-13T00:17:00+00:00"
-  },
-  {
-    "id": "0e0231cafc57",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SZDB1Q25PMW1Pa0VtMGl4MEhMeDRKTjFvejBnM2pPeFZ1ZWhTQ3FpX3JSVm1DbVlXZ05abVE3bmtZVGFsRWdLRm9rNTN2Q0syRHEwVXNsMk9TaGhNc1habXpUWUwzOTlhWXBPMFNkYkR5SXJQeUM4WFg1cG9uOW8?oc=5\nイランは医薬品不足とインフルエンザ対策に直面する中、トランプ政権からの支援提案も拒否されたという。\n「大物の間では、新たな恩恵が古い恨みを忘れさせると信じる者は、思い違いをしている。」\n『君主論 cap.VII』",
-    "theme": "alleanze_dipendenza",
-    "score": 10,
-    "source": "Google News 国際(World)",
-    "source_title": "トランプ政権 インフルエンザ対策＆医薬品不足に直面するイランに支援提案も拒否される - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SZDB1Q25PMW1Pa0VtMGl4MEhMeDRKTjFvejBnM2pPeFZ1ZWhTQ3FpX3JSVm1DbVlXZ05abVE3bmtZVGFsRWdLRm9rNTN2Q0syRHEwVXNsMk9TaGhNc1habXpUWUwzOTlhWXBPMFNkYkR5SXJQeUM4WFg1cG9uOW8?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "inganno_simulazione"
-    ],
-    "quote_id": "P07",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T11:55:16.016084+00:00",
-    "publish_at": "2026-12-12T21:17:00+00:00",
-    "timestamp": "2026-12-12T21:17:00+00:00"
-  },
-  {
-    "id": "1795d4d0da60",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yNXdvZWdScXo3eWEtY29LOFotbkVvQTFNbmZycTZ1UHktWDVEa0t5dzBobFI5NEhLRGxROUpiZU4zWmVwdUZIZHlFZzdlN1NXWEJ3VGd6aWNHNmlEbGNEdFlYQWczSVFQMWl3VFVNSmllMmdweHE1LWkzelpyRlE?oc=5\n駐米イスラエル大使はネタニヤフ氏の退陣を受け、入植地拡大推進派として辞任を表明したという。\n「為すべきことについては多くの者に諮り、実際に為そうとすることは少数の者にだけ打ち明けよ。」\n『戦争の技法 lib.VII』",
-    "theme": "inganno_simulazione",
-    "score": 10,
-    "source": "Google News 国際(World)",
-    "source_title": "駐米イスラエル大使が辞任表明、ネタニヤフ氏退陣受け 入植地拡大推進派（ＡＦＰ＝時事） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yNXdvZWdScXo3eWEtY29LOFotbkVvQTFNbmZycTZ1UHktWDVEa0t5dzBobFI5NEhLRGxROUpiZU4zWmVwdUZIZHlFZzdlN1NXWEJ3VGd6aWNHNmlEbGNEdFlYQWczSVFQMWl3VFVNSmllMmdweHE1LWkzelpyRlE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione",
-      "consiglio"
-    ],
-    "quote_id": "AG10",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T11:52:47.761281+00:00",
-    "publish_at": "2026-12-12T18:17:00+00:00",
-    "timestamp": "2026-12-12T18:17:00+00:00"
   }
 ]
