@@ -1,5 +1,101 @@
 [
   {
+    "id": "80c252a8c7de",
+    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVHBqQkdpR2J6SUNKN2lIV0RyLTJYUE1LYjhvOUx6RURrLTQ4MGV2bHMxeXZsYVdpbUN0bVUyTksxTTNIYmFyb3FlUHM1NDEyazhmc1FyOS1lZw?oc=5\n北朝鮮は韓国への攻撃手段増強を検討しており、金与正氏は警告射撃に対抗すると主張しているという。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
+    "theme": "guerra",
+    "score": 7,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "北朝鮮、韓国へ攻撃手段増強検討 金与正氏「警告射撃に対抗」主張 - 山陽新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVHBqQkdpR2J6SUNKN2lIV0RyLTJYUE1LYjhvOUx6RURrLTQ4MGV2bHMxeXZsYVdpbUN0bVUyTksxTTNIYmFyb3FlUHM1NDEyazhmc1FyOS1lZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore"
+    ],
+    "quote_id": "ID2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T03:22:20.308175+00:00",
+    "publish_at": "2026-12-18T03:17:00+00:00",
+    "timestamp": "2026-12-18T03:17:00+00:00"
+  },
+  {
+    "id": "7401b78a82eb",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSdUFReGZ6SzFwRERtdlFkUWJVWlZnLVJGYzJhcmtPNVA4aFRuaGJ0OERsY1FWdHd2WnlzeW1oaTJBN0c4RjZ0a21BOVJGeW9ETzEyUEdHbHBFb0xpWWpWS2I3MVp1TExaUTlDR0hwY21maWJUcVE?oc=5\n尖閣周辺に機関砲を積んだ中国海警船2隻が54日連続で現れ、海保巡視船は警告を発したという。\n「人は、恐れられている者よりも、愛されている者を害することにためらいが少ない。」\n『君主論 cap.XVII』",
+    "theme": "paura_amore",
+    "score": 7,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "尖閣周辺に中国海警船2隻 54日連続、機関砲搭載 海保巡視船が警告 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSdUFReGZ6SzFwRERtdlFkUWJVWlZnLVJGYzJhcmtPNVA4aFRuaGJ0OERsY1FWdHd2WnlzeW1oaTJBN0c4RjZ0a21BOVJGeW9ETzEyUEdHbHBFb0xpWWpWS2I3MVp1TExaUTlDR0hwY21maWJUcVE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "paura_amore"
+    ],
+    "quote_id": "P17a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T03:15:48.817059+00:00",
+    "publish_at": "2026-12-18T00:17:00+00:00",
+    "timestamp": "2026-12-18T00:17:00+00:00"
+  },
+  {
+    "id": "f61be39bc99e",
+    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKNXp5RlJneVFMZEVBbXJPSERWS09QVE9QSEc0aUo5QlVjSXdZR0Q1U3ZLVlhKMk91ckp6OTRJWXRPNkFtMW9pQlZnU05xeFlXSk9EZmRBQUZyRFY2Q1ZDb2VmLXY?oc=5\nウクライナは奮闘して『クジラ作戦』で集落を奪還したが、ロシアが空爆を強化したというキーウからの報告がある。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "奮闘ウクライナ「クジラ作戦」集落奪還も ロシアは空爆強化…キーウからの報告 - Infoseek",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKNXp5RlJneVFMZEVBbXJPSERWS09QVE9QSEc0aUo5QlVjSXdZR0Q1U3ZLVlhKMk91ckp6OTRJWXRPNkFtMW9pQlZnU05xeFlXSk9EZmRBQUZyRFY2Q1ZDb2VmLXY?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG8",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T03:05:01.315411+00:00",
+    "publish_at": "2026-12-17T21:17:00+00:00",
+    "timestamp": "2026-12-17T21:17:00+00:00"
+  },
+  {
+    "id": "bbfc068cfdcd",
+    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNakFUa0N2VnUwSnBVT2hMS0dPdEpDQU1PRWZnemxpRVlRSFVHWTl1Z1BtcUpfVWhOLXJsd3dkeEVVc2pNZkdjWlhySzFXRUhVSkJfNFIxWjRZM3F0UE5zZU4yUmJ2d2ZjbHlfNlVJQTBiMFNTVGV5cXYwTEV1WjdEdTlrUEhYeWc?oc=5\nロシア軍艦はリビア沖で沈没し、ウクライナ側はこれを攻撃によるものとしてゼレンスキー氏が発表したという。\n「自由に慣れた都市の主となりながら、それを打ち砕かぬ者は、やがてその都市に打ち砕かれると覚悟せよ。」\n『君主論 cap.V』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシア軍艦がリビア沖で沈没、ウクライナが攻撃とゼレンスキー氏発表 フォトギャラリー | TBS CROSS DIG with Bloomberg - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNakFUa0N2VnUwSnBVT2hMS0dPdEpDQU1PRWZnemxpRVlRSFVHWTl1Z1BtcUpfVWhOLXJsd3dkeEVVc2pNZkdjWlhySzFXRUhVSkJfNFIxWjRZM3F0UE5zZU4yUmJ2d2ZjbHlfNlVJQTBiMFNTVGV5cXYwTEV1WjdEdTlrUEhYeWc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "P05",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T02:59:44.856403+00:00",
+    "publish_at": "2026-12-17T18:17:00+00:00",
+    "timestamp": "2026-12-17T18:17:00+00:00"
+  },
+  {
+    "id": "c06e07db67b2",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nd0ZucHUxT1JNSG5lYVhOWExIZDFicHJzOWpaREx2aTVPZHl3dmZnTF9OWklSUEJoSkZXOFBFakJVNTBhWjlmekZjV3pVcEdPSkNSRmpZNA?oc=5\n小泉防衛大臣は辞任を問われ、『防衛省の長である私が責任は逃れることない』と述べたという。\n「事を勧める先頭に立つことには危険が伴い、それが異例であればあるほど、危険は大きい。」\n『リウィウス論 III.35』",
+    "theme": "consiglio",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "小泉防衛大臣 辞任覚悟問われ「防衛省の長である私が責任は逃れることない」 当初の報告は自衛隊OBから聴取 陸自“私的な訓練”死亡 - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nd0ZucHUxT1JNSG5lYVhOWExIZDFicHJzOWpaREx2aTVPZHl3dmZnTF9OWklSUEJoSkZXOFBFakJVNTBhWjlmekZjV3pVcEdPSkNSRmpZNA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "consiglio"
+    ],
+    "quote_id": "D3.35",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T02:52:53.977571+00:00",
+    "publish_at": "2026-12-17T15:17:00+00:00",
+    "timestamp": "2026-12-17T15:17:00+00:00"
+  },
+  {
     "id": "21e620a4fb5f",
     "text": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQaXVoczU0NUlMeWRJckU3aXdZV1lUdnRjdzd6VkZ1U0NSY2dISnlSVTVLWVhUbzV1N1JHMHlSVENtU1dzeEoxV0RFcUJjYUhkTmVrVFJXLUtneURaTkNvclBoMk1FLWUyVUdqVGNiWlBqMXlFODhEeXZnVng4eDhvWTN3aXZiSmtrbjJDOFhoeVYyTWZCSHNldmNzQTVWY21NUzBGTVA2YTFGcUgwbHNmVGp4OGphZ01jUXh3RXhJVGg2VjJfWUNzY1RFV1JER0E2MjQ4b2VmNWNzZnRPWHlKdXk5MllyVER2eDJ5cTRfcU9PS3A2TVI0UG0tU2NOV3RoVnM0RmpqMTFTY2ozcmNsX0xqX0QwVDhZdk45M3FZMU1hdkhKa1FPWnJWZVFyblYzbExnbnNaQVlCbHdiRGR0R3hpVllsMkpqSGVNMENDSC1HSWozTUthb19tUENKR2lLQW1kWjVLQWNYM3QxYmdFeEJrSG5heUYxdHpSNHRWMjQ5NWc?oc=5\nイラン軍幹部は、米艦船への攻撃を実施する可能性について警告したという。\n「公に対してであれ私人に対してであれ、加えられた侮辱に報いぬことは、国家にとってかくも危険である。」\n『リウィウス論 II.28』",
     "theme": "guerra",
@@ -657,45 +753,5 @@
     "generated_at": "2026-12-12T11:52:47.761281+00:00",
     "publish_at": "2026-12-12T18:17:00+00:00",
     "timestamp": "2026-12-12T18:17:00+00:00"
-  },
-  {
-    "id": "7cad0975c1a0",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtT1VETG5ad1BPMmZaTUN6UC1OMm8xXzJXTlhwanlkN253cHlfajU4TXFSU0NQeW1jUDR6X3JWeklrajdrRGg1SFhCMUM1bkI5X21IeEdOOXRCUHUxdmhkbWlKaUV1NGNhOHdENkNJY096NHRMU2w5ZDV6ZF9faW8?oc=5\nイランは燃料不足やインフルエンザ感染拡大を受け、公共機関や学校を閉鎖するという対応に踏み切ったという。\n「弱い国家は決断が下手で、熟慮することができぬ。何かを選ぶとしても、それは自らの選択ではなく、必要に迫られてのことである。」\n『リウィウス論 I.38』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 国際(World)",
-    "source_title": "イラン、公共機関や学校閉鎖 燃料不足やインフル感染拡大で（ロイター） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtT1VETG5ad1BPMmZaTUN6UC1OMm8xXzJXTlhwanlkN253cHlfajU4TXFSU0NQeW1jUDR6X3JWeklrajdrRGg1SFhCMUM1bkI5X21IeEdOOXRCUHUxdmhkbWlKaUV1NGNhOHdENkNJY096NHRMU2w5ZDV6ZF9faW8?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "economia",
-      "consiglio",
-      "necessita"
-    ],
-    "quote_id": "D1.38",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T11:05:25.204518+00:00",
-    "publish_at": "2026-12-12T15:17:00+00:00",
-    "timestamp": "2026-12-12T15:17:00+00:00"
-  },
-  {
-    "id": "e8963c3ac7cc",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDN2tpMks1SHZ5TGdrODVpeHM0b1M5dTJVclNoLTR0YU9GTFhnbzBWQU51UkhVTXloT2Jnd2lFdzdrZUMzVzdoRVZqWGxYOG01LUQ1bDQ0czVUTzMtNTEwTm5CRWVCMmM?oc=5\nネタニヤフ首相が退陣することで中東が平和になるかどうか、またイランとガザにおける戦火の行方が問われている。\n「いかなる国家も、常に安全な道を選べると思ってはならぬ。賢慮とは、災いの性質を見分け、より害の少ないものを善として選ぶことにある。」\n『君主論 cap.XXI』",
-    "theme": "necessita",
-    "score": 8,
-    "source": "Google News 検索 中東",
-    "source_title": "ネタニヤフ首相退陣で中東は平和になるか イランとガザ、戦火の行方 - 朝日新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDN2tpMks1SHZ5TGdrODVpeHM0b1M5dTJVclNoLTR0YU9GTFhnbzBWQU51UkhVTXloT2Jnd2lFdzdrZUMzVzdoRVZqWGxYOG01LUQ1bDQ0czVUTzMtNTEwTm5CRWVCMmM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "P21b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-11T22:29:38.652020+00:00",
-    "publish_at": "2026-12-12T12:17:00+00:00",
-    "timestamp": "2026-12-12T12:17:00+00:00"
   }
 ]
