@@ -1,5 +1,47 @@
 [
   {
+    "id": "7606fdc92682",
+    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05R1RVSl9iWUV1Nkd4SHl4UnByNUFDNHREU0pVLVdoaFlvb19iZ0c0U20tV0lOX3JTRTliRVllUFBQZ3hZRW5TZDAxNDN3ak84SDlBY0V4NFQ?oc=5\n千葉日報オンラインは「生成ＡＩ、ＳＮＳの扱い知って 千葉工業高で体験型授業 ＮＴＴ東千葉事業部」と報じた。\n「読むことは充実した人をつくり、語り合うことは機敏な人をつくり、書くことは正確な人をつくる。」\n『随筆集』第50篇「学問について」",
+    "original": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News AI・研究政策",
+    "source_title": "生成ＡＩ、ＳＮＳの扱い知って 千葉工業高で体験型授業 ＮＴＴ東千葉事業部 - 千葉日報オンライン",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05R1RVSl9iWUV1Nkd4SHl4UnByNUFDNHREU0pVLVdoaFlvb19iZ0c0U20tV0lOX3JTRTliRVllUFBQZ3hZRW5TZDAxNDN3ak84SDlBY0V4NFQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "potentia"
+    ],
+    "quote_id": "E50d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T00:29:46.333604+00:00",
+    "publish_at": "2026-12-17T23:17:00+00:00",
+    "timestamp": "2026-12-17T23:17:00+00:00"
+  },
+  {
+    "id": "ac6d5488d785",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CYkE3MXlhNkRVa28yUXdsdVNPeGVvQUdURFZVekZVUFZtZTlUS1g0anY4ZUN6T250a3dfQnRvQmNZYnN5TWJZNnRoM1JpMURyVTlXeUNnVWhvVXZyZFNN?oc=5\n水溜りボンドのトミーが炎上したことをきっかけに、SNS上でのお金の話題が誤解されやすい3つの理由について考える。\n「そして嫉妬は、噂と評判によっていつも倍加する。」\n『随筆集』第9篇「嫉妬について」",
+    "original": "… and envy ever redoubleth from speech and fame.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News SNS・報道",
+    "source_title": "水溜りボンド・トミーの炎上から考える！SNSでお金の話が誤解される3つの理由 - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CYkE3MXlhNkRVa28yUXdsdVNPeGVvQUdURFZVekZVUFZtZTlUS1g0anY4ZUN6T250a3dfQnRvQmNZYnN5TWJZNnRoM1JpMURyVTlXeUNnVWhvVXZyZFNN?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "tribus"
+    ],
+    "quote_id": "E9a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T00:11:03.480869+00:00",
+    "publish_at": "2026-12-17T20:17:00+00:00",
+    "timestamp": "2026-12-17T20:17:00+00:00"
+  },
+  {
     "id": "8d984b95ab5c",
     "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80RFNyYm5oZkVsLXNkQ2tweEZMUFA2MlRtMFI5RkprQUxTak9DYzlpQ0tSM3JvN04xbnVuQzcyTlNnbkhZUHNMVUZxRGZ2MWhUcGwwdTBIVWd2Y0V3NDJhTmpVQXI?oc=5\nDosya Haberは「星乃珈琲店の炎上とコメダへの称賛、SNS時代の飲食店リスク」と報じた。\n「まことに評判は川のようなもので、軽く膨れたものを浮かべ、重く堅固なものを沈める。」\n『随筆集』第53篇「称賛について」",
     "original": "Certainly fame is like a river, that beareth up things light and swoln, and drowns things weighty and solid.",
@@ -751,46 +793,5 @@
     "generated_at": "2026-12-12T19:52:42.050443+00:00",
     "publish_at": "2026-12-13T02:17:00+00:00",
     "timestamp": "2026-12-13T02:17:00+00:00"
-  },
-  {
-    "id": "085bbc4d86dc",
-    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XN1FEUlVaT04xS0lQMmpLWk9PbG5nWDVXa3VDcHlMckNCY0pCcUFzVENHQW5iNzJaeTZ3QVJoaUhqWHd0Z2dXTTgwb1M5dnc0TDdDRkNfSlZZUDFMNHQ5Tnd0eVU?oc=5\nKagitは「Xでaespaウィンターの妊娠説が拡散 自撮り背景の『ピンクの箱』にファン反発『完全なデマ』」と報じた。\n「人間の知性は、その性質から、事物のうちに実際に見出す以上の秩序と均整を、たやすく想定してしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム45",
-    "original": "Intellectus humanus ex proprietate sua facile supponit majorem ordinem et aequalitatem in rebus, quam invenit …",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "Xでaespaウィンターの妊娠説が拡散 自撮り背景の「ピンクの箱」にファン反発「完全なデマ」 - Kagit",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XN1FEUlVaT04xS0lQMmpLWk9PbG5nWDVXa3VDcHlMckNCY0pCcUFzVENHQW5iNzJaeTZ3QVJoaUhqWHd0Z2dXTTgwb1M5dnc0TDdDRkNfSlZZUDFMNHQ5Tnd0eVU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "NO1.45",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T19:48:34.816916+00:00",
-    "publish_at": "2026-12-12T23:17:00+00:00",
-    "timestamp": "2026-12-12T23:17:00+00:00"
-  },
-  {
-    "id": "8f38609229ac",
-    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wUVM3MmxLdjF3UF91b2FTY2RPc0hnbjl0ZEV4dlVRelRUbXpmRl9kazZpUGNhT3UxUTdNdHZZTG54ejR0b1ppVzVMVTFCYkhuOVAxZw?oc=5\nニコニコニュースは「世論操作系報道ノベルゲーム『コメンテーター』Nintendo」と報じた。\n「迷信の主人は民衆であり、あらゆる迷信において、賢者が愚者に従う。」\n『随筆集』第17篇「迷信について」",
-    "original": "The master of superstition, is the people; and in all superstition, wise men follow fools …",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "世論操作系報道ノベルゲーム『コメンテーター』Nintendo - ニコニコニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wUVM3MmxLdjF3UF91b2FTY2RPc0hnbjl0ZEV4dlVRelRUbXpmRl9kazZpUGNhT3UxUTdNdHZZTG54ejR0b1ppVzVMVTFCYkhuOVAxZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E17b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T05:13:40.834927+00:00",
-    "publish_at": "2026-12-12T20:17:00+00:00",
-    "timestamp": "2026-12-12T20:17:00+00:00"
   }
 ]
