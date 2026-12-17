@@ -1,5 +1,44 @@
 [
   {
+    "id": "055042c9bd00",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnp3UmtaSG16NVZTY0dqSVp3eF9CRmw3bWRqQUpUQzNuMHBwWjdhaVQ2azUtYm9GY1YtZndta2M4X3l4Q2p0RjhLVkZkc0JVeWlvS0Rsb1FqQlJzVWltX3h3WEE0N3hqNzZuU1p1dGlwTWhlUUJWTVBGaUsxVTJlNFZEcWdiSW81R3V1NEFn?oc=5\n老後資金や相続についての本が12冊あり、『老後不安』を解消するために読みたいという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "画像：「老後不安」を解消するために読みたい 老後資金・相続・終活の良書12冊 - 日経BOOKプラス",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnp3UmtaSG16NVZTY0dqSVp3eF9CRmw3bWRqQUpUQzNuMHBwWjdhaVQ2azUtYm9GY1YtZndta2M4X3l4Q2p0RjhLVkZkc0JVeWlvS0Rsb1FqQlJzVWltX3h3WEE0N3hqNzZuU1p1dGlwTWhlUUJWTVBGaUsxVTJlNFZEcWdiSW81R3V1NEFn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "soi",
+      "peur"
+    ],
+    "quote_id": "I.3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T06:01:01.433709+00:00",
+    "publish_at": "2026-12-18T04:17:00+00:00",
+    "timestamp": "2026-12-18T04:17:00+00:00"
+  },
+  {
+    "id": "bd5f68fd8066",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zX1RNbzVoOVVUalJzMGRuVXBrSW0xeldpZTlvLUF5S1gtUWVORXZfVlhZRzBhZGJ3WlAwdEViZDByRDNWVm43ellYTFI1YXo0enhhSFdnREF1d2wwX1cxQk5Sb044cEoxUDVSMVYtM2ltSXRuMlZwelZObjlZT0U?oc=5\nアンソロピック創業者は、AIの特異点は今夏すでに始まったと語るが、専門家は異を唱えるという。\n「学問の手前にある、いろはの無知があり、学問の後に来る、博士の無知がある、と言ってもよさそうだ。後者は学問そのものが作り出し、生み出す無知である。」\n『エセー I.54「むなしい精緻さについて」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 科学",
+    "source_title": "アンソロピック創業者「AIの特異点は今夏すでに始まった」…専門家は「まだ遠い」（中央日報日本語版） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zX1RNbzVoOVVUalJzMGRuVXBrSW0xeldpZTlvLUF5S1gtUWVORXZfVlhZRzBhZGJ3WlAwdEViZDByRDNWVm43ellYTFI1YXo0enhhSFdnREF1d2wwX1cxQk5Sb044cEoxUDVSMVYtM2ltSXRuMlZwelZObjlZT0U?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "presomption"
+    ],
+    "quote_id": "I.54",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-17T05:57:33.217384+00:00",
+    "publish_at": "2026-12-18T01:17:00+00:00",
+    "timestamp": "2026-12-18T01:17:00+00:00"
+  },
+  {
     "id": "f5575391587c",
     "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLaERkMnBOdFJWT3p5b2d4NmhTVkx1YlpNRmd1Nk5JZ0JHTVZUWmk3NXBONjZmSTZjcXI2c0htdmRJWWwwYXo5MUdRbmtfMEt2SVh6aGxjV3c3X2RNS3pXWFA3cTU0WjBYamVoMA?oc=5\n東京都豊島区は、民泊の99%がルール違反であることを受け、16日から一律で規制強化するという。\n「絶えず変わり続ける我々の行為と、固定されて動かぬ法との間には、ほとんど釣り合いがない。最も望ましい法とは、最も数が少なく、最も簡素で、一般的なものだ。」\n『エセー III.13「経験について」』",
     "theme": "lois",
@@ -655,43 +694,5 @@
     "generated_at": "2026-12-12T20:07:02.622028+00:00",
     "publish_at": "2026-12-13T13:17:00+00:00",
     "timestamp": "2026-12-13T13:17:00+00:00"
-  },
-  {
-    "id": "b564b51639d2",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQVFLTFhHMnRITG04RHBveUlqeGJfdkxnd0h2UG1Xbm5DR3NHdHRUSDZ1bUJVMlQtSFAweGFnNzZoOU05NGs0SElSaEk0RDl3S0tzbExEczJfWUlONG1ud3BFN2ktN3Y1bDFhVUNYcmdBQ3NvU3RpZE01OG9yWnNDbzNEQWVXQ3FCWmZNMTln?oc=5\n記者が小泉大臣に陸自隊員の私的訓練で死亡した事件について加害者側に謝罪会見を求めるべきかと問うた。\n「世の人はいつも正面を見る。私は視線を内側へ折り返し、そこに据え、そこで遊ばせる。誰もが自分の前を見るが、私は自分の内を見る。」\n『エセー II.17「うぬぼれについて」』",
-    "theme": "mort",
-    "score": 2,
-    "source": "Google News 検索 世相",
-    "source_title": "小泉大臣に記者「加害者側に謝罪会見を求めることはしないのか？」 陸自隊員“私的訓練”死亡めぐり質問相次ぐ - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQVFLTFhHMnRITG04RHBveUlqeGJfdkxnd0h2UG1Xbm5DR3NHdHRUSDZ1bUJVMlQtSFAweGFnNzZoOU05NGs0SElSaEk0RDl3S0tzbExEczJfWUlONG1ud3BFN2ktN3Y1bDFhVUNYcmdBQ3NvU3RpZE01OG9yWnNDbzNEQWVXQ3FCWmZNMTln?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "vanite"
-    ],
-    "quote_id": "II.17",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T20:03:17.775762+00:00",
-    "publish_at": "2026-12-13T10:17:00+00:00",
-    "timestamp": "2026-12-13T10:17:00+00:00"
-  },
-  {
-    "id": "eb8286b06979",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDhoYTZhNHNMcG10dl91LXZlX1dMalJsNnpEdS12T3A0VkRCSGZYTmpJWmtNbnRFYThLWVRUdFFDQTdqcE9WR3A4eGtHUGR5OXBNTHNpbzRKT1I4eVREUTMwaWZXQUVkVHhTZDRUZlhNcHptT3hGVnlicE9yU0Zfdk5zano1aTRN?oc=5\n専門家が、血圧を下げるための9つの方法として今日から実践できる健康的な生活習慣を教えた。\n「習慣は第二の天性であり、天性に劣らず強い。」\n『エセー III.10「自分の意志を節約することについて」』",
-    "theme": "medecine",
-    "score": 3,
-    "source": "Google News 健康",
-    "source_title": "血圧を下げる9の方法──専門家が教える、今日から実践できる健康的な生活習慣（GQ JAPAN） | 自動車情報・ニュース - carview!",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDhoYTZhNHNMcG10dl91LXZlX1dMalJsNnpEdS12T3A0VkRCSGZYTmpJWmtNbnRFYThLWVRUdFFDQTdqcE9WR3A4eGtHUGR5OXBNTHNpbzRKT1I4eVREUTMwaWZXQUVkVHhTZDRUZlhNcHptT3hGVnlicE9yU0Zfdk5zano1aTRN?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "savoir"
-    ],
-    "quote_id": "III.10d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T19:53:10.397715+00:00",
-    "publish_at": "2026-12-13T07:17:00+00:00",
-    "timestamp": "2026-12-13T07:17:00+00:00"
   }
 ]
