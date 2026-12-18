@@ -1,5 +1,49 @@
 [
   {
+    "id": "f54727f6f269",
+    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RZW1LUWxrM0J4LTdKY2E3akRjWm5CdXlSRU9TTmNOVG94TUNNR2tyYnVPUG00N3dPa3RKcjRFdm1KOFptMUx4VDBqT0tpa1hLTVRr?oc=5\n東京新聞は「片山さつき財務相が『わかり易く出来てます！』と動画紹介…陰謀論も扱う投稿主の危うさ」と報じた。\n「迷信の主人は民衆であり、あらゆる迷信において、賢者が愚者に従う。」\n『随筆集』第17篇「迷信について」",
+    "original": "The master of superstition, is the people; and in all superstition, wise men follow fools …",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "片山さつき財務相が「わかり易く出来てます！」と動画紹介…陰謀論も扱う投稿主の危うさ - 東京新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RZW1LUWxrM0J4LTdKY2E3akRjWm5CdXlSRU9TTmNOVG94TUNNR2tyYnVPUG00N3dPa3RKcjRFdm1KOFptMUx4VDBqT0tpa1hLTVRr?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E17b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T10:00:52.988216+00:00",
+    "publish_at": "2026-12-19T08:17:00+00:00",
+    "timestamp": "2026-12-19T08:17:00+00:00"
+  },
+  {
+    "id": "683e5866465e",
+    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QeU9nbG5QeHlVbmZyeXIwM2pBeFlJVkRjSWZVZXhNSjhsZDJiYlZJS1hXa1RZdXVTb2RNX0JRMTdGSm14SWdYdkVPbE13Z3hWTXVHQzROSVVjUUFVT3pKVlFOSlAtdw?oc=5\nニコニコニュースは「画像に記録した『生成AI学習拒否』はSNS投稿後も残るのか？ 次世代SNS『Writter』、世界標準のC2PA方式を」と報じた。\n「印刷術、火薬、羅針盤。この三つが、世界における事物の様相と状態を一変させた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "Artis nimirum Imprimendi, Pulveris Tormentarii, et Acus Nauticae. Haec enim tria rerum faciem et statum in orbe terrarum mutaverunt …",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News 生成AIの論争",
+    "source_title": "画像に記録した「生成AI学習拒否」はSNS投稿後も残るのか？ 次世代SNS「Writter」、世界標準のC2PA方式を - ニコニコニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QeU9nbG5QeHlVbmZyeXIwM2pBeFlJVkRjSWZVZXhNSjhsZDJiYlZJS1hXa1RZdXVTb2RNX0JRMTdGSm14SWdYdkVPbE13Z3hWTXVHQzROSVVjUUFVT3pKVlFOSlAtdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "potentia",
+      "novitas",
+      "specus"
+    ],
+    "quote_id": "NO1.129a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T09:54:24.118757+00:00",
+    "publish_at": "2026-12-19T05:17:00+00:00",
+    "timestamp": "2026-12-19T05:17:00+00:00"
+  },
+  {
     "id": "27de97188bce",
     "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xREdXSjNoYlVpeFBzbWhOMFN3VG9PNkxENVJmS0pVeUtfZllEazVXZlp6T0IzaFozczEyM3FjWXRQSlBUMGVKeGFIYkhoWlE0OGFqRlhLLVVGdw?oc=5\nジェフ・クルーム氏はディープフェイク検出ツールの精度がコイントス並みであり、今や頼れるのは昔ながらのサイバー衛生習慣だけだと述べた。\n「習慣は人の生活を司る第一の為政者であるから、人はあらゆる手を尽くして、よい習慣を身につけるよう努めるべきである。」\n『随筆集』第39篇「習慣と教育について」",
     "original": "Therefore, since custom is the principal magistrate of man's life, let men by all means endeavor, to obtain good customs.",
@@ -755,47 +799,5 @@
     "generated_at": "2026-12-14T01:00:51.169972+00:00",
     "publish_at": "2026-12-14T11:17:00+00:00",
     "timestamp": "2026-12-14T11:17:00+00:00"
-  },
-  {
-    "id": "8684eb3f0513",
-    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jQ2FzZzVnR2ZNRlhvNVc1N1F4dk9JcGc2d0VrN0FwVEZNT2xjaEc3ZGdmY1JwTE9YdEpKZXBCazF3RUR2cU1taC02bEZ3OGNDVVlIUGVlYkFwaGhFOFg3SWpHN3pzWWhHV19KRlNoOVJ4blJ4dGd3?oc=5\nAUTOMATONは「世界滅亡が予言された1999年、人はなぜ幻想に救いを求めるのか。若者たちの孤独と実存的不安を描くADV『世界滅亡共有幻想マミヤ』を今こそ遊んでみよう」と報じた。\n「第一に、人は当たったときには気に留め、外れたときには決して気に留めない。」\n『随筆集』第35篇「予言について」",
-    "original": "First, that men mark when they hit, and never mark when they miss …",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 8,
-    "source": "Google News 風評・噂",
-    "source_title": "世界滅亡が予言された1999年、人はなぜ幻想に救いを求めるのか。若者たちの孤独と実存的不安を描くADV『世界滅亡共有幻想マミヤ』を今こそ遊んでみよう - AUTOMATON",
-    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jQ2FzZzVnR2ZNRlhvNVc1N1F4dk9JcGc2d0VrN0FwVEZNT2xjaEc3ZGdmY1JwTE9YdEpKZXBCazF3RUR2cU1taC02bEZ3OGNDVVlIUGVlYkFwaGhFOFg3SWpHN3pzWWhHV19KRlNoOVJ4blJ4dGd3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "specus",
-      "tribus"
-    ],
-    "quote_id": "E35a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T09:42:50.607501+00:00",
-    "publish_at": "2026-12-14T08:17:00+00:00",
-    "timestamp": "2026-12-14T08:17:00+00:00"
-  },
-  {
-    "id": "2c9019283c1d",
-    "text": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JdVVJcEQySklhZ2w3cEJ2WWlHM2dFaGZCQ3dkVGVtck4tRjlUcEJBNEUtaUxCME5IMGpwNkZtN3h3VDh3VWJYWQ?oc=5\n陰謀論や追放騒動、編集合戦といったウィキペディアの独自文化を扱った新書が刊行された。\n「舞台のための作り話は、歴史に基づく真の話よりも整って優美であり、人が望むとおりのものになっている。」\n『ノヴム・オルガヌム』第1巻 アフォリズム62",
-    "original": "… ut narrationes fictae ad scenam narrationibus ex historia veris concinniores sint et elegantiores, et quales quis magis vellet.",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 8,
-    "source": "Google News 偽情報・言説",
-    "source_title": "陰謀論、追放騒動、編集合戦──ウィキペディアの知られざる独自文化に迫る新書が刊行 - KAI-YOU",
-    "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JdVVJcEQySklhZ2w3cEJ2WWlHM2dFaGZCQ3dkVGVtck4tRjlUcEJBNEUtaUxCME5IMGpwNkZtN3h3VDh3VWJYWQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio"
-    ],
-    "quote_id": "NO1.62",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T09:27:30.637978+00:00",
-    "publish_at": "2026-12-14T05:17:00+00:00",
-    "timestamp": "2026-12-14T05:17:00+00:00"
   }
 ]
