@@ -1,5 +1,63 @@
 [
   {
+    "id": "59ccc9a84f87",
+    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtdHd0cVp0c1RIcGFfV0RCMUgydmhxLVRkVmx3SGx1czNMYzA0aU45MUI0dXkyZVlBa2ROajNFYnBmSDR5YkxZMWlhaHFzLUJQQl9fWlZR?oc=5\n鳴門市のカスハラ防止条例案に対して、議員が修正案を提出した。\n「法はしばしば愚か者によって作られる。さらにしばしば、平等を憎むあまり公正を欠く人々によって作られる。」\n『エセー III.13「経験について」』",
+    "theme": "lois",
+    "score": 2,
+    "source": "Google News 検索 職場",
+    "source_title": "鳴門市のカスハラ防止条例案に議員が修正案提出 - 徳島新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtdHd0cVp0c1RIcGFfV0RCMUgydmhxLVRkVmx3SGx1czNMYzA0aU45MUI0dXkyZVlBa2ROajNFYnBmSDR5YkxZMWlhaHFzLUJQQl9fWlZR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "III.13b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T09:52:50.929617+00:00",
+    "publish_at": "2026-12-19T07:17:00+00:00",
+    "timestamp": "2026-12-19T07:17:00+00:00"
+  },
+  {
+    "id": "aca11b001f84",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VckVJZ29DSjdMQ3Q1R3lRUG9ybjJmM3VuYU9LUF95UWNDZ3l2UU5kcjIyMWN5V2lhQm1UQW40RUxNNXFFLTR6MTk1T0w2V2pybGR0ZG1kSUJOOF9wOXk3YXVpMFJyMVFvXzN2UmwtcmkyWUExTVBxZ3ZpUjVHTVE?oc=5\n松村沙友理は家族の将来について話し、『老後どこで暮らすかを結構考える』と述べたという。\n「習慣は第二の天性であり、天性に劣らず強い。」\n『エセー III.10「自分の意志を節約することについて」』",
+    "theme": "soi",
+    "score": 2,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "松村沙友理、家族の将来像を語る「老後どこで暮らすかを結構考える。地方に移住したりもいいな」＜この最低な夫婦の終わり＞ - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VckVJZ29DSjdMQ3Q1R3lRUG9ybjJmM3VuYU9LUF95UWNDZ3l2UU5kcjIyMWN5V2lhQm1UQW40RUxNNXFFLTR6MTk1T0w2V2pybGR0ZG1kSUJOOF9wOXk3YXVpMFJyMVFvXzN2UmwtcmkyWUExTVBxZ3ZpUjVHTVE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "III.10d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T09:51:23.746849+00:00",
+    "publish_at": "2026-12-19T04:17:00+00:00",
+    "timestamp": "2026-12-19T04:17:00+00:00"
+  },
+  {
+    "id": "4c4130096fe9",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aTHduTlMwQVpTeU12S0JrN2VXR2FIb0Q2dGwtNTNIVHBLU2VfWEhDNVVIaHQxUzlOVVZRSV8zeml2Y3VFSmxhbUNnZG9lTUY0eGpUaEoyTGJRc3prbnpkSHNWN1hLYU8xYkVELVRvbkE2ZXNab0c1eDZtaThVRDA?oc=5\n運動部の寮で不祥事が続いたため、監督の泊まり込みや全寮制廃止など改革が進むという。\n「民にその古い慣わしを侮らせるのはたやすい。それを企てて成し遂げなかった者はいない。だが壊したものの代わりに、より良い状態を打ち立てることとなると、企てた者の多くが徒労に終わった。」\n『エセー II.17「うぬぼれについて」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "いじめ・暴力・違法薬物など不祥事つづく運動部の寮、改革すすむ…全寮制を廃止・監督泊まり込み （読売新聞オンライン） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aTHduTlMwQVpTeU12S0JrN2VXR2FIb0Q2dGwtNTNIVHBLU2VfWEhDNVVIaHQxUzlOVVZRSV8zeml2Y3VFSmxhbUNnZG9lTUY0eGpUaEoyTGJRc3prbnpkSHNWN1hLYU8xYkVELVRvbkE2ZXNab0c1eDZtaThVRDA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "lois",
+      "medecine",
+      "vanite",
+      "nouveaute"
+    ],
+    "quote_id": "II.17c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T09:45:29.805551+00:00",
+    "publish_at": "2026-12-19T01:17:00+00:00",
+    "timestamp": "2026-12-19T01:17:00+00:00"
+  },
+  {
     "id": "cabc000dea5d",
     "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRkR2UTY3X1JMTHd5b2o4ZHpDS1JkU3lmMGE0dk5YQzVsN3J6elhWX2RYMER1NzN1bmhMeG80V0ZfNUxWVDRUM3ZOZWh5dG9mbGNBWVBXS0VlNWZkcGpYRTA0ek13LXNCTHE1Y0VkSm1DZ2pIWTJUS1otUmc0bHNVem5FWDRTckU?oc=5\n不正横行の福岡県議会では、元幹部が証言し、過剰な忖度の実態が明らかになったという。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
     "theme": "lois",
@@ -644,60 +702,5 @@
     "generated_at": "2026-12-14T01:22:12.587598+00:00",
     "publish_at": "2026-12-14T16:17:00+00:00",
     "timestamp": "2026-12-14T16:17:00+00:00"
-  },
-  {
-    "id": "6688f74750d0",
-    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaXlfUXhLeWN5MUVGeGd6MWw2VDJUQ2ZWa2pmYjBIU1pwTEZGb0M2Q1VtOWl2b0pjQURORTdOYk85VWJ5di1KcmlrUnlaZHpjdG9WTW5FZzF4Wmh5eG56Qi1DM3lTU3B5SElOTFYyLWJqQQ?oc=5\n現場の隊員は、自衛官死亡事件の訓練をいじめのようだといい、頭に袋や拷問模した訓練と述べるという。\n「死んだ人間を食うより、生きた人間を食うほうがよほど野蛮だと私は思う。」\n『エセー I.31「人食い人種について」』",
-    "theme": "cruaute",
-    "score": 6,
-    "source": "Google News 検索 教育",
-    "source_title": "現場に居合わせた隊員「いじめのようだった。頭に袋、拷問模した訓練」 自衛官死亡 - テレ朝NEWS",
-    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaXlfUXhLeWN5MUVGeGd6MWw2VDJUQ2ZWa2pmYjBIU1pwTEZGb0M2Q1VtOWl2b0pjQURORTdOYk85VWJ5di1KcmlrUnlaZHpjdG9WTW5FZzF4Wmh5eG56Qi1DM3lTU3B5SElOTFYyLWJqQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "mort"
-    ],
-    "quote_id": "I.31c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T01:07:14.760215+00:00",
-    "publish_at": "2026-12-14T13:17:00+00:00",
-    "timestamp": "2026-12-14T13:17:00+00:00"
-  },
-  {
-    "id": "259ae6dda925",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zekgzUmRBOVo5TDNIQ0duSVZNeGZuMU9tMTRqV0planoyaDkwdTNtVUR0a2QwUlBPQXJTNE1Pb0VIR3lFRnBLeUlJM0EzdGZmbzNLRFBpWEFVeGVwZlFnSDVFVHR3Skls?oc=5\n死刑を求められた被告が『ボス』とされた事件は、まるで『ワンピース』と正反対で、司法のリアルという。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
-    "theme": "lois",
-    "score": 12,
-    "source": "Google News 国内",
-    "source_title": "裁判Plus 司法のリアル：まるで「ワンピース」と正反対 死刑求刑で「ボス」とされた被告 - 毎日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zekgzUmRBOVo5TDNIQ0duSVZNeGZuMU9tMTRqV0planoyaDkwdTNtVUR0a2QwUlBPQXJTNE1Pb0VIR3lFRnBLeUlJM0EzdGZmbzNLRFBpWEFVeGVwZlFnSDVFVHR3Skls?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "II.11b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T01:00:13.529733+00:00",
-    "publish_at": "2026-12-14T10:17:00+00:00",
-    "timestamp": "2026-12-14T10:17:00+00:00"
-  },
-  {
-    "id": "91f996b6e114",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dVhJZ09MbmpLVlFPWUNIR210YklWODdWOVBYam83ZjROcENWMVpFdHVEcFQ5ajlOMWl0UUpkaXI1WG9RSlIwYmZRLTBaV18wRnEtRWVWdGtuRHoyX2FtMG5yOUotdEFIazFvaW1NYlFWaXBOTFNNN3FrTGxReEE?oc=5\nNASAの探査機が捉えた太陽圏の新しい構造は、太陽風が生み出す渦で形作られているのかという。\n「知りたいという欲望ほど、自然な欲望はない。」\n『エセー III.13「経験について」』",
-    "theme": "presomption",
-    "score": 2,
-    "source": "Google News 科学",
-    "source_title": "NASA探査機「IMAP」が捉えた太陽圏の新構造 太陽風が生み出す渦で形作られている？（sorae 宇宙へのポータルサイト） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dVhJZ09MbmpLVlFPWUNIR210YklWODdWOVBYam83ZjROcENWMVpFdHVEcFQ5ajlOMWl0UUpkaXI1WG9RSlIwYmZRLTBaV18wRnEtRWVWdGtuRHoyX2FtMG5yOUotdEFIazFvaW1NYlFWaXBOTFNNN3FrTGxReEE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "presomption"
-    ],
-    "quote_id": "III.13h",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T08:53:15.162462+00:00",
-    "publish_at": "2026-12-14T07:17:00+00:00",
-    "timestamp": "2026-12-14T07:17:00+00:00"
   }
 ]
