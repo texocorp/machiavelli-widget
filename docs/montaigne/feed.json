@@ -1,5 +1,60 @@
 [
   {
+    "id": "d41f3d845966",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBya3JqekpQT3RsaWE3bjFIem5QWEp1bEgzM08tX1NVcHAzY3F0bDZHeWc2OHhHUTgxNXk3LWhrMEZtSkdxZjJKbXJXUkhSaHA1NVVFZlVMRVI3QTR2OHMxREt6Tk9IbU51?oc=5\nエクボは、電磁気学の未解明現象に迫るプレスリリースでボールモーターの共同研究パートナーを募集しているという。\n「知りたいという欲望ほど、自然な欲望はない。」\n『エセー III.13「経験について」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 学説・未知",
+    "source_title": "プレスリリース：エクボ：電磁気学の未解明現象に迫る ボールモーターの共同研究パートナーを募集（PR TIMES） - 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBya3JqekpQT3RsaWE3bjFIem5QWEp1bEgzM08tX1NVcHAzY3F0bDZHeWc2OHhHUTgxNXk3LWhrMEZtSkdxZjJKbXJXUkhSaHA1NVVFZlVMRVI3QTR2OHMxREt6Tk9IbU51?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "III.13h",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T16:28:28.227468+00:00",
+    "publish_at": "2026-12-19T16:17:00+00:00",
+    "timestamp": "2026-12-19T16:17:00+00:00"
+  },
+  {
+    "id": "d03c2a19e739",
+    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PQTVDZVdHcklfbVFWallZVFBwLWFRZnY2UEtReDhBRzFLSng1RzFoaENQa19PRlF6aFVzbGpZWmU5dVh0YjN6ZHlUTWplNTVYN1E?oc=5\n故キム・ナムジュ詩人は、故に『南民戦事件』再審で無罪となり、拷問の影響が認定されたという。\n「死んだ人間を食うより、生きた人間を食うほうがよほど野蛮だと私は思う。」\n『エセー I.31「人食い人種について」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "故キム・ナムジュ詩人、「南民戦事件」再審控訴審でも無罪…「拷問の影響」を認定 - 매일경제",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PQTVDZVdHcklfbVFWallZVFBwLWFRZnY2UEtReDhBRzFLSng1RzFoaENQa19PRlF6aFVzbGpZWmU5dVh0YjN6ZHlUTWplNTVYN1E?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "lois"
+    ],
+    "quote_id": "I.31c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T16:24:47.551517+00:00",
+    "publish_at": "2026-12-19T13:17:00+00:00",
+    "timestamp": "2026-12-19T13:17:00+00:00"
+  },
+  {
+    "id": "533484347095",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wd2trZDdnQjRSVW52bGZreDZnS1ZpMzh1cDdaRkZXZlJBT2lqWGZlbVdyVEpLSk8xeGxkTmlJWUlFTFVlRDczb2o4OUtIb2lFLU5NNkFDc08wM2RTX3M1aGpKamNuRnl4LU1HV05uZ2ZCWjliQjJrWG9FUXFUZk0?oc=5\n女子高生は家族の暴言と親友の裏切りを味わい、過食に走るという。\n「なぜ彼を愛したのかと問い詰められても、それは『彼だったから、私だったから』と答えるほかに言い表せないと感じる。」\n『エセー I.28「友情について」』",
+    "theme": "soi",
+    "score": 6,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "「豚みてぇにがっつくな」家族の暴言と親友の裏切り→過食に走る女子高生のリアルな孤独（ウォーカープラス） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wd2trZDdnQjRSVW52bGZreDZnS1ZpMzh1cDdaRkZXZlJBT2lqWGZlbVdyVEpLSk8xeGxkTmlJWUlFTFVlRDczb2o4OUtIb2lFLU5NNkFDc08wM2RTX3M1aGpKamNuRnl4LU1HV05uZ2ZCWjliQjJrWG9FUXFUZk0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "I.28",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T16:19:32.099117+00:00",
+    "publish_at": "2026-12-19T10:17:00+00:00",
+    "timestamp": "2026-12-19T10:17:00+00:00"
+  },
+  {
     "id": "59ccc9a84f87",
     "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtdHd0cVp0c1RIcGFfV0RCMUgydmhxLVRkVmx3SGx1czNMYzA0aU45MUI0dXkyZVlBa2ROajNFYnBmSDR5YkxZMWlhaHFzLUJQQl9fWlZR?oc=5\n鳴門市のカスハラ防止条例案に対して、議員が修正案を提出した。\n「法はしばしば愚か者によって作られる。さらにしばしば、平等を憎むあまり公正を欠く人々によって作られる。」\n『エセー III.13「経験について」』",
     "theme": "lois",
@@ -651,56 +706,5 @@
     "generated_at": "2026-12-14T01:40:47.238742+00:00",
     "publish_at": "2026-12-15T01:17:00+00:00",
     "timestamp": "2026-12-15T01:17:00+00:00"
-  },
-  {
-    "id": "0fcdcc466737",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZG9ncmgxa2hKQkkxQTF2STkyX2FIR2ZlMy0zUElGTHJ2T09NSTJTWEZhb29wbjNLWFlfUmlYX24tbV9FZklZSGNaX0lCOE1ZVFNWNkNPUk9aZVN6SWxzanNCaVM4VWllVTYtbG9YNjV3eXBmU2lPcnVPbFJQSjJnMGd2REtvRVJxeGdncGp3?oc=5\nGACKTが魔女に会ったことでネットがざわつき、『恐るべし』『翻弄される様子が目に浮かぶ』と言われているという。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
-    "theme": "lois",
-    "score": 0,
-    "source": "Google News 検索 裁き",
-    "source_title": "GACKT「魔女に会った」 衝撃の“取り調べ”にネットざわつく「恐るべし！」「翻弄される様子が目に浮かぶ」 (ENCOUNT) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZG9ncmgxa2hKQkkxQTF2STkyX2FIR2ZlMy0zUElGTHJ2T09NSTJTWEZhb29wbjNLWFlfUmlYX24tbV9FZklZSGNaX0lCOE1ZVFNWNkNPUk9aZVN6SWxzanNCaVM4VWllVTYtbG9YNjV3eXBmU2lPcnVPbFJQSjJnMGd2REtvRVJxeGdncGp3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "opinion"
-    ],
-    "quote_id": "II.5",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T01:37:09.059796+00:00",
-    "publish_at": "2026-12-14T22:17:00+00:00",
-    "timestamp": "2026-12-14T22:17:00+00:00"
-  },
-  {
-    "id": "2d09b8f24582",
-    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EOFhjMGVCTnhPZG5oeF9yLW1ERGlvVjUxWHA0dTllWnBEbGo0dHpxZ2xkUW9DTGpKUGgwOXA4S3Vqd3lhaXdKdGoyY3VDbFJoS2c?oc=5\n欧州で排外主義伸長し国を揺るがす中、極右勢力に追い風が吹いているという。\n「私はすべての人間を同胞と思い、フランス人を抱擁するようにポーランド人をも抱擁する。国民としての絆を、普遍的で共通の絆より後に置くのだ。」\n『エセー III.9「むなしさについて」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "排外主義伸長、国揺るがす 欧州極右勢力に追い風も - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EOFhjMGVCTnhPZG5oeF9yLW1ERGlvVjUxWHA0dTllWnBEbGo0dHpxZ2xkUW9DTGpKUGgwOXA4S3Vqd3lhaXdKdGoyY3VDbFJoS2c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "III.9b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T01:25:51.866020+00:00",
-    "publish_at": "2026-12-14T19:17:00+00:00",
-    "timestamp": "2026-12-14T19:17:00+00:00"
-  },
-  {
-    "id": "3e3e2dc9eebc",
-    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXcTRZWm8yenpuc2c5UmI5eWlBMDgtWG00TWxoOWJ2TVd1SUNsWUJkOERXWVY4SG5MZVpKSkZnVlg2Vk1EM2l2OXVuQmh5RC02dlZlMm5Ld3BvT2Vval9ST2xJMDJsdw?oc=5\n９４歳の三浦雄一郎さんが仲間と冒険共有しながら札幌の手稲山に登り、目標は氷河での滑走という。\n「世界は探究の学校にすぎない。的を射止めた者ではなく、最も見事な走りを見せた者が勝つのだ。」\n『エセー III.8「談論の術について」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 国内",
-    "source_title": "三浦雄一郎さん９４歳の挑戦、誕生日祝い杖つき札幌・手稲山登山…仲間と「冒険共有」し目標は氷河滑走 - 読売新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXcTRZWm8yenpuc2c5UmI5eWlBMDgtWG00TWxoOWJ2TVd1SUNsWUJkOERXWVY4SG5MZVpKSkZnVlg2Vk1EM2l2OXVuQmh5RC02dlZlMm5Ld3BvT2Vval9ST2xJMDJsdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "III.8c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T01:22:12.587598+00:00",
-    "publish_at": "2026-12-14T16:17:00+00:00",
-    "timestamp": "2026-12-14T16:17:00+00:00"
   }
 ]
