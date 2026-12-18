@@ -1,5 +1,63 @@
 [
   {
+    "id": "370a7a0bd0e9",
+    "text": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPZElJeUJmcm0xUGg0c2R2MG9NTDVDMEVVbVpZVkcxOFBvTGhoUUd4bGhwRDZiY1VaekZZby1EZ2U4eHRlQkIzMTJYOXBlU2N4TzIwUTN4bU5XNEUwTzJjbEYtX05aa1dWVlJKdDc5c3JEUGhSX094YVo0VkRweFkzeEg2bDRTRGxELWY1dGJJM0M1bVB0NWZHYkg0dkM3bFZDUHRRcnZ3MmN6M3ZlczVsQjZPWTF4Uk9FOXVlUXFNRVQ1dG4yb19iVXhnSllfb1FidlVZQ3FBZ0gzcXNkNE9EYllvbExTel9CMi1fUlJOUlNPdUhjM2Z1ZHhIaW9WbXRDY3Z2VmZ3bVlfYUxjUWtOLThDTmtEeHgwR3FxSU1MN08zbEhqek1SQ0xGWVlMSUE2UGs2ZjE1WEplV2ZJV1gzOGNHMnM2dE5YTkVTa2NPay1WN1l1Tko2M240OFZ0cDJQQjNuajVRRF81SmdlYWswSjFtNXY3eHgxZl9BS21Gc2FObC0tQWpJUlFIZncxY2RfWTl4b1dYdVVwZzBKZVZ6QXBpc1dpWjAtTHREY3FIZVJIazFFb2c0NlJR?oc=5\nイエメンにおいてイランが行う最も静かなる戦争は、教室で行われているという。\n「必要から戦う理由がなくなれば、人は野心のために戦う。」\n『リウィウス論 I.37』",
+    "theme": "guerra",
+    "score": 6,
+    "source": "Google News 検索 中東",
+    "source_title": "イエメンにおけるイランの最も静かなる戦争は教室で行われている - アラブニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPZElJeUJmcm0xUGg0c2R2MG9NTDVDMEVVbVpZVkcxOFBvTGhoUUd4bGhwRDZiY1VaekZZby1EZ2U4eHRlQkIzMTJYOXBlU2N4TzIwUTN4bU5XNEUwTzJjbEYtX05aa1dWVlJKdDc5c3JEUGhSX094YVo0VkRweFkzeEg2bDRTRGxELWY1dGJJM0M1bVB0NWZHYkg0dkM3bFZDUHRRcnZ3MmN6M3ZlczVsQjZPWTF4Uk9FOXVlUXFNRVQ1dG4yb19iVXhnSllfb1FidlVZQ3FBZ0gzcXNkNE9EYllvbExTel9CMi1fUlJOUlNPdUhjM2Z1ZHhIaW9WbXRDY3Z2VmZ3bVlfYUxjUWtOLThDTmtEeHgwR3FxSU1MN08zbEhqek1SQ0xGWVlMSUE2UGs2ZjE1WEplV2ZJV1gzOGNHMnM2dE5YTkVTa2NPay1WN1l1Tko2M240OFZ0cDJQQjNuajVRRF81SmdlYWswSjFtNXY3eHgxZl9BS21Gc2FObC0tQWpJUlFIZncxY2RfWTl4b1dYdVVwZzBKZVZ6QXBpc1dpWjAtTHREY3FIZVJIazFFb2c0NlJR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D1.37b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T15:25:27.813221+00:00",
+    "publish_at": "2026-12-19T09:17:00+00:00",
+    "timestamp": "2026-12-19T09:17:00+00:00"
+  },
+  {
+    "id": "6af1ec2b38f7",
+    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CV1ZLcVlUVmdCZkl4X0s5Z09ZdGFSbGRESWRHeklEQmJkS3I2a1NQVk9GNjM3d0RCaDhtMmg1dHdGNXFNT2s1TUp5REg1YmMyc2dWOWRvYWJHVkl60gFUQVVfeXFMTUhMenZpS2xOam4wOFpkal81RGdRV0NWSXN0ZTJsR0hlS0lwZk9vQUU3WFlXZ3B3RjJOcG80UTNsQWhtbElUajlMSHpNQ21CVHVoQ1l2?oc=5\n北朝鮮は金正恩総書記の公開活動のうち約4割が軍事関連で、韓国側がその集計を公表しているという。\n「国家を設計し法を定める者は、すべての人間は邪悪であると前提せねばならぬ。」\n『リウィウス論 I.3』",
+    "theme": "necessita",
+    "score": 6,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "北朝鮮・金正恩総書記、2026年の公開活動は12月15日までに152回…4割が軍事関連、韓国統一省が集計 - AFPBB News",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CV1ZLcVlUVmdCZkl4X0s5Z09ZdGFSbGRESWRHeklEQmJkS3I2a1NQVk9GNjM3d0RCaDhtMmg1dHdGNXFNT2s1TUp5REg1YmMyc2dWOWRvYWJHVkl60gFUQVVfeXFMTUhMenZpS2xOam4wOFpkal81RGdRV0NWSXN0ZTJsR0hlS0lwZk9vQUU3WFlXZ3B3RjJOcG80UTNsQWhtbElUajlMSHpNQ21CVHVoQ1l2?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "D1.3a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T15:07:09.732975+00:00",
+    "publish_at": "2026-12-19T06:17:00+00:00",
+    "timestamp": "2026-12-19T06:17:00+00:00"
+  },
+  {
+    "id": "6929aebf8a4c",
+    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QVFMxbzRmYjJ6ZUtSc0ZKN1p2SzV3R0RXZkNDaVpKLXRjck5pY0VsVkdGUmVfVGVoTjdIQWFodEJLS0R0ejdUNjJ0cXBHNWZPaW84N0VZbUJuRDNDTVBjcC1aRQ?oc=5\nトランプ氏が発表した台湾に関する発言について、米国側が『不正確』と述べた。\n「侮蔑と罵倒は、それを用いる者への憎しみを生むだけで、何の得にもならぬ。」\n『リウィウス論 II.26』",
+    "theme": "alleanze_dipendenza",
+    "score": 6,
+    "source": "Google News 国際(World)",
+    "source_title": "米、中国発表は「不正確」 トランプ氏の台湾発言：時事ドットコム - 時事ドットコム",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QVFMxbzRmYjJ6ZUtSc0ZKN1p2SzV3R0RXZkNDaVpKLXRjck5pY0VsVkdGUmVfVGVoTjdIQWFodEJLS0R0ejdUNjJ0cXBHNWZPaW84N0VZbUJuRDNDTVBjcC1aRQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "economia",
+      "consiglio"
+    ],
+    "quote_id": "D2.26",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T14:45:25.646899+00:00",
+    "publish_at": "2026-12-19T03:17:00+00:00",
+    "timestamp": "2026-12-19T03:17:00+00:00"
+  },
+  {
     "id": "f3c8597326a8",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZmNobl9jSVFjNW5ySTVnTUp6a1B2Yk5EVWg3ZW4xdFgzTEc5dXlWMnV5c1BYZHU2NUhkTXhUWGVNZUdfRFplYjNfV0pJU1BtTTBWNzI4dk9fQ2o0UEhuZ2xsOGc2V2VGclVHREhNbHdZZWF2aEVTOWtnRkVaUmM?oc=5\nトランプ大統領は22日にフロリダでイスラエル新首相との初会談に臨むという。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
     "theme": "guerra",
@@ -649,105 +707,5 @@
     "generated_at": "2026-12-14T08:35:23.458329+00:00",
     "publish_at": "2026-12-14T15:17:00+00:00",
     "timestamp": "2026-12-14T15:17:00+00:00"
-  },
-  {
-    "id": "52cccf959906",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0dKWU1SYmttVDYzeU9WYmtPSmpmdHdoeTRWQlZhdnE2Qjg5U1dWZW56Zk9IZDFZbjBNTnd3WEVVVUNWaFNabGxBM1R2UVVlRkZITVlXTnBaNGVjd0xzalJ1TkZYVFhPNzMtbFBVME12by1vbTA4WTFJZGpEejZZNDlmc2dqMzQ?oc=5\nイラン革命防衛隊が、クウェートにある米国のドローン通信施設を攻撃したことを表明した。\n「祖国は、恥辱をもってであれ栄光をもってであれ守らねばならぬ。いかなる仕方であれ、守られればそれでよい。」\n『リウィウス論 III.41』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中東",
-    "source_title": "イラン革命防衛隊、クウェートの米ドローン通信施設攻撃と表明 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0dKWU1SYmttVDYzeU9WYmtPSmpmdHdoeTRWQlZhdnE2Qjg5U1dWZW56Zk9IZDFZbjBNTnd3WEVVVUNWaFNabGxBM1R2UVVlRkZITVlXTnBaNGVjd0xzalJ1TkZYVFhPNzMtbFBVME12by1vbTA4WTFJZGpEejZZNDlmc2dqMzQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "NE1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T08:27:52.606428+00:00",
-    "publish_at": "2026-12-14T12:17:00+00:00",
-    "timestamp": "2026-12-14T12:17:00+00:00"
-  },
-  {
-    "id": "a0bf15a39856",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QOXJyT1lRNU1VTnJaSENLWklVVmYtU2hjai1UamI0aDh6dlZXQWwyc3ptVjFaZFMxLTJ4eWdBOC1CdW8zOFFSY1NRNTBZMUJ1ejFpQ0JWb2xYWTc1U2pDeUVvTjNmZ1NWTXhydXR5Yjg5MG4zcFZmU2dLeWM5N2s?oc=5\nトランプ大統領は、イスラエル新首相との初会談へ向かうという。\n「必要から戦う理由がなくなれば、人は野心のために戦う。」\n『リウィウス論 I.37』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中東",
-    "source_title": "トランプ大統領、イスラエル新首相と初会談へ…イラン戦争の分岐点に（中央日報日本語版） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QOXJyT1lRNU1VTnJaSENLWklVVmYtU2hjai1UamI0aDh6dlZXQWwyc3ptVjFaZFMxLTJ4eWdBOC1CdW8zOFFSY1NRNTBZMUJ1ejFpQ0JWb2xYWTc1U2pDeUVvTjNmZ1NWTXhydXR5Yjg5MG4zcFZmU2dLeWM5N2s?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D1.37b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T08:25:49.810322+00:00",
-    "publish_at": "2026-12-14T09:17:00+00:00",
-    "timestamp": "2026-12-14T09:17:00+00:00"
-  },
-  {
-    "id": "ce9494e48de7",
-    "text": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZd21sN2JMY3ZwNkMyeGZ3S1BKOEZjVFllZ2ZYdmhPakpFVHYyWVZPVFl5bktsdGs5SVNHVnJrUmZHcjJfTXFiRHpTQWNBM292M3NGM2IwQmVYZGtHUEFKQmJKRFl2aWNpMjRQdkpzM1BHOVNjV2x5N05McnpUZ9IBgwFBVV95cUxOODZNNnpJNFdKRmgxaEdsWUZwRFQwTHpMODRUcG9BOFpuN0E4czI4MnIwUlIxYlBuVzJ4aXowYnJIV0xtN2NqMHhZUG9ZSEtVMWpqWHhBRVJiQ2N5Yl9zTmRZUXFQR2hBTXdweU80S2p6MkNTaDlvQUs4eDRjdk0tbzF1QQ?oc=5\nトランプ氏は対イラン軍事行動の制限を含んだ法案に対し、拒否権も行使する考えを示したという。\n「君主たる者、やむを得ぬ場合を除き、他国を攻めるために己より強大な者と手を組んではならぬ。勝てば、汝はその者の虜囚となるからだ。」\n『君主論 cap.XXI』",
-    "theme": "guerra",
-    "score": 17,
-    "source": "Google News 国際(World)",
-    "source_title": "トランプ氏、国防権限法案に拒否権も　対イラン軍事行動制限なら - ｄメニューニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZd21sN2JMY3ZwNkMyeGZ3S1BKOEZjVFllZ2ZYdmhPakpFVHYyWVZPVFl5bktsdGs5SVNHVnJrUmZHcjJfTXFiRHpTQWNBM292M3NGM2IwQmVYZGtHUEFKQmJKRFl2aWNpMjRQdkpzM1BHOVNjV2x5N05McnpUZ9IBgwFBVV95cUxOODZNNnpJNFdKRmgxaEdsWUZwRFQwTHpMODRUcG9BOFpuN0E4czI4MnIwUlIxYlBuVzJ4aXowYnJIV0xtN2NqMHhZUG9ZSEtVMWpqWHhBRVJiQ2N5Yl9zTmRZUXFQR2hBTXdweU80S2p6MkNTaDlvQUs4eDRjdk0tbzF1QQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "armi_proprie"
-    ],
-    "quote_id": "AD1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T07:55:58.565268+00:00",
-    "publish_at": "2026-12-14T07:55:58.565268+00:00",
-    "timestamp": "2026-12-14T07:55:58.565268+00:00"
-  },
-  {
-    "id": "2e6f29c972e6",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByb2d5SE1vOWg5RjUwVTlEX3pRWmZ2ejFTNmhnaDNEdHo0TTduVEx1cWNHaUp6UmN1SkpscFlidVJhZENqYjF1ZnBEemdkR3Y5M09BMnMtSlVEVkVSdnM3ZEMxVFNickhPYnNQQjZHTFpYVzVHQjliU01xQXB0UE0?oc=5\nドイツでは戦後初の極右州政権発足を受け、全土でその抗議を示すデモが行われているという。\n「民衆は、偽りの善の見かけに欺かれて、しばしば自らの破滅を望む。大きな希望と威勢のよい約束は、たやすく民衆を動かす。」\n『リウィウス論 I.53』",
-    "theme": "alleanze_dipendenza",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "ドイツ全土で極右に抗議するデモ 戦後初の極右州政権発足受け（ＡＦＰ＝時事） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByb2d5SE1vOWg5RjUwVTlEX3pRWmZ2ejFTNmhnaDNEdHo0TTduVEx1cWNHaUp6UmN1SkpscFlidVJhZENqYjF1ZnBEemdkR3Y5M09BMnMtSlVEVkVSdnM3ZEMxVFNickhPYnNQQjZHTFpYVzVHQjliU01xQXB0UE0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "inganno_simulazione",
-      "popolo_principe",
-      "consiglio"
-    ],
-    "quote_id": "D1.53",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T19:01:04.784350+00:00",
-    "publish_at": "2026-12-13T21:17:00+00:00",
-    "timestamp": "2026-12-13T21:17:00+00:00"
-  },
-  {
-    "id": "590fced8191b",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtTlBHVGhBVDJJQkk5LWZVc2d0SjdKNkUxN3JKNGljdjFnMGM3M0xwZFFsVjRzTko3dm1YejZXVTNHb3pnVkVBVEw4Q2s5TWtTTHlwVWR3b05mMk03VVhwRzUzbTBuX0RFOHVMM3pYUnk4Zkp2X3dpTktOZmFuR2s?oc=5\n北朝鮮が北海道への長射程ミサイル配備に反発し、自衛隊の配備先を重要標的とした。\n「敵が是が非でも決戦を挑んでくるとき、指揮官はそれを避けることはできぬ。」\n『リウィウス論 III.10』",
-    "theme": "guerra",
-    "score": 11,
-    "source": "Google News 検索 安全保障",
-    "source_title": "北朝鮮、北海道への長射程ミサイル配備に反発…自衛隊の配備先を「重要標的に」（KOREA WAVE） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtTlBHVGhBVDJJQkk5LWZVc2d0SjdKNkUxN3JKNGljdjFnMGM3M0xwZFFsVjRzTko3dm1YejZXVTNHb3pnVkVBVEw4Q2s5TWtTTHlwVWR3b05mMk03VVhwRzUzbTBuX0RFOHVMM3pYUnk4Zkp2X3dpTktOZmFuR2s?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D3.10",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T18:14:51.170348+00:00",
-    "publish_at": "2026-12-13T18:17:00+00:00",
-    "timestamp": "2026-12-13T18:17:00+00:00"
   }
 ]
