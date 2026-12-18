@@ -1,5 +1,66 @@
 [
   {
+    "id": "f3c8597326a8",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZmNobl9jSVFjNW5ySTVnTUp6a1B2Yk5EVWg3ZW4xdFgzTEc5dXlWMnV5c1BYZHU2NUhkTXhUWGVNZUdfRFplYjNfV0pJU1BtTTBWNzI4dk9fQ2o0UEhuZ2xsOGc2V2VGclVHREhNbHdZZWF2aEVTOWtnRkVaUmM?oc=5\nトランプ大統領は22日にフロリダでイスラエル新首相との初会談に臨むという。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中東",
+    "source_title": "トランプ大統領、イスラエル新首相と22日にフロリダで初会談…イラン戦争の転換点となるか（中央日報日本語版） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZmNobl9jSVFjNW5ySTVnTUp6a1B2Yk5EVWg3ZW4xdFgzTEc5dXlWMnV5c1BYZHU2NUhkTXhUWGVNZUdfRFplYjNfV0pJU1BtTTBWNzI4dk9fQ2o0UEhuZ2xsOGc2V2VGclVHREhNbHdZZWF2aEVTOWtnRkVaUmM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D2.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T00:51:43.324659+00:00",
+    "publish_at": "2026-12-19T00:17:00+00:00",
+    "timestamp": "2026-12-19T00:17:00+00:00"
+  },
+  {
+    "id": "ea30e4300b5e",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sc0JWLTBQalNfNEhtZGhqSWR5Q0VsTFBsaGI2OExMa1k4WlFZSEV4RS1HM2dGQmN2anJZaUxpVUx2T24ySHVaWkQwNTdqaW5yQ1dhdVdVQQ?oc=5\nイスラエル新首相は、イランへの攻撃再開をめぐるトランプ大統領との初会談を控え、両首脳の判断が注目されているという。\n「敵が是が非でも決戦を挑んでくるとき、指揮官はそれを避けることはできぬ。」\n『リウィウス論 III.10』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中東",
+    "source_title": "イスラエル新首相 22日にトランプ大統領と初会談へ イランへの攻撃再開をめぐる両首脳の判断が焦点 - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sc0JWLTBQalNfNEhtZGhqSWR5Q0VsTFBsaGI2OExMa1k4WlFZSEV4RS1HM2dGQmN2anJZaUxpVUx2T24ySHVaWkQwNTdqaW5yQ1dhdVdVQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D3.10",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T00:41:01.646574+00:00",
+    "publish_at": "2026-12-18T21:17:00+00:00",
+    "timestamp": "2026-12-18T21:17:00+00:00"
+  },
+  {
+    "id": "d607d7b98132",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaTHBYaHNYTlVZLUpkQmx4ckJ5c2M4VDU2ODdHWFp0eVBLQmszVllOQmZqY2tDR2dUX0dBY0VnU2JpX2VJcXJucVNUM0NsZFNNakhXRm5WZDRMd0hSbVR3?oc=5\nイラン軍当局者は近い将来、米艦艇への先制攻撃の可能性もあると示唆したという。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
+    "theme": "guerra",
+    "score": 23,
+    "source": "Google News 国際(World)",
+    "source_title": "イラン軍当局者「近い将来 米艦艇に先制攻撃の可能性も」 - NHKニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaTHBYaHNYTlVZLUpkQmx4ckJ5c2M4VDU2ODdHWFp0eVBLQmszVllOQmZqY2tDR2dUX0dBY0VnU2JpX2VJcXJucVNUM0NsZFNNakhXRm5WZDRMd0hSbVR3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D1.46",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T00:36:41.273260+00:00",
+    "publish_at": "2026-12-18T18:17:00+00:00",
+    "timestamp": "2026-12-18T18:17:00+00:00"
+  },
+  {
     "id": "8c016d438b68",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XNWlFXzY2aFp6Yjd2TmZhUHRWSlctRVBlaWlJelNQZzJhWFJNbFpRUzZFRjliQmxMNzhBdEFsbm4xX2Vld3B4MkVVcDhHM2EtWUVjVWZ2djMxMWNpSG9uMWRNMjhGcHVtTnhQcmJVeFNIcGlRaEJZbHhaQW5JbFk?oc=5\nウクライナ軍がロシア軍の兵器や補給拠点を装甲車や地上無人ロボットなどで相次いで攻撃し、その戦闘映像が公開された。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
     "theme": "guerra",
@@ -688,66 +749,5 @@
     "generated_at": "2026-12-13T18:14:51.170348+00:00",
     "publish_at": "2026-12-13T18:17:00+00:00",
     "timestamp": "2026-12-13T18:17:00+00:00"
-  },
-  {
-    "id": "cdc35ab2086e",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CR3hmd1Z0Y2o3Vm9WMUFUTGxpb2ZSd1BmcThqQXU3aG93ZGVRdUxsbVNfeEF4RDFyRUdtaDVFNFJjdGo0bVR0QTVQRGpvZVI3M0Y5TENFb2F0ZTkwdlp3Rk13?oc=5\nトランプ氏は電話を通じてゼレンスキー氏に対し、モスクワを訪れてプーチン氏と直接交渉するよう促したという。\n「衆愚は常に、見かけと結果にのみ捕らわれる。」\n『君主論 cap.XVIII』",
-    "theme": "inganno_simulazione",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "トランプ氏、ゼレンスキー氏に電話で「モスクワを訪れプーチン氏と直接交渉を」…ロシア寄り姿勢鮮明 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CR3hmd1Z0Y2o3Vm9WMUFUTGxpb2ZSd1BmcThqQXU3aG93ZGVRdUxsbVNfeEF4RDFyRUdtaDVFNFJjdGo0bVR0QTVQRGpvZVI3M0Y5TENFb2F0ZTkwdlp3Rk13?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione",
-      "economia"
-    ],
-    "quote_id": "PP2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T18:06:38.355971+00:00",
-    "publish_at": "2026-12-13T18:06:38.355971+00:00",
-    "timestamp": "2026-12-13T18:06:38.355971+00:00"
-  },
-  {
-    "id": "a2f5c43f2a14",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41OGdsWk9oSmJtZk9fWXhPLUtGVjJqcTRTbzN6VWNSUzlkaEFEMU1HWkdTSWJKaWxsel9FZUI5Tl9JRllCVHBtVEtCRTViZGxNTVVhZURXOVZzb3NhUGRB?oc=5\n北朝鮮は北海道を核ミサイルの標的に示唆しており、日本の長射程ミサイル配備に対して反発しているという。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
-    "theme": "guerra",
-    "score": 11,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "「北海道を核ミサイルの標的に」北朝鮮が示唆…日本の長射程ミサイル配備に反発 - 千葉テレビ放送株式会社",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41OGdsWk9oSmJtZk9fWXhPLUtGVjJqcTRTbzN6VWNSUzlkaEFEMU1HWkdTSWJKaWxsel9FZUI5Tl9JRllCVHBtVEtCRTViZGxNTVVhZURXOVZzb3NhUGRB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore"
-    ],
-    "quote_id": "D1.46",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T03:26:39.058690+00:00",
-    "publish_at": "2026-12-13T09:17:00+00:00",
-    "timestamp": "2026-12-13T09:17:00+00:00"
-  },
-  {
-    "id": "775a7387ae74",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTkpJMllZMC1jQUtyU3VmR2NrUjZkYmkxb0FIUmNfTm5KQ0pUa29DdWk1OUVJdTFrTF9zUUdXTVI3aXpfVkhTcU9nR01Ia29jZmxKQndNUVhtaG5ZdlVwOE9jN1Z4cENZSGlmaVhEZm9PNU93OW16QXlzN1FYRFZiUXpUQmZtc21U?oc=5\n北朝鮮は北海道を核ミサイルの標的とすることにし、日本に対する威嚇行動を行っているという。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "「北海道を核ミサイルの標的に」北朝鮮が日本を威嚇…ロシアの主張を側面支援（金賢） - エキスパート - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTkpJMllZMC1jQUtyU3VmR2NrUjZkYmkxb0FIUmNfTm5KQ0pUa29DdWk1OUVJdTFrTF9zUUdXTVI3aXpfVkhTcU9nR01Ia29jZmxKQndNUVhtaG5ZdlVwOE9jN1Z4cENZSGlmaVhEZm9PNU93OW16QXlzN1FYRFZiUXpUQmZtc21U?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "ID2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T03:12:35.786894+00:00",
-    "publish_at": "2026-12-13T06:17:00+00:00",
-    "timestamp": "2026-12-13T06:17:00+00:00"
   }
 ]
