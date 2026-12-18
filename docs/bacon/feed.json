@@ -1,5 +1,47 @@
 [
   {
+    "id": "9f5f754a0cff",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZWRhcmNudUh5RkJNcERzT2xYWVhjSjFHVGhiOUxPRGpBdDA2T1lFaWtWaE4wd2xWWUt0QmNoYU1ONkswVlZSM0hoVVVuMGd5cFBrWk1tMVRuNmhJRDlldGZLN0RDT0pBRmxCeV9EOER6YURSSDVTdlhHUDdmVXc?oc=5\n立花孝志氏が民主制の存立基盤を危うくしかねないと主張した発言がデマであると判断されたという。\n「心がおのずから集める疑惑は羽音にすぎない。だが他人の作り話や囁きによって人為的に育てられ、頭に吹き込まれた疑惑には、針がある。」\n『随筆集』第31篇「疑惑について」",
+    "original": "Suspicions that the mind of itself gathers, are but buzzes; but suspicions that are artificially nourished, and put into men's heads, by the tales and whisperings of others, have stings.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 10,
+    "source": "Google News 偽情報・言説",
+    "source_title": "兵庫県知事選挙巡る立花孝志氏の演説、２審も「発言はデマ」と判断…「民主制の存立基盤を危うくしかねない」 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZWRhcmNudUh5RkJNcERzT2xYWVhjSjFHVGhiOUxPRGpBdDA2T1lFaWtWaE4wd2xWWUt0QmNoYU1ONkswVlZSM0hoVVVuMGd5cFBrWk1tMVRuNmhJRDlldGZLN0RDT0pBRmxCeV9EOER6YURSSDVTdlhHUDdmVXc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fori"
+    ],
+    "quote_id": "E31c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T16:28:55.565319+00:00",
+    "publish_at": "2026-12-19T14:17:00+00:00",
+    "timestamp": "2026-12-19T14:17:00+00:00"
+  },
+  {
+    "id": "a087feddb5e9",
+    "text": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVURqenFuZmEteXVPVF9TeVM0M3RUa2VwNEYyU0ZFRnRsMEZoUHVlTlhiX3JWQkN2eWprSXhFc3JHNHlNVEd6emhKYmVRSlRlcmcySEFQUXc1Y09jUU5teFRHZ1dseWtpaXU1Q0syZ3JpT3Y3dmRfRzVlNThEbzJMVHJNY01KakQxSjB30gGQAUFVX3lxTE5reERJQy12VWlYM09ZLXFPRXowc19XNk1hbE9qa2t6ZVdSN2c1Y1ptbEN4dGRPZzI5RlBReDFWdGNpNFdRMlZvX1ZnR0xwNHUxTVRxXzdQbVNuV0lvVjZCSE9IdjllLUhDVTlYeWt3YXZodjVJNEFKRjl2VGRyWjhwTTZWb1U3YkZOUGRfR0E4LQ?oc=5\nｄメニューニュースは「『張家界大峡谷ガラス橋崩落』AI偽動画作成・拡散、被告に懲役8月判決―中国」と報じた。\n「それが一般の人々からのものであれば、たいていは偽りで値打ちが無く、徳のある人よりも、むしろ虚栄の人に付き従う。」\n『随筆集』第53篇「称賛について」",
+    "original": "If it be from the common people, it is commonly false and naught; and rather followeth vain persons, than virtuous.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "「張家界大峡谷ガラス橋崩落」AI偽動画作成・拡散、被告に懲役8月判決―中国 - ｄメニューニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVURqenFuZmEteXVPVF9TeVM0M3RUa2VwNEYyU0ZFRnRsMEZoUHVlTlhiX3JWQkN2eWprSXhFc3JHNHlNVEd6emhKYmVRSlRlcmcySEFQUXc1Y09jUU5teFRHZ1dseWtpaXU1Q0syZ3JpT3Y3dmRfRzVlNThEbzJMVHJNY01KakQxSjB30gGQAUFVX3lxTE5reERJQy12VWlYM09ZLXFPRXowc19XNk1hbE9qa2t6ZVdSN2c1Y1ptbEN4dGRPZzI5RlBReDFWdGNpNFdRMlZvX1ZnR0xwNHUxTVRxXzdQbVNuV0lvVjZCSE9IdjllLUhDVTlYeWt3YXZodjVJNEFKRjl2VGRyWjhwTTZWb1U3YkZOUGRfR0E4LQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "potentia"
+    ],
+    "quote_id": "E53b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T16:18:21.705311+00:00",
+    "publish_at": "2026-12-19T11:17:00+00:00",
+    "timestamp": "2026-12-19T11:17:00+00:00"
+  },
+  {
     "id": "f54727f6f269",
     "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RZW1LUWxrM0J4LTdKY2E3akRjWm5CdXlSRU9TTmNOVG94TUNNR2tyYnVPUG00N3dPa3RKcjRFdm1KOFptMUx4VDBqT0tpa1hLTVRr?oc=5\n東京新聞は「片山さつき財務相が『わかり易く出来てます！』と動画紹介…陰謀論も扱う投稿主の危うさ」と報じた。\n「迷信の主人は民衆であり、あらゆる迷信において、賢者が愚者に従う。」\n『随筆集』第17篇「迷信について」",
     "original": "The master of superstition, is the people; and in all superstition, wise men follow fools …",
@@ -756,48 +798,5 @@
     "generated_at": "2026-12-14T01:25:28.596972+00:00",
     "publish_at": "2026-12-14T17:17:00+00:00",
     "timestamp": "2026-12-14T17:17:00+00:00"
-  },
-  {
-    "id": "ffdade65a4bf",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXJYNG5ZYWpHQzNOWXlINXhkbUxTNmRkSVByNDVnMEpZYzZjWVF1aHJPbV8wTjJQYjJnWGR5RnBEZ2kyRHJxV1VLX0xHYzE1c09fUkZKbGNrRGxiVnJJQmJXNDl6cTJPLWtrMTlhd280U0tVYjFWaGZSUkNzSE5VbjhSRkR1RzV6Y3NjZWZn?oc=5\n陰謀論や追放騒動、編集合戦といった独自文化があるインターネット百科事典『Wikipedia』について新書が刊行されたという。\n「思考の中の疑惑は、鳥の中の蝙蝠のようなもので、いつも薄明かりの中を飛ぶ。」\n『随筆集』第31篇「疑惑について」",
-    "original": "Suspicions amongst thoughts, are like bats amongst birds, they ever fly by twilight.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 8,
-    "source": "Google News 偽情報・言説",
-    "source_title": "陰謀論、追放騒動、編集合戦──インターネット百科事典「Wikipedia」の知られざる独自文化に迫る新書が刊行、著者はベテランウィキペディアン (KAI-YOU) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXJYNG5ZYWpHQzNOWXlINXhkbUxTNmRkSVByNDVnMEpZYzZjWVF1aHJPbV8wTjJQYjJnWGR5RnBEZ2kyRHJxV1VLX0xHYzE1c09fUkZKbGNrRGxiVnJJQmJXNDl6cTJPLWtrMTlhd280U0tVYjFWaGZSUkNzSE5VbjhSRkR1RzV6Y3NjZWZn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E31a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T01:19:51.625452+00:00",
-    "publish_at": "2026-12-14T14:17:00+00:00",
-    "timestamp": "2026-12-14T14:17:00+00:00"
-  },
-  {
-    "id": "af3279e03221",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UjhPZ0hpeXRWZ3RHdGc2OXpabzlRWlQ2SW8yTWRLQ2s2Tkl1OXZXMk9TRi1CcXh5NVdxYXZxdVdTVk5FcW1yN19wNzFBZDVJaVpua2lxalE4a2FTTWYzRERITVYyMG9oTGJFTQ?oc=5\n金融庁は、不正発見のために人手への頼みを見直し、AI統括検査官を全面導入する方針を示したという。\n「彼らは野心と気取りをもってそれを示し、仮面をかぶせたように形を整えて人々の前に出す。あたかもあらゆる点で完全で、完成に至っているかのように。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
-    "original": "Illi enim ea ambitione et affectatione eas proponunt, atque in eum modum efformatas ac veluti personatas in hominum conspectum producunt, ac si illae omni ex parte perfectae essent et ad exitum perductae.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 10,
-    "source": "Google News テクノロジー",
-    "source_title": "金融庁、「AI統括検査官」を全面導入へ 不正発見へ人手頼みを見直し - 日本経済新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UjhPZ0hpeXRWZ3RHdGc2OXpabzlRWlQ2SW8yTWRLQ2s2Tkl1OXZXMk9TRi1CcXh5NVdxYXZxdVdTVk5FcW1yN19wNzFBZDVJaVpua2lxalE4a2FTTWYzRERITVYyMG9oTGJFTQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "NO1.86a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T01:00:51.169972+00:00",
-    "publish_at": "2026-12-14T11:17:00+00:00",
-    "timestamp": "2026-12-14T11:17:00+00:00"
   }
 ]
