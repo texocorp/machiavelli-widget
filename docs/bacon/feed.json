@@ -1,5 +1,68 @@
 [
   {
+    "id": "27de97188bce",
+    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xREdXSjNoYlVpeFBzbWhOMFN3VG9PNkxENVJmS0pVeUtfZllEazVXZlp6T0IzaFozczEyM3FjWXRQSlBUMGVKeGFIYkhoWlE0OGFqRlhLLVVGdw?oc=5\nジェフ・クルーム氏はディープフェイク検出ツールの精度がコイントス並みであり、今や頼れるのは昔ながらのサイバー衛生習慣だけだと述べた。\n「習慣は人の生活を司る第一の為政者であるから、人はあらゆる手を尽くして、よい習慣を身につけるよう努めるべきである。」\n『随筆集』第39篇「習慣と教育について」",
+    "original": "Therefore, since custom is the principal magistrate of man's life, let men by all means endeavor, to obtain good customs.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "ジェフ・クルーム氏：ディープフェイク検出ツールはコイントス並みの精度、今や頼れるのは昔ながらのサイバー衛生習慣だけ - BigGo ファイナンス",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xREdXSjNoYlVpeFBzbWhOMFN3VG9PNkxENVJmS0pVeUtfZllEazVXZlp6T0IzaFozczEyM3FjWXRQSlBUMGVKeGFIYkhoWlE0OGFqRlhLLVVGdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "specus"
+    ],
+    "quote_id": "E39a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T02:35:12.053242+00:00",
+    "publish_at": "2026-12-19T02:17:00+00:00",
+    "timestamp": "2026-12-19T02:17:00+00:00"
+  },
+  {
+    "id": "d28d12414538",
+    "text": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBuN25pc3ZWR05NUGdGYnFNUmFGM3BDVHVtMlZfRE8xZ3JuMlZ4N1p1ZDh6cTdfMjN5Z0J6UVg1LVBHajZrVUt3?oc=5\nDellows Newsは「AI検索の偽情報引用を防ぐ『Verifiable GEO』と『CARA』を発表」と報じた。\n「彼らは野心と気取りをもってそれを示し、仮面をかぶせたように形を整えて人々の前に出す。あたかもあらゆる点で完全で、完成に至っているかのように。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
+    "original": "Illi enim ea ambitione et affectatione eas proponunt, atque in eum modum efformatas ac veluti personatas in hominum conspectum producunt, ac si illae omni ex parte perfectae essent et ad exitum perductae.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 13,
+    "source": "Google News 偽情報・言説",
+    "source_title": "AI検索の偽情報引用を防ぐ「Verifiable GEO」と「CARA」を発表 - Dellows News",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBuN25pc3ZWR05NUGdGYnFNUmFGM3BDVHVtMlZfRE8xZ3JuMlZ4N1p1ZDh6cTdfMjN5Z0J6UVg1LVBHajZrVUt3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "NO1.86a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T02:30:31.353199+00:00",
+    "publish_at": "2026-12-18T23:17:00+00:00",
+    "timestamp": "2026-12-18T23:17:00+00:00"
+  },
+  {
+    "id": "58ce8dace73f",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EOU51cHBYMXoxWUdzUDJ1b3FTc3JTV2dpZ1hMNXRKcVR5aWpSRGNMQXhjTUhOZFBMMUNmaUp0YnEwNy1DbmJ1c2xkMWFrX1h5NjQ4NGZxa2w5T3FwWXpkenZjbWpjelVy?oc=5\n熊本市議が水俣病報道に関連して『風評被害』と発言したが、これは教訓を軽視する内容として抗議されたという。\n「反駁し論破するために読むな。信じ込み、鵜呑みにするためでもなく、話の種を見つけるためでもなく、量り、考えるために読め。」\n『随筆集』第50篇「学問について」",
+    "original": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
+    "original_lang": "en",
+    "theme": "fori",
+    "score": 14,
+    "source": "Google News 風評・噂",
+    "source_title": "水俣病報道 市議が「風評被害」発言 連絡会、教訓軽視と抗議 ／熊本 - 毎日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EOU51cHBYMXoxWUdzUDJ1b3FTc3JTV2dpZ1hMNXRKcVR5aWpSRGNMQXhjTUhOZFBMMUNmaUp0YnEwNy1DbmJ1c2xkMWFrX1h5NjQ4NGZxa2w5T3FwWXpkenZjbWpjelVy?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fori",
+      "fama"
+    ],
+    "quote_id": "E50a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T02:24:51.843725+00:00",
+    "publish_at": "2026-12-18T20:17:00+00:00",
+    "timestamp": "2026-12-18T20:17:00+00:00"
+  },
+  {
     "id": "c39a54475419",
     "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wYWxVYXVWbkRFZ21aWm9qLTZYVW9rQWxCSUxWR1FRMFpLODNwUmdnZnk0Y3ZDdllaMlc2OEZfNlhETVJIdnAzRmRQSnE?oc=5\nレバテックは「ノーベル賞学者らの定説覆す？ 講義準備中に気づいた『分子センサーの表面だけ見る新理論』助教が2週間で論文化 教科書を書き換える発見か」と報じた。\n「真理は権威の娘ではなく、時の娘であると言われるのはもっともである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム84",
     "original": "Recte enim Veritas Temporis filia dicitur, non Authoritatis.",
@@ -734,70 +797,5 @@
     "generated_at": "2026-12-13T09:27:30.637978+00:00",
     "publish_at": "2026-12-14T05:17:00+00:00",
     "timestamp": "2026-12-14T05:17:00+00:00"
-  },
-  {
-    "id": "2319c4ee3cc3",
-    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xdzhHR0NtQk9lZ19rekRYZU5JRXpQakhLakZxMVVqYXYxSFkweTNqaktqb1dHSnpzQkxfdU1qdmo3c05LTTVNQkRqaWpYQkxheHp5SThBSUR6WUhoV3lNaC1iWEZsMmV4R2pUOUJ0MDh5OTZJSmtZ?oc=5\n日本ファクトチェックセンター (JFC)は「JR馬喰町事件をめぐる偽情報/JFC記事・動画や関連記事」と報じた。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
-    "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "JR馬喰町事件をめぐる偽情報/JFC記事・動画や関連記事 - 日本ファクトチェックセンター (JFC)",
-    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xdzhHR0NtQk9lZ19rekRYZU5JRXpQakhLakZxMVVqYXYxSFkweTNqaktqb1dHSnpzQkxfdU1qdmo3c05LTTVNQkRqaWpYQkxheHp5SThBSUR6WUhoV3lNaC1iWEZsMmV4R2pUOUJ0MDh5OTZJSmtZ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "E1b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T08:58:34.808608+00:00",
-    "publish_at": "2026-12-14T02:17:00+00:00",
-    "timestamp": "2026-12-14T02:17:00+00:00"
-  },
-  {
-    "id": "30a1f4d7372d",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zSzcwb2VqdHVTSU5iekt5RDc3NlZ5c0gxTHJPWl9lN1p4UGJUcDJ2TWI3dmxpNzhzWVVzQlczc1RYeHNVNUQ1bGh0WFdJQ1lac0tOS0xUQzk4WHAzeFpncnRIOTQwMnJOS2VKWW5QTk9vN0cyY2c?oc=5\n日米共同世論調査で、日本のＡＩ開発に対する態度は推進であり、米国のそれは規制であると示された。\n「真理は、移ろいやすいある時代の幸運にではなく、永遠なる自然と経験の光に求められねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム56",
-    "original": "… veritas autem non a felicitate temporis alicujus, quae res varia est; sed a lumine naturae et experientiae, quod aeternum est, petenda est.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 17,
-    "source": "Google News 生成AIの論争",
-    "source_title": "ＡＩ開発 態度対照的 日本「推進」 米国は「規制」…日米共同世論調査 - 読売新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zSzcwb2VqdHVTSU5iekt5RDc3NlZ5c0gxTHJPWl9lN1p4UGJUcDJ2TWI3dmxpNzhzWVVzQlczc1RYeHNVNUQ1bGh0WFdJQ1lac0tOS0xUQzk4WHAzeFpncnRIOTQwMnJOS2VKWW5QTk9vN0cyY2c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "NO1.56b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-13T08:39:42.552283+00:00",
-    "publish_at": "2026-12-13T23:17:00+00:00",
-    "timestamp": "2026-12-13T23:17:00+00:00"
-  },
-  {
-    "id": "13b3f8c460a5",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xTUpkYnpyeHlHcExaVzYtVXBUXy1uTVBtSFpBUGlSeVpqM2R0RVJULXU1bDBhSHNuYlpHZlllYlVfSUVSeV8wa3ZZUDdJekpNZVhTem1WdDFyc2hOa0RnYWhiNlNMSGxyWGR6RDhjSHRvT0ZlOXc?oc=5\n産経ニュースは「『トランプ氏移民政策は犯罪的』民主党に回帰するヒスパニック有権者の『裏切られた思い』 国際情勢分析」と報じた。\n「政治の事柄においては、よい方への変化でさえ、混乱を招くゆえに疑われる。政治は論証にではなく、権威と同意と評判と意見とに拠って立つからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム90",
-    "original": "Verum in rebus civilibus mutatio etiam in melius suspecta est ob perturbationem; cum civilia authoritate, consensu, fama, et opinione, non demonstratione, nitantur.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 7,
-    "source": "Google News 国際(World)",
-    "source_title": "「トランプ氏移民政策は犯罪的」民主党に回帰するヒスパニック有権者の「裏切られた思い」 国際情勢分析 - 産経ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xTUpkYnpyeHlHcExaVzYtVXBUXy1uTVBtSFpBUGlSeVpqM2R0RVJULXU1bDBhSHNuYlpHZlllYlVfSUVSeV8wa3ZZUDdJekpNZVhTem1WdDFyc2hOa0RnYWhiNlNMSGxyWGR6RDhjSHRvT0ZlOXc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "experientia",
-      "tribus"
-    ],
-    "quote_id": "NO1.90",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-12T20:59:02.393260+00:00",
-    "publish_at": "2026-12-13T20:17:00+00:00",
-    "timestamp": "2026-12-13T20:17:00+00:00"
   }
 ]
