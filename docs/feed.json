@@ -1,5 +1,67 @@
 [
   {
+    "id": "9ae406e4039a",
+    "text": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SXzNjQW9xUnQ5bVdkbDlRZUZ4MkxDNDJHcHB5UmY5UWY1NEpUSXNIcWx2TDRsZFA3UlVwZ1pxVTBDU1BESVdWWVBPYWxkamswenZBZWdMOHlDdDdHVkxjdnRXVERHQVJFV3d0XzBzN3Bfb25XYnJjQk1zVXBPZw?oc=5\n高市首相は陸自隊員死亡を受け、小泉防衛相に速やかな検証と課題解決を求めているという。\n「いかなる国家も、常に安全な道を選べると思ってはならぬ。賢慮とは、災いの性質を見分け、より害の少ないものを善として選ぶことにある。」\n『君主論 cap.XXI』",
+    "theme": "necessita",
+    "score": 6,
+    "source": "Google News 検索 安全保障",
+    "source_title": "高市首相、小泉防衛相に“速やかな検証と課題解決を”陸自隊員死亡（2026年12月18日掲載） - 日テレNEWS NNN",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SXzNjQW9xUnQ5bVdkbDlRZUZ4MkxDNDJHcHB5UmY5UWY1NEpUSXNIcWx2TDRsZFA3UlVwZ1pxVTBDU1BESVdWWVBPYWxkamswenZBZWdMOHlDdDdHVkxjdnRXVERHQVJFV3d0XzBzN3Bfb25XYnJjQk1zVXBPZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "P21b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T19:41:22.682380+00:00",
+    "publish_at": "2026-12-19T18:17:00+00:00",
+    "timestamp": "2026-12-19T18:17:00+00:00"
+  },
+  {
+    "id": "5db15773a640",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yOXNzbS0zSzhBWHhNSEd1bjd2MGdBSmRRT2dEcjdrLVpobWtqaFc3cHJmZThrNUFqaExNM0tSTTlQSk9ScHlpdTF5dDFvZkpWLTV6TGtqQy1rYVRsdm1SZThCbzlPaUxMcldYZg?oc=5\n中国政府はトランプ氏の台湾発言を不正確に引用したとして米国政府を指摘しているという。\n「大物の間では、新たな恩恵が古い恨みを忘れさせると信じる者は、思い違いをしている。」\n『君主論 cap.VII』",
+    "theme": "alleanze_dipendenza",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ氏の台湾発言、中国政府が「不正確に引用」 米政府指摘 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yOXNzbS0zSzhBWHhNSEd1bjd2MGdBSmRRT2dEcjdrLVpobWtqaFc3cHJmZThrNUFqaExNM0tSTTlQSk9ScHlpdTF5dDFvZkpWLTV6TGtqQy1rYVRsdm1SZThCbzlPaUxMcldYZg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "economia",
+      "consiglio"
+    ],
+    "quote_id": "P07",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T19:19:30.869173+00:00",
+    "publish_at": "2026-12-19T15:17:00+00:00",
+    "timestamp": "2026-12-19T15:17:00+00:00"
+  },
+  {
+    "id": "3744b6da3b02",
+    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ORVBtb3dacG5rbWUtZXkzWXJiTVhVdlB0LTV2ZGstYzhycWdCZkRZcWVBNkM5aS1BNDVyaEc1VWJVeUZyUGdhY2MybjZUUDRU?oc=5\n米軍上層部はキューバでの軍事作戦を視野に計画を立て、情報筋によると特殊部隊の投入を重点として進めているという。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
+    "theme": "guerra",
+    "score": 20,
+    "source": "Google News 国際(World)",
+    "source_title": "米軍上層部、キューバでの軍事作戦を視野に計画立案 特殊部隊投入に重点 情報筋 - CNN.co.jp",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ORVBtb3dacG5rbWUtZXkzWXJiTVhVdlB0LTV2ZGstYzhycWdCZkRZcWVBNkM5aS1BNDVyaEc1VWJVeUZyUGdhY2MybjZUUDRU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "imperi_declino"
+    ],
+    "quote_id": "P19a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-18T18:54:10.948520+00:00",
+    "publish_at": "2026-12-19T12:17:00+00:00",
+    "timestamp": "2026-12-19T12:17:00+00:00"
+  },
+  {
     "id": "370a7a0bd0e9",
     "text": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPZElJeUJmcm0xUGg0c2R2MG9NTDVDMEVVbVpZVkcxOFBvTGhoUUd4bGhwRDZiY1VaekZZby1EZ2U4eHRlQkIzMTJYOXBlU2N4TzIwUTN4bU5XNEUwTzJjbEYtX05aa1dWVlJKdDc5c3JEUGhSX094YVo0VkRweFkzeEg2bDRTRGxELWY1dGJJM0M1bVB0NWZHYkg0dkM3bFZDUHRRcnZ3MmN6M3ZlczVsQjZPWTF4Uk9FOXVlUXFNRVQ1dG4yb19iVXhnSllfb1FidlVZQ3FBZ0gzcXNkNE9EYllvbExTel9CMi1fUlJOUlNPdUhjM2Z1ZHhIaW9WbXRDY3Z2VmZ3bVlfYUxjUWtOLThDTmtEeHgwR3FxSU1MN08zbEhqek1SQ0xGWVlMSUE2UGs2ZjE1WEplV2ZJV1gzOGNHMnM2dE5YTkVTa2NPay1WN1l1Tko2M240OFZ0cDJQQjNuajVRRF81SmdlYWswSjFtNXY3eHgxZl9BS21Gc2FObC0tQWpJUlFIZncxY2RfWTl4b1dYdVVwZzBKZVZ6QXBpc1dpWjAtTHREY3FIZVJIazFFb2c0NlJR?oc=5\nイエメンにおいてイランが行う最も静かなる戦争は、教室で行われているという。\n「必要から戦う理由がなくなれば、人は野心のために戦う。」\n『リウィウス論 I.37』",
     "theme": "guerra",
@@ -688,24 +750,5 @@
     "generated_at": "2026-12-14T08:36:51.063650+00:00",
     "publish_at": "2026-12-14T18:17:00+00:00",
     "timestamp": "2026-12-14T18:17:00+00:00"
-  },
-  {
-    "id": "1d2588f6c3ed",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vcUlOa0VLM2ZHOW9IY2ZlSGM3a3JWMGMwVmVCckRDc3RraEhNNjl2LXNvNUdRNU01SzFCTmgtb3ZWUWp6MHNJTlV2V1Fac2c?oc=5\nウクライナは12月25日のクリスマス停戦を発表したが、緊張が最高潮に達しているという。\n「あらゆる面で善人として振る舞おうとする者は、善人ならざる多くの者の間にあって、滅びるほかない。」\n『君主論 cap.XV』",
-    "theme": "inganno_simulazione",
-    "score": 9,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシアは1月7日、ウクライナは12月25日…クリスマス停戦発表でも緊張が最高潮に達している理由は - 매일경제",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vcUlOa0VLM2ZHOW9IY2ZlSGM3a3JWMGMwVmVCckRDc3RraEhNNjl2LXNvNUdRNU01SzFCTmgtb3ZWUWp6MHNJTlV2V1Fac2c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione"
-    ],
-    "quote_id": "P15b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T08:35:23.458329+00:00",
-    "publish_at": "2026-12-14T15:17:00+00:00",
-    "timestamp": "2026-12-14T15:17:00+00:00"
   }
 ]
