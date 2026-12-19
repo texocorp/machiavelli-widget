@@ -1,5 +1,42 @@
 [
   {
+    "id": "d7e134a41bd3",
+    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MbzhZbkRTbUNNMjJ6cTc1ZlJMaTlZSDVUdU9JelR2bGxlQjRUa0RsRFZjWGR1T3BnUjRveDVPcUhVcy05VmJ4T1FhVQ?oc=5\nトランプ氏は台湾製半導体を中国製と同一視し、その見解が示されたという。\n「物事の想像よりも、現実の真実を追う方が適切だと余は考えた。」\n『君主論 cap.XV』",
+    "theme": "necessita",
+    "score": 6,
+    "source": "Google News 国際(World)",
+    "source_title": "台湾製半導体は「中国製」 トランプ氏、同一視か - 47NEWS",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MbzhZbkRTbUNNMjJ6cTc1ZlJMaTlZSDVUdU9JelR2bGxlQjRUa0RsRFZjWGR1T3BnUjRveDVPcUhVcy05VmJ4T1FhVQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "P15a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T15:49:13.256815+00:00",
+    "publish_at": "2026-12-20T09:17:00+00:00",
+    "timestamp": "2026-12-20T09:17:00+00:00"
+  },
+  {
+    "id": "beb5a5433cf9",
+    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNSVJJNl9ZSFRLdVRBQWdlaVRXM19vZExubnRpQTZHUDk5NVo4d1VaU1ZTSlRvVTVPSDRIdFdxSzFiT04xbFRZblgwNk5BZzVreEM4c2NseGxSN3RoUHR2Q9IBZkFVX3lxTE41a2p0Z2FMZExyYm52R0FSdy1Rdmc3TkFJWmZycUV3VXVNLU5VdlNVVXJrRmJlM29nbWVUanBuN3dSOE5HeGhSRThSWHdkNjk0c2RFNTRHQ0lHQmU1MWotTWlzM0VBQQ?oc=5\n高市首相は強い危機感の下、日本が防衛費を大幅に増額することを決定した。\n「不意の出来事には手当てが難しいが、予期していた出来事にはたやすく手当てできる。」\n『戦争の技法 lib.VII』",
+    "theme": "armi_proprie",
+    "score": 7,
+    "source": "Google News 検索 安全保障",
+    "source_title": "日本が防衛費を大幅増額　「強い危機感の下」で決定と高市首相 - BBC",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNSVJJNl9ZSFRLdVRBQWdlaVRXM19vZExubnRpQTZHUDk5NVo4d1VaU1ZTSlRvVTVPSDRIdFdxSzFiT04xbFRZblgwNk5BZzVreEM4c2NseGxSN3RoUHR2Q9IBZkFVX3lxTE41a2p0Z2FMZExyYm52R0FSdy1Rdmc3TkFJWmZycUV3VXVNLU5VdlNVVXJrRmJlM29nbWVUanBuN3dSOE5HeGhSRThSWHdkNjk0c2RFNTRHQ0lHQmU1MWotTWlzM0VBQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "armi_proprie",
+      "fortuna_virtu"
+    ],
+    "quote_id": "AG12",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T15:17:04.810883+00:00",
+    "publish_at": "2026-12-20T06:17:00+00:00",
+    "timestamp": "2026-12-20T06:17:00+00:00"
+  },
+  {
     "id": "d11815c8073b",
     "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NRE96UTZHNDJoNTB2RnRNdFlCa3JZU3ZmNnVGR0lzRDRLUXpuSHBzQUw4ZnJLZ3RYdGkxNnpTUUZQRmlJTmRHVnNhQy1wRWJ2VjQxTG9tYm9rWmtnNEVXRnNnWmpPaWc4TnFJdGdYem9yV2taWXc?oc=5\n北朝鮮は対米や核ミサイル開発方針を議論しており、金正恩氏が出席した重要会議が始まっているという。\n「戦において、好機を見抜き、それをつかむことほど役立つものはない。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -673,65 +710,5 @@
     "generated_at": "2026-12-16T01:10:47.880374+00:00",
     "publish_at": "2026-12-16T01:10:47.880374+00:00",
     "timestamp": "2026-12-16T01:10:47.880374+00:00"
-  },
-  {
-    "id": "53b22a193d3e",
-    "text": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNRkJiTGdrMHJWMjEyTk14RWZWQXNWdmNSTFFMNXE0WURLRS1GenhtLWwta2psUlpvVDJoLW4xMW9nbG9OLWZDb2Mxa2phSU0xbHo5RVdPd0R6Skx6c05XR1FydVVfXzhPY0NrQmRZbm9xWV9jbFdNRVdBWFdFaS1xWVJwZWs5UGtKVUlJTE9mVTRZSTctVTREcS1sbGJyN3B1MGpfQUJkeFg3WHRxZWpuRUt4ME1aQktfQVB0dk5hZVVEU3EwY2x6bElLWFZJZGxiaUR2aEw3RGlhRHV4bkpXaFJxVmFkcXZ5UWZ0RDJtamdLR3JCWWhhYjBYb3JlV2xCeDVJVXlWQmttSXE1VGQ5eVJrbGtVblJyRVNNSFMwbDBOLUVTWmUzSlJ4YlczS2haMDN3?oc=5\n北朝鮮は脅威を理由に核防衛体制を再設定する方針を打ち出したという。\n「宗派であれ共和国であれ、長く存続させようとするならば、しばしばその原点へと立ち返らせることが必要である。」\n『リウィウス論 III.1』",
-    "theme": "paura_amore",
-    "score": 10,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "北朝鮮、脅威を理由に核防衛体制を再設定へ - アラブニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNRkJiTGdrMHJWMjEyTk14RWZWQXNWdmNSTFFMNXE0WURLRS1GenhtLWwta2psUlpvVDJoLW4xMW9nbG9OLWZDb2Mxa2phSU0xbHo5RVdPd0R6Skx6c05XR1FydVVfXzhPY0NrQmRZbm9xWV9jbFdNRVdBWFdFaS1xWVJwZWs5UGtKVUlJTE9mVTRZSTctVTREcS1sbGJyN3B1MGpfQUJkeFg3WHRxZWpuRUt4ME1aQktfQVB0dk5hZVVEU3EwY2x6bElLWFZJZGxiaUR2aEw3RGlhRHV4bkpXaFJxVmFkcXZ5UWZ0RDJtamdLR3JCWWhhYjBYb3JlV2xCeDVJVXlWQmttSXE1VGQ5eVJrbGtVblJyRVNNSFMwbDBOLUVTWmUzSlJ4YlczS2haMDN3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "paura_amore",
-      "imperi_declino"
-    ],
-    "quote_id": "ID1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T06:44:13.634625+00:00",
-    "publish_at": "2026-12-15T12:17:00+00:00",
-    "timestamp": "2026-12-15T12:17:00+00:00"
-  },
-  {
-    "id": "6631642ebc2f",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MTzJiNnlKdl9vZnptWVVzV3kxVTNVbDBCbWo1MHRKaU9zSWF1X2c4Vmp6azkxREs0dmRLUDFSNkRnUVpnWTJ5TVktMngtdUhISlNxU3E5T2VFVHAtWXFtME5MTVpHZWV3OHZ2TEhobUJ1b1BwQXZabjNjd2JsVzA?oc=5\n北朝鮮高官は日本を威嚇し、核戦力強化の方針を見直す考えを示したという。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "北朝鮮高官が日本を威嚇 北海道での長射程ミサイル配備「自ら重要標的として我々に申告した」核戦力強化へ方針を見直す考え - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MTzJiNnlKdl9vZnptWVVzV3kxVTNVbDBCbWo1MHRKaU9zSWF1X2c4Vmp6azkxREs0dmRLUDFSNkRnUVpnWTJ5TVktMngtdUhISlNxU3E5T2VFVHAtWXFtME5MTVpHZWV3OHZ2TEhobUJ1b1BwQXZabjNjd2JsVzA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore"
-    ],
-    "quote_id": "AG6",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T06:37:31.180116+00:00",
-    "publish_at": "2026-12-15T09:17:00+00:00",
-    "timestamp": "2026-12-15T09:17:00+00:00"
-  },
-  {
-    "id": "a4035b6401f5",
-    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RZjFVcDVHS1BnQy1BZ1dUWTNPa1Rfd2VYMy1ZSE01c2EtY2ptMGJJam5BMXdRYnZPd3JEYjRRUHN0QXpHUV9ka01COU1QU0R1T3BiVWxUOG80aDBZVW80WNIBZkFVX3lxTE5CVEhNdHlvQkIxQXJ2ZThQOHQtbEM3UllQZ2JzTVYtbXNyTndJckVVMlhEdTBRSVlJTFl3UGUwM1QzV3JYbXlmT0NnaFB1cFRtMEJhV3JBOGUxZnp6YmYzaGo0OHl5Zw?oc=5\nプーチン氏はG20サミットで戦争を侵攻ではないと主張したが、バーナム氏は殺りくをやめるよう要求しているという。\n「あらゆる人間の行い、とりわけ訴え出る法廷のない君主の行いにおいては、人は結果を見る。」\n『君主論 cap.XVIII』",
-    "theme": "guerra",
-    "score": 11,
-    "source": "Google News 検索 米国の外交",
-    "source_title": "プーチン氏、ウクライナでの戦争は侵攻ではないとG20サミットで主張　バーナム氏は「殺りくをやめる」よう要求 - BBC",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RZjFVcDVHS1BnQy1BZ1dUWTNPa1Rfd2VYMy1ZSE01c2EtY2ptMGJJam5BMXdRYnZPd3JEYjRRUHN0QXpHUV9ka01COU1QU0R1T3BiVWxUOG80aDBZVW80WNIBZkFVX3lxTE5CVEhNdHlvQkIxQXJ2ZThQOHQtbEM3UllQZ2JzTVYtbXNyTndJckVVMlhEdTBRSVlJTFl3UGUwM1QzV3JYbXlmT0NnaFB1cFRtMEJhV3JBOGUxZnp6YmYzaGo0OHl5Zw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "P18d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T06:06:47.125785+00:00",
-    "publish_at": "2026-12-15T06:17:00+00:00",
-    "timestamp": "2026-12-15T06:17:00+00:00"
   }
 ]
