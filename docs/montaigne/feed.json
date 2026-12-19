@@ -1,5 +1,40 @@
 [
   {
+    "id": "31b37945d049",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJVGZuVUttVkVHemhGZGJKb1FzdFVJeDROLW9lS3h0bnpsUGUyTEZfOXZZWnAyamJBZ2FWYWcyLUxVeFgzcjZ5NXFVMnUwZlBSV0hrVkhLdW5vVVVEMlk0?oc=5\n睡眠不足が太りやすさにつながる理由を、成長ホルモンや自律神経と睡眠時間の関係から解説する。\n「踊るときは踊り、眠るときは眠る。」\n『エセー III.13「経験について」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 健康",
+    "source_title": "睡眠不足が太りやすさや食べすぎにつながる理由とは？成長ホルモンや自律神経と睡眠時間の関係を解説 - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJVGZuVUttVkVHemhGZGJKb1FzdFVJeDROLW9lS3h0bnpsUGUyTEZfOXZZWnAyamJBZ2FWYWcyLUxVeFgzcjZ5NXFVMnUwZlBSV0hrVkhLdW5vVVVEMlk0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "III.13r",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T12:36:45.397628+00:00",
+    "publish_at": "2026-12-20T10:17:00+00:00",
+    "timestamp": "2026-12-20T10:17:00+00:00"
+  },
+  {
+    "id": "3397385daa3e",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jRWVGZGFzOXVNQmd3dlJMWTFwaWJVRVBtVjhUM3lXQzI3bkF2LWVlbzhPSE9pVmx0cDNob1V6RmQtWE5Qdk0wTUNYV0lGdzlYUlRaTXNRU2lwSnFnZ0RBd1VaQ211LWQ4UldDNWpURWhYMzBvTldYWmZCUGlOQnM?oc=5\n少子化のため生徒募集を停止する新田青雲中等教育学校が、行われた最後の一般入試であるという。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
+    "theme": "savoir",
+    "score": 12,
+    "source": "Google News 検索 教育",
+    "source_title": "少子化で生徒募集停止へ 新田青雲中等教育学校 最後の一般入試（eat愛媛朝日テレビ） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jRWVGZGFzOXVNQmd3dlJMWTFwaWJVRVBtVjhUM3lXQzI3bkF2LWVlbzhPSE9pVmx0cDNob1V6RmQtWE5Qdk0wTUNYV0lGdzlYUlRaTXNRU2lwSnFnZ0RBd1VaQ211LWQ4UldDNWpURWhYMzBvTldYWmZCUGlOQnM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "soi"
+    ],
+    "quote_id": "I.26a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T12:31:48.921697+00:00",
+    "publish_at": "2026-12-20T07:17:00+00:00",
+    "timestamp": "2026-12-20T07:17:00+00:00"
+  },
+  {
     "id": "9f3ff4cc4c00",
     "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTFGa1R0QWJ0aFl3a1pONC10ZldaNy15Z29kbjM3ZDE4MU5nUU5BMHZvMndZQzcxRm5VUnJrc2V4MHJvVlZTY3dZZmRHNlRuVTlmR2ZybHZuTGpBSU0wZjZsUG85ajhNTENFUmpoS1UxWHJwd01pWlZUaGlINThKT1V1NEhoYWpl?oc=5\n北見で、葬儀や相続などの終活に関する講座や相談会のフェアが開催された。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
     "theme": "mort",
@@ -673,40 +708,5 @@
     "generated_at": "2026-12-15T12:48:16.940373+00:00",
     "publish_at": "2026-12-15T19:17:00+00:00",
     "timestamp": "2026-12-15T19:17:00+00:00"
-  },
-  {
-    "id": "847bda7a6b21",
-    "text": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1JY1ZRVDdacVV2QXI4WW0xa0xEdFl6aUVJUURoYTY1NVlZNmtKSUpMSGJzZ21vbXlkYnJlQmFXUXFNbjdt?oc=5\n外国出身者への職務質問は日本人の5.6倍であり、国や東京都・愛知県の責任を問う裁判が結審したという。\n「理性の規則に照らせば、彼らを野蛮と呼ぶこともできよう。だが我々に照らしてではない。我々はあらゆる種類の野蛮において彼らを凌いでいるのだから。」\n『エセー I.31「人食い人種について」』",
-    "theme": "lois",
-    "score": 8,
-    "source": "Google News 国内",
-    "source_title": "外国出身者への職務質問は日本人の5.6倍 「人種差別」として国や東京都・愛知県の責任問う裁判が結審 - 弁護士JP",
-    "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1JY1ZRVDdacVV2QXI4WW0xa0xEdFl6aUVJUURoYTY1NVlZNmtKSUpMSGJzZ21vbXlkYnJlQmFXUXFNbjdt?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "autrui"
-    ],
-    "quote_id": "I.31b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T12:43:52.020702+00:00",
-    "publish_at": "2026-12-15T16:17:00+00:00",
-    "timestamp": "2026-12-15T16:17:00+00:00"
-  },
-  {
-    "id": "14eafa0aa0a0",
-    "text": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5hdGVDN3M5WFRJWDEtNDZaYjk3M1ZtaUxoaGI1OVNfQ09jTDlTYzFpR0hDVmxjTDlxb3k3Y3pKNFBMQ3pBdWc?oc=5\n理系の分かりやすさを求める一方で文系への『行間を読む』要求に対し、公平性が問われることが議論になっているという。\n「平等は、公正の第一の要素である。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "inconstance",
-    "score": 1,
-    "source": "Google News 科学",
-    "source_title": "理系に「分かりやすく説明せよ」と要求する一方で、文系の分かりにくさに対しては「行間を読めよ」はちょっと不公平ではないか？→文理は関係ある？「行間を読む」が議論に - Togetter",
-    "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5hdGVDN3M5WFRJWDEtNDZaYjk3M1ZtaUxoaGI1OVNfQ09jTDlTYzFpR0hDVmxjTDlxb3k3Y3pKNFBMQ3pBdWc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "I.20g",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T15:54:49.223628+00:00",
-    "publish_at": "2026-12-15T13:17:00+00:00",
-    "timestamp": "2026-12-15T13:17:00+00:00"
   }
 ]
