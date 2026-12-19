@@ -1,5 +1,65 @@
 [
   {
+    "id": "25276c1ab3e0",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ocnM3cnZFSlZHVDNjYmRJbVZFZTZ5OTJ6alBHV05Fc3o1UWwxOVVaYWFrNmgxRHdWdnlnVUpnT1doRklPVDQ4YnplZ0ZGakhmeG5DVE4xUkE1Qm9GMlNyeE93?oc=5\nトランプ氏は米中首脳会談での台湾問題の議論はごくわずかだったと述べ、考えてみれば驚くべきことだと語ったという。\n「誰もが汝の外見を見るが、汝の実像を知る者はわずかである。」\n『君主論 cap.XVIII』",
+    "theme": "inganno_simulazione",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ氏、米中首脳会談での台湾問題の議論は「ごくわずかだった」「考えてみれば驚くべきことだ」 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ocnM3cnZFSlZHVDNjYmRJbVZFZTZ5OTJ6alBHV05Fc3o1UWwxOVVaYWFrNmgxRHdWdnlnVUpnT1doRklPVDQ4YnplZ0ZGakhmeG5DVE4xUkE1Qm9GMlNyeE93?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "inganno_simulazione",
+      "imperi_declino"
+    ],
+    "quote_id": "P18b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T19:15:08.256721+00:00",
+    "publish_at": "2026-12-20T18:17:00+00:00",
+    "timestamp": "2026-12-20T18:17:00+00:00"
+  },
+  {
+    "id": "19e7ee0815b7",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NVGR0LWRWNTlLdlN6eEh5Y08tWUFFMXJFZGVLTU1aN3Jxb1d3UkNQU043TElFY2N5d3ZOVm43RnFhSVkxOVhOcVJOSXJVbUd4TzBxaWdxMkZtb2RyODZZ0gFkQVVfeXFMT0pDVDVDZEdDcF9GN0YtYUhleUcxdmtBcUdxaXRQc3JkeU1XODgwX1BFdG5JR21oV2twOF9EeVlEV09qZ0hhX0MtTGVFNUVXSlVndlFFdzRHYmJuTENIcmFabm5GMA?oc=5\nプーチン氏は戦略核戦力の強化を要求し、他国への攻撃はないが侵略は撃退すると述べたという。\n「必要とする者にとって戦は正しく、武器のほかに望みなき者にとって武器は神聖である。」\n『君主論 cap.XXVI』",
+    "theme": "guerra",
+    "score": 9,
+    "source": "Google News 国際(World)",
+    "source_title": "プーチン氏「他国を攻撃するつもりはないが侵略は撃退」、戦略核戦力の強化要求 - Infoseek",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NVGR0LWRWNTlLdlN6eEh5Y08tWUFFMXJFZGVLTU1aN3Jxb1d3UkNQU043TElFY2N5d3ZOVm43RnFhSVkxOVhOcVJOSXJVbUd4TzBxaWdxMkZtb2RyODZZ0gFkQVVfeXFMT0pDVDVDZEdDcF9GN0YtYUhleUcxdmtBcUdxaXRQc3JkeU1XODgwX1BFdG5JR21oV2twOF9EeVlEV09qZ0hhX0MtTGVFNUVXSlVndlFFdzRHYmJuTENIcmFabm5GMA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore"
+    ],
+    "quote_id": "P26",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T19:07:25.923260+00:00",
+    "publish_at": "2026-12-20T15:17:00+00:00",
+    "timestamp": "2026-12-20T15:17:00+00:00"
+  },
+  {
+    "id": "a1874493cacb",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iUlVzOW5WNXd3c2k1ZGxWekZGRk9hZjhfV3ZCTlpjeEN5S2FZQXVjVG9rdTRCbG9UTF9WSzNJajEzdlB0OUxXOHpnbDd5N2p5T2NQUU5rSnE5bEFLZHN3Vld3?oc=5\nプーチン氏がウクライナでの軍事行動を『侵攻ではない』と述べ、G20サミットにオンラインで出席した。\n「あらゆる人間の行い、とりわけ訴え出る法廷のない君主の行いにおいては、人は結果を見る。」\n『君主論 cap.XVIII』",
+    "theme": "guerra",
+    "score": 21,
+    "source": "Google News 国際(World)",
+    "source_title": "プーチン氏、ウクライナでの軍事行動「侵攻ではない」…Ｇ２０サミットにオンラインで出席 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iUlVzOW5WNXd3c2k1ZGxWekZGRk9hZjhfV3ZCTlpjeEN5S2FZQXVjVG9rdTRCbG9UTF9WSzNJajEzdlB0OUxXOHpnbDd5N2p5T2NQUU5rSnE5bEFLZHN3Vld3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "P18d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T18:26:08.848210+00:00",
+    "publish_at": "2026-12-20T12:17:00+00:00",
+    "timestamp": "2026-12-20T12:17:00+00:00"
+  },
+  {
     "id": "d7e134a41bd3",
     "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MbzhZbkRTbUNNMjJ6cTc1ZlJMaTlZSDVUdU9JelR2bGxlQjRUa0RsRFZjWGR1T3BnUjRveDVPcUhVcy05VmJ4T1FhVQ?oc=5\nトランプ氏は台湾製半導体を中国製と同一視し、その見解が示されたという。\n「物事の想像よりも、現実の真実を追う方が適切だと余は考えた。」\n『君主論 cap.XV』",
     "theme": "necessita",
@@ -689,26 +749,5 @@
     "generated_at": "2026-12-16T01:15:05.884970+00:00",
     "publish_at": "2026-12-16T03:17:00+00:00",
     "timestamp": "2026-12-16T03:17:00+00:00"
-  },
-  {
-    "id": "a81d87efa839",
-    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TM0pzSldIcHVHVGVWclBMNThOYlRNd0ZxeVMyTklYazlETWdUSzVvVUlRQ3pfRjFBaUl0ajQ0MkRhZnlpUEdCYWxRUFd5VjAz?oc=5\n日本は台湾有事への備えが十分かと問われる中、2027年を前に円安の壁や防衛力強化、米軍の弾薬備蓄について考えざるを得ない状況にあるという。\n「不意の出来事には手当てが難しいが、予期していた出来事にはたやすく手当てできる。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "台湾有事に日米の備えは十分か 2027年を前に浮かぶ円安の壁、 日本の防衛力強化と米軍の弾薬備蓄 - 風傳媒",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TM0pzSldIcHVHVGVWclBMNThOYlRNd0ZxeVMyTklYazlETWdUSzVvVUlRQ3pfRjFBaUl0ajQ0MkRhZnlpUEdCYWxRUFd5VjAz?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "armi_proprie"
-    ],
-    "quote_id": "AG12",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T01:10:47.880374+00:00",
-    "publish_at": "2026-12-16T01:10:47.880374+00:00",
-    "timestamp": "2026-12-16T01:10:47.880374+00:00"
   }
 ]
