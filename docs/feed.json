@@ -1,5 +1,25 @@
 [
   {
+    "id": "d11815c8073b",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NRE96UTZHNDJoNTB2RnRNdFlCa3JZU3ZmNnVGR0lzRDRLUXpuSHBzQUw4ZnJLZ3RYdGkxNnpTUUZQRmlJTmRHVnNhQy1wRWJ2VjQxTG9tYm9rWmtnNEVXRnNnWmpPaWc4TnFJdGdYem9yV2taWXc?oc=5\n北朝鮮は対米や核ミサイル開発方針を議論しており、金正恩氏が出席した重要会議が始まっているという。\n「戦において、好機を見抜き、それをつかむことほど役立つものはない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "北朝鮮「朝鮮労働党重要会議」始まる 金正恩氏出席、対米や核ミサイル開発方針が焦点 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NRE96UTZHNDJoNTB2RnRNdFlCa3JZU3ZmNnVGR0lzRDRLUXpuSHBzQUw4ZnJLZ3RYdGkxNnpTUUZQRmlJTmRHVnNhQy1wRWJ2VjQxTG9tYm9rWmtnNEVXRnNnWmpPaWc4TnFJdGdYem9yV2taWXc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore"
+    ],
+    "quote_id": "AG4",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T08:35:37.782016+00:00",
+    "publish_at": "2026-12-20T03:17:00+00:00",
+    "timestamp": "2026-12-20T03:17:00+00:00"
+  },
+  {
     "id": "2fbff767d11b",
     "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Bb0VvVkQydjRjbVBVZmdoTkppeS1JNklJc1RydXN0SlZNdHB2Y25DYkZvS3hNdUgtVmliOXFvdlM3TmlIZGVVb2NvSzNiV28yYjdtc3VtUUR3RnUtajR2VXFoTGhZMGs?oc=5\n政権交代が起きてもイスラエルによるガザへの空爆は止まらず、西岸では変化の兆しがある。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -713,46 +733,5 @@
     "generated_at": "2026-12-15T06:06:47.125785+00:00",
     "publish_at": "2026-12-15T06:17:00+00:00",
     "timestamp": "2026-12-15T06:17:00+00:00"
-  },
-  {
-    "id": "a21dc9efebd5",
-    "text": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGWXB3TG9zZEx1em1tU0RIbGQ1N3VVWWZVaGEyY2dobEhpQUVxQXpSdTU5OE54Z1pnRHN0ZEd2c0JtZlFDWUxfSUU5X1VVME94M3FoVUpvYnhLdFFIc2UtSnZTRUhvaHppNVRYeUZ0N0ZLdWhxSTV4VtIBfkFVX3lxTE11cXV0YXh2YUc5cVNEVkFld1BVSzFSZ2ZUbW40Q3VteENSemZJS0dXUjQ1X1ljNFh6TWdnVDRXMlVSd05MTDdkZjhTUi0tUHNqMTN3emJabGZtRUJsUXN0eW1HaC1OLUw2U1plNDZoaU5LeXZCdE9XX1JRV3pWZw?oc=5\nイラン革命防衛隊が冷蔵設備へのサイバー攻撃を受けたとして、EUが制裁を科した。\n「敵は剣よりも飢えによって打ち負かす方がよい。剣による勝利には、力量よりも運命の働きがはるかに大きいからである。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "イラン革命防衛隊に制裁＝冷蔵設備にサイバー攻撃―ＥＵ - ｄメニューニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGWXB3TG9zZEx1em1tU0RIbGQ1N3VVWWZVaGEyY2dobEhpQUVxQXpSdTU5OE54Z1pnRHN0ZEd2c0JtZlFDWUxfSUU5X1VVME94M3FoVUpvYnhLdFFIc2UtSnZTRUhvaHppNVRYeUZ0N0ZLdWhxSTV4VtIBfkFVX3lxTE11cXV0YXh2YUc5cVNEVkFld1BVSzFSZ2ZUbW40Q3VteENSemZJS0dXUjQ1X1ljNFh6TWdnVDRXMlVSd05MTDdkZjhTUi0tUHNqMTN3emJabGZtRUJsUXN0eW1HaC1OLUw2U1plNDZoaU5LeXZCdE9XX1JRV3pWZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia",
-      "necessita"
-    ],
-    "quote_id": "AG2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T05:36:55.920046+00:00",
-    "publish_at": "2026-12-15T05:36:55.920046+00:00",
-    "timestamp": "2026-12-15T05:36:55.920046+00:00"
-  },
-  {
-    "id": "fdfac4a10dc2",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc25wRGpCWWNybGNGdWt5Q00zeElfUHJEeGUxRzVaZ0tIWXJDbk8xQV91LUdObzc1bW1Ub1BrZ3ZWdV9GRDZZQy1jWDFDV3VDR3dZYmN3MVdZN1ZrQ0JSb2M4WUc5Mld0WnNrcHduOEw1Z0djR1FpR1cySnZkZlFrc3Q0YkZmUQ?oc=5\nゼレンスキー氏がロシアの攻撃激化に留意するよう訴え、外交接触をけん制した。\n「敵に読まれたと気づいたなら、策を変えよ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシアの攻撃激化に留意を、ゼレンスキー氏が訴え 外交接触けん制 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc25wRGpCWWNybGNGdWt5Q00zeElfUHJEeGUxRzVaZ0tIWXJDbk8xQV91LUdObzc1bW1Ub1BrZ3ZWdV9GRDZZQy1jWDFDV3VDR3dZYmN3MVdZN1ZrQ0JSb2M4WUc5Mld0WnNrcHduOEw1Z0djR1FpR1cySnZkZlFrc3Q0YkZmUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "AG9",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T08:54:56.346164+00:00",
-    "publish_at": "2026-12-15T00:17:00+00:00",
-    "timestamp": "2026-12-15T00:17:00+00:00"
   }
 ]
