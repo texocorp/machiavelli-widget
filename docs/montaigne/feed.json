@@ -1,5 +1,44 @@
 [
   {
+    "id": "ed63f3853f45",
+    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fY3BBc1ZzZ0ZndUFjNXBXYUZjaG84VmNJc0p2NFRuTGVxZDVBS1RuZjFJc09PTTJRVEllNm0tM0ZleHFETnc3bmZPZw?oc=5\n旧天竜林業高の元校長が贈収賄で有罪判決を受け、その再審請求について裁判所が今年度内に可否を決める方針を示した。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
+    "theme": "lois",
+    "score": 8,
+    "source": "Google News 検索 裁き",
+    "source_title": "旧天竜林業高巡る贈収賄事件で有罪…元校長の再審請求で裁判所が“今年度内”に可否決める方針示す(浜松市) - TVer",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fY3BBc1ZzZ0ZndUFjNXBXYUZjaG84VmNJc0p2NFRuTGVxZDVBS1RuZjFJc09PTTJRVEllNm0tM0ZleHFETnc3bmZPZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "II.5",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T00:46:16.200913+00:00",
+    "publish_at": "2026-12-19T22:17:00+00:00",
+    "timestamp": "2026-12-19T22:17:00+00:00"
+  },
+  {
+    "id": "de3154e70095",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFZYT1JWU01hUmZWaC14RkxYeW56bkt2LWlLemxRS0VrX0xfVENDa0tNMG51UkxfbWFtYjUxZ0Z0aUNQaXd2Yl9BT2VtZjhFVGZSZ1QxWEhHRkRscXpacjJfeERVR09SWWNXNVZwcHFDdkhrN3lWSXlIcmVPLTRpa3U4dVZmU2Jk?oc=5\n創立100周年を迎えた滝学園長は、『伝統と挑戦』をテーマに、幅広い教養やAI教育など入試改革を語るという。\n「世界は探究の学校にすぎない。的を射止めた者ではなく、最も見事な走りを見せた者が勝つのだ。」\n『エセー III.8「談論の術について」』",
+    "theme": "savoir",
+    "score": 12,
+    "source": "Google News 検索 教育",
+    "source_title": "幅広い教養、入試改革、AI教育…創立100周年の滝学園長が語る「伝統と挑戦」…中学受験特集（読売新聞オンライン） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFZYT1JWU01hUmZWaC14RkxYeW56bkt2LWlLemxRS0VrX0xfVENDa0tNMG51UkxfbWFtYjUxZ0Z0aUNQaXd2Yl9BT2VtZjhFVGZSZ1QxWEhHRkRscXpacjJfeERVR09SWWNXNVZwcHFDdkhrN3lWSXlIcmVPLTRpa3U4dVZmU2Jk?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "presomption",
+      "coutume",
+      "nouveaute"
+    ],
+    "quote_id": "III.8c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T00:34:39.314289+00:00",
+    "publish_at": "2026-12-19T19:17:00+00:00",
+    "timestamp": "2026-12-19T19:17:00+00:00"
+  },
+  {
     "id": "d41f3d845966",
     "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBya3JqekpQT3RsaWE3bjFIem5QWEp1bEgzM08tX1NVcHAzY3F0bDZHeWc2OHhHUTgxNXk3LWhrMEZtSkdxZjJKbXJXUkhSaHA1NVVFZlVMRVI3QTR2OHMxREt6Tk9IbU51?oc=5\nエクボは、電磁気学の未解明現象に迫るプレスリリースでボールモーターの共同研究パートナーを募集しているという。\n「知りたいという欲望ほど、自然な欲望はない。」\n『エセー III.13「経験について」』",
     "theme": "savoir",
@@ -670,41 +709,5 @@
     "generated_at": "2026-12-14T15:48:24.628912+00:00",
     "publish_at": "2026-12-15T07:17:00+00:00",
     "timestamp": "2026-12-15T07:17:00+00:00"
-  },
-  {
-    "id": "15a04a7b4318",
-    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LQURpTkd0OTEtNEo1SklsNEt5TmVKSEhyd2JYVkc3dTN4VXBVcjNKUVJYeUJaN2k0UEtjQkpTS2VPSE40ems2TndJcUFsY28zVGthdlhib3hQbzQ?oc=5\n宮城・栗原の住職が『今をどう生きるか』について終活のあり方を語るという。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "「今をどう生きるか」住職が終活のあり方語る 宮城・栗原 - 河北新報オンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LQURpTkd0OTEtNEo1SklsNEt5TmVKSEhyd2JYVkc3dTN4VXBVcjNKUVJYeUJaN2k0UEtjQkpTS2VPSE40ems2TndJcUFsY28zVGthdlhib3hQbzQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort"
-    ],
-    "quote_id": "I.20d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T15:43:54.991797+00:00",
-    "publish_at": "2026-12-15T04:17:00+00:00",
-    "timestamp": "2026-12-15T04:17:00+00:00"
-  },
-  {
-    "id": "42d99b889b31",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sVTJ6X3E2cWY4WHJlLXczTGIycFIxZjRUeEY4UzY3N2xzc09Sc2gyMThlUTY1Y0gzWjNWQ3p5dW81dHVGd3QwM1IyeHh5Tld6X0lNMXNwNWpqaWpIdExj?oc=5\n山梨県の県立高校入試で、再来年度から出願手続きなどの手続きをオンライン化するという。\n「我々のフランスには、世界のほかの国々を全部合わせたより多くの法がある。」\n『エセー III.13「経験について」』",
-    "theme": "savoir",
-    "score": 0,
-    "source": "Google News 検索 教育",
-    "source_title": "県立高校入試 再来年度から出願手続きなどオンライン化 山梨 - NHKニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sVTJ6X3E2cWY4WHJlLXczTGIycFIxZjRUeEY4UzY3N2xzc09Sc2gyMThlUTY1Y0gzWjNWQ3p5dW81dHVGd3QwM1IyeHh5Tld6X0lNMXNwNWpqaWpIdExj?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "III.13e",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T01:40:47.238742+00:00",
-    "publish_at": "2026-12-15T01:17:00+00:00",
-    "timestamp": "2026-12-15T01:17:00+00:00"
   }
 ]
