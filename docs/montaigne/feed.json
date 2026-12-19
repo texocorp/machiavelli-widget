@@ -1,5 +1,41 @@
 [
   {
+    "id": "9f3ff4cc4c00",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTFGa1R0QWJ0aFl3a1pONC10ZldaNy15Z29kbjM3ZDE4MU5nUU5BMHZvMndZQzcxRm5VUnJrc2V4MHJvVlZTY3dZZmRHNlRuVTlmR2ZybHZuTGpBSU0wZjZsUG85ajhNTENFUmpoS1UxWHJwd01pWlZUaGlINThKT1V1NEhoYWpl?oc=5\n北見で、葬儀や相続などの終活に関する講座や相談会のフェアが開催された。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "葬儀・相続など終活テーマに講座や相談会 北見でフェア開催 - 北海道新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTFGa1R0QWJ0aFl3a1pONC10ZldaNy15Z29kbjM3ZDE4MU5nUU5BMHZvMndZQzcxRm5VUnJrc2V4MHJvVlZTY3dZZmRHNlRuVTlmR2ZybHZuTGpBSU0wZjZsUG85ajhNTENFUmpoS1UxWHJwd01pWlZUaGlINThKT1V1NEhoYWpl?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort"
+    ],
+    "quote_id": "I.20d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T06:20:50.080426+00:00",
+    "publish_at": "2026-12-20T04:17:00+00:00",
+    "timestamp": "2026-12-20T04:17:00+00:00"
+  },
+  {
+    "id": "2b0bfcdc6b2a",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd1NMWmNsYlM2ZnNLWGZ4WVlMdHBxTnY3bXZZeFVBTnBZdC11QjM5NXJDVnQtOEJhY1VVMlY2X2NoMzhMN3g0T3hJdmt3Ui00c3FEcVd2NDlPTkU4di1kOUpSQWZDT1M1dVpXdkpIcWlIeWF3dkp4RFA1ZDFVaEVhVGNtdGJxUnZrd1JKWnJn?oc=5\n定年後に孤独になる人と毎日が充実する人の間に決定的な違いがある。\n「他の人々があなたに場所を譲ったように、あなたも他の人々に場所を譲りなさい。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "soi",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "定年後、孤独になる人と、毎日が充実する人の決定的な違い (ダイヤモンド・オンライン) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd1NMWmNsYlM2ZnNLWGZ4WVlMdHBxTnY3bXZZeFVBTnBZdC11QjM5NXJDVnQtOEJhY1VVMlY2X2NoMzhMN3g0T3hJdmt3Ui00c3FEcVd2NDlPTkU4di1kOUpSQWZDT1M1dVpXdkpIcWlIeWF3dkp4RFA1ZDFVaEVhVGNtdGJxUnZrd1JKWnJn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "I.20e",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T06:17:58.222819+00:00",
+    "publish_at": "2026-12-20T01:17:00+00:00",
+    "timestamp": "2026-12-20T01:17:00+00:00"
+  },
+  {
     "id": "ed63f3853f45",
     "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fY3BBc1ZzZ0ZndUFjNXBXYUZjaG84VmNJc0p2NFRuTGVxZDVBS1RuZjFJc09PTTJRVEllNm0tM0ZleHFETnc3bmZPZw?oc=5\n旧天竜林業高の元校長が贈収賄で有罪判決を受け、その再審請求について裁判所が今年度内に可否を決める方針を示した。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
     "theme": "lois",
@@ -672,42 +708,5 @@
     "generated_at": "2026-12-14T15:54:49.223628+00:00",
     "publish_at": "2026-12-15T13:17:00+00:00",
     "timestamp": "2026-12-15T13:17:00+00:00"
-  },
-  {
-    "id": "21af4cb27bbe",
-    "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fdk1TVDB2aGxHTW0zQnVUWU5vcmk0ZXlFNWVBU3Z4YWwxR21mNm1rWVB1SWZWN0NmbzFqU0EtLWNubm9IV3NrYjRGQ1I?oc=5\n終身雇用が崩壊したとされるが、日本人の働き方の常識を覆す衝撃データがあるという。\n「人は自分を賃貸しする。その能力は自分のためではなく、仕える相手のためにある。」\n『エセー III.10「自分の意志を節約することについて」』",
-    "theme": "coutume",
-    "score": 2,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "「終身雇用が崩壊」「転職が当たり前の時代に」はウソ!?日本人の〈働き方の常識〉を覆す衝撃データ - ダイヤモンド・オンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fdk1TVDB2aGxHTW0zQnVUWU5vcmk0ZXlFNWVBU3Z4YWwxR21mNm1rWVB1SWZWN0NmbzFqU0EtLWNubm9IV3NrYjRGQ1I?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "coutume",
-      "soi"
-    ],
-    "quote_id": "III.10c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T15:51:50.962771+00:00",
-    "publish_at": "2026-12-15T10:17:00+00:00",
-    "timestamp": "2026-12-15T10:17:00+00:00"
-  },
-  {
-    "id": "777fdcefbd7d",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91RWVTLVdEYWNWcjlJUVlick1ocVFIVDFYNUlWeGQycFpfVHNTTGdrUUhnSmJPYmtHREk1VHU1MFRsRWpNeVVxT3BEOXdfdEQzQ2poRDJjYy1mWEo4Q2JTV1NzVHNFaDMxd0l5OEZ5Z3Uwc0xkM2ZSenZfM05PcUU?oc=5\n日南市の中学校では、高校入試に向けた面接の作法を学ぶ授業があり、高校生が講師を務めているという。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 検索 教育",
-    "source_title": "高校入試に向けて 日南市の中学校で面接の作法を学ぶ授業 高校生が講師を務める（MRT宮崎放送） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91RWVTLVdEYWNWcjlJUVlick1ocVFIVDFYNUlWeGQycFpfVHNTTGdrUUhnSmJPYmtHREk1VHU1MFRsRWpNeVVxT3BEOXdfdEQzQ2poRDJjYy1mWEo4Q2JTV1NzVHNFaDMxd0l5OEZ5Z3Uwc0xkM2ZSenZfM05PcUU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "I.26a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T15:48:24.628912+00:00",
-    "publish_at": "2026-12-15T07:17:00+00:00",
-    "timestamp": "2026-12-15T07:17:00+00:00"
   }
 ]
