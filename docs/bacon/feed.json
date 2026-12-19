@@ -1,5 +1,48 @@
 [
   {
+    "id": "f0cc639d01e8",
+    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVHZYbEpoRlZiTDhEdXI1Rm5WOEc1WmYyUk15Vlk3alNJR2tTYW9QLW9odDQyZXllZWhlRnNUbHA3UUh6Nk04bnVmcVJsSmFDYkhRcWF5N09BOGZQb3NwRDVBUlc?oc=5\n政府が陰謀論系配信者を政府広報に起用し若年層へ発信したが、その姿勢に対して批判が相次いでいるという。\n「物事は、一度目か二度目かに揺さぶられる。助言の議論の上で揉まれなければ、運命の波の上で揉まれることになる。」\n『随筆集』第20篇「助言について」",
+    "original": "Things will have their first, or second agitation: if they be not tossed upon the arguments of counsel, they will be tossed upon the waves of fortune …",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 9,
+    "source": "Google News 偽情報・言説",
+    "source_title": "政府広報に陰謀論系配信者を起用 若年層へ発信、批判相次ぐ | | 全国のニュース - 佐賀新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVHZYbEpoRlZiTDhEdXI1Rm5WOEc1WmYyUk15Vlk3alNJR2tTYW9QLW9odDQyZXllZWhlRnNUbHA3UUh6Nk04bnVmcVJsSmFDYkhRcWF5N09BOGZQb3NwRDVBUlc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E20c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T18:15:10.154539+00:00",
+    "publish_at": "2026-12-20T17:17:00+00:00",
+    "timestamp": "2026-12-20T17:17:00+00:00"
+  },
+  {
+    "id": "7b6b23d77909",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FVTZobms2eUdOck8tSEdKNVZHYmVLNFVtS2lPTS1NQlBDYjZadkNwaVhlWGRVRnFKM1FJT1JkTG5DWWF2Y05CYUE1RUZEZFR5S2l2U0c1Smd5YzF0ZnJZ?oc=5\nチバテレ＋プラスは、人が確認した約70万件の家電データを参照する誤情報を抑えたAIチャットを追加したという。\n「経験派は蟻のように、ただ集めて使うだけである。理論派は蜘蛛のように、自分の中から網を紡ぐ。だが蜜蜂のやり方はその中間にあり、庭や野の花から材料を集めながら、それを自らの力で変え、消化する。」\n『ノヴム・オルガヌム』第1巻 アフォリズム95",
+    "original": "Empirici, formicae more, congerunt tantum, et utuntur: rationales, aranearum more, telas ex se conficiunt: apis vero ratio media est, quae materiam ex floribus horti et agri elicit; sed tamen eam propria facultate vertit et digerit.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 14,
+    "source": "Google News 偽情報・言説",
+    "source_title": "「トリセツ家電保証プラス」に家電特化型AIチャット機能を追加 ご家庭の家電をまとめて保証するテクニカルサポート一体型サービスに新機能 人が確認した約70万件の家電データを参照 誤情報を抑えたAIチャットで家電の困りごとを手軽に相談 | チバテレ＋プラス - 千葉テレビ放送株式会社",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FVTZobms2eUdOck8tSEdKNVZHYmVLNFVtS2lPTS1NQlBDYjZadkNwaVhlWGRVRnFKM1FJT1JkTG5DWWF2Y05CYUE1RUZEZFR5S2l2U0c1Smd5YzF0ZnJZ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "experientia",
+      "potentia"
+    ],
+    "quote_id": "NO1.95",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T17:41:23.202966+00:00",
+    "publish_at": "2026-12-20T14:17:00+00:00",
+    "timestamp": "2026-12-20T14:17:00+00:00"
+  },
+  {
     "id": "3363babab920",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWSFllbUs5TktlTFNzX2NVa01YWW1HVnVyancyUU9xc2tiT2k0TUZZYjFTLXQxZVJwRjRhVjB1VnZkUWl6NHFIdlFfRkw3Vjc4S2l1SVRTS3E4R3NOTUhv?oc=5\nライブドアニュースは「櫻井健太氏が解説する善意の投稿がなぜ炎上するのか」と報じた。\n「言葉はまさしく知性に暴力を加え、すべてをかき乱し、人々を空しく果てしない論争と作り話へと導く。」\n『ノヴム・オルガヌム』第1巻 アフォリズム43",
     "original": "Sed verba plane vim faciunt intellectui, et omnia turbant; et homines ad inanes et innumeras controversias et commenta deducunt.",
@@ -754,46 +797,5 @@
     "generated_at": "2026-12-15T13:50:45.066965+00:00",
     "publish_at": "2026-12-15T20:17:00+00:00",
     "timestamp": "2026-12-15T20:17:00+00:00"
-  },
-  {
-    "id": "ddc5e0aaafff",
-    "text": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWI0MDhlZktoWHpLVU45LUN3MFhrZXlPZDl0dTlTNUN2bHNxaVFNdmNGLUUwQ1lGVVFRS1NHQUNLRjlscmhFZlhHZ1RuRzdDTlZ1TmpvMmFvUTMwNjd6dDk2ejhSaC01TFpBN3JENVNabmExSkFVSF93MVdVRmQzQWNFOE82LXYzcktyb1VDaGdRcXRLdjBLcWRzdEI0Q1h1OGNMNExnbmVXWUXSAacBQVVfeXFMTlR2ak5GVzl0ajFpM2dvLTVjSTc2ZFEwbzR0bzB3cXlYMTNCQ0VuMjdoVkl3bXRXZVVyVDZiMW9CVThvSkRfTXd3bGxtckhqSng4c0JPazloY2gwMm9wV25SVDJCNW5hSkQyTE9jblRQclpJRFRtZ2hnN2ZMWHRaUW9lZW9BTHdMRlZKMm85VU9FOWVPdE5EV05IOFI3Rjk5bjRYem5DTmc?oc=5\n米中間選挙でAI広告が拡大しており、対立候補を揶揄するディープフェイクも問題になるという。\n「総じて、事物の本性を考察する者は誰でも、自分の知性を最も強く捉えて離さないものを、何であれ疑わしいものとみなすべきである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム58",
-    "original": "Generaliter autem pro suspecto habendum unicuique rerum naturam contemplanti quicquid intellectum suum potissimum capit et detinet …",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "米中間選挙で拡大する「AI広告」。対立候補を揶揄するディープフェイクも。何が、どこから問題になるのか - ｄメニューニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWI0MDhlZktoWHpLVU45LUN3MFhrZXlPZDl0dTlTNUN2bHNxaVFNdmNGLUUwQ1lGVVFRS1NHQUNLRjlscmhFZlhHZ1RuRzdDTlZ1TmpvMmFvUTMwNjd6dDk2ejhSaC01TFpBN3JENVNabmExSkFVSF93MVdVRmQzQWNFOE82LXYzcktyb1VDaGdRcXRLdjBLcWRzdEI0Q1h1OGNMNExnbmVXWUXSAacBQVVfeXFMTlR2ak5GVzl0ajFpM2dvLTVjSTc2ZFEwbzR0bzB3cXlYMTNCQ0VuMjdoVkl3bXRXZVVyVDZiMW9CVThvSkRfTXd3bGxtckhqSng4c0JPazloY2gwMm9wV25SVDJCNW5hSkQyTE9jblRQclpJRFRtZ2hnN2ZMWHRaUW9lZW9BTHdMRlZKMm85VU9FOWVPdE5EV05IOFI3Rjk5bjRYem5DTmc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "NO1.58",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T13:05:03.701523+00:00",
-    "publish_at": "2026-12-15T17:17:00+00:00",
-    "timestamp": "2026-12-15T17:17:00+00:00"
-  },
-  {
-    "id": "48c195caa559",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51YUwtMVVmNnc2LUZmRENGYmxjV2RBSFVvRUJiLWpWbWNPR01jSzRTYUFmYzlNdThUSk52aXhfSkxVRktaVFktTHNlSlVBNzg?oc=5\ncokiは「技能実習生にドリルを向けるSNS動画で悠興業が炎上 企業SNS運用の難しさ」と報じた。\n「人間の知性は、一挙に、しかも突然に心を打ち、入り込んでくるものによって最も動かされる。想像力はそうしたものによって満たされ、膨らまされるのが常である。」\n『ノヴム・オルガヌム』第1巻 アフォリズム47",
-    "original": "Intellectus humanus illis, quae simul et subito mentem ferire et subire possunt, maxime movetur; a quibus phantasia impleri et inflari consuevit …",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "技能実習生にドリルを向けるSNS動画で悠興業が炎上 企業SNS運用の難しさ - coki",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51YUwtMVVmNnc2LUZmRENGYmxjV2RBSFVvRUJiLWpWbWNPR01jSzRTYUFmYzlNdThUSk52aXhfSkxVRktaVFktTHNlSlVBNzg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "NO1.47",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T16:06:03.467348+00:00",
-    "publish_at": "2026-12-15T14:17:00+00:00",
-    "timestamp": "2026-12-15T14:17:00+00:00"
   }
 ]
