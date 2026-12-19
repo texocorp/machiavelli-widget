@@ -1,5 +1,41 @@
 [
   {
+    "id": "2e9b71189bd8",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONXJ1LWFDczBTUjRpeUxzV29KNWJQSkd4ZDlsSG5raEQ5T3Z4RlNnOERzdEMxSjZOTkR0czFZT1VTYkktWVhRaThHUk5EZElpcmNMN3NleHpTekl6ZFJRZ2x3aTZxNEpHcXRxckt6engySGtyRnVGSVhxY3VPY1VRUVpCaUpoVXJaOEt0OVFB?oc=5\n朝の悪習慣をワースト1とされ、もっと早く変えておけばよかったと老後に悔やむという。\n「まことに慣習とは、荒々しく、しかも裏切りに満ちた教師である。」\n『エセー I.23「慣習について」』",
+    "theme": "soi",
+    "score": 0,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "老後「もっと早く変えておけばよかった」と悔やむ朝の悪習慣・ワースト1 (ダイヤモンド・オンライン) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONXJ1LWFDczBTUjRpeUxzV29KNWJQSkd4ZDlsSG5raEQ5T3Z4RlNnOERzdEMxSjZOTkR0czFZT1VTYkktWVhRaThHUk5EZElpcmNMN3NleHpTekl6ZFJRZ2x3aTZxNEpHcXRxckt6engySGtyRnVGSVhxY3VPY1VRUVpCaUpoVXJaOEt0OVFB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "I.23a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T17:46:06.053061+00:00",
+    "publish_at": "2026-12-20T16:17:00+00:00",
+    "timestamp": "2026-12-20T16:17:00+00:00"
+  },
+  {
+    "id": "d1c81e8fee91",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GVUpuNFFnS3dTYWE5cG1iTVZiZE1tRkg0TUJiMW1MTlA4dFE5NTFxaVgySU94YkRlYXBfalRNank3cV80RjluWHhDQjhvNGRHMGI3Q0NFd3NFTmFiZk9TNlcxSXZfTGpSYVpOdzFrQnVudjYwUXFXVDdod3FPYzA?oc=5\n剣道部主将としてリーダー格の渡辺優樹被告が死刑判決を受け、知人らの証言でつづる転落の軌跡があるという。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
+    "theme": "lois",
+    "score": 8,
+    "source": "Google News 国内",
+    "source_title": "剣道部主将の優等生が死刑判決「ルフィ」リーダー格の渡辺優樹被告「キャデラック乗ってる」ススキノで変貌か 知人らの証言でつづる転落の軌跡 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GVUpuNFFnS3dTYWE5cG1iTVZiZE1tRkg0TUJiMW1MTlA4dFE5NTFxaVgySU94YkRlYXBfalRNank3cV80RjluWHhDQjhvNGRHMGI3Q0NFd3NFTmFiZk9TNlcxSXZfTGpSYVpOdzFrQnVudjYwUXFXVDdod3FPYzA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "II.11b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T17:41:09.814630+00:00",
+    "publish_at": "2026-12-20T13:17:00+00:00",
+    "timestamp": "2026-12-20T13:17:00+00:00"
+  },
+  {
     "id": "31b37945d049",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJVGZuVUttVkVHemhGZGJKb1FzdFVJeDROLW9lS3h0bnpsUGUyTEZfOXZZWnAyamJBZ2FWYWcyLUxVeFgzcjZ5NXFVMnUwZlBSV0hrVkhLdW5vVVVEMlk0?oc=5\n睡眠不足が太りやすさにつながる理由を、成長ホルモンや自律神経と睡眠時間の関係から解説する。\n「踊るときは踊り、眠るときは眠る。」\n『エセー III.13「経験について」』",
     "theme": "inconstance",
@@ -670,43 +706,5 @@
     "generated_at": "2026-12-15T12:54:56.050148+00:00",
     "publish_at": "2026-12-16T01:17:00+00:00",
     "timestamp": "2026-12-16T01:17:00+00:00"
-  },
-  {
-    "id": "6060a57fbc58",
-    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UX0hYRU1nSVdtTzRjbmdVd29iTmtpSHBPWnpsT2JEMWFJSEFEYnlwa2szMHdfX1h3TDMxX0dNQ0cyR29hR09ld3ltTjcybzJnblhxOEY1dDc4bllPLUE?oc=5\n娘と家を火災で失った女性が今も刑務所に通うのは、冤罪の恐怖を感じているためという。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "娘と家を火災で失い絶望…なのになぜか警察がやって来る「おまえがやったんだろ」 冤罪の恐怖、無罪まで２１年、女性が今も刑務所に通う理由 - 沖縄タイムス社",
-    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UX0hYRU1nSVdtTzRjbmdVd29iTmtpSHBPWnpsT2JEMWFJSEFEYnlwa2szMHdfX1h3TDMxX0dNQ0cyR29hR09ld3ltTjcybzJnblhxOEY1dDc4bllPLUE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "peur"
-    ],
-    "quote_id": "III.11a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T12:50:25.274058+00:00",
-    "publish_at": "2026-12-15T22:17:00+00:00",
-    "timestamp": "2026-12-15T22:17:00+00:00"
-  },
-  {
-    "id": "8ed5be82a809",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uM2VEXzBuRnRlYWJKbVNRaXNFb0xjb2h2UjNCdW10VXlTRkMwVmlpWGJLc3gzclgzYk90eE5NSm1LbGQtRlFKMGhlZUVRSEQtcFdvd2p1SWFVb3ZNRHlNcUp1ZmlWblZWTEJsZ0ZR?oc=5\n慢性的な孤独が認知症リスクを高める中、一人暮らしでなくても『心のつながり』で親世代の脳を守ろうという。\n「避けられぬものは、耐えることを学ばねばならぬ。」\n『エセー III.13「経験について」』",
-    "theme": "medecine",
-    "score": 6,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "『慢性的な孤独』で認知症リスク38％増！一人暮らしでなくても要注意、親世代の脳を守る「心のつながり」 - au Webポータル",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uM2VEXzBuRnRlYWJKbVNRaXNFb0xjb2h2UjNCdW10VXlTRkMwVmlpWGJLc3gzclgzYk90eE5NSm1LbGQtRlFKMGhlZUVRSEQtcFdvd2p1SWFVb3ZNRHlNcUp1ZmlWblZWTEJsZ0ZR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "soi"
-    ],
-    "quote_id": "III.13m",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T12:48:16.940373+00:00",
-    "publish_at": "2026-12-15T19:17:00+00:00",
-    "timestamp": "2026-12-15T19:17:00+00:00"
   }
 ]
