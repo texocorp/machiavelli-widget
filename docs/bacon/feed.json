@@ -1,5 +1,47 @@
 [
   {
+    "id": "3363babab920",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWSFllbUs5TktlTFNzX2NVa01YWW1HVnVyancyUU9xc2tiT2k0TUZZYjFTLXQxZVJwRjRhVjB1VnZkUWl6NHFIdlFfRkw3Vjc4S2l1SVRTS3E4R3NOTUhv?oc=5\nライブドアニュースは「櫻井健太氏が解説する善意の投稿がなぜ炎上するのか」と報じた。\n「言葉はまさしく知性に暴力を加え、すべてをかき乱し、人々を空しく果てしない論争と作り話へと導く。」\n『ノヴム・オルガヌム』第1巻 アフォリズム43",
+    "original": "Sed verba plane vim faciunt intellectui, et omnia turbant; et homines ad inanes et innumeras controversias et commenta deducunt.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "櫻井健太氏が解説する善意の投稿がなぜ炎上するのか - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWSFllbUs5TktlTFNzX2NVa01YWW1HVnVyancyUU9xc2tiT2k0TUZZYjFTLXQxZVJwRjRhVjB1VnZkUWl6NHFIdlFfRkw3Vjc4S2l1SVRTS3E4R3NOTUhv?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "NO1.43b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T12:49:56.541145+00:00",
+    "publish_at": "2026-12-20T11:17:00+00:00",
+    "timestamp": "2026-12-20T11:17:00+00:00"
+  },
+  {
+    "id": "69dc64bcda4d",
+    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aQzBQYmxOeGhBVWF4MW9kV1NqN1VTU3VFN2kyTWZ3U091U2E4aXNJMTlXNG94V1JpOGY2bjVXVWZCcFB1MVdDYUVud3NjNTRUc3lPOFJFWV9UQ0NlbWNFV2U5RnphYWxORjlJ?oc=5\nチャットGPTが不正に利用され、親ロシアの世論操作が行われた。\n「自分が表に出たくない事柄では、世間の名を借りるのが狡猾の一手である。「世間ではこう言っている」とか「こんな噂がある」と言うように。」\n『随筆集』第22篇「狡猾について」",
+    "original": "In things that a man would not be seen in himself, it is a point of cunning, to borrow the name of the world; as to say, The world says, or There is a speech abroad.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 14,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "ＡＩで親ロシア世論操作 チャットＧＰＴ不正利用 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aQzBQYmxOeGhBVWF4MW9kV1NqN1VTU3VFN2kyTWZ3U091U2E4aXNJMTlXNG94V1JpOGY2bjVXVWZCcFB1MVdDYUVud3NjNTRUc3lPOFJFWV9UQ0NlbWNFV2U5RnphYWxORjlJ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama",
+      "potentia"
+    ],
+    "quote_id": "E22b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T12:33:40.973367+00:00",
+    "publish_at": "2026-12-20T08:17:00+00:00",
+    "timestamp": "2026-12-20T08:17:00+00:00"
+  },
+  {
     "id": "5001a5110046",
     "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWdnNfVjYtZC1YYzNiOWxnRW0zUERWYkd4SEl1dDNkWVNadVFXRDQyOGw0NUthSnFPd21tR0ZrNnhCODVJd19VU2MtMVQ1cWthTnNKcktId0tsbW80Y3RyN1ljbEE5ZVlrU194aVVtUGxROWpQR2lsbUdR?oc=5\nライブドアニュースは「ヴァンビ逮捕後も周りが語り出す…SNS教育講演家・櫻井健太が警鐘を鳴らす伝聞情報による二次被害の怖さ」と報じた。\n「ところが学者たちは、まことに怠惰で安易にも、経験についての噂、いわばその風評やそよ風を、自説を打ち立て裏づけるために取り込み、しかもそれに正規の証言の重みを与えてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム98",
     "original": "Sed contra homines docti (supini sane et faciles) rumores quosdam experientiae, et quasi famas et auras ejus, ad philosophiam suam vel constituendam vel confirmandam exceperunt, atque illis nihilominus pondus legitimi testimonii attribuerunt.",
@@ -753,46 +795,5 @@
     "generated_at": "2026-12-14T16:06:03.467348+00:00",
     "publish_at": "2026-12-15T14:17:00+00:00",
     "timestamp": "2026-12-15T14:17:00+00:00"
-  },
-  {
-    "id": "0414b75e17d1",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iUmNDT1hvbDJPZDlWU1NWRGppX1dvZXZrQTlpamd5TlNKR0JJV21tSjVtQkREMEdsMERCMGdUMUFOSTVsVVZsS05FbGstZ0k?oc=5\nパチンコ・パチスロ情報島＋は「遊技機メーカーの誤情報に対する注意喚起からパチンコホールの閉店情報まで、パチンコ関連トピックを総チェック」と報じた。\n「必要なだけのことを知り、それでもなお自分は十分には知っていないと考えるほうが、十分に知っていると考えながら、必要なことを何一つ知らないよりもよい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム126",
-    "original": "Atque melius est scire quantum opus sit, et tamen nos non penitus scire putare, quam penitus scire nos putare, et tamen nil eorum quae opus est scire.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "遊技機メーカーの誤情報に対する注意喚起からパチンコホールの閉店情報まで、パチンコ関連トピックを総チェック - パチンコ・パチスロ情報島＋",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iUmNDT1hvbDJPZDlWU1NWRGppX1dvZXZrQTlpamd5TlNKR0JJV21tSjVtQkREMEdsMERCMGdUMUFOSTVsVVZsS05FbGstZ0k?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio"
-    ],
-    "quote_id": "NO1.126",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T16:02:20.672349+00:00",
-    "publish_at": "2026-12-15T11:17:00+00:00",
-    "timestamp": "2026-12-15T11:17:00+00:00"
-  },
-  {
-    "id": "76994a22200c",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtck5tcG5kNVctMkJrYzNOMXFUblNKSEx5ZUlRbWJGSmM4YjRvRE02TThqcFI5aC1iT1dFX2tMTXBhTU1XV0RvVklaOHEydFpEVk9TUlFMeXlnV2hCRzJZOTY4elg1cHAzYWx6WEFR0gFuQVVfeXFMUG1yTm1wbmQ1Vy0yQmtjM04xcVRuU0pITHllSVFtYkZKYzhiNG9ETTZNOGpwUjloLWJPV0Vfa0xNcGFNTVdXRG9WSVo4cTJ0WkRWT1NSUUx5eWdXaEJHMlk5Njh6WDVwcDNhbHpYQVE?oc=5\nホテル王一族の娘が元ベビーシッターへの発言で批判殺到を受け、大炎上で謝罪したという。\n「言葉の慎みは、雄弁にまさる。」\n『随筆集』第32篇「談論について」",
-    "original": "Discretion of speech, is more than eloquence …",
-    "original_lang": "en",
-    "theme": "fori",
-    "score": 13,
-    "source": "Google News SNS・報道",
-    "source_title": "夫はロスチャイルド家の御曹司　ホテル王一族の娘が大炎上で謝罪　元ベビーシッターへの発言に批判殺到 - Infoseek",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtck5tcG5kNVctMkJrYzNOMXFUblNKSEx5ZUlRbWJGSmM4YjRvRE02TThqcFI5aC1iT1dFX2tMTXBhTU1XV0RvVklaOHEydFpEVk9TUlFMeXlnV2hCRzJZOTY4elg1cHAzYWx6WEFR0gFuQVVfeXFMUG1yTm1wbmQ1Vy0yQmtjM04xcVRuU0pITHllSVFtYkZKYzhiNG9ETTZNOGpwUjloLWJPV0Vfa0xNcGFNTVdXRG9WSVo4cTJ0WkRWT1NSUUx5eWdXaEJHMlk5Njh6WDVwcDNhbHpYQVE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fori",
-      "fama"
-    ],
-    "quote_id": "E32b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T15:53:56.942902+00:00",
-    "publish_at": "2026-12-15T08:17:00+00:00",
-    "timestamp": "2026-12-15T08:17:00+00:00"
   }
 ]
