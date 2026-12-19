@@ -1,5 +1,45 @@
 [
   {
+    "id": "2fbff767d11b",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Bb0VvVkQydjRjbVBVZmdoTkppeS1JNklJc1RydXN0SlZNdHB2Y25DYkZvS3hNdUgtVmliOXFvdlM3TmlIZGVVb2NvSzNiV28yYjdtc3VtUUR3RnUtajR2VXFoTGhZMGs?oc=5\n政権交代が起きてもイスラエルによるガザへの空爆は止まらず、西岸では変化の兆しがある。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中東",
+    "source_title": "政権交代しても止まらないイスラエルのガザ空爆 西岸では変化の兆し - 朝日新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Bb0VvVkQydjRjbVBVZmdoTkppeS1JNklJc1RydXN0SlZNdHB2Y25DYkZvS3hNdUgtVmliOXFvdlM3TmlIZGVVb2NvSzNiV28yYjdtc3VtUUR3RnUtajR2VXFoTGhZMGs?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "imperi_declino"
+    ],
+    "quote_id": "AG7",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T02:26:34.724464+00:00",
+    "publish_at": "2026-12-20T00:17:00+00:00",
+    "timestamp": "2026-12-20T00:17:00+00:00"
+  },
+  {
+    "id": "099e5fccb0f9",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RRlJGdzh5NmM2VnFRUW5HbFpBYjVDM3huWm5NR2lfaXA3Wi1DWkRBa09ieFdhdW9pRWRZZUtXME9ReGFxQWo0WXlncmE3dldVeTFUZzFOZldWRlN4aGRQTllXdDJJTWdDZXlEYTg3SXE1SzBXSkZDNVR2c1lZRXM?oc=5\nウクライナは新型センサーを投入し、忍び寄るロシア兵を振動で察知してドローンの死角を補っているという。\n「敵が大きな誤りを犯すのを見たら、その裏に罠が潜んでいると考えるべきである。」\n『リウィウス論 III.48』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "忍び寄るロシア兵を振動で察知、ウクライナが新型センサー投入 ドローンの「死角」補う - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RRlJGdzh5NmM2VnFRUW5HbFpBYjVDM3huWm5NR2lfaXA3Wi1DWkRBa09ieFdhdW9pRWRZZUtXME9ReGFxQWo0WXlncmE3dldVeTFUZzFOZldWRlN4aGRQTllXdDJJTWdDZXlEYTg3SXE1SzBXSkZDNVR2c1lZRXM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "armi_proprie"
+    ],
+    "quote_id": "D3.48",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-19T02:21:26.333317+00:00",
+    "publish_at": "2026-12-19T21:17:00+00:00",
+    "timestamp": "2026-12-19T21:17:00+00:00"
+  },
+  {
     "id": "9ae406e4039a",
     "text": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SXzNjQW9xUnQ5bVdkbDlRZUZ4MkxDNDJHcHB5UmY5UWY1NEpUSXNIcWx2TDRsZFA3UlVwZ1pxVTBDU1BESVdWWVBPYWxkamswenZBZWdMOHlDdDdHVkxjdnRXVERHQVJFV3d0XzBzN3Bfb25XYnJjQk1zVXBPZw?oc=5\n高市首相は陸自隊員死亡を受け、小泉防衛相に速やかな検証と課題解決を求めているという。\n「いかなる国家も、常に安全な道を選べると思ってはならぬ。賢慮とは、災いの性質を見分け、より害の少ないものを善として選ぶことにある。」\n『君主論 cap.XXI』",
     "theme": "necessita",
@@ -714,41 +754,5 @@
     "generated_at": "2026-12-14T08:54:56.346164+00:00",
     "publish_at": "2026-12-15T00:17:00+00:00",
     "timestamp": "2026-12-15T00:17:00+00:00"
-  },
-  {
-    "id": "f7f8fb6d4d4e",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZbWF1OTZmREtZSm9HZHFDcnhQS0o5U0pyeE9RODJ1T2ZTdERwSDEyY1ROVXJqLVZCSE5XTTM2MGNMbUNKMlg0ZUVVTEpRUU56dXBFbHVSeTdFZGRrTlVjYTctQ3JJbjV0ZEJCU3doXzMwSU1TYTIyRTYzdnNVc1k?oc=5\nウクライナが反撃を繰り広げ、ロシアの進撃を鈍化させた一方で、市民生活は空爆により厳しい状況が続いているという。\n「秩序が整わず、ローマ人の力量に倣わぬ国家にとって、領土の獲得は栄達ではなく破滅のもととなる。」\n『リウィウス論 II.19』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナ、反撃でロシアの進撃鈍化 市民生活は空爆で厳しさ続く（ロイター） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZbWF1OTZmREtZSm9HZHFDcnhQS0o5U0pyeE9RODJ1T2ZTdERwSDEyY1ROVXJqLVZCSE5XTTM2MGNMbUNKMlg0ZUVVTEpRUU56dXBFbHVSeTdFZGRrTlVjYTctQ3JJbjV0ZEJCU3doXzMwSU1TYTIyRTYzdnNVc1k?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D2.19",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T08:50:52.464806+00:00",
-    "publish_at": "2026-12-14T21:17:00+00:00",
-    "timestamp": "2026-12-14T21:17:00+00:00"
-  },
-  {
-    "id": "9e10aacc8377",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPT2xLcVZpbXVtWUxnVEYyZnZ1d3Y3dmdtb2ttVlZfSVROTm8ydFh6NWc5VUxpbFRZX0JFaUc0aTVOMEZsaHVMZ3g4TjBDTzFFamU4Vll0TzgwXzVMYmQ0?oc=5\n小泉防衛相が陸上自衛隊隊員の死亡事件を受け、特別防衛監察の実施を指示する方針を示した。\n「弱い国家は決断において常に曖昧であり、遅い決断は常に有害である。」\n『リウィウス論 II.15』",
-    "theme": "necessita",
-    "score": 8,
-    "source": "Google News 検索 安全保障",
-    "source_title": "小泉防衛相 陸自隊員死亡事件受け特別防衛監察の実施指示へ | NHKニュース | 防衛省・自衛隊、事件・事故 - NHKニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPT2xLcVZpbXVtWUxnVEYyZnZ1d3Y3dmdtb2ttVlZfSVROTm8ydFh6NWc5VUxpbFRZX0JFaUc0aTVOMEZsaHVMZ3g4TjBDTzFFamU4Vll0TzgwXzVMYmQ0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "D2.15",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-14T08:36:51.063650+00:00",
-    "publish_at": "2026-12-14T18:17:00+00:00",
-    "timestamp": "2026-12-14T18:17:00+00:00"
   }
 ]
