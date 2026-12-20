@@ -1,5 +1,45 @@
 [
   {
+    "id": "4476341266a7",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15MHBRVzdHLUZGZngyVjJBYkwybjFMeEhoajZnV2daQ2xUczB4azRWQ1dmWWJuMV9Bamw1cDJtQzhjTnJOOUpqcHg5SHREREtuR01fZnBFdFRuMmV3a2ZEcWdn?oc=5\n日本は防衛費増額を改めて要求され、米国防総省は全面的な肯定から修正した補足声明を発表しているという。\n「他人の武具は、身から滑り落ちるか、重くのしかかるか、締めつけるかのいずれかである。」\n『君主論 cap.XIII』",
+    "theme": "alleanze_dipendenza",
+    "score": 7,
+    "source": "Google News 検索 安全保障",
+    "source_title": "安保３文書改定の日本に「防衛費増額」改めて要求、米国防総省が「補足声明」…全面的な肯定から修正 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15MHBRVzdHLUZGZngyVjJBYkwybjFMeEhoajZnV2daQ2xUczB4azRWQ1dmWWJuMV9Bamw1cDJtQzhjTnJOOUpqcHg5SHREREtuR01fZnBFdFRuMmV3a2ZEcWdn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "armi_proprie"
+    ],
+    "quote_id": "P13b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T23:06:58.117782+00:00",
+    "publish_at": "2026-12-21T18:17:00+00:00",
+    "timestamp": "2026-12-21T18:17:00+00:00"
+  },
+  {
+    "id": "94a69b13748b",
+    "text": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkIxUmVjZUR1VVlyU1pSLWV4LUxxV3VFbDAxcFhwX1ZoSDEzR3dadDJYYWFZZ09FWkJqSUJfaE9ScGZPemZjd2ZHdTVhaVNBY2FJMzFDOXdkai1rMDIxMUxLTkFZaDlZTXFNbGNrZlota0o5cE5rbzd6UzlwMWc4NVIyNmlxRi1sMVhzWnNPSkg2VWdIOG1yWlcwSnBNakVkbWlDaTVyb0tkV2lPQUNNZnBwNFFBX0RzSXJSZEg3SXNVa19icUHSAcsBQVVfeXFMT2dXYjY2OEFmY19GR25tbFF3RWJZOFNuOHRSOFhaQzR2Rlp5V2l5eVZ4dGFzb0E2TjhmLW1nLWFKeEFyc2Q5ZWFmeHVJamtab00tbUM3NF9TSmdYbjl0OGNrVl9IdGF5X3o4ZmFPX2M4ZmVSUVRSZDQ3NEVHNHpXYXZDODEzMkxyNldKNl95MUdVMW5TWkM2TGMybDJPMTgzZFJzazlSRzVQOHJFTXJRUmQ5dVRpY3VwMmUtUjNnVEVBSXVMVzZGUjJqOGs?oc=5\nウクライナの参謀本部が、ウクライナ防衛戦力がケルチ橋の鉄道部分を攻撃したと発表した。\n「祖国は、恥辱をもってであれ栄光をもってであれ守らねばならぬ。いかなる仕方であれ、守られればそれでよい。」\n『リウィウス論 III.41』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 安全保障",
+    "source_title": "ウクライナ防衛戦力、ケルチ橋の鉄道部分を攻撃＝参謀本部 - ウクルインフォルム通信",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkIxUmVjZUR1VVlyU1pSLWV4LUxxV3VFbDAxcFhwX1ZoSDEzR3dadDJYYWFZZ09FWkJqSUJfaE9ScGZPemZjd2ZHdTVhaVNBY2FJMzFDOXdkai1rMDIxMUxLTkFZaDlZTXFNbGNrZlota0o5cE5rbzd6UzlwMWc4NVIyNmlxRi1sMVhzWnNPSkg2VWdIOG1yWlcwSnBNakVkbWlDaTVyb0tkV2lPQUNNZnBwNFFBX0RzSXJSZEg3SXNVa19icUHSAcsBQVVfeXFMT2dXYjY2OEFmY19GR25tbFF3RWJZOFNuOHRSOFhaQzR2Rlp5V2l5eVZ4dGFzb0E2TjhmLW1nLWFKeEFyc2Q5ZWFmeHVJamtab00tbUM3NF9TSmdYbjl0OGNrVl9IdGF5X3o4ZmFPX2M4ZmVSUVRSZDQ3NEVHNHpXYXZDODEzMkxyNldKNl95MUdVMW5TWkM2TGMybDJPMTgzZFJzazlSRzVQOHJFTXJRUmQ5dVRpY3VwMmUtUjNnVEVBSXVMVzZGUjJqOGs?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "NE1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T22:08:50.198745+00:00",
+    "publish_at": "2026-12-21T15:17:00+00:00",
+    "timestamp": "2026-12-21T15:17:00+00:00"
+  },
+  {
     "id": "ee4912be10b4",
     "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRV90UUxFWm9wdUhnbTdMTFZCQlZPT0ljLS1xaUprX2VVeWlLUGpHa2d4UVNyTGJGcmxUYkxxdXBjNzRyeXluMHZjWi1HcTBmRHZjbEJnak5NdWFlWXZ2M1VHWUJaOWR3VWZDci1MUEdpYVVqS1pCSGgyZFhDTUYzMEZnMFRpZkta?oc=5\n北朝鮮は軍事技術をNATOの最前線に持ち込み、金正恩がベラルーシとの条約を批准したという。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -694,58 +734,5 @@
     "generated_at": "2026-12-16T13:36:12.292099+00:00",
     "publish_at": "2026-12-17T06:17:00+00:00",
     "timestamp": "2026-12-17T06:17:00+00:00"
-  },
-  {
-    "id": "7468a9b41791",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3Z1U4VnNlSTdQRDh4RWZfR2Y0TTRjc0hKM3IwWk44T05hTWdaQ0FoVTdDQ0MzdU0yQzNaeGlNYzBRb1VKQUFsbUZaWGNfQ0lRU0hQeEhBZW5CN1ZGTzJFaDVn?oc=5\n台湾外交部は、中国のトランプ発言に対する声明で、中国共産党の意図的な操作は徒労に終わると述べたという。\n「人間はかくも単純で、目前の必要にかくも従順であるから、欺こうとする者は、欺かれる者を常に見つけ出す。」\n『君主論 cap.XVIII』",
-    "theme": "inganno_simulazione",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "台湾外交部、中国のトランプ発言発表に「中国共産党の意図的な操作は徒労に終わる」 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3Z1U4VnNlSTdQRDh4RWZfR2Y0TTRjc0hKM3IwWk44T05hTWdaQ0FoVTdDQ0MzdU0yQzNaeGlNYzBRb1VKQUFsbUZaWGNfQ0lRU0hQeEhBZW5CN1ZGTzJFaDVn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione"
-    ],
-    "quote_id": "P18c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T13:14:08.096611+00:00",
-    "publish_at": "2026-12-17T03:17:00+00:00",
-    "timestamp": "2026-12-17T03:17:00+00:00"
-  },
-  {
-    "id": "3848401af909",
-    "text": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDTVlWMUwtUUoyWWplSkFhLUhLbzFCTW9fVEtlMExSbGh0QWhSNk9yU2hLVFM3SG1qQVZWUVQ0UFZ1VXZYZDlB?oc=5\nホンダは自衛隊への小型ジェット納入を辞退しており、中国のレアアース規制以外のビジネス上の現実があるという。\n「人は、やむを得ぬ必要から動くか、自らの選択によって動くかのいずれかである。」\n『リウィウス論 I.1』",
-    "theme": "necessita",
-    "score": 8,
-    "source": "Google News 検索 安全保障",
-    "source_title": "ホンダが「自衛隊への小型ジェット納入」を辞退した裏事情。中国のレアアース規制だけではない“ビジネス上の現実”とは - MSRweb",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDTVlWMUwtUUoyWWplSkFhLUhLbzFCTW9fVEtlMExSbGh0QWhSNk9yU2hLVFM3SG1qQVZWUVQ0UFZ1VXZYZDlB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "D1.1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T02:46:11.027933+00:00",
-    "publish_at": "2026-12-17T00:17:00+00:00",
-    "timestamp": "2026-12-17T00:17:00+00:00"
-  },
-  {
-    "id": "0f3a19bb797e",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lai1EUDdJc05BcmRBRkxpa3hsWll0Qml1NzNpcHJ1d3M1RjRXaXBVX2Q1M2NiR0M0NVVxWVdTVjZOTUpObi1Tbjd6c3FDSXFXMS1vTjRkaw?oc=5\n高市総理が自衛隊の私的な訓練について、防衛省でしっかり反省し改善するよう指示した。\n「よく治まった国家は市民に賞と罰を定め、決して一方を他方で相殺することはない。」\n『リウィウス論 I.24』",
-    "theme": "necessita",
-    "score": 8,
-    "source": "Google News 検索 安全保障",
-    "source_title": "自衛隊“私的な訓練”に高市総理「防衛省でしっかり反省し改善を」 - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lai1EUDdJc05BcmRBRkxpa3hsWll0Qml1NzNpcHJ1d3M1RjRXaXBVX2Q1M2NiR0M0NVVxWVdTVjZOTUpObi1Tbjd6c3FDSXFXMS1vTjRkaw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "D1.24",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T02:39:27.309513+00:00",
-    "publish_at": "2026-12-16T21:17:00+00:00",
-    "timestamp": "2026-12-16T21:17:00+00:00"
   }
 ]
