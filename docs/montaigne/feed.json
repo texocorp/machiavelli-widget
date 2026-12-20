@@ -1,5 +1,44 @@
 [
   {
+    "id": "9f1703dbe8c2",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IOU9iLW0ydlJBRkdSRTZySjRGRVpuZjFTZEtFSGlSWFZEQXNZMXpTYjI5elZCYlZPZUlndW85NmdndXZlMEdjWUhaWkYxSElfWGdmZXF1ZXFIUlVHalhfaEFn?oc=5\n秋田県の高校入試で制度変更検討が進み、発表時期を前倒しする考えもあるという。\n「国家を苦しめるものは、新奇な改変をおいてほかにない。変化だけが、不正と専横に形を与えるのだ。」\n『エセー III.9「むなしさについて」』",
+    "theme": "savoir",
+    "score": 0,
+    "source": "Google News 検索 教育",
+    "source_title": "秋田県の高校入試、制度変更検討へ 時期前倒しなど視野 ２０２７年度中に発表 - 秋田魁新報電子版",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IOU9iLW0ydlJBRkdSRTZySjRGRVpuZjFTZEtFSGlSWFZEQXNZMXpTYjI5elZCYlZPZUlndW85NmdndXZlMEdjWUhaWkYxSElfWGdmZXF1ZXFIUlVHalhfaEFn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "inconstance"
+    ],
+    "quote_id": "III.9",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T01:06:38.457507+00:00",
+    "publish_at": "2026-12-20T22:17:00+00:00",
+    "timestamp": "2026-12-20T22:17:00+00:00"
+  },
+  {
+    "id": "25b7ab8a3b8e",
+    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PaFZvR3NreUI4SVAzZ3lWLVRKRDhuYl9MekFzYU5tdTE3eFNNOGlxTjhpNnZPYVRJUERVX0s0M2dFVWJuZE1Ja25aSl9hcmhRSUp1TVV6R3M1VlRoZjZVV1Rzaw?oc=5\n岡山県総社市の市長が保護猫を秘書官に任じ、里親募集が一転してSNSで反響を呼んでいるという。\n「我々と我々自身との間には、我々と他人との間と同じほどの違いがある。」\n『エセー II.1「我々の行為の一貫しなさについて」』",
+    "theme": "opinion",
+    "score": 2,
+    "source": "Google News 検索 世相",
+    "source_title": "保護猫、市長「秘書官」に 里親募集が一転、ＳＮＳで反響―岡山県総社市 - 時事ドットコム",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PaFZvR3NreUI4SVAzZ3lWLVRKRDhuYl9MekFzYU5tdTE3eFNNOGlxTjhpNnZPYVRJUERVX0s0M2dFVWJuZE1Ja25aSl9hcmhRSUp1TVV6R3M1VlRoZjZVV1Rzaw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "opinion",
+      "vanite",
+      "inconstance"
+    ],
+    "quote_id": "II.1b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T01:02:59.137244+00:00",
+    "publish_at": "2026-12-20T19:17:00+00:00",
+    "timestamp": "2026-12-20T19:17:00+00:00"
+  },
+  {
     "id": "2e9b71189bd8",
     "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONXJ1LWFDczBTUjRpeUxzV29KNWJQSkd4ZDlsSG5raEQ5T3Z4RlNnOERzdEMxSjZOTkR0czFZT1VTYkktWVhRaThHUk5EZElpcmNMN3NleHpTekl6ZFJRZ2x3aTZxNEpHcXRxckt6engySGtyRnVGSVhxY3VPY1VRUVpCaUpoVXJaOEt0OVFB?oc=5\n朝の悪習慣をワースト1とされ、もっと早く変えておけばよかったと老後に悔やむという。\n「まことに慣習とは、荒々しく、しかも裏切りに満ちた教師である。」\n『エセー I.23「慣習について」』",
     "theme": "soi",
@@ -668,43 +707,5 @@
     "generated_at": "2026-12-15T13:06:56.579092+00:00",
     "publish_at": "2026-12-16T07:17:00+00:00",
     "timestamp": "2026-12-16T07:17:00+00:00"
-  },
-  {
-    "id": "5a06d5b79c1f",
-    "text": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yczZkbkwwSWg2cHJVeVJoLWpPdVUxNGtHdENwbEh2aVpFakh5eUdxdGdHTTZvOW1KOWZZU2R1b1hpOF8tS05rTGNkS09kS18zRWkzb0RjNFlZZE1hbEowVGJDbTd2STBQTUlKRjg0Nk9nNkREaEE2bw?oc=5\n埼玉県立坂戸高等学校で、本学留学生との交流事業が行われたという。\n「かくも多様な気質、宗派、判断、意見、法、慣習が、我々に自分たちのそれを健全に判断することを教え、我々の判断に、その不完全さと生まれつきの弱さを認めることを教える。」\n『エセー I.26「子供の教育について」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 検索 教育",
-    "source_title": "埼玉県立坂戸高等学校で本学留学生との交流事業が行われました／国際交流センターからのお知らせ／国際交流 - 大東文化大学",
-    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yczZkbkwwSWg2cHJVeVJoLWpPdVUxNGtHdENwbEh2aVpFakh5eUdxdGdHTTZvOW1KOWZZU2R1b1hpOF8tS05rTGNkS09kS18zRWkzb0RjNFlZZE1hbEowVGJDbTd2STBQTUlKRjg0Nk9nNkREaEE2bw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "coutume"
-    ],
-    "quote_id": "I.26d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T12:57:29.166290+00:00",
-    "publish_at": "2026-12-16T04:17:00+00:00",
-    "timestamp": "2026-12-16T04:17:00+00:00"
-  },
-  {
-    "id": "20233f9c42e7",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbU1ZcXk2eFNmZl85YXFkZ2NlemJ2Nk5nNVlkVFNVTm5RU3hjdi14NlNuaUhQSDlOOXI2ZmlhdXFBQ0duRkV0U3lHU3dfM0lPem1HVXpHY0VGYlI3N0tiZlVwbjdKWjFLTVdFandfdkp5MEhHQmVWRWRNZXpGMlR1SExQMmNaVG9CNVltNFln?oc=5\n現役医師の天野惠子が半年で6キロ減や3度の虫垂炎で老いを実感したため、終活とは異なる備え方を探ったという。\n「あなたの生のたえまない営みは、死を築くことにほかならない。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "半年で6キロ減、短期間で3度の虫垂炎…75歳で老いを実感した現役医師・天野惠子がたどり着いた「終活とは異なる備え方」。まず行ったのは…（婦人公論.jp） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbU1ZcXk2eFNmZl85YXFkZ2NlemJ2Nk5nNVlkVFNVTm5RU3hjdi14NlNuaUhQSDlOOXI2ZmlhdXFBQ0duRkV0U3lHU3dfM0lPem1HVXpHY0VGYlI3N0tiZlVwbjdKWjFLTVdFandfdkp5MEhHQmVWRWRNZXpGMlR1SExQMmNaVG9CNVltNFln?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine"
-    ],
-    "quote_id": "I.20c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T12:54:56.050148+00:00",
-    "publish_at": "2026-12-16T01:17:00+00:00",
-    "timestamp": "2026-12-16T01:17:00+00:00"
   }
 ]
