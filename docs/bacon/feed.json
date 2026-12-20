@@ -1,5 +1,47 @@
 [
   {
+    "id": "ab8d9197a4f0",
+    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44UUw3WGM5cUgxZXJ3V0RKZkxQVGFaSW9PN25nZEJocDFua1ZXY2Rkbk4xWnVlOXJPVElSVVBTa1BNdEdmOUM3NE9yUktWb2JkQW9DOEYxY21VSTQ1M3pQVm5TdVdORy1ROVNwNkF3?oc=5\n国民民主党と自由党は合流を否定し、こんなことを書くのもバカバカしいのですがと述べたという。\n「人間の知性はとめどなく膨らみ、立ち止まることも落ち着くこともできず、さらに先を求める。だが、それは空しい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム48",
+    "original": "Gliscit intellectus humanus, neque consistere aut acquiescere potis est, sed ulterius petit; at frustra.",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 14,
+    "source": "Google News 偽情報・言説",
+    "source_title": "玉木雄一郎氏「こんなことを書くのもバカバカしいのですが」国民民主党と自由党の合流を否定「デマを拡散しないで」 - au Webポータル",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44UUw3WGM5cUgxZXJ3V0RKZkxQVGFaSW9PN25nZEJocDFua1ZXY2Rkbk4xWnVlOXJPVElSVVBTa1BNdEdmOUM3NE9yUktWb2JkQW9DOEYxY21VSTQ1M3pQVm5TdVdORy1ROVNwNkF3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "NO1.48",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T06:39:12.955443+00:00",
+    "publish_at": "2026-12-21T05:17:00+00:00",
+    "timestamp": "2026-12-21T05:17:00+00:00"
+  },
+  {
+    "id": "82ee2c874735",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IdFZjN2p1X2owem03WGc1VjVFbzdEVWMydFhPdWd2SnVtMXRKcmtrQkRjbkxKeXlKWkNjU2ZaT3hsS090QUtPVERFa1BnYW9wdmh6MG1yZ2Z4SXlscHAwVHpvVXhjYmtqOGdrYU02U0tndWNUZkJJT2tMc0VBTDA?oc=5\n顔面にピアス20個をした緑髪ギャル（23）は、SNSでの誹謗中傷やデマ拡散、就活での不採用といった炎上後の日々の中で、本当に伝えたかったことを語るという。\n「最も危険な不満とは、実際の痛みよりも恐れのほうが大きい不満である。」\n『随筆集』第15篇「騒乱と動揺について」",
+    "original": "… for they are the most dangerous discontentments, where the fear is greater than the feeling.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 22,
+    "source": "Google News 偽情報・言説",
+    "source_title": "顔面ピアス20個》「就活30社不採用」で炎上→SNSで誹謗中傷殺到、デマも拡散され…緑髪ギャル（23）が語る、炎上後の日々と“本当に伝えたかったこと”（文春オンライン - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IdFZjN2p1X2owem03WGc1VjVFbzdEVWMydFhPdWd2SnVtMXRKcmtrQkRjbkxKeXlKWkNjU2ZaT3hsS090QUtPVERFa1BnYW9wdmh6MG1yZ2Z4SXlscHAwVHpvVXhjYmtqOGdrYU02U0tndWNUZkJJT2tMc0VBTDA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E15c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T06:27:39.877923+00:00",
+    "publish_at": "2026-12-21T02:17:00+00:00",
+    "timestamp": "2026-12-21T02:17:00+00:00"
+  },
+  {
     "id": "518fa292241c",
     "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnJLU01CWTlSZ1NCc1UzRmk5Z29DWlBFdXJvR25XVGNHdjQ1V3AtYUdCTVhsenhkVXUwdjlFaENqUVV5UFJzeHo3SGZNdFVJV3BvRmVHSzNwU1FEal93cTFSRmQyYmVaOW9iY2ozYnJPSGhxbXpLTUhJR1pmUF95YTJweWVIX0xf?oc=5\n北海道新聞デジタルは「中国共産党宣伝にSNS著名人 アメとムチで世論操作」と報じた。\n「だがアリストテレスの哲学に同意した者の大多数は、先入見と他人の権威とによって、自らをそれに隷属させたのである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム77",
     "original": "At numerus longe maximus eorum, qui in Aristotelis philosophiam consenserunt, ex praejudicio et authoritate aliorum se illi mancipavit …",
@@ -753,47 +795,5 @@
     "generated_at": "2026-12-16T08:16:55.665612+00:00",
     "publish_at": "2026-12-16T11:17:00+00:00",
     "timestamp": "2026-12-16T11:17:00+00:00"
-  },
-  {
-    "id": "1743de5a9e82",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZSC1Ta3JTd1ZOT3VJZDhVOU4taWV0RmE4Y0lqLVNBNTZ5SDc1OVNWby02bmNqR1BXU0liMFNqUVJId3pRYS1vTFZ5OG5sUWlZb1FkSDR3b0MxUQ?oc=5\nケイシー・ハンドマーによるAI監査が、天体物理学論文1本あたり0.8件の重大エラーを検出し、ノーベル賞受賞者の研究室ではさらに500件を指摘した。\n「だが、およそ最良の論証は経験である。ただし、それが実験そのものに即している限りにおいてである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム70",
-    "original": "Sed demonstratio longe optima est experientia; modo haereat in ipso experimento.",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 12,
-    "source": "Google News 研究不正・論文",
-    "source_title": "ケイシー・ハンドマーのAI監査、天体物理学論文1本あたり0.8件の重大エラーを検出 ノーベル賞受賞者の研究室でさらに500件を指摘 - BigGo ファイナンス",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZSC1Ta3JTd1ZOT3VJZDhVOU4taWV0RmE4Y0lqLVNBNTZ5SDc1OVNWby02bmNqR1BXU0liMFNqUVJId3pRYS1vTFZ5OG5sUWlZb1FkSDR3b0MxUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "studium"
-    ],
-    "quote_id": "NO1.70",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T07:30:25.694615+00:00",
-    "publish_at": "2026-12-16T08:17:00+00:00",
-    "timestamp": "2026-12-16T08:17:00+00:00"
-  },
-  {
-    "id": "47e3424f04d0",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBubXoxLXlWd0ppYzFPT3FXNWNxZ1BWZHlLbVA4ems4eUNXbExjbVdsVXFaa2dWWmRKdXJiR1k2LTc0LUVxamxGRlY0UW5vTEEtY2E5cmVuX2p3d3ZUQXlVemlIVlh1N1ZYLWZ3VmVXVkRvbGZON0JRTmN0THgzSTQ?oc=5\n国民民主議員が消費税減税問題でSNS上に『バカ』と発言し、国民との売り買い言葉として炎上したという。\n「セネカはよく言った。怒りは崩れ落ちる建物のようなもので、落ちかかった相手の上で自らも砕ける、と。」\n『随筆集』第57篇「怒りについて」",
-    "original": "Seneca saith well, That anger is like ruin, which breaks itself upon that it falls.",
-    "original_lang": "en",
-    "theme": "fori",
-    "score": 12,
-    "source": "Google News SNS・報道",
-    "source_title": "国民民主議員が消費税減税めぐってSNSで「バカ」発言、“国民との売り買い言葉”が炎上で《選挙は何年後？》 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBubXoxLXlWd0ppYzFPT3FXNWNxZ1BWZHlLbVA4ems4eUNXbExjbVdsVXFaa2dWWmRKdXJiR1k2LTc0LUVxamxGRlY0UW5vTEEtY2E5cmVuX2p3d3ZUQXlVemlIVlh1N1ZYLWZ3VmVXVkRvbGZON0JRTmN0THgzSTQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fori",
-      "fama"
-    ],
-    "quote_id": "E57a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T07:12:12.708374+00:00",
-    "publish_at": "2026-12-16T07:12:12.708374+00:00",
-    "timestamp": "2026-12-16T07:12:12.708374+00:00"
   }
 ]
