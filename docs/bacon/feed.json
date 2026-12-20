@@ -1,5 +1,47 @@
 [
   {
+    "id": "d39e58cf160d",
+    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYWTU2NUNMYzRVRVMyRHMza3lsYWkxdmlDTUd5Nm9idlp0RktVSVJkdjFITnNLa01zM2RrOXNYNmtjbTBUdVVvQTMzb0FBa3BHOVdicktmYjkxbXhrb1FKQ2p3RQ?oc=5\nF1王者のアントネッリに対しSNS上で誹謗中傷が行われ、メルセデスの代表はそれを政治的な意図によるものではないと否定した。\n「それゆえ賢明な為政者はみな、行動や計画そのものに対するのと同じほど、風評にも目を光らせ、心を配るべきである。」\n『随筆集』断章「風評について」",
+    "original": "Therefore let all wise governors have as great a watch and care over fames, as they have of the actions and designs themselves.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News SNS・報道",
+    "source_title": "F1王者アントネッリにSNSで誹謗中傷 メルセデス代表が政治的意図を否定 - F1-Gate.com",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYWTU2NUNMYzRVRVMyRHMza3lsYWkxdmlDTUd5Nm9idlp0RktVSVJkdjFITnNLa01zM2RrOXNYNmtjbTBUdVVvQTMzb0FBa3BHOVdicktmYjkxbXhrb1FKQ2p3RQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E59b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T18:37:02.324342+00:00",
+    "publish_at": "2026-12-21T17:17:00+00:00",
+    "timestamp": "2026-12-21T17:17:00+00:00"
+  },
+  {
+    "id": "eb7061ac52c8",
+    "text": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TdjJZQXV1ZkVaMnNoM1Y3eUVnQ3NtbDd3Q2l5Qng1eUxNa1dobk9GQnBmZzZscWRzY29B?oc=5\n仙台の専門学校で『外国人100人乱闘』という投稿がSNSで炎上し、学校側はお詫びをしたという。\n「隠し立ては、弱々しい策略、あるいは知恵にすぎない。いつ真実を語るべきかを知り、それを実行するには、強い知恵と強い心がいるからである。」\n『随筆集』第6篇「偽装と隠し立てについて」",
+    "original": "Dissimulation is but a faint kind of policy, or wisdom; for it asketh a strong wit, and a strong heart, to know when to tell truth, and to do it.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 13,
+    "source": "Google News SNS・報道",
+    "source_title": "仙台の専門学校で「外国人100人乱闘」 SNS炎上でお詫び 投稿者「隠蔽体質」と批判 | Tweeter BreakingＮews－ツイッ速！ - Howl.link",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TdjJZQXV1ZkVaMnNoM1Y3eUVnQ3NtbDd3Q2l5Qng1eUxNa1dobk9GQnBmZzZscWRzY29B?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama",
+      "studium"
+    ],
+    "quote_id": "E6",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T18:30:04.734609+00:00",
+    "publish_at": "2026-12-21T14:17:00+00:00",
+    "timestamp": "2026-12-21T14:17:00+00:00"
+  },
+  {
     "id": "09c229475091",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oVnZGSmFFbXVGUFFBV2tyQ3dqOFI2Rnc5SkRJZmloQW8zQ0E4aFJ5bWJqcW1lNTlleTQyaTFVb3F0d2FQX1hfa0cybG81RE5tZllnUnVORHU0NFZhVzVr?oc=5\nライブドアニュースは「SNS教育講演家の櫻井健太氏が解説！炎上相手の自宅に押しかける正義感が招く取り返しのつかない代償」と報じた。\n「セネカはよく言った。怒りは崩れ落ちる建物のようなもので、落ちかかった相手の上で自らも砕ける、と。」\n『随筆集』第57篇「怒りについて」",
     "original": "Seneca saith well, That anger is like ruin, which breaks itself upon that it falls.",
@@ -752,47 +794,5 @@
     "generated_at": "2026-12-16T18:35:34.552067+00:00",
     "publish_at": "2026-12-17T02:17:00+00:00",
     "timestamp": "2026-12-17T02:17:00+00:00"
-  },
-  {
-    "id": "87a2dc05d260",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GbldzTkg1cl9zb082NzZ2U1paSjJVM3RnYW9tZ2RtamZtV2NldVdYMU9YLW1pMkd3LUZuOWVxVFZWQk45b3ZpcmlBYlF4emRyenV2UHdpeFFqYkF3UFFfcXhpdDRiS09Va3JZWS1CVmU4VFhVazVXbGtGbHlUbEU?oc=5\n炎上の人気キャバ嬢となった芦田愛菜が『被害者面するな』と再批判されたという。\n「順境は悪徳をいちばんよく露わにし、逆境は美徳をいちばんよく露わにする。」\n『随筆集』第5篇「逆境について」",
-    "original": "Prosperity doth best discover vice, but adversity doth best discover virtue.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 11,
-    "source": "Google News SNS・報道",
-    "source_title": "「被害者面するな」と再批判、芦田愛菜の“なりきり投稿”で炎上の人気キャバ嬢、火に油を注いだ“騒動後のひと言” - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GbldzTkg1cl9zb082NzZ2U1paSjJVM3RnYW9tZ2RtamZtV2NldVdYMU9YLW1pMkd3LUZuOWVxVFZWQk45b3ZpcmlBYlF4emRyenV2UHdpeFFqYkF3UFFfcXhpdDRiS09Va3JZWS1CVmU4VFhVazVXbGtGbHlUbEU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E5",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T18:18:57.998888+00:00",
-    "publish_at": "2026-12-16T23:17:00+00:00",
-    "timestamp": "2026-12-16T23:17:00+00:00"
-  },
-  {
-    "id": "d2d535abca9f",
-    "text": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk1Lbkh2MHpDUXh2WnhuUGtDem42dlpPMkQ1cXgzMzhNTlk5N3lsc1loajJPSUVjR0VwVDN4OWVGVEVqUFpuNXB3VEE3d3BjR3VMRHlGQnJEb25BdVJCXzBic0VnUG9WQ3JWbkN4aG5LMHdMQVhVejl3RS1wUEwtTllKSUQ0QUhsUGVQdGFRZ1I?oc=5\nノーベル賞受賞者のベイカー氏が謝罪し、論文からAIが乱数を発見したことが明らかになった。\n「自然誌の中の多くの実験は、誤って信じられ受け入れられることがありうるが、それらは、原因と公理が見出されると、まもなく容易に消し去られ、退けられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム118",
-    "original": "… multa in historia naturali experimenta falso credi et recipi posse, quae paulo post a causis et axiomatibus inventis facile expunguntur et rejiciuntur.",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 14,
-    "source": "Google News 研究不正・論文",
-    "source_title": "ノーベル賞のベイカー氏が謝罪、論文からAIが乱数を発見 - Pasquale Pillitteri",
-    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk1Lbkh2MHpDUXh2WnhuUGtDem42dlpPMkQ1cXgzMzhNTlk5N3lsc1loajJPSUVjR0VwVDN4OWVGVEVqUFpuNXB3VEE3d3BjR3VMRHlGQnJEb25BdVJCXzBic0VnUG9WQ3JWbkN4aG5LMHdMQVhVejl3RS1wUEwtTllKSUQ0QUhsUGVQdGFRZ1I?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "studium",
-      "novitas"
-    ],
-    "quote_id": "NO1.118",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T18:07:26.911299+00:00",
-    "publish_at": "2026-12-16T20:17:00+00:00",
-    "timestamp": "2026-12-16T20:17:00+00:00"
   }
 ]
