@@ -1,5 +1,57 @@
 [
   {
+    "id": "bf84d3df780c",
+    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XaDd2eEh4andBMldJT2tETENLRXpLdjhkS2FJOWFMaS1DWUVVNTFXdmFpZjB0bXdnZzQwemFwV3oyQVhxQVBoVVFjU2JZNU5yNVE?oc=5\n岡山市が企業向けに開いたセミナーでは、カスハラの具体策アドバイスを行ったという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
+    "theme": "profit",
+    "score": 0,
+    "source": "Google News 検索 職場",
+    "source_title": "カスハラの具体策アドバイス 岡山市、企業向けにセミナー - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XaDd2eEh4andBMldJT2tETENLRXpLdjhkS2FJOWFMaS1DWUVVNTFXdmFpZjB0bXdnZzQwemFwV3oyQVhxQVBoVVFjU2JZNU5yNVE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "profit"
+    ],
+    "quote_id": "III.8a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T13:34:00.633078+00:00",
+    "publish_at": "2026-12-21T13:17:00+00:00",
+    "timestamp": "2026-12-21T13:17:00+00:00"
+  },
+  {
+    "id": "c61bfcb000a0",
+    "text": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE9wSU9JbjNKRm8tTlJlQkw0Q3Z2S3RoTFpXd2Z6U0tPTDg3Y2N1WWZNR3lZa1dVc3pl?oc=5\n杉良太郎はハンセン病問題の全国慰問を達成した上で、それを『国としての恥です』と語っているという。\n「人はみな、自分の習慣にないものを野蛮と呼ぶ。」\n『エセー I.31「人食い人種について」』",
+    "theme": "autrui",
+    "score": 4,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "《ハンセン病問題を風化させない》全国慰問を達成した杉良太郎「国としての恥です」差別や偏見のない社会へ思い吐露 (1/3) - 女性セブンプラス",
+    "source_url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE9wSU9JbjNKRm8tTlJlQkw0Q3Z2S3RoTFpXd2Z6U0tPTDg3Y2N1WWZNR3lZa1dVc3pl?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "autrui"
+    ],
+    "quote_id": "I.31a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T13:27:32.780641+00:00",
+    "publish_at": "2026-12-21T10:17:00+00:00",
+    "timestamp": "2026-12-21T10:17:00+00:00"
+  },
+  {
+    "id": "80a01d53258d",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWUzBVQWtsUVVBREN3SnJjSW82Z1pxQk02c2RIQ0RGemRsYXVOcUl1WTlyZlNVYzVXQjVmWXpPU1RjU3dYakt0ZVF6Z0RScGxlcmJHMUVXQkhvM2x1Ry1IVWJGRUtCSFJBR2tBUFNPcGlKbm9OaVlDRkE0bmFUM2s?oc=5\nハンター不足と高齢化が進む中で、実弾での練習をする射撃場が兵庫県にできたという。\n「あなたの生のたえまない営みは、死を築くことにほかならない。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "inconstance",
+    "score": 4,
+    "source": "Google News 国内",
+    "source_title": "ハンター不足＆高齢化 猟に出ない『ペーパーハンター』も多数…実弾での練習で腕磨くための射撃場が兵庫県に - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWUzBVQWtsUVVBREN3SnJjSW82Z1pxQk02c2RIQ0RGemRsYXVOcUl1WTlyZlNVYzVXQjVmWXpPU1RjU3dYakt0ZVF6Z0RScGxlcmJHMUVXQkhvM2x1Ry1IVWJGRUtCSFJBR2tBUFNPcGlKbm9OaVlDRkE0bmFUM2s?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "I.20c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T13:26:00.976714+00:00",
+    "publish_at": "2026-12-21T07:17:00+00:00",
+    "timestamp": "2026-12-21T07:17:00+00:00"
+  },
+  {
     "id": "8cd4e2564b31",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xNVJTZWVsYW42eUEyNF9qMlpCMEs5MGZtek94UnBNUnp5NXRTOWNLcWRGVHVBVGNfZ2pxTi10Z20zVy1QbVdKVlE4OHdLdWtUZW1IYjN1ZFhXS04weVhPTkc4ejJVSzFDMXVGRC1xQ3A1MnJpNWdSamxDZm9JMzg?oc=5\n大学教授が『前回もやっていたのでは』と言われたことで再び逮捕されたという。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
     "theme": "lois",
@@ -652,61 +704,5 @@
     "generated_at": "2026-12-16T06:42:48.342912+00:00",
     "publish_at": "2026-12-16T22:17:00+00:00",
     "timestamp": "2026-12-16T22:17:00+00:00"
-  },
-  {
-    "id": "5b667937a338",
-    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13WVRDQTJJeTNzQi1DTm5OZDNEQllBZU5Fb3J1aUFaZVNzUm5tZ00wNW5ZVW0zREEyLUxKYWItSERYdHVJZDc5b2M0RWJXelU0b2fSAWRBVV95cUxPWTBNWGh1ak9veU45cWRIbVViNXRmX1BTTXFqQ0FwSzcxZlY3NFVhY04xbnlVVnRjUGVsbzhCQjJTaUVzV2xoSnVDQ1hJS1d0SFEtWGZvbndCdzJCYklqNS1IeHFP?oc=5\n大勢の前で『お前なんかいらん』と言った北名古屋市前教育長について、調査報告書がまとまったという。\n「役はきちんと演じねばならぬ。だが借り物の人物の役としてだ。仮面や外見を真の本質としてはならず、借り物を自分のものとしてはならぬ。」\n『エセー III.10「自分の意志を節約することについて」』",
-    "theme": "savoir",
-    "score": 5,
-    "source": "Google News 検索 職場",
-    "source_title": "大勢の前で「お前なんかいらん」、「資料壁に投げつけた」…北名古屋市前教育長パワハラ問題調査報告書 - 名古屋テレビ",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13WVRDQTJJeTNzQi1DTm5OZDNEQllBZU5Fb3J1aUFaZVNzUm5tZ00wNW5ZVW0zREEyLUxKYWItSERYdHVJZDc5b2M0RWJXelU0b2fSAWRBVV95cUxPWTBNWGh1ak9veU45cWRIbVViNXRmX1BTTXFqQ0FwSzcxZlY3NFVhY04xbnlVVnRjUGVsbzhCQjJTaUVzV2xoSnVDQ1hJS1d0SFEtWGZvbndCdzJCYklqNS1IeHFP?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "III.10b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T06:40:32.278988+00:00",
-    "publish_at": "2026-12-16T19:17:00+00:00",
-    "timestamp": "2026-12-16T19:17:00+00:00"
-  },
-  {
-    "id": "69d18c392a3e",
-    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56QVBwTzFrT1BRbWkyX0Q3eURkeGlTaGowbWZVMHNycWhTMHFsMDZNVTR1T1RCclprWm5RaFNQY2F2SVRQZXdlTlNkZkxfZw?oc=5\n無罪を勝ち取った女性が、往復6時間かけても面会はわずか30分しかできないという。\n「受け容れられてきた法を改めることに、それがどんな法であれ、揺り動かす害を上回るほどの明白な益があるかは、大いに疑わしい。」\n『エセー I.23「慣習について」』",
-    "theme": "lois",
-    "score": 6,
-    "source": "Google News 検索 裁き",
-    "source_title": "往復６時間かけて、面会はわずか３０分…無罪を勝ち取った女性が刑務所に通う理由 「再審制度の法改正は、誰のためですか？」給料の大半を注ぐ先は - 静岡新聞DIGITAL",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56QVBwTzFrT1BRbWkyX0Q3eURkeGlTaGowbWZVMHNycWhTMHFsMDZNVTR1T1RCclprWm5RaFNQY2F2SVRQZXdlTlNkZkxfZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "profit",
-      "nouveaute"
-    ],
-    "quote_id": "I.23c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T06:38:53.713448+00:00",
-    "publish_at": "2026-12-16T16:17:00+00:00",
-    "timestamp": "2026-12-16T16:17:00+00:00"
-  },
-  {
-    "id": "aad6b69706d2",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1acThXcjVld0U5blB3UmlOSDdZZ2xEUlM2S3otWGZZR3ZLdnNBelF0eEZkbW5sQ1lzT3VqNjJOWjFmNmxqdk5ncVRjbmRDNDVTUTQwRzJnZXdZdWNpWTJR?oc=5\n徳島県教育委員会は、学校へのカスハラに対して対応するマニュアルを策定するという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
-    "theme": "savoir",
-    "score": 8,
-    "source": "Google News 検索 職場",
-    "source_title": "学校へのカスハラ対応マニュアル策定 徳島県教育委員会 - NHKニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1acThXcjVld0U5blB3UmlOSDdZZ2xEUlM2S3otWGZZR3ZLdnNBelF0eEZkbW5sQ1lzT3VqNjJOWjFmNmxqdk5ncVRjbmRDNDVTUTQwRzJnZXdZdWNpWTJR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "III.8a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T06:36:36.505228+00:00",
-    "publish_at": "2026-12-16T13:17:00+00:00",
-    "timestamp": "2026-12-16T13:17:00+00:00"
   }
 ]
