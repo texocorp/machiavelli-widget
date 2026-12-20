@@ -1,5 +1,46 @@
 [
   {
+    "id": "09c229475091",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oVnZGSmFFbXVGUFFBV2tyQ3dqOFI2Rnc5SkRJZmloQW8zQ0E4aFJ5bWJqcW1lNTlleTQyaTFVb3F0d2FQX1hfa0cybG81RE5tZllnUnVORHU0NFZhVzVr?oc=5\nライブドアニュースは「SNS教育講演家の櫻井健太氏が解説！炎上相手の自宅に押しかける正義感が招く取り返しのつかない代償」と報じた。\n「セネカはよく言った。怒りは崩れ落ちる建物のようなもので、落ちかかった相手の上で自らも砕ける、と。」\n『随筆集』第57篇「怒りについて」",
+    "original": "Seneca saith well, That anger is like ruin, which breaks itself upon that it falls.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News SNS・報道",
+    "source_title": "SNS教育講演家の櫻井健太氏が解説！炎上相手の自宅に押しかける正義感が招く取り返しのつかない代償 - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oVnZGSmFFbXVGUFFBV2tyQ3dqOFI2Rnc5SkRJZmloQW8zQ0E4aFJ5bWJqcW1lNTlleTQyaTFVb3F0d2FQX1hfa0cybG81RE5tZllnUnVORHU0NFZhVzVr?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "studium"
+    ],
+    "quote_id": "E57a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T13:43:29.497485+00:00",
+    "publish_at": "2026-12-21T11:17:00+00:00",
+    "timestamp": "2026-12-21T11:17:00+00:00"
+  },
+  {
+    "id": "0a3c4fe11c04",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wTkk3bjc3ZHp5aG4xNVdhWnM1alg1S0xycUtfMlRXVFJ6Y2MwYVBLcGQtMHBXWm0ycjA2QXh3VkZGUTlLaXZ5cUY3YTNUcHc?oc=5\nTRILLは「『全員キショい』人気芸人、バラエティでの行動が炎上するSNSを批判『批判投稿してる人は小キショい』」と報じた。\n「自分の内に徳を持たない者は、常に他人の徳を妬む。」\n『随筆集』第9篇「嫉妬について」",
+    "original": "A man that hath no virtue in himself, ever envieth virtue in others.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 13,
+    "source": "Google News SNS・報道",
+    "source_title": "「全員キショい」人気芸人、バラエティでの行動が炎上するSNSを批判「批判投稿してる人は小キショい」 - TRILL",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wTkk3bjc3ZHp5aG4xNVdhWnM1alg1S0xycUtfMlRXVFJ6Y2MwYVBLcGQtMHBXWm0ycjA2QXh3VkZGUTlLaXZ5cUY3YTNUcHc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E9c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T13:26:15.505321+00:00",
+    "publish_at": "2026-12-21T08:17:00+00:00",
+    "timestamp": "2026-12-21T08:17:00+00:00"
+  },
+  {
     "id": "ab8d9197a4f0",
     "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44UUw3WGM5cUgxZXJ3V0RKZkxQVGFaSW9PN25nZEJocDFua1ZXY2Rkbk4xWnVlOXJPVElSVVBTa1BNdEdmOUM3NE9yUktWb2JkQW9DOEYxY21VSTQ1M3pQVm5TdVdORy1ROVNwNkF3?oc=5\n国民民主党と自由党は合流を否定し、こんなことを書くのもバカバカしいのですがと述べたという。\n「人間の知性はとめどなく膨らみ、立ち止まることも落ち着くこともできず、さらに先を求める。だが、それは空しい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム48",
     "original": "Gliscit intellectus humanus, neque consistere aut acquiescere potis est, sed ulterius petit; at frustra.",
@@ -753,47 +794,5 @@
     "generated_at": "2026-12-16T18:07:26.911299+00:00",
     "publish_at": "2026-12-16T20:17:00+00:00",
     "timestamp": "2026-12-16T20:17:00+00:00"
-  },
-  {
-    "id": "b625c8961cf4",
-    "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WT0dfb0RFRFQyWEloaEs4ZDVBNVk1Q1dZd3ZVU3FSNHdpOVpoeFZCRmRMbkZ4RE5HcV9iU3FVajB5UzVHR096bnVR?oc=5\nディープフェイクAIメーカーの上位10社が2026年に発表された。\n「まことに、肉体に香具師がいるように、政体にも香具師がいる。大きな治療を請け負い、二、三度の試みではおそらく運がよかったが、学問の根拠を欠くために長続きしない者たちである。」\n『随筆集』第12篇「大胆について」",
-    "original": "Surely, as there are mountebanks for the natural body, so are there mountebanks for the politic body; men that undertake great cures, and perhaps have been lucky, in two or three experiments, but want the grounds of science, and therefore cannot hold out.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "ディープフェイクAIメーカー上位10社2026 - pando.life",
-    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WT0dfb0RFRFQyWEloaEs4ZDVBNVk1Q1dZd3ZVU3FSNHdpOVpoeFZCRmRMbkZ4RE5HcV9iU3FVajB5UzVHR096bnVR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "E12b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T18:00:48.030892+00:00",
-    "publish_at": "2026-12-16T18:00:48.030892+00:00",
-    "timestamp": "2026-12-16T18:00:48.030892+00:00"
-  },
-  {
-    "id": "0a302869c88c",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubkhGSDdKZzVoR21sOWRybWQ3eVVPYlQ3OWNXM3ZZUmlESjZqMHBHZEI3WUk5dlYwRi1rVWNDVWpSdmJUT1BMUGcydF90Y2ZaQUdSUTU1emlXdw?oc=5\n総務省が偽情報対策の指針を公表し、選挙に関するSNSの収益化を停止する内容を含めた。\n「一つの不正な判決は、多くの悪い実例よりも大きな害をなす。悪い実例は流れを汚すだけだが、不正な判決は泉そのものを汚すからである。」\n『随筆集』第56篇「裁判について」",
-    "original": "One foul sentence doth more hurt, than many foul examples. For these do but corrupt the stream, the other corrupteth the fountain.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "偽情報対策の指針公表 選挙ＳＮＳ 「収益化」停止も 総務省 - 北海道新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubkhGSDdKZzVoR21sOWRybWQ3eVVPYlQ3OWNXM3ZZUmlESjZqMHBHZEI3WUk5dlYwRi1rVWNDVWpSdmJUT1BMUGcydF90Y2ZaQUdSUTU1emlXdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "E56b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T08:16:55.665612+00:00",
-    "publish_at": "2026-12-16T11:17:00+00:00",
-    "timestamp": "2026-12-16T11:17:00+00:00"
   }
 ]
