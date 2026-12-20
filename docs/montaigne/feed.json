@@ -1,5 +1,59 @@
 [
   {
+    "id": "51936b1cea3a",
+    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaGhGUXc5Z1RjcmRFaW1VMHlhUW00R2RMMUk5NWhjUGduR1V6OUpFQjBRVV96RnRrci1KNUtJS1VNcDlqZkpqMzFoekwzQ2RUd1lVNVdhYVJ0b09QV2xNeUJYWlhYaEhWRkZyczhyMmJOZXJCYUpjQXloU1JpTmc0Q01BeUNOdw?oc=5\n特別相談窓口を岡山労働局が開設し、ハラスメント撲滅に努めるという。\n「役はきちんと演じねばならぬ。だが借り物の人物の役としてだ。仮面や外見を真の本質としてはならず、借り物を自分のものとしてはならぬ。」\n『エセー III.10「自分の意志を節約することについて」』",
+    "theme": "cruaute",
+    "score": 1,
+    "source": "Google News 検索 職場",
+    "source_title": "ハラスメント撲滅へ 強化月間（１２月）に合わせ特別相談窓口 岡山労働局が開設 ２５年度パワハラ、セクハラ過去最多 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaGhGUXc5Z1RjcmRFaW1VMHlhUW00R2RMMUk5NWhjUGduR1V6OUpFQjBRVV96RnRrci1KNUtJS1VNcDlqZkpqMzFoekwzQ2RUd1lVNVdhYVJ0b09QV2xNeUJYWlhYaEhWRkZyczhyMmJOZXJCYUpjQXloU1JpTmc0Q01BeUNOdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute"
+    ],
+    "quote_id": "III.10b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T22:33:14.359503+00:00",
+    "publish_at": "2026-12-21T22:17:00+00:00",
+    "timestamp": "2026-12-21T22:17:00+00:00"
+  },
+  {
+    "id": "3f29798a4bc8",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5adXlIMTFfVEoyb0U1cFBLcWJQUzNSVktUbWo3Q1EtMVJ5Zlo2TnBxLUhhRTBNZkkyMThCQmx6aGRVd1M4bFpEaWhBcFhGcmtmRlVrbGpVdENyLTQ0S1JEOUhIMXlLbjNRbE51YmM3ZC1IVXJld1otb29zTTJFb0E?oc=5\n余命1年の数学者が『最高の死』を探求し、『青柳教授の最高の死亡』が『月マガ』1号で連載開始という。\n「だが私の考えでは、死はたしかに生の終わりではあっても、生の目的ではない。生の果て、その末端ではあっても、目指すところではない。」\n『エセー III.12「人相について」』",
+    "theme": "mort",
+    "score": 2,
+    "source": "Google News 科学",
+    "source_title": "余命1年の数学者が「最高の死」を探求 『青柳教授の最高の死亡』が「月マガ」1号で連載開始（リアルサウンド） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5adXlIMTFfVEoyb0U1cFBLcWJQUzNSVktUbWo3Q1EtMVJ5Zlo2TnBxLUhhRTBNZkkyMThCQmx6aGRVd1M4bFpEaWhBcFhGcmtmRlVrbGpVdENyLTQ0S1JEOUhIMXlLbjNRbE51YmM3ZC1IVXJld1otb29zTTJFb0E?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort"
+    ],
+    "quote_id": "III.12c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T22:31:20.596242+00:00",
+    "publish_at": "2026-12-21T19:17:00+00:00",
+    "timestamp": "2026-12-21T19:17:00+00:00"
+  },
+  {
+    "id": "58cb1dffc98b",
+    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IOXV1Y3NIWkcwc01DdDJQNUtZdkxhdmR5aHp0eTVKTkk3UEJmSUkySXE4cXBucmNWX1JiT285QkdzOHQ1NFFhNkNQOTViY2xNd2t2SWN2WXM?oc=5\n滋賀県大津市で多様性を認め合う教育を考えるシンポジウムが開かれ、排外的な反感が蔓延する今、目指す将来を探るという。\n「かくも多様な気質、宗派、判断、意見、法、慣習が、我々に自分たちのそれを健全に判断することを教え、我々の判断に、その不完全さと生まれつきの弱さを認めることを教える。」\n『エセー I.26「子供の教育について」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "滋賀県大津市で多様性認め合う教育考えるシンポ「排外的な反感が蔓延」する今、目指す将来は - 京都新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IOXV1Y3NIWkcwc01DdDJQNUtZdkxhdmR5aHp0eTVKTkk3UEJmSUkySXE4cXBucmNWX1JiT285QkdzOHQ1NFFhNkNQOTViY2xNd2t2SWN2WXM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "I.26d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T22:29:09.425135+00:00",
+    "publish_at": "2026-12-21T16:17:00+00:00",
+    "timestamp": "2026-12-21T16:17:00+00:00"
+  },
+  {
     "id": "bf84d3df780c",
     "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XaDd2eEh4andBMldJT2tETENLRXpLdjhkS2FJOWFMaS1DWUVVNTFXdmFpZjB0bXdnZzQwemFwV3oyQVhxQVBoVVFjU2JZNU5yNVE?oc=5\n岡山市が企業向けに開いたセミナーでは、カスハラの具体策アドバイスを行ったという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
     "theme": "profit",
@@ -648,61 +702,5 @@
     "generated_at": "2026-12-16T18:04:25.506928+00:00",
     "publish_at": "2026-12-17T07:17:00+00:00",
     "timestamp": "2026-12-17T07:17:00+00:00"
-  },
-  {
-    "id": "500c16f70db7",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DRElEcFowaHliV1ZyenZHaHZvZTdpbmh4ZTNZWlJOdUhlMHdlSUxHUTFCbDRHN1VDTGN5ajZpT1B0c3Q3b0dEWllWdWhUeTNCdTNJ?oc=5\nポジティブな終活で、最期見つめ今を大事にする中で、入棺を体験したという。\n「死に方を知らなくとも、気にすることはない。その時になれば、自然がすっかり十分に教えてくれる。」\n『エセー III.12「人相について」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "ポジティブ終活いかが 最期見つめ今を大事に 入棺を体験 遺影、自分らしく - 東京新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DRElEcFowaHliV1ZyenZHaHZvZTdpbmh4ZTNZWlJOdUhlMHdlSUxHUTFCbDRHN1VDTGN5ajZpT1B0c3Q3b0dEWllWdWhUeTNCdTNJ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort"
-    ],
-    "quote_id": "III.12b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T06:53:43.586937+00:00",
-    "publish_at": "2026-12-17T04:17:00+00:00",
-    "timestamp": "2026-12-17T04:17:00+00:00"
-  },
-  {
-    "id": "4d9b24829fae",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZWNLVW5jbm9meEFLU3lRcXZNS2tWVGNsXy1VWDhka3FQYkpMc2RubjVrQXhURzMxMHgwQlJzWXpEckFYUE9lNXhGRDQ2YnRUUUlJSUxMd0ViNkNHeFp0QlBEYXBIY1FuSlF5YzA0aFNxSmlvLUd1aTgwdGVQZTg?oc=5\n78年ぶりに改正された再審の法律でも、検察による抗告は原則禁止されるが、えん罪被害者の闘いにとっての『壁』は残ったという。\n「罪そのものより罪深い有罪判決を、私はいくつ見てきたことか。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "78年ぶりに改正された「再審」に関する法律 検察による「抗告」の原則禁止も再審請求に残る「壁」 えん罪被害者の闘いはこれからも続く（FBC 福井放送） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZWNLVW5jbm9meEFLU3lRcXZNS2tWVGNsXy1VWDhka3FQYkpMc2RubjVrQXhURzMxMHgwQlJzWXpEckFYUE9lNXhGRDQ2YnRUUUlJSUxMd0ViNkNHeFp0QlBEYXBIY1FuSlF5YzA0aFNxSmlvLUd1aTgwdGVQZTg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "nouveaute",
-      "peur"
-    ],
-    "quote_id": "III.13n",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T06:50:52.181277+00:00",
-    "publish_at": "2026-12-17T01:17:00+00:00",
-    "timestamp": "2026-12-17T01:17:00+00:00"
-  },
-  {
-    "id": "854a228855b4",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QOC1CMmp1VFAtSDFGT1lkbDZJdDFBMWIwWkRPR0QycmZmSm50ZjFuUGxjeDU5UTJmSWI3RGJiWWNNXzlBR2J2R0pzckI5TDVIR3VaREVJS092eFctTWJwanJETHpILVFNMXdYYy1yQWhZQjVHc1FLNHZkNDB6ZjA?oc=5\nインフルエンザの感染時でも『お風呂』に入ってもOKか医師が警告する。\n「もっともらしいことでも、絶対確実だと押しつけられると、私はそれが嫌いになる。」\n『エセー III.11「足の不自由な人々について」』",
-    "theme": "medecine",
-    "score": 4,
-    "source": "Google News 健康",
-    "source_title": "インフル感染時、実は「お風呂」に入ってもOK？ 医師が警告する“絶対NGな入り方”とは（オトナンサー） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QOC1CMmp1VFAtSDFGT1lkbDZJdDFBMWIwWkRPR0QycmZmSm50ZjFuUGxjeDU5UTJmSWI3RGJiWWNNXzlBR2J2R0pzckI5TDVIR3VaREVJS092eFctTWJwanJETHpILVFNMXdYYy1yQWhZQjVHc1FLNHZkNDB6ZjA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine"
-    ],
-    "quote_id": "III.11d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T06:42:48.342912+00:00",
-    "publish_at": "2026-12-16T22:17:00+00:00",
-    "timestamp": "2026-12-16T22:17:00+00:00"
   }
 ]
