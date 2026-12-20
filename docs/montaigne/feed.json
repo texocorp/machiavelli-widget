@@ -1,5 +1,43 @@
 [
   {
+    "id": "8cd4e2564b31",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xNVJTZWVsYW42eUEyNF9qMlpCMEs5MGZtek94UnBNUnp5NXRTOWNLcWRGVHVBVGNfZ2pxTi10Z20zVy1QbVdKVlE4OHdLdWtUZW1IYjN1ZFhXS04weVhPTkc4ejJVSzFDMXVGRC1xQ3A1MnJpNWdSamxDZm9JMzg?oc=5\n大学教授が『前回もやっていたのでは』と言われたことで再び逮捕されたという。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
+    "theme": "lois",
+    "score": 6,
+    "source": "Google News 検索 裁き",
+    "source_title": "「前回もやっていたのでは」8年前に痴漢冤罪で無罪となった大学教授が再び逮捕…東大院生が突きつける「推定無罪」をめぐる“謎”――吉田大助が『推定冤罪』（浅野皓生 著）を読む（文春オンライン） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xNVJTZWVsYW42eUEyNF9qMlpCMEs5MGZtek94UnBNUnp5NXRTOWNLcWRGVHVBVGNfZ2pxTi10Z20zVy1QbVdKVlE4OHdLdWtUZW1IYjN1ZFhXS04weVhPTkc4ejJVSzFDMXVGRC1xQ3A1MnJpNWdSamxDZm9JMzg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "savoir"
+    ],
+    "quote_id": "III.11a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T06:35:21.392706+00:00",
+    "publish_at": "2026-12-21T04:17:00+00:00",
+    "timestamp": "2026-12-21T04:17:00+00:00"
+  },
+  {
+    "id": "998c3c0228bc",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pOTBYUjRzRE9jM1BpSE03T3FEdldPNXBCVEYtWVVGcV94UjJMRk40YkJqWkpZcWF2OFl6cGhyQ2ZFMjdmcDg2a0JnVlRwWjh1S0VhdmdBNDBuODVvNWZXd0dBbkhBeDQ?oc=5\nモスクの建設計画に対して藤沢市でヘイト街宣が行われ、市民は抗議して差別禁止条例を求める声を上げた。\n「理性の規則に照らせば、彼らを野蛮と呼ぶこともできよう。だが我々に照らしてではない。我々はあらゆる種類の野蛮において彼らを凌いでいるのだから。」\n『エセー I.31「人食い人種について」』",
+    "theme": "lois",
+    "score": 6,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "モスク建設計画巡り藤沢でヘイト街宣 市民が抗議、差別禁止条例求める声 時代の正体 差別禁止法を求めて - カナロコ",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pOTBYUjRzRE9jM1BpSE03T3FEdldPNXBCVEYtWVVGcV94UjJMRk40YkJqWkpZcWF2OFl6cGhyQ2ZFMjdmcDg2a0JnVlRwWjh1S0VhdmdBNDBuODVvNWZXd0dBbkhBeDQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "autrui"
+    ],
+    "quote_id": "I.31b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T06:26:08.349288+00:00",
+    "publish_at": "2026-12-21T01:17:00+00:00",
+    "timestamp": "2026-12-21T01:17:00+00:00"
+  },
+  {
     "id": "9f1703dbe8c2",
     "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IOU9iLW0ydlJBRkdSRTZySjRGRVpuZjFTZEtFSGlSWFZEQXNZMXpTYjI5elZCYlZPZUlndW85NmdndXZlMEdjWUhaWkYxSElfWGdmZXF1ZXFIUlVHalhfaEFn?oc=5\n秋田県の高校入試で制度変更検討が進み、発表時期を前倒しする考えもあるという。\n「国家を苦しめるものは、新奇な改変をおいてほかにない。変化だけが、不正と専横に形を与えるのだ。」\n『エセー III.9「むなしさについて」』",
     "theme": "savoir",
@@ -670,42 +708,5 @@
     "generated_at": "2026-12-16T06:36:36.505228+00:00",
     "publish_at": "2026-12-16T13:17:00+00:00",
     "timestamp": "2026-12-16T13:17:00+00:00"
-  },
-  {
-    "id": "c2add0e04faf",
-    "text": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5iRUYtNzFiWV9qOEd0UkxMZkdMdGtYQkhWLW56aGtIQVBaUXVKa1EwU1JnYzZmUmVWdEdYY3R4SWJuc3Bt?oc=5\n葬儀への参列でマナー違反とされる家族葬に呼ばれていないケースがあるという。\n「人はみな、自分の習慣にないものを野蛮と呼ぶ。」\n『エセー I.31「人食い人種について」』",
-    "theme": "mort",
-    "score": 2,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "家族葬に呼ばれていないのに参列するのはマナー違反？葬儀のプロが教える5つのNG行為 - ヨムーノ",
-    "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5iRUYtNzFiWV9qOEd0UkxMZkdMdGtYQkhWLW56aGtIQVBaUXVKa1EwU1JnYzZmUmVWdEdYY3R4SWJuc3Bt?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "soi"
-    ],
-    "quote_id": "I.31a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T13:10:54.112730+00:00",
-    "publish_at": "2026-12-16T10:17:00+00:00",
-    "timestamp": "2026-12-16T10:17:00+00:00"
-  },
-  {
-    "id": "af53ab2ec89e",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15Z2F5cy05RnF1dC1odHFRN01QYVJscjllNUNpeTFQQTFsZldkcTNnUzNfZUJOSkZjUndlTllYdmxvUlBmcE0xbTlsRGJ5eng2RElLTUcwYUxSQzJpT0xNbzRR?oc=5\n妻の本音を聞かれた夫は、結婚が世間体のためだったと答えたという。\n「自然から生まれると我々が言う良心の掟は、実は慣習から生まれる。」\n『エセー I.23「慣習について」』",
-    "theme": "soi",
-    "score": 2,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "「やっぱりこの結婚は世間体のためだったの？」本音をぶつけた妻に、夫が返した答えは… - Excite エキサイト",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15Z2F5cy05RnF1dC1odHFRN01QYVJscjllNUNpeTFQQTFsZldkcTNnUzNfZUJOSkZjUndlTllYdmxvUlBmcE0xbTlsRGJ5eng2RElLTUcwYUxSQzJpT0xNbzRR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "I.23b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T13:06:56.579092+00:00",
-    "publish_at": "2026-12-16T07:17:00+00:00",
-    "timestamp": "2026-12-16T07:17:00+00:00"
   }
 ]
