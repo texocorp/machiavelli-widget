@@ -1,5 +1,46 @@
 [
   {
+    "id": "87b5bc190863",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SRkFid1J4bVU1enZJMmlHQzJRLWhIRTVtV3pzTUc4M0N1aERtRzUzb25ScE5qSzV5VXg1RlNaUWUyZWlld1ZyX28yQUkzUFp2NkczVFRhc1VrYU40X0gtSGFQaWJkN2xUY0VFSQ?oc=5\nイランやウクライナで、1機数百ドルのドローンが日常を戦場に変え、報復行動の連鎖が生じている。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "1機数百ドルのドローン、日常を戦場に イランやウクライナで報復連鎖 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SRkFid1J4bVU1enZJMmlHQzJRLWhIRTVtV3pzTUc4M0N1aERtRzUzb25ScE5qSzV5VXg1RlNaUWUyZWlld1ZyX28yQUkzUFp2NkczVFRhc1VrYU40X0gtSGFQaWJkN2xUY0VFSQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia",
+      "armi_proprie"
+    ],
+    "quote_id": "AG13",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T06:32:45.359496+00:00",
+    "publish_at": "2026-12-21T06:17:00+00:00",
+    "timestamp": "2026-12-21T06:17:00+00:00"
+  },
+  {
+    "id": "1dcbc236728a",
+    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GRTg0UXhNQ19aVG5xU2xvbU1CTWZ4OHd6NFVqdjJidHZUNzM3Rnhkb1FIX3N3V2FyNlRnbVdVTTJvV191M0wyWS1IYVRtUVZNaTM2ZDg2OFl3ekpBazlJSFV0TE1YbEs2VGdPTnpSSDFVWnZzaHNCdUd3?oc=5\nアイゼンコット首相は、イスラエル軍のガザ駐留について非常に長期間にわたって続くことを示唆しているという。\n「敵は剣よりも飢えによって打ち負かす方がよい。剣による勝利には、力量よりも運命の働きがはるかに大きいからである。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 11,
+    "source": "Google News 国際(World)",
+    "source_title": "アイゼンコット首相 イスラエル軍のガザ駐留は「非常に長期間にわたって続く」 - テレ朝NEWS",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GRTg0UXhNQ19aVG5xU2xvbU1CTWZ4OHd6NFVqdjJidHZUNzM3Rnhkb1FIX3N3V2FyNlRnbVdVTTJvV191M0wyWS1IYVRtUVZNaTM2ZDg2OFl3ekpBazlJSFV0TE1YbEs2VGdPTnpSSDFVWnZzaHNCdUd3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "AG2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T06:18:49.316091+00:00",
+    "publish_at": "2026-12-21T03:17:00+00:00",
+    "timestamp": "2026-12-21T03:17:00+00:00"
+  },
+  {
     "id": "3e64a7840eac",
     "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TZjNFNlYwbEUwV3NhQTFFdGxvU3FJU3gtdEtOZTFfaldVZ3pkLVlMREpkd0ZJbWNHMWM2UF9vUW4wVW1KNC0tWlI4SFFjUG85VUpva1BwLS1MRVNKX2VHM0pGUFo2ZDMzQWEyS2tKSWhZTW1kZUE?oc=5\nウクライナ軍はロシア南部の最大級であるイルスキー製油所を攻撃し、同所で火災が発生しているという。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -708,47 +749,5 @@
     "generated_at": "2026-12-16T01:58:48.860359+00:00",
     "publish_at": "2026-12-16T15:17:00+00:00",
     "timestamp": "2026-12-16T15:17:00+00:00"
-  },
-  {
-    "id": "1bbedc406b0a",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRzJ3dWRSZEs5ejFYMmtJdGNtaUM5SEdaUC1uS3lQY1hzQ2hiaWZVZnRSaGx5eXVOY3lLb29KS19Wa2dfOUNQS1BvZ0xDNUtHaGMxSnpmOTJfOW5jRlhQT29SdkdSOThqODQ1Ulh5S1hhRG04XzVfQUd2OUpFSXRmLUhjS2dIY2s?oc=5\nイランは米国による海上封鎖を突破するよう軍に命令し、一定距離まで接近した場合は攻撃を行うと安保トップが示唆しているという。\n「賢明な指揮官は、味方の兵には戦わざるを得ぬ必要を課し、敵の兵からはそれを取り除くべきである。」\n『リウィウス論 III.12』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 国際(World)",
-    "source_title": "イラン、米海上封鎖突破へ軍に命令 一定距離接近なら攻撃＝安保トップ - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRzJ3dWRSZEs5ejFYMmtJdGNtaUM5SEdaUC1uS3lQY1hzQ2hiaWZVZnRSaGx5eXVOY3lLb29KS19Wa2dfOUNQS1BvZ0xDNUtHaGMxSnpmOTJfOW5jRlhQT29SdkdSOThqODQ1Ulh5S1hhRG04XzVfQUd2OUpFSXRmLUhjS2dIY2s?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "D3.12",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T01:46:16.429130+00:00",
-    "publish_at": "2026-12-16T12:17:00+00:00",
-    "timestamp": "2026-12-16T12:17:00+00:00"
-  },
-  {
-    "id": "0f7f8078622a",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mcnFRbTZDdVJCOVdRR2l3Uk0tYklfOUs4QmxOeF9ZY2pYVEVSbXoxM0R1bEc4RTRHZDJ0eE1tdnRZamM4UFlITm9nVUdBZEduWmpXTWJ4eWJvUmZaQUNXNkR3?oc=5\nロシアは英エネルギー部門へのサイバー攻撃を実行し、英国は資産凍結などの制裁を発表しているという。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 11,
-    "source": "Google News 国際(World)",
-    "source_title": "英エネルギー部門にサイバー攻撃、ロシアが実行「ほぼ確実」…資産凍結など制裁発表 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mcnFRbTZDdVJCOVdRR2l3Uk0tYklfOUs4QmxOeF9ZY2pYVEVSbXoxM0R1bEc4RTRHZDJ0eE1tdnRZamM4UFlITm9nVUdBZEduWmpXTWJ4eWJvUmZaQUNXNkR3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia",
-      "consiglio",
-      "necessita"
-    ],
-    "quote_id": "AG13",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T01:41:01.087283+00:00",
-    "publish_at": "2026-12-16T09:17:00+00:00",
-    "timestamp": "2026-12-16T09:17:00+00:00"
   }
 ]
