@@ -1,5 +1,45 @@
 [
   {
+    "id": "ee4912be10b4",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRV90UUxFWm9wdUhnbTdMTFZCQlZPT0ljLS1xaUprX2VVeWlLUGpHa2d4UVNyTGJGcmxUYkxxdXBjNzRyeXluMHZjWi1HcTBmRHZjbEJnak5NdWFlWXZ2M1VHWUJaOWR3VWZDci1MUEdpYVVqS1pCSGgyZFhDTUYzMEZnMFRpZkta?oc=5\n北朝鮮は軍事技術をNATOの最前線に持ち込み、金正恩がベラルーシとの条約を批准したという。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 朝鮮半島",
+    "source_title": "北朝鮮の軍事技術がNATO最前線に 金正恩がベラルーシとの条約批准（金賢） - エキスパート - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRV90UUxFWm9wdUhnbTdMTFZCQlZPT0ljLS1xaUprX2VVeWlLUGpHa2d4UVNyTGJGcmxUYkxxdXBjNzRyeXluMHZjWi1HcTBmRHZjbEJnak5NdWFlWXZ2M1VHWUJaOWR3VWZDci1MUEdpYVVqS1pCSGgyZFhDTUYzMEZnMFRpZkta?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "AG6",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T12:48:25.585727+00:00",
+    "publish_at": "2026-12-21T12:17:00+00:00",
+    "timestamp": "2026-12-21T12:17:00+00:00"
+  },
+  {
+    "id": "7d29075541ce",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPSUdTR0czRk5hWmlNcllSRjVlOERMOW51Y2VTWWJ2N1ltXzRFN2hTTm5iLTZteDJzbVVCa3VvclJPaGhqZnFrQ3Y3aVRLaHh1SUpDTmxyVQ?oc=5\n国連憲章を脅かす米国の攻撃に対し、イランのアラグチ外相が記者会見で国際法違反を訴えているという。\n「あらゆる面で善人として振る舞おうとする者は、善人ならざる多くの者の間にあって、滅びるほかない。」\n『君主論 cap.XV』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中東",
+    "source_title": "国連本部で記者会見するイランのアラグチ外相＝9月、米ニューヨーク（共同） - 国連憲章を脅かす米国 イラン攻撃は国際法違反 アッバス・アラグチ外相 - 写真・画像(1/2) - 西日本新聞me",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPSUdTR0czRk5hWmlNcllSRjVlOERMOW51Y2VTWWJ2N1ltXzRFN2hTTm5iLTZteDJzbVVCa3VvclJPaGhqZnFrQ3Y3aVRLaHh1SUpDTmxyVQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "P15b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T12:36:22.313525+00:00",
+    "publish_at": "2026-12-21T09:17:00+00:00",
+    "timestamp": "2026-12-21T09:17:00+00:00"
+  },
+  {
     "id": "87b5bc190863",
     "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SRkFid1J4bVU1enZJMmlHQzJRLWhIRTVtV3pzTUc4M0N1aERtRzUzb25ScE5qSzV5VXg1RlNaUWUyZWlld1ZyX28yQUkzUFp2NkczVFRhc1VrYU40X0gtSGFQaWJkN2xUY0VFSQ?oc=5\nイランやウクライナで、1機数百ドルのドローンが日常を戦場に変え、報復行動の連鎖が生じている。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -707,47 +747,5 @@
     "generated_at": "2026-12-16T02:39:27.309513+00:00",
     "publish_at": "2026-12-16T21:17:00+00:00",
     "timestamp": "2026-12-16T21:17:00+00:00"
-  },
-  {
-    "id": "af1d8762ecb9",
-    "text": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uemprZGE4bXAwdVlxN2RLZ0o2a2JpNFRHUlU4UnZia2FldUdiQzBhNHlUdkE0UEtwcDV4b1E5b3BldWlHME9XajNlTUt4OHQ0ODZfREFDVEJZM2RXZ1ZGUFY5RDdXOHlIS1ZBUEp6ZWNUdVRIclc0TmFQbHNZUdIBgwFBVV95cUxONXF0SHdrUTZGMzVlT2V3UTBHem5ZRDVldkc5dnJrWGcxRzZhT0hJQnhSTURDaUViSk94eW55QmNjc2dQNE9fMVdIOXhidXRqYmdQalNSN09CeXd5ajBCdWJrWklnVlZyV0hSTnA4Z3hOUmxxUkUzRzJsNVZ5R1Y2SGdYYw?oc=5\nフーシ派がサウジアラビアの複数の拠点を攻撃したと主張し、その標的として首都の製油所や高層ビルなどを挙げた。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "フーシ派、サウジの複数拠点攻撃と主張　首都の製油所や高層ビルなど標的 - ｄメニューニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uemprZGE4bXAwdVlxN2RLZ0o2a2JpNFRHUlU4UnZia2FldUdiQzBhNHlUdkE0UEtwcDV4b1E5b3BldWlHME9XajNlTUt4OHQ0ODZfREFDVEJZM2RXZ1ZGUFY5RDdXOHlIS1ZBUEp6ZWNUdVRIclc0TmFQbHNZUdIBgwFBVV95cUxONXF0SHdrUTZGMzVlT2V3UTBHem5ZRDVldkc5dnJrWGcxRzZhT0hJQnhSTURDaUViSk94eW55QmNjc2dQNE9fMVdIOXhidXRqYmdQalNSN09CeXd5ajBCdWJrWklnVlZyV0hSTnA4Z3hOUmxxUkUzRzJsNVZ5R1Y2SGdYYw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione",
-      "economia"
-    ],
-    "quote_id": "AG3",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T02:21:53.527180+00:00",
-    "publish_at": "2026-12-16T18:17:00+00:00",
-    "timestamp": "2026-12-16T18:17:00+00:00"
-  },
-  {
-    "id": "8c2a527a0b24",
-    "text": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNRS1nOG9TcnlrRHdhd1M4MC0ydTNydFBEcTh6Sm9WbGUxVG02cUZRNGJncFEybmZZYUJ0T05CMHBzRzlOZk5TS1B4Qm14QjIwWGlJbDZiUXpqQ0liNDc1NVltd3hIZDZkUERJY21FRUthLUdXTi1kc3VqTW94TkhZbnZMLV9HdDFCMFNvYWxYNkxIMDBZN0hETlVxcThJQWROUnpCSnl0ODlfWEN1UjdrT3dpbThSRmYtcjduajJzUU8tZTZMX09sMkJNa3VIcXdObUp6YlA4NzdXcVp0UWJaV2JuT29IS21qRUd1TEtSaTF5dmtVVEdrZnpQdktfZFFGUFJaUnJKS0pNSnd3S0w2V3ZvSHlCeWxRc0RkTTJLWkpIVDNDTS1GOVlCU2RXcC1qS1lTNmYtQVVoVzZIZ05Ma2ZjY3cxemEwcElkaER3?oc=5\n軍事支援で制裁対象となったロシア船が北朝鮮の羅先港に寄港した。\n「真に強い国家や君主は、友誼を金で買わず、力量と武力の評判によって得る。」\n『リウィウス論 II.30』",
-    "theme": "alleanze_dipendenza",
-    "score": 10,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "軍事支援で制裁対象となったロシア船が北朝鮮の羅先港に寄港 - NK News",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNRS1nOG9TcnlrRHdhd1M4MC0ydTNydFBEcTh6Sm9WbGUxVG02cUZRNGJncFEybmZZYUJ0T05CMHBzRzlOZk5TS1B4Qm14QjIwWGlJbDZiUXpqQ0liNDc1NVltd3hIZDZkUERJY21FRUthLUdXTi1kc3VqTW94TkhZbnZMLV9HdDFCMFNvYWxYNkxIMDBZN0hETlVxcThJQWROUnpCSnl0ODlfWEN1UjdrT3dpbThSRmYtcjduajJzUU8tZTZMX09sMkJNa3VIcXdObUp6YlA4NzdXcVp0UWJaV2JuT29IS21qRUd1TEtSaTF5dmtVVEdrZnpQdktfZFFGUFJaUnJKS0pNSnd3S0w2V3ZvSHlCeWxRc0RkTTJLWkpIVDNDTS1GOVlCU2RXcC1qS1lTNmYtQVVoVzZIZ05Ma2ZjY3cxemEwcElkaER3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "economia",
-      "necessita"
-    ],
-    "quote_id": "D2.30",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T01:58:48.860359+00:00",
-    "publish_at": "2026-12-16T15:17:00+00:00",
-    "timestamp": "2026-12-16T15:17:00+00:00"
   }
 ]
