@@ -1,5 +1,45 @@
 [
   {
+    "id": "3e64a7840eac",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TZjNFNlYwbEUwV3NhQTFFdGxvU3FJU3gtdEtOZTFfaldVZ3pkLVlMREpkd0ZJbWNHMWM2UF9vUW4wVW1KNC0tWlI4SFFjUG85VUpva1BwLS1MRVNKX2VHM0pGUFo2ZDMzQWEyS2tKSWhZTW1kZUE?oc=5\nウクライナ軍はロシア南部の最大級であるイルスキー製油所を攻撃し、同所で火災が発生しているという。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシア南部最大級のイルスキー製油所を攻撃 ウクライナ軍 火災が発生 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TZjNFNlYwbEUwV3NhQTFFdGxvU3FJU3gtdEtOZTFfaldVZ3pkLVlMREpkd0ZJbWNHMWM2UF9vUW4wVW1KNC0tWlI4SFFjUG85VUpva1BwLS1MRVNKX2VHM0pGUFo2ZDMzQWEyS2tKSWhZTW1kZUE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia"
+    ],
+    "quote_id": "AG1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T02:07:08.307782+00:00",
+    "publish_at": "2026-12-21T00:17:00+00:00",
+    "timestamp": "2026-12-21T00:17:00+00:00"
+  },
+  {
+    "id": "bea293fd107a",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBOU1XZ2owMFV0YVBmSGFKcTFfRVlMUzIwVExDbzBIU2lwRnhfTFkxZmdTamZ3cWtoRWZIUTB1Vkx5Q2NienBOSmc0QWwxT2RsRkk2MUc0NFVmcnpORWl0SmtIVEsyLU550gFuQVVfeXFMT01WYVZPdW5wc0h3aUVOejhCS2xCUEdwbndFbm91Mlk5R1JHYlByWUxQYkdqN2xVWVJWQVM5U3ZnZ3lGa2Z2LVNrdmJmYmVSM1g0cmdNT0xqZVlJNHBubjJ3QjFhekNsR1J1NHJuY0E?oc=5\nウクライナ軍はロシア軍用飛行場を攻撃して歴史的教会も炎上させ、年末年始の停戦延長には不透明感が漂っているという。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ウクライナ軍がロシア軍用飛行場を攻撃、歴史的教会も炎上　年末年始の停戦延長に不透明感 - Infoseek",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBOU1XZ2owMFV0YVBmSGFKcTFfRVlMUzIwVExDbzBIU2lwRnhfTFkxZmdTamZ3cWtoRWZIUTB1Vkx5Q2NienBOSmc0QWwxT2RsRkk2MUc0NFVmcnpORWl0SmtIVEsyLU550gFuQVVfeXFMT01WYVZPdW5wc0h3aUVOejhCS2xCUEdwbndFbm91Mlk5R1JHYlByWUxQYkdqN2xVWVJWQVM5U3ZnZ3lGa2Z2LVNrdmJmYmVSM1g0cmdNT0xqZVlJNHBubjJ3QjFhekNsR1J1NHJuY0E?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "AG3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T01:31:44.023563+00:00",
+    "publish_at": "2026-12-20T21:17:00+00:00",
+    "timestamp": "2026-12-20T21:17:00+00:00"
+  },
+  {
     "id": "25276c1ab3e0",
     "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ocnM3cnZFSlZHVDNjYmRJbVZFZTZ5OTJ6alBHV05Fc3o1UWwxOVVaYWFrNmgxRHdWdnlnVUpnT1doRklPVDQ4YnplZ0ZGakhmeG5DVE4xUkE1Qm9GMlNyeE93?oc=5\nトランプ氏は米中首脳会談での台湾問題の議論はごくわずかだったと述べ、考えてみれば驚くべきことだと語ったという。\n「誰もが汝の外見を見るが、汝の実像を知る者はわずかである。」\n『君主論 cap.XVIII』",
     "theme": "inganno_simulazione",
@@ -710,44 +750,5 @@
     "generated_at": "2026-12-16T01:41:01.087283+00:00",
     "publish_at": "2026-12-16T09:17:00+00:00",
     "timestamp": "2026-12-16T09:17:00+00:00"
-  },
-  {
-    "id": "c8c806cf6fd0",
-    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sNFZLRWNkRkQwVkJrS25CTnRNVTdnblhndUczVWJDY0wyd3pCTk42a1dYZ195SnpSUFpTOWVVem1UOEowVHVtOUdTcGFuV2hC?oc=5\n台湾有事への備えは軍事力だけではないとし、元米海軍トップの劉煥彦がウクライナの4つの教訓を語った。\n「災いが国家の内に、あるいは国家に対して大きく育ってしまったなら、正面からぶつかるより、時間を稼いで凌ぐ方が賢明である。」\n『リウィウス論 I.33』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "台湾有事への備えは軍事力だけではない 元米海軍トップが語るウクライナの4つの教訓 | 劉煥彦（リュウ・カンゲン） | ニュース - 風傳媒",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sNFZLRWNkRkQwVkJrS25CTnRNVTdnblhndUczVWJDY0wyd3pCTk42a1dYZ195SnpSUFpTOWVVem1UOEowVHVtOUdTcGFuV2hC?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D1.33",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T01:28:29.750644+00:00",
-    "publish_at": "2026-12-16T06:17:00+00:00",
-    "timestamp": "2026-12-16T06:17:00+00:00"
-  },
-  {
-    "id": "996149aa964b",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlWTBwTDZBTFRGcml2cVoxazJXNVFxNXZQUm8zQ2k2cXNPRDJDOTA2NWg2eTdQN0pPeVAzcVBNbVNFeFBNMV9nX3hCM1p0R2R1S01fZk9lNA?oc=5\nイランの軍事当局が米軍の海上封鎖を打破するよう作戦命令を出し、緊張が高まるおそれが示された。\n「必要とする者にとって戦は正しく、武器のほかに望みなき者にとって武器は神聖である。」\n『君主論 cap.XXVI』",
-    "theme": "guerra",
-    "score": 15,
-    "source": "Google News 検索 中東",
-    "source_title": "イラン「米軍の海上封鎖を打破へ」 軍事当局に作戦命令 緊張高まるおそれ - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlWTBwTDZBTFRGcml2cVoxazJXNVFxNXZQUm8zQ2k2cXNPRDJDOTA2NWg2eTdQN0pPeVAzcVBNbVNFeFBNMV9nX3hCM1p0R2R1S01fZk9lNA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "P26",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T01:15:05.884970+00:00",
-    "publish_at": "2026-12-16T03:17:00+00:00",
-    "timestamp": "2026-12-16T03:17:00+00:00"
   }
 ]
