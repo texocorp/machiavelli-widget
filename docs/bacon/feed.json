@@ -1,5 +1,46 @@
 [
   {
+    "id": "518fa292241c",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnJLU01CWTlSZ1NCc1UzRmk5Z29DWlBFdXJvR25XVGNHdjQ1V3AtYUdCTVhsenhkVXUwdjlFaENqUVV5UFJzeHo3SGZNdFVJV3BvRmVHSzNwU1FEal93cTFSRmQyYmVaOW9iY2ozYnJPSGhxbXpLTUhJR1pmUF95YTJweWVIX0xf?oc=5\n北海道新聞デジタルは「中国共産党宣伝にSNS著名人 アメとムチで世論操作」と報じた。\n「だがアリストテレスの哲学に同意した者の大多数は、先入見と他人の権威とによって、自らをそれに隷属させたのである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム77",
+    "original": "At numerus longe maximus eorum, qui in Aristotelis philosophiam consenserunt, ex praejudicio et authoritate aliorum se illi mancipavit …",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "中国共産党宣伝にSNS著名人 アメとムチで世論操作 - 北海道新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnJLU01CWTlSZ1NCc1UzRmk5Z29DWlBFdXJvR25XVGNHdjQ1V3AtYUdCTVhsenhkVXUwdjlFaENqUVV5UFJzeHo3SGZNdFVJV3BvRmVHSzNwU1FEal93cTFSRmQyYmVaOW9iY2ozYnJPSGhxbXpLTUhJR1pmUF95YTJweWVIX0xf?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "NO1.77",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T01:25:53.920202+00:00",
+    "publish_at": "2026-12-20T23:17:00+00:00",
+    "timestamp": "2026-12-20T23:17:00+00:00"
+  },
+  {
+    "id": "9bf5b3b91d49",
+    "text": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MTU9CcW1TU2ktSzJjX0N3TmFqZmJTanB5Q0pQWG9oNHVuX3dwYUVVenJPc0c5eEZjYm5n?oc=5\nHowl.linkは「兵庫県知事選挙はデマと誹謗中傷だらけ？最大の被害者は斎藤知事！丸尾まき立花孝志の裁判！」と報じた。\n「第二に、もっともらしい推測や曖昧な言い伝えが、しばしば予言へと姿を変える。」\n『随筆集』第35篇「予言について」",
+    "original": "The second is, that probable conjectures, or obscure traditions, many times turn themselves into prophecies …",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "兵庫県知事選挙はデマと誹謗中傷だらけ？最大の被害者は斎藤知事！丸尾まき立花孝志の裁判！ - Howl.link",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MTU9CcW1TU2ktSzJjX0N3TmFqZmJTanB5Q0pQWG9oNHVuX3dwYUVVenJPc0c5eEZjYm5n?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "E35b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-20T01:04:30.546214+00:00",
+    "publish_at": "2026-12-20T20:17:00+00:00",
+    "timestamp": "2026-12-20T20:17:00+00:00"
+  },
+  {
     "id": "f0cc639d01e8",
     "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVHZYbEpoRlZiTDhEdXI1Rm5WOEc1WmYyUk15Vlk3alNJR2tTYW9QLW9odDQyZXllZWhlRnNUbHA3UUh6Nk04bnVmcVJsSmFDYkhRcWF5N09BOGZQb3NwRDVBUlc?oc=5\n政府が陰謀論系配信者を政府広報に起用し若年層へ発信したが、その姿勢に対して批判が相次いでいるという。\n「物事は、一度目か二度目かに揺さぶられる。助言の議論の上で揉まれなければ、運命の波の上で揉まれることになる。」\n『随筆集』第20篇「助言について」",
     "original": "Things will have their first, or second agitation: if they be not tossed upon the arguments of counsel, they will be tossed upon the waves of fortune …",
@@ -754,48 +795,5 @@
     "generated_at": "2026-12-16T07:12:12.708374+00:00",
     "publish_at": "2026-12-16T07:12:12.708374+00:00",
     "timestamp": "2026-12-16T07:12:12.708374+00:00"
-  },
-  {
-    "id": "760c23a8bf07",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpaVJ1NTNLWUMzbGZXZFJWV3RVSnFsTmF5ZUxxejRJR2VuSnE1dDhHT2tuREc2QjZWZ09JUGoxLUNyR05TWFJVdzhRZmx4dFVxQjQzYmw0WQ?oc=5\n総務省が、選挙中に広がりかねないSNS偽情報対策の指針を公表したという。\n「最も危険な不満とは、実際の痛みよりも恐れのほうが大きい不満である。」\n『随筆集』第15篇「騒乱と動揺について」",
-    "original": "… for they are the most dangerous discontentments, where the fear is greater than the feeling.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "選挙中のSNS偽情報対策 総務省が指針公表 - TBS NEWS DIG",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpaVJ1NTNLWUMzbGZXZFJWV3RVSnFsTmF5ZUxxejRJR2VuSnE1dDhHT2tuREc2QjZWZ09JUGoxLUNyR05TWFJVdzhRZmx4dFVxQjQzYmw0WQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "E15c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T14:15:56.614467+00:00",
-    "publish_at": "2026-12-15T23:17:00+00:00",
-    "timestamp": "2026-12-15T23:17:00+00:00"
-  },
-  {
-    "id": "494289c08efe",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVUswcDV5RGpIdG5vRXR0ZEVHclZnS3pPOTZvRkx2ZDZMb0E1X2tsZTJUMzJjUjRJVUxNaVlURDk0MTZPUmVOUnlVUVFiclFXMXVZbGFCNUpNVi1YOEwzZTZrcTkwcC1s?oc=5\n毎日新聞は「トランプ政権,生成AI：AI規制巡り懸念の声噴出 経済成長重視の『トランプ流』に誤算」と報じた。\n「生き物が生まれたばかりのときは不格好であるように、時の産み落とす子であるあらゆる革新もまた、初めは不格好である。」\n『随筆集』第24篇「革新について」",
-    "original": "As the births of living creatures, at first are ill-shapen, so are all innovations, which are the births of time.",
-    "original_lang": "en",
-    "theme": "potentia",
-    "score": 11,
-    "source": "Google News AI・研究政策",
-    "source_title": "トランプ政権,生成AI：AI規制巡り懸念の声噴出 経済成長重視の「トランプ流」に誤算 - 毎日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVUswcDV5RGpIdG5vRXR0ZEVHclZnS3pPOTZvRkx2ZDZMb0E1X2tsZTJUMzJjUjRJVUxNaVlURDk0MTZPUmVOUnlVUVFiclFXMXVZbGFCNUpNVi1YOEwzZTZrcTkwcC1s?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "novitas",
-      "tribus"
-    ],
-    "quote_id": "E24a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-15T13:50:45.066965+00:00",
-    "publish_at": "2026-12-15T20:17:00+00:00",
-    "timestamp": "2026-12-15T20:17:00+00:00"
   }
 ]
