@@ -1,5 +1,81 @@
 [
   {
+    "id": "88d6600498fa",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aOV9BRFhHN2V6Y3pLZy15Z0tVY1VBd3Bha0tnSG5Oa3JMaWVLRUFkZDItdXJsRjhoZFpuSzJEMVV3eGFHejZfRWRQSDdRbnRzc3ljaHcyLVc5Yi1HZUFMblVXdzEwZjZOOXhGR1huZ1d3Qk9GSmlJRU50c0VvUkE?oc=5\n韓国の大学入試で、いじめの全処分歴が反映されるようになり、入学取り消しも可能になった。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "いじめ全処分歴を大学入試に反映 入学取り消しも可能に＝韓国 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aOV9BRFhHN2V6Y3pLZy15Z0tVY1VBd3Bha0tnSG5Oa3JMaWVLRUFkZDItdXJsRjhoZFpuSzJEMVV3eGFHejZfRWRQSDdRbnRzc3ljaHcyLVc5Yi1HZUFMblVXdzEwZjZOOXhGR1huZ1d3Qk9GSmlJRU50c0VvUkE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "savoir"
+    ],
+    "quote_id": "II.11",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T19:29:27.752347+00:00",
+    "publish_at": "2026-12-22T19:17:00+00:00",
+    "timestamp": "2026-12-22T19:17:00+00:00"
+  },
+  {
+    "id": "96bee2544a08",
+    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YTHVucEtwUzF3NTdFX0pHcE50aFZKU3RFa2UyS0N6SzVRdVB6VE9QelpkS3dMNlBmMmpiWFlDYzljUlpEaVktY2FVb1JtT2htdGszZ0U3WlVmLUk?oc=5\n特定非営利活動法人ペット終活サポートネット宮城は、飼い主の暮らしを守るために活動しているという。\n「死をあらかじめ思うことは、自由をあらかじめ思うことである。死ぬことを学んだ者は、隷従することを忘れたのだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "opinion",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "＜ＮＰＯの杜＞特定非営利活動法人ペット終活サポートネット宮城／飼い主の暮らしを守る - 河北新報オンライン",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YTHVucEtwUzF3NTdFX0pHcE50aFZKU3RFa2UyS0N6SzVRdVB6VE9QelpkS3dMNlBmMmpiWFlDYzljUlpEaVktY2FVb1JtT2htdGszZ0U3WlVmLUk?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "opinion",
+      "mort",
+      "autrui"
+    ],
+    "quote_id": "I.20b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T19:16:10.120826+00:00",
+    "publish_at": "2026-12-22T16:17:00+00:00",
+    "timestamp": "2026-12-22T16:17:00+00:00"
+  },
+  {
+    "id": "f5a95387f29b",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVZjdJQTdVYnBjaWhMTk84dUNERHpyOG1NMlhrRE51dk9hTWg4ZkE3OEdPLWtIWjlqNjY3TWVQZG12QlFjUXFqZlJ1d21naFlEa1RNMg?oc=5\n敦賀市の画家奥谷凜子さんの作品展で、孤独な感情が色鮮やかに描かれているという。\n「人間ほど人づきあいを損ない、しかも人づきあいを求めるものはない。前者はその悪徳により、後者はその本性による。」\n『エセー I.39「孤独について」』",
+    "theme": "soi",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "孤独な感情、色鮮やかに 敦賀市在住の画家・奥谷凜子さん作品展「詰めが甘じょっぱい」 - 中日新聞Web",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVZjdJQTdVYnBjaWhMTk84dUNERHpyOG1NMlhrRE51dk9hTWg4ZkE3OEdPLWtIWjlqNjY3TWVQZG12QlFjUXFqZlJ1d21naFlEa1RNMg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "I.39c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T19:10:29.431276+00:00",
+    "publish_at": "2026-12-22T13:17:00+00:00",
+    "timestamp": "2026-12-22T13:17:00+00:00"
+  },
+  {
+    "id": "29bc18974c65",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81WjA1eUNJeXl6azRwSGJBRXIwMjNEX25OWm8yNHRZRl9DNjVaU2hFa3BIZkNQeVNlR2tlVG5aeDR5Tm1BQk5VRUlnS0M3UUF6dTg0ckplZw?oc=5\n検察が取り調べの適正化のためにAIを運用開始すると発表した。\n「人間の理性は、両刃の危険な剣である。」\n『エセー II.17「うぬぼれについて」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "取り調べ適正化にＡＩ 検察、年度内に運用開始｜社会｜全国のニュース - 北國新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81WjA1eUNJeXl6azRwSGJBRXIwMjNEX25OWm8yNHRZRl9DNjVaU2hFa3BIZkNQeVNlR2tlVG5aeDR5Tm1BQk5VRUlnS0M3UUF6dTg0ckplZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "presomption"
+    ],
+    "quote_id": "II.17d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T19:03:29.583714+00:00",
+    "publish_at": "2026-12-22T10:17:00+00:00",
+    "timestamp": "2026-12-22T10:17:00+00:00"
+  },
+  {
     "id": "56cd7566ef74",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iVjkxd3V0a3lPYWd6RU1OV3NkeVFZZDNJVFRJMzd4c3d4ZmpYazE2bmMyLWs0bUliMEFDcndnemE2dFRWTlpXQ0dKSXdOdkVsNnNoSHpnbHpsQUFmNDJXMTU0ZEt3My1vSURIVTBPMHlmSWVqUkd3U295VXhUQ3c?oc=5\nおならをしたとされた柴犬兄妹は、冤罪を着せられたという悲劇の末に兄弟ゲンカへと追い込まれた。\n「罪そのものより罪深い有罪判決を、私はいくつ見てきたことか。」\n『エセー III.13「経験について」』",
     "theme": "lois",
@@ -630,80 +706,5 @@
     "generated_at": "2026-12-17T06:01:01.433709+00:00",
     "publish_at": "2026-12-18T04:17:00+00:00",
     "timestamp": "2026-12-18T04:17:00+00:00"
-  },
-  {
-    "id": "bd5f68fd8066",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zX1RNbzVoOVVUalJzMGRuVXBrSW0xeldpZTlvLUF5S1gtUWVORXZfVlhZRzBhZGJ3WlAwdEViZDByRDNWVm43ellYTFI1YXo0enhhSFdnREF1d2wwX1cxQk5Sb044cEoxUDVSMVYtM2ltSXRuMlZwelZObjlZT0U?oc=5\nアンソロピック創業者は、AIの特異点は今夏すでに始まったと語るが、専門家は異を唱えるという。\n「学問の手前にある、いろはの無知があり、学問の後に来る、博士の無知がある、と言ってもよさそうだ。後者は学問そのものが作り出し、生み出す無知である。」\n『エセー I.54「むなしい精緻さについて」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 科学",
-    "source_title": "アンソロピック創業者「AIの特異点は今夏すでに始まった」…専門家は「まだ遠い」（中央日報日本語版） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zX1RNbzVoOVVUalJzMGRuVXBrSW0xeldpZTlvLUF5S1gtUWVORXZfVlhZRzBhZGJ3WlAwdEViZDByRDNWVm43ellYTFI1YXo0enhhSFdnREF1d2wwX1cxQk5Sb044cEoxUDVSMVYtM2ltSXRuMlZwelZObjlZT0U?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "presomption"
-    ],
-    "quote_id": "I.54",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T05:57:33.217384+00:00",
-    "publish_at": "2026-12-18T01:17:00+00:00",
-    "timestamp": "2026-12-18T01:17:00+00:00"
-  },
-  {
-    "id": "f5575391587c",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLaERkMnBOdFJWT3p5b2d4NmhTVkx1YlpNRmd1Nk5JZ0JHTVZUWmk3NXBONjZmSTZjcXI2c0htdmRJWWwwYXo5MUdRbmtfMEt2SVh6aGxjV3c3X2RNS3pXWFA3cTU0WjBYamVoMA?oc=5\n東京都豊島区は、民泊の99%がルール違反であることを受け、16日から一律で規制強化するという。\n「絶えず変わり続ける我々の行為と、固定されて動かぬ法との間には、ほとんど釣り合いがない。最も望ましい法とは、最も数が少なく、最も簡素で、一般的なものだ。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 5,
-    "source": "Google News 国内",
-    "source_title": "東京都豊島区、民泊の99%がルール違反 16日から一律で規制強化 - 日本経済新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLaERkMnBOdFJWT3p5b2d4NmhTVkx1YlpNRmd1Nk5JZ0JHTVZUWmk3NXBONjZmSTZjcXI2c0htdmRJWWwwYXo5MUdRbmtfMEt2SVh6aGxjV3c3X2RNS3pXWFA3cTU0WjBYamVoMA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "nouveaute"
-    ],
-    "quote_id": "III.13d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T00:20:11.613174+00:00",
-    "publish_at": "2026-12-17T22:17:00+00:00",
-    "timestamp": "2026-12-17T22:17:00+00:00"
-  },
-  {
-    "id": "52d8fb0cf95c",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2c0Vk5OQUpaNVZnZktrQWd0V2lvanoyX3V5bzYzRkROWGd5aVhWY2VzMTZmRnhNRldEWTNKRHIwc21WOGtXbmtfeVhrR2l6eFBCenhwbmRBMHRZcmlaZllqb0lzN3M2NWkzYzhlRDd4RHJHbWQ0Nlk5VnBMa1JjOEtIUzYzbDJINGQ3OTdn?oc=5\n少子化が進む中でのいじめ件数が過去最多となったが、大人が気づけない実態があるという。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
-    "theme": "cruaute",
-    "score": 9,
-    "source": "Google News 検索 教育",
-    "source_title": "「いじめ件数、過去最多の79万件に…」少子化なのになぜ増える？ 大人が気づけない現代のいじめの実態 (with online) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2c0Vk5OQUpaNVZnZktrQWd0V2lvanoyX3V5bzYzRkROWGd5aVhWY2VzMTZmRnhNRldEWTNKRHIwc21WOGtXbmtfeVhrR2l6eFBCenhwbmRBMHRZcmlaZllqb0lzN3M2NWkzYzhlRDd4RHJHbWQ0Nlk5VnBMa1JjOEtIUzYzbDJINGQ3OTdn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "soi"
-    ],
-    "quote_id": "II.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T00:18:43.013453+00:00",
-    "publish_at": "2026-12-17T19:17:00+00:00",
-    "timestamp": "2026-12-17T19:17:00+00:00"
-  },
-  {
-    "id": "4b4a4bbf6245",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mazJMODhaS2NvbVduR2RlLWdiUDdRRU9FaTR6U3l4MmdDeEQ2RmtTSDA1S1VTaXQ2X0s4c1ZZM1E0MkZoU0dac0YwcXl1ZkF2OTZ4aXNFSWpBb1QxQW9MVzZ1TzZIcnR3cmRXN05vbWxCS2JJWkdjcEM4NllvMU0?oc=5\nなだぎ武さんの講演で、つらい過去や思いは変えられると語られ、痛みや挫折も力に変わるという。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
-    "theme": "cruaute",
-    "score": 4,
-    "source": "Google News 検索 教育",
-    "source_title": "つらい過去、思いは変えられる いじめ、ひきこもり経験 なだぎ武さん講演 痛みや挫折が力に（神戸新聞NEXT） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mazJMODhaS2NvbVduR2RlLWdiUDdRRU9FaTR6U3l4MmdDeEQ2RmtTSDA1S1VTaXQ2X0s4c1ZZM1E0MkZoU0dac0YwcXl1ZkF2OTZ4aXNFSWpBb1QxQW9MVzZ1TzZIcnR3cmRXN05vbWxCS2JJWkdjcEM4NllvMU0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute"
-    ],
-    "quote_id": "II.11",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T18:12:29.116225+00:00",
-    "publish_at": "2026-12-17T16:17:00+00:00",
-    "timestamp": "2026-12-17T16:17:00+00:00"
   }
 ]
