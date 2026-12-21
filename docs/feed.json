@@ -1,5 +1,41 @@
 [
   {
+    "id": "adcf84b7162b",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yTnhRT0NPc3YzS19BcmRQUkdmd0NmUFI5Mlp0Sm05cTRYRC1oNzlrLS04U1JScU5TeTZLcnRTeXpNLV90YTREdjVncHF2Qm1nU3Jod09wOE80Z2hIekQ2UUktR3ZWQTQ?oc=5\n防衛省が自衛隊員死亡事件を2か月半発表しなかったことについて、84％の人が問題だと答えた。\n「災いを早くに見抜けず、誰の目にも明らかになるまで育ててしまえば、もはや打つ手はない。」\n『君主論 cap.III』",
+    "theme": "necessita",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "防衛省が自衛隊員死亡事件を2か月半発表しなかったことに、84％の人が「問題だ」と答えました - やさしい朝日新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yTnhRT0NPc3YzS19BcmRQUkdmd0NmUFI5Mlp0Sm05cTRYRC1oNzlrLS04U1JScU5TeTZLcnRTeXpNLV90YTREdjVncHF2Qm1nU3Jod09wOE80Z2hIekQ2UUktR3ZWQTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "P03d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T07:57:03.850804+00:00",
+    "publish_at": "2026-12-22T06:17:00+00:00",
+    "timestamp": "2026-12-22T06:17:00+00:00"
+  },
+  {
+    "id": "6f8b40813cad",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfSEZhV1dPeEtZZTdlcW1wYjB0Z2FpUzJ6VnMwRzUzT3ZFa1dBMk1UUko4eW9sWW5sbzJkeElOOVZrZEFYRnFfSEtDTlhvcjkweFE5R2xtemowYkN1ODd5cThn?oc=5\nウクライナ軍は『クリミア大橋』の攻撃成功を発表し、同橋による輸送が完全に停止していることを強調したという。\n「賢明な指揮官は、味方の兵には戦わざるを得ぬ必要を課し、敵の兵からはそれを取り除くべきである。」\n『リウィウス論 III.12』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "「クリミア大橋」鉄道橋、ウクライナ軍が攻撃成功と発表…輸送が完全に停止していると強調 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfSEZhV1dPeEtZZTdlcW1wYjB0Z2FpUzJ6VnMwRzUzT3ZFa1dBMk1UUko4eW9sWW5sbzJkeElOOVZrZEFYRnFfSEtDTlhvcjkweFE5R2xtemowYkN1ODd5cThn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D3.12",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T07:20:55.687491+00:00",
+    "publish_at": "2026-12-22T03:17:00+00:00",
+    "timestamp": "2026-12-22T03:17:00+00:00"
+  },
+  {
     "id": "91447db450f8",
     "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15NDRSdnZ2SEIwLWp5bTJFd0FpUm9sWjdmMll1SFdpR2phXzhGNVFmeGxrU0M1dWd2SWhlU3lhX1ZYWjYxREdRT1hpWlpmTTNGWFIxcHlxbDlDaU9PbDlpa3dURlpnTzVIUUM0RXFaOUtCM0VNWFVxZzR3?oc=5\nウクライナは一時停戦を前にクリミア橋を攻撃し、その交通を完全に遮断したという。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
     "theme": "guerra",
@@ -711,49 +747,5 @@
     "generated_at": "2026-12-17T02:52:53.977571+00:00",
     "publish_at": "2026-12-17T15:17:00+00:00",
     "timestamp": "2026-12-17T15:17:00+00:00"
-  },
-  {
-    "id": "21e620a4fb5f",
-    "text": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQaXVoczU0NUlMeWRJckU3aXdZV1lUdnRjdzd6VkZ1U0NSY2dISnlSVTVLWVhUbzV1N1JHMHlSVENtU1dzeEoxV0RFcUJjYUhkTmVrVFJXLUtneURaTkNvclBoMk1FLWUyVUdqVGNiWlBqMXlFODhEeXZnVng4eDhvWTN3aXZiSmtrbjJDOFhoeVYyTWZCSHNldmNzQTVWY21NUzBGTVA2YTFGcUgwbHNmVGp4OGphZ01jUXh3RXhJVGg2VjJfWUNzY1RFV1JER0E2MjQ4b2VmNWNzZnRPWHlKdXk5MllyVER2eDJ5cTRfcU9PS3A2TVI0UG0tU2NOV3RoVnM0RmpqMTFTY2ozcmNsX0xqX0QwVDhZdk45M3FZMU1hdkhKa1FPWnJWZVFyblYzbExnbnNaQVlCbHdiRGR0R3hpVllsMkpqSGVNMENDSC1HSWozTUthb19tUENKR2lLQW1kWjVLQWNYM3QxYmdFeEJrSG5heUYxdHpSNHRWMjQ5NWc?oc=5\nイラン軍幹部は、米艦船への攻撃を実施する可能性について警告したという。\n「公に対してであれ私人に対してであれ、加えられた侮辱に報いぬことは、国家にとってかくも危険である。」\n『リウィウス論 II.28』",
-    "theme": "guerra",
-    "score": 11,
-    "source": "Google News 検索 中東",
-    "source_title": "イラン軍幹部、海上封鎖を実施する米艦船への攻撃を警告 - アラブニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQaXVoczU0NUlMeWRJckU3aXdZV1lUdnRjdzd6VkZ1U0NSY2dISnlSVTVLWVhUbzV1N1JHMHlSVENtU1dzeEoxV0RFcUJjYUhkTmVrVFJXLUtneURaTkNvclBoMk1FLWUyVUdqVGNiWlBqMXlFODhEeXZnVng4eDhvWTN3aXZiSmtrbjJDOFhoeVYyTWZCSHNldmNzQTVWY21NUzBGTVA2YTFGcUgwbHNmVGp4OGphZ01jUXh3RXhJVGg2VjJfWUNzY1RFV1JER0E2MjQ4b2VmNWNzZnRPWHlKdXk5MllyVER2eDJ5cTRfcU9PS3A2TVI0UG0tU2NOV3RoVnM0RmpqMTFTY2ozcmNsX0xqX0QwVDhZdk45M3FZMU1hdkhKa1FPWnJWZVFyblYzbExnbnNaQVlCbHdiRGR0R3hpVllsMkpqSGVNMENDSC1HSWozTUthb19tUENKR2lLQW1kWjVLQWNYM3QxYmdFeEJrSG5heUYxdHpSNHRWMjQ5NWc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore"
-    ],
-    "quote_id": "D2.28",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T22:07:41.511028+00:00",
-    "publish_at": "2026-12-17T12:17:00+00:00",
-    "timestamp": "2026-12-17T12:17:00+00:00"
-  },
-  {
-    "id": "87ed62c151d9",
-    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LY1A4eVo2OGFOR2pabTdwU3BWSDFkaG5pcG53NU52RnVURnFxZUVYX3dUNlBnUTVpLXRSU0dKdW5mMHh0c3g1OWJzbkJ6NnlKMEZMT0FvMFhYVVducW9GV1ppNFFEUE1uWGNxdnEyWkt0Ukplb05FTFJn?oc=5\nトランプ氏はキューバに究極の2択を突き付け、高まる攻撃の可能性やG20で感じた諦めの空気があるという。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 国際(World)",
-    "source_title": "トランプ氏がキューバに突き付ける“究極の2択” 高まる攻撃の可能性、G20に感じた「諦め」の空気 - テレ朝NEWS",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LY1A4eVo2OGFOR2pabTdwU3BWSDFkaG5pcG53NU52RnVURnFxZUVYX3dUNlBnUTVpLXRSU0dKdW5mMHh0c3g1OWJzbkJ6NnlKMEZMT0FvMFhYVVducW9GV1ppNFFEUE1uWGNxdnEyWkt0Ukplb05FTFJn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "alleanze_dipendenza",
-      "inganno_simulazione",
-      "imperi_declino",
-      "economia"
-    ],
-    "quote_id": "D3.40",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T21:48:21.391606+00:00",
-    "publish_at": "2026-12-17T09:17:00+00:00",
-    "timestamp": "2026-12-17T09:17:00+00:00"
   }
 ]
