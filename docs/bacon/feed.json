@@ -1,5 +1,46 @@
 [
   {
+    "id": "781b557bbf3c",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlhjWm9ibEE2c1EtNnp3Slpub2owdFZUY2xsX2xzNHo1ZER4QkNXVmlCZ2c5MDNEcjRPbDVYWDdxdkN0ajBLMEItY1Izb2Y0ZnZtR3BiMmd6dDM4d2pnMFNmc2tVdG5oQ1hTVVlxUFJuUmdLMnEtZ0lDQnVFcU9USFlqRS0wVHNySlo1VUdB?oc=5\n藤田ニコルがお宮参りでSNSで炎上し、『おこぼれ』を9万円もらいましたと告白したという。\n「人間の本性には、概して賢者よりも愚者の部分が多い。それゆえ人の心の愚かな部分をとらえる能力こそ、最も強力なのである。」\n『随筆集』第12篇「大胆について」",
+    "original": "There is in human nature generally, more of the fool than of the wise; and therefore those faculties, by which the foolish part of men's minds is taken, are most potent.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "藤田ニコル、お宮参りでSNS炎上 “おこぼれ”を告白「9万円もらいました」 (ENCOUNT) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlhjWm9ibEE2c1EtNnp3Slpub2owdFZUY2xsX2xzNHo1ZER4QkNXVmlCZ2c5MDNEcjRPbDVYWDdxdkN0ajBLMEItY1Izb2Y0ZnZtR3BiMmd6dDM4d2pnMFNmc2tVdG5oQ1hTVVlxUFJuUmdLMnEtZ0lDQnVFcU9USFlqRS0wVHNySlo1VUdB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T09:22:12.332855+00:00",
+    "publish_at": "2026-12-22T08:17:00+00:00",
+    "timestamp": "2026-12-22T08:17:00+00:00"
+  },
+  {
+    "id": "335f2c67db2e",
+    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aZnBoYkRkYnpJMEJWTFpQNkVtR3c2dnhTcjk1WkpCYUk5MEdvVDNmNG54cmJkcVBqR1BxRHYtOEhQMFF2ZFo0OU00eFZPUQ?oc=5\nニラクがSNS運用時のラグを解消し、自動リスク判定AI『AI投稿チェッカー』を開発した。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News SNS・報道",
+    "source_title": "ニラクがAIでリスク判定 SNS運用時のラグも解消 SNS運用の自動リスク判定AI『AI投稿チェッカー』 - グリーンべると",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aZnBoYkRkYnpJMEJWTFpQNkVtR3c2dnhTcjk1WkpCYUk5MEdvVDNmNG54cmJkcVBqR1BxRHYtOEhQMFF2ZFo0OU00eFZPUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "potentia"
+    ],
+    "quote_id": "NO1.129b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T09:06:25.260478+00:00",
+    "publish_at": "2026-12-22T05:17:00+00:00",
+    "timestamp": "2026-12-22T05:17:00+00:00"
+  },
+  {
     "id": "62a39bbffc70",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKcFc4UHFJSkdVdEZRbTFndXBBa1VJMDhaeTRTWTlXRXNKN3JURGl1d2JWMlRIUW1DVjIyX0VCV0JWRVo1eUE3Y2NBTURicFhWaXpwcWR4dXlXbGtQYUdaRXNsbVBqN2F6Znd2R2YwY3E0cjc2MGdRYzZ2MDkzaTQ?oc=5\nGoogle DeepMindの研究者が『AI版チェルノブイリ』に懸念を示し、開発ペースの調整を訴えて退職したという。\n「見せかけの迅速さは、仕事にとってありうる最も危険なものの一つである。」\n『随筆集』第25篇「迅速について」",
     "original": "Affected dispatch is one of the most dangerous things to business that can be.",
@@ -758,45 +799,5 @@
     "generated_at": "2026-12-16T19:35:06.646196+00:00",
     "publish_at": "2026-12-17T17:17:00+00:00",
     "timestamp": "2026-12-17T17:17:00+00:00"
-  },
-  {
-    "id": "8ec583159ab0",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5admwtckhTUGtsN09BYjczS1pqaFVuRnc0RUtRNGJUTnF1VWxERGRfUnZpTE1Ra096X3RTUmRvOWQyWl9HYzl6ZDBUaGJXSjg?oc=5\nSNSでの告発で明らかになった不凍液事件に対し、新宿署副署長が報道拒否を示したという。\n「ある人々はひどく秘密主義で、自分の品物を薄暗い明かりの下でしか見せず、いつも何かを隠し持っているように見せかける。」\n『随筆集』第26篇「賢く見えることについて」",
-    "original": "Some are so close and reserved, as they will not show their wares, but by a dark light; and seem always to keep back somewhat …",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "SNS告発で明らかになった不凍液事件、新宿署副署長が「出さない」と報道拒否 - coki",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5admwtckhTUGtsN09BYjczS1pqaFVuRnc0RUtRNGJUTnF1VWxERGRfUnZpTE1Ra096X3RTUmRvOWQyWl9HYzl6ZDBUaGJXSjg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E26b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T19:28:41.858513+00:00",
-    "publish_at": "2026-12-17T14:17:00+00:00",
-    "timestamp": "2026-12-17T14:17:00+00:00"
-  },
-  {
-    "id": "7e1a899add20",
-    "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ONHcwalRoN05wSzJKOVVsRERKTGN0c0dxYlEtcXpONWFwa1VXaE8yUUYzczUxejNTa3VRR0lDNjd2aTVXRUtlWDFqeVlxOFJiZG5fay1SVzh2RTlTTV9vLTVEc19lUE5XaXc?oc=5\n山口県議会は、誹謗中傷対策やSNS活用拡大を含むHP改革について、検討協から答申されたという。\n「それゆえ賢明な為政者はみな、行動や計画そのものに対するのと同じほど、風評にも目を光らせ、心を配るべきである。」\n『随筆集』断章「風評について」",
-    "original": "Therefore let all wise governors have as great a watch and care over fames, as they have of the actions and designs themselves.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "山口県議会ＨＰ改革を答申/誹謗中傷対策やＳＮＳ活用拡大 改革検討協 - 山口新聞 電子版",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ONHcwalRoN05wSzJKOVVsRERKTGN0c0dxYlEtcXpONWFwa1VXaE8yUUYzczUxejNTa3VRR0lDNjd2aTVXRUtlWDFqeVlxOFJiZG5fay1SVzh2RTlTTV9vLTVEc19lUE5XaXc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E59b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T19:18:25.545493+00:00",
-    "publish_at": "2026-12-17T11:17:00+00:00",
-    "timestamp": "2026-12-17T11:17:00+00:00"
   }
 ]
