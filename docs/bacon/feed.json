@@ -1,5 +1,71 @@
 [
   {
+    "id": "041920ab0cc1",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44aFJqdlVEMWtPYUZ0Qzg3WENYYlpjakJFRldiYVR5eUw1cmRRZDFEUEg3YXhfQml1a0RqVkdncHVDUEpuck1wWGlRSFlFY3VzTDlNQ0hmUjZQd25pcVNDSTh0NEs0Xzl5V1ZNYi1UVEttaHlhemhsYzctalVRMzA?oc=5\nGoogle DeepMindの責任者が退社し、ヒトが見抜けるのは『あと半年〜1年』という見解が出されたという。\n「どの技術においても、その担い手たちは自分の技術の非力を自然のせいにし、自分の技術が達しえないことを、その技術の名において自然界では不可能だと宣告する。」\n『ノヴム・オルガヌム』第1巻 アフォリズム88",
+    "original": "… ut in qualibet arte authores artis suae infirmitatem in naturae calumniam vertant; et quod ars ipsorum non assequitur, id ex eadem arte impossibile in natura pronunciant.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News テクノロジー",
+    "source_title": "AIの不正、ヒトが見抜けるのは「あと半年〜1年」--Google DeepMind研究チーム責任者が退社 開発減速求める - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44aFJqdlVEMWtPYUZ0Qzg3WENYYlpjakJFRldiYVR5eUw1cmRRZDFEUEg3YXhfQml1a0RqVkdncHVDUEpuck1wWGlRSFlFY3VzTDlNQ0hmUjZQd25pcVNDSTh0NEs0Xzl5V1ZNYi1UVEttaHlhemhsYzctalVRMzA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia",
+      "studium",
+      "novitas"
+    ],
+    "quote_id": "NO1.88",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T19:45:35.548092+00:00",
+    "publish_at": "2026-12-22T17:17:00+00:00",
+    "timestamp": "2026-12-22T17:17:00+00:00"
+  },
+  {
+    "id": "95c1f7c4d8f6",
+    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMDNzczFDV2xuZ2JIaVphV3c4cXNsbG0zaTR2eUZYcmZmNm55SC1OMEttUml5TEJBV1RVSEFZQlA4ZWhGbHF0ZlZSZzdaTVVzMXRqOW5uVXJPVDVHQlhMcU93MUlCQQ?oc=5\n日本マイクロソフトは、生成AI時代の大学ICT基盤について議論することを示唆しているという。\n「学問の真の正当な目標は、人間の生活に新たな発明と富を授けること以外にない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム81",
+    "original": "Meta autem scientiarum vera et legitima non alia est quam ut dotetur vita humana novis inventis et copiis.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 11,
+    "source": "Google News AI・研究政策",
+    "source_title": "生成AI時代の大学ICT基盤を議論…日本マイクロソフト - リセマム",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMDNzczFDV2xuZ2JIaVphV3c4cXNsbG0zaTR2eUZYcmZmNm55SC1OMEttUml5TEJBV1RVSEFZQlA4ZWhGbHF0ZlZSZzdaTVVzMXRqOW5uVXJPVDVHQlhMcU93MUlCQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "studium"
+    ],
+    "quote_id": "NO1.81",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T19:27:55.526761+00:00",
+    "publish_at": "2026-12-22T14:17:00+00:00",
+    "timestamp": "2026-12-22T14:17:00+00:00"
+  },
+  {
+    "id": "88dabf405de3",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90WmdFOHIwVnk1d2w3T1BYQW1VQ1ByRVluclhoMVBuWVEzYkhNcWRyb19RLWoxZ1ZTYjd0Y0VCSWdFM0ZXd0Y1TkdwSjdXY0lvTzBvd0pyM2lBVFRuR3BMVVY2N1V3RFdpU01KQXhBbHhKV2ZDbjhVVW9WcHh3ZVE?oc=5\nセルビア軍需工場の爆発に関しロシアの関与疑惑があることを踏まえ、EUは深い懸念を示しているという。\n「知ることが少ないことほど、人に多くを疑わせるものはない。」\n『随筆集』第31篇「疑惑について」",
+    "original": "There is nothing makes a man suspect much, more than to know little …",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "ロシア関与疑惑に「深い懸念」 セルビア軍需工場爆発 EU（時事通信） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90WmdFOHIwVnk1d2w3T1BYQW1VQ1ByRVluclhoMVBuWVEzYkhNcWRyb19RLWoxZ1ZTYjd0Y0VCSWdFM0ZXd0Y1TkdwSjdXY0lvTzBvd0pyM2lBVFRuR3BMVVY2N1V3RFdpU01KQXhBbHhKV2ZDbjhVVW9WcHh3ZVE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "experientia",
+      "tribus"
+    ],
+    "quote_id": "E31b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T19:10:05.674201+00:00",
+    "publish_at": "2026-12-22T11:17:00+00:00",
+    "timestamp": "2026-12-22T11:17:00+00:00"
+  },
+  {
     "id": "781b557bbf3c",
     "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlhjWm9ibEE2c1EtNnp3Slpub2owdFZUY2xsX2xzNHo1ZER4QkNXVmlCZ2c5MDNEcjRPbDVYWDdxdkN0ajBLMEItY1Izb2Y0ZnZtR3BiMmd6dDM4d2pnMFNmc2tVdG5oQ1hTVVlxUFJuUmdLMnEtZ0lDQnVFcU9USFlqRS0wVHNySlo1VUdB?oc=5\n藤田ニコルがお宮参りでSNSで炎上し、『おこぼれ』を9万円もらいましたと告白したという。\n「人間の本性には、概して賢者よりも愚者の部分が多い。それゆえ人の心の愚かな部分をとらえる能力こそ、最も強力なのである。」\n『随筆集』第12篇「大胆について」",
     "original": "There is in human nature generally, more of the fool than of the wise; and therefore those faculties, by which the foolish part of men's minds is taken, are most potent.",
@@ -737,67 +803,5 @@
     "generated_at": "2026-12-17T06:00:32.366758+00:00",
     "publish_at": "2026-12-18T02:17:00+00:00",
     "timestamp": "2026-12-18T02:17:00+00:00"
-  },
-  {
-    "id": "7606fdc92682",
-    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05R1RVSl9iWUV1Nkd4SHl4UnByNUFDNHREU0pVLVdoaFlvb19iZ0c0U20tV0lOX3JTRTliRVllUFBQZ3hZRW5TZDAxNDN3ak84SDlBY0V4NFQ?oc=5\n千葉日報オンラインは「生成ＡＩ、ＳＮＳの扱い知って 千葉工業高で体験型授業 ＮＴＴ東千葉事業部」と報じた。\n「読むことは充実した人をつくり、語り合うことは機敏な人をつくり、書くことは正確な人をつくる。」\n『随筆集』第50篇「学問について」",
-    "original": "Reading maketh a full man; conference a ready man; and writing an exact man.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News AI・研究政策",
-    "source_title": "生成ＡＩ、ＳＮＳの扱い知って 千葉工業高で体験型授業 ＮＴＴ東千葉事業部 - 千葉日報オンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05R1RVSl9iWUV1Nkd4SHl4UnByNUFDNHREU0pVLVdoaFlvb19iZ0c0U20tV0lOX3JTRTliRVllUFBQZ3hZRW5TZDAxNDN3ak84SDlBY0V4NFQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "E50d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T00:29:46.333604+00:00",
-    "publish_at": "2026-12-17T23:17:00+00:00",
-    "timestamp": "2026-12-17T23:17:00+00:00"
-  },
-  {
-    "id": "ac6d5488d785",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CYkE3MXlhNkRVa28yUXdsdVNPeGVvQUdURFZVekZVUFZtZTlUS1g0anY4ZUN6T250a3dfQnRvQmNZYnN5TWJZNnRoM1JpMURyVTlXeUNnVWhvVXZyZFNN?oc=5\n水溜りボンドのトミーが炎上したことをきっかけに、SNS上でのお金の話題が誤解されやすい3つの理由について考える。\n「そして嫉妬は、噂と評判によっていつも倍加する。」\n『随筆集』第9篇「嫉妬について」",
-    "original": "… and envy ever redoubleth from speech and fame.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News SNS・報道",
-    "source_title": "水溜りボンド・トミーの炎上から考える！SNSでお金の話が誤解される3つの理由 - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CYkE3MXlhNkRVa28yUXdsdVNPeGVvQUdURFZVekZVUFZtZTlUS1g0anY4ZUN6T250a3dfQnRvQmNZYnN5TWJZNnRoM1JpMURyVTlXeUNnVWhvVXZyZFNN?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "tribus"
-    ],
-    "quote_id": "E9a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T00:11:03.480869+00:00",
-    "publish_at": "2026-12-17T20:17:00+00:00",
-    "timestamp": "2026-12-17T20:17:00+00:00"
-  },
-  {
-    "id": "8d984b95ab5c",
-    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80RFNyYm5oZkVsLXNkQ2tweEZMUFA2MlRtMFI5RkprQUxTak9DYzlpQ0tSM3JvN04xbnVuQzcyTlNnbkhZUHNMVUZxRGZ2MWhUcGwwdTBIVWd2Y0V3NDJhTmpVQXI?oc=5\nDosya Haberは「星乃珈琲店の炎上とコメダへの称賛、SNS時代の飲食店リスク」と報じた。\n「まことに評判は川のようなもので、軽く膨れたものを浮かべ、重く堅固なものを沈める。」\n『随筆集』第53篇「称賛について」",
-    "original": "Certainly fame is like a river, that beareth up things light and swoln, and drowns things weighty and solid.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "星乃珈琲店の炎上とコメダへの称賛、SNS時代の飲食店リスク - Dosya Haber",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80RFNyYm5oZkVsLXNkQ2tweEZMUFA2MlRtMFI5RkprQUxTak9DYzlpQ0tSM3JvN04xbnVuQzcyTlNnbkhZUHNMVUZxRGZ2MWhUcGwwdTBIVWd2Y0V3NDJhTmpVQXI?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E53",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T19:35:06.646196+00:00",
-    "publish_at": "2026-12-17T17:17:00+00:00",
-    "timestamp": "2026-12-17T17:17:00+00:00"
   }
 ]
