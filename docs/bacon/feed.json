@@ -1,5 +1,71 @@
 [
   {
+    "id": "62a39bbffc70",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKcFc4UHFJSkdVdEZRbTFndXBBa1VJMDhaeTRTWTlXRXNKN3JURGl1d2JWMlRIUW1DVjIyX0VCV0JWRVo1eUE3Y2NBTURicFhWaXpwcWR4dXlXbGtQYUdaRXNsbVBqN2F6Znd2R2YwY3E0cjc2MGdRYzZ2MDkzaTQ?oc=5\nGoogle DeepMindの研究者が『AI版チェルノブイリ』に懸念を示し、開発ペースの調整を訴えて退職したという。\n「見せかけの迅速さは、仕事にとってありうる最も危険なものの一つである。」\n『随筆集』第25篇「迅速について」",
+    "original": "Affected dispatch is one of the most dangerous things to business that can be.",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 13,
+    "source": "Google News 生成AIの論争",
+    "source_title": "Google DeepMindの研究者、「AI版チェルノブイリ」に懸念示し退職。開発ペースの調整必要と訴える（テクノエッジ） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKcFc4UHFJSkdVdEZRbTFndXBBa1VJMDhaeTRTWTlXRXNKN3JURGl1d2JWMlRIUW1DVjIyX0VCV0JWRVo1eUE3Y2NBTURicFhWaXpwcWR4dXlXbGtQYUdaRXNsbVBqN2F6Znd2R2YwY3E0cjc2MGdRYzZ2MDkzaTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "studium",
+      "novitas",
+      "tribus"
+    ],
+    "quote_id": "E25a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T02:35:41.287967+00:00",
+    "publish_at": "2026-12-22T02:17:00+00:00",
+    "timestamp": "2026-12-22T02:17:00+00:00"
+  },
+  {
+    "id": "478e13cd829c",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41TzhUY05tZktxZUJWblp1LUhGX3pleHBWOW41Uzg1Y1NYUzZqeWFoZ1BlazhIbGktT3JueENidnczeEpTOHpZNGpXQzdTSFRhT1NKWVI2TQ?oc=5\n検察が生成AIを活用して取り調べ中の不適切な発言を検出するシステムを導入する方針を示し、取り調べの適正化を図ることを示した。\n「素手も、放任された知性も、大したことはできない。事は道具と補助によって成し遂げられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム2",
+    "original": "Nec manus nuda, nec intellectus sibi permissus, multum valet; instrumentis et auxiliis res perficitur …",
+    "original_lang": "la",
+    "theme": "fori",
+    "score": 14,
+    "source": "Google News AI・研究政策",
+    "source_title": "生成AI（人工知能）を活用したシステムのイメージ - 検察の不適切発言検出にAI導入へ 取り調べの適正化図る - 写真・画像(1/2) - 西日本新聞me",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41TzhUY05tZktxZUJWblp1LUhGX3pleHBWOW41Uzg1Y1NYUzZqeWFoZ1BlazhIbGktT3JueENidnczeEpTOHpZNGpXQzdTSFRhT1NKWVI2TQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fori",
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "NO1.2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T02:26:48.228141+00:00",
+    "publish_at": "2026-12-21T23:17:00+00:00",
+    "timestamp": "2026-12-21T23:17:00+00:00"
+  },
+  {
+    "id": "1d571c2c93c0",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXFYYlE4RGs2MVo5N0ROdE9iSmtwbEloTm1aUzhNY1gxMkxJbjZRVFp3ZnUtWERiWmVTN0lCbGF0N1h4UEF1ZkVSY3NWVDRXVk1TYlZVbS1DTkpHX2EzcU41Wl9ta0FQQVBCYmZ3d29Ta0hDY09LMWdMVUlsU3pHSWw2SGxaSFpvUFZ0TnZR?oc=5\nYahoo!ニュースは「〝服を脱がすアプリ〟なぜAI画像の『印』は性的ディープフェイクの被害者を守れないのか(尾藤克之)へのコメント」と報じた。\n「人間は自然の下僕にして解釈者であり、自然の秩序について、事実によってであれ精神によってであれ観察しただけのことを為し、理解する。それ以上は知らず、為し得ない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム1",
+    "original": "Homo, naturae minister et interpres, tantum facit et intelligit quantum de naturae ordine re vel mente observaverit: nec amplius scit, aut potest.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 情報操作・偽動画",
+    "source_title": "〝服を脱がすアプリ〟なぜAI画像の「印」は性的ディープフェイクの被害者を守れないのか(尾藤克之)へのコメント - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXFYYlE4RGs2MVo5N0ROdE9iSmtwbEloTm1aUzhNY1gxMkxJbjZRVFp3ZnUtWERiWmVTN0lCbGF0N1h4UEF1ZkVSY3NWVDRXVk1TYlZVbS1DTkpHX2EzcU41Wl9ta0FQQVBCYmZ3d29Ta0hDY09LMWdMVUlsU3pHSWw2SGxaSFpvUFZ0TnZR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "NO1.1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T02:19:12.168705+00:00",
+    "publish_at": "2026-12-21T20:17:00+00:00",
+    "timestamp": "2026-12-21T20:17:00+00:00"
+  },
+  {
     "id": "d39e58cf160d",
     "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYWTU2NUNMYzRVRVMyRHMza3lsYWkxdmlDTUd5Nm9idlp0RktVSVJkdjFITnNLa01zM2RrOXNYNmtjbTBUdVVvQTMzb0FBa3BHOVdicktmYjkxbXhrb1FKQ2p3RQ?oc=5\nF1王者のアントネッリに対しSNS上で誹謗中傷が行われ、メルセデスの代表はそれを政治的な意図によるものではないと否定した。\n「それゆえ賢明な為政者はみな、行動や計画そのものに対するのと同じほど、風評にも目を光らせ、心を配るべきである。」\n『随筆集』断章「風評について」",
     "original": "Therefore let all wise governors have as great a watch and care over fames, as they have of the actions and designs themselves.",
@@ -732,67 +798,5 @@
     "generated_at": "2026-12-16T19:18:25.545493+00:00",
     "publish_at": "2026-12-17T11:17:00+00:00",
     "timestamp": "2026-12-17T11:17:00+00:00"
-  },
-  {
-    "id": "f840d4875d15",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FM2IxaDhCZzA3LWNyYUZCUkZLdTNDRFFEaVRTR3p2QlpMVnY3YlVmOERadjl5XzBxWUFQVDAtMGhVdHo4aWtKWXNwczZBTkRld1U2bVJ4TFYwWmFJRGJmMkNNbFhaNXN1UHk4WHZEWTVBQ2hEYkRrOVdpeTlhT3M?oc=5\nキンタローは、SNSでの炎上を恐れるため、『ものまねが気軽にできない』と述べたという。\n「高い地位にある人は三重の下僕である。君主あるいは国家の下僕、評判の下僕、そして仕事の下僕である。」\n『随筆集』第11篇「高い地位について」",
-    "original": "Men in great place are thrice servants: servants of the sovereign or state; servants of fame; and servants of business.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "キンタロー。SNSでの大炎上を恐れ「ものまねが気軽にできない」（テレビ朝日系（ANN）） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FM2IxaDhCZzA3LWNyYUZCUkZLdTNDRFFEaVRTR3p2QlpMVnY3YlVmOERadjl5XzBxWUFQVDAtMGhVdHo4aWtKWXNwczZBTkRld1U2bVJ4TFYwWmFJRGJmMkNNbFhaNXN1UHk4WHZEWTVBQ2hEYkRrOVdpeTlhT3M?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E11a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T19:10:53.848639+00:00",
-    "publish_at": "2026-12-17T08:17:00+00:00",
-    "timestamp": "2026-12-17T08:17:00+00:00"
-  },
-  {
-    "id": "77b745bdf072",
-    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jSkRabURXLUNIUXQ1T0w3Zk5YcThxSVNqa1gtV3ptMFV0VGtsMXZuODBHZGFITFFoQUpwdUlvWVNVcDdkQXM2SVlXV0lyMU9lUEZWZW85MktsMlNFVmc?oc=5\n佐賀新聞は「＜香山リカ てのひら診察室＞陰謀論ユーチューバーを起用した政府広報に疑問 | | エンタメニュース」と報じた。\n「人間の本性には、概して賢者よりも愚者の部分が多い。それゆえ人の心の愚かな部分をとらえる能力こそ、最も強力なのである。」\n『随筆集』第12篇「大胆について」",
-    "original": "There is in human nature generally, more of the fool than of the wise; and therefore those faculties, by which the foolish part of men's minds is taken, are most potent.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "＜香山リカ てのひら診察室＞陰謀論ユーチューバーを起用した政府広報に疑問 | | エンタメニュース - 佐賀新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jSkRabURXLUNIUXQ1T0w3Zk5YcThxSVNqa1gtV3ptMFV0VGtsMXZuODBHZGFITFFoQUpwdUlvWVNVcDdkQXM2SVlXV0lyMU9lUEZWZW85MktsMlNFVmc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E12a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T18:48:39.160364+00:00",
-    "publish_at": "2026-12-17T05:17:00+00:00",
-    "timestamp": "2026-12-17T05:17:00+00:00"
-  },
-  {
-    "id": "aae8c2ce8ddf",
-    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSckp4a1RlUXJlUzM2WUNET1JUY0FOTDEyQXFEUDJKcjZ6NjJxTGhjM2o3LWRPQ0NqdVRFQnhwb0UyeEpEd09wUjlNTWJyUXNyZGJtTHR1YzU?oc=5\n京都新聞デジタルは「総務省、ＳＮＳ偽情報対策の指針案決定」と報じた。\n「隠し立ては、弱々しい策略、あるいは知恵にすぎない。いつ真実を語るべきかを知り、それを実行するには、強い知恵と強い心がいるからである。」\n『随筆集』第6篇「偽装と隠し立てについて」",
-    "original": "Dissimulation is but a faint kind of policy, or wisdom; for it asketh a strong wit, and a strong heart, to know when to tell truth, and to do it.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "総務省、ＳＮＳ偽情報対策の指針案決定 - 京都新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSckp4a1RlUXJlUzM2WUNET1JUY0FOTDEyQXFEUDJKcjZ6NjJxTGhjM2o3LWRPQ0NqdVRFQnhwb0UyeEpEd09wUjlNTWJyUXNyZGJtTHR1YzU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "E6",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T18:35:34.552067+00:00",
-    "publish_at": "2026-12-17T02:17:00+00:00",
-    "timestamp": "2026-12-17T02:17:00+00:00"
   }
 ]
