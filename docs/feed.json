@@ -1,5 +1,66 @@
 [
   {
+    "id": "cdcacd9aec42",
+    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NLXJrR1NNSGtod1RVc3VZNEQ2cFJQZC1seWF1ZU9qbVR1dVExUG9UN29zakJGcDhLV1BKMUIyZ2tVREFQRHEzbFNMVTc3MzY5NWhZ?oc=5\nウクライナはクリミア半島とロシア本土を結ぶ橋を攻撃し、その結果鉄道の運行が停止したという。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "クリミア半島とロシア本土結ぶ橋、ウクライナが攻撃 鉄道の運行が停止に - CNN.co.jp",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NLXJrR1NNSGtod1RVc3VZNEQ2cFJQZC1seWF1ZU9qbVR1dVExUG9UN29zakJGcDhLV1BKMUIyZ2tVREFQRHEzbFNMVTc3MzY5NWhZ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D1.46",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T19:13:33.587436+00:00",
+    "publish_at": "2026-12-22T15:17:00+00:00",
+    "timestamp": "2026-12-22T15:17:00+00:00"
+  },
+  {
+    "id": "a957905c87ef",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TMlk2Q19GT0ZpZEc0RHZueWVVVDhXMlFnRTdyTXN1aUZEZlZ6YTdPMXNrcmZOalJTN0FBb2V3RjNiNkoxWldoMmVWc2VXRkpkYXlEY1g0dW9uUm5OTUt2NS1GRmh2NjRXaFFzSA?oc=5\n中国がAIの分断に反対すると表明し、新たな組織を立ち上げて米国との国際秩序の主導権を争う動きを見せた。\n「分裂した都市は一つにまとめねばならぬ。都市を保つには分裂させておけばよいという考えは誤りである。」\n『リウィウス論 III.27』",
+    "theme": "alleanze_dipendenza",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "中国「AIの分断に反対」 新組織始動、米国と国際秩序の主導権争う - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TMlk2Q19GT0ZpZEc0RHZueWVVVDhXMlFnRTdyTXN1aUZEZlZ6YTdPMXNrcmZOalJTN0FBb2V3RjNiNkoxWldoMmVWc2VXRkpkYXlEY1g0dW9uUm5OTUt2NS1GRmh2NjRXaFFzSA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "imperi_declino",
+      "popolo_principe",
+      "economia"
+    ],
+    "quote_id": "D3.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T18:55:28.563224+00:00",
+    "publish_at": "2026-12-22T12:17:00+00:00",
+    "timestamp": "2026-12-22T12:17:00+00:00"
+  },
+  {
+    "id": "4c32a0b15145",
+    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mMjF3MzJUSHZUdHpuRzhPLUMtdFU5N2Fpd1hyV0t2THR5aU9DdDNaNWdrRzBPQmR0S2poNGxJZk9wNlZ3MmpxandVOFpUeGpGUjI0b2YyMEJWa0gzRjVxStIBZkFVX3lxTE1ISEhnX25BZTc0NDVyNW02WlJrZ0pKaURyREprRVBGZ3lnTk9kaUV4TzNhYUFNdTkzTHJfTEN6clF4V2dmREgwTDNFZDZNZlljemtnYkd1TU5UbnI3bkQxaGp2SUl0Zw?oc=5\nウクライナはクリミア橋をさらに攻撃し、鉄道輸送の停止を招いたという。\n「自由に慣れた都市の主となりながら、それを打ち砕かぬ者は、やがてその都市に打ち砕かれると覚悟せよ。」\n『君主論 cap.V』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "ウクライナがクリミア橋をさらに攻撃、鉄道輸送が停止と - BBC",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mMjF3MzJUSHZUdHpuRzhPLUMtdFU5N2Fpd1hyV0t2THR5aU9DdDNaNWdrRzBPQmR0S2poNGxJZk9wNlZ3MmpxandVOFpUeGpGUjI0b2YyMEJWa0gzRjVxStIBZkFVX3lxTE1ISEhnX25BZTc0NDVyNW02WlJrZ0pKaURyREprRVBGZ3lnTk9kaUV4TzNhYUFNdTkzTHJfTEN6clF4V2dmREgwTDNFZDZNZlljemtnYkd1TU5UbnI3bkQxaGp2SUl0Zw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "P05",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T18:15:16.343549+00:00",
+    "publish_at": "2026-12-22T09:17:00+00:00",
+    "timestamp": "2026-12-22T09:17:00+00:00"
+  },
+  {
     "id": "adcf84b7162b",
     "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yTnhRT0NPc3YzS19BcmRQUkdmd0NmUFI5Mlp0Sm05cTRYRC1oNzlrLS04U1JScU5TeTZLcnRTeXpNLV90YTREdjVncHF2Qm1nU3Jod09wOE80Z2hIekQ2UUktR3ZWQTQ?oc=5\n防衛省が自衛隊員死亡事件を2か月半発表しなかったことについて、84％の人が問題だと答えた。\n「災いを早くに見抜けず、誰の目にも明らかになるまで育ててしまえば、もはや打つ手はない。」\n『君主論 cap.III』",
     "theme": "necessita",
@@ -671,81 +732,5 @@
     "generated_at": "2026-12-17T03:22:20.308175+00:00",
     "publish_at": "2026-12-18T03:17:00+00:00",
     "timestamp": "2026-12-18T03:17:00+00:00"
-  },
-  {
-    "id": "7401b78a82eb",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSdUFReGZ6SzFwRERtdlFkUWJVWlZnLVJGYzJhcmtPNVA4aFRuaGJ0OERsY1FWdHd2WnlzeW1oaTJBN0c4RjZ0a21BOVJGeW9ETzEyUEdHbHBFb0xpWWpWS2I3MVp1TExaUTlDR0hwY21maWJUcVE?oc=5\n尖閣周辺に機関砲を積んだ中国海警船2隻が54日連続で現れ、海保巡視船は警告を発したという。\n「人は、恐れられている者よりも、愛されている者を害することにためらいが少ない。」\n『君主論 cap.XVII』",
-    "theme": "paura_amore",
-    "score": 7,
-    "source": "Google News 検索 中国・台湾",
-    "source_title": "尖閣周辺に中国海警船2隻 54日連続、機関砲搭載 海保巡視船が警告 - 産経ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSdUFReGZ6SzFwRERtdlFkUWJVWlZnLVJGYzJhcmtPNVA4aFRuaGJ0OERsY1FWdHd2WnlzeW1oaTJBN0c4RjZ0a21BOVJGeW9ETzEyUEdHbHBFb0xpWWpWS2I3MVp1TExaUTlDR0hwY21maWJUcVE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "paura_amore"
-    ],
-    "quote_id": "P17a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T03:15:48.817059+00:00",
-    "publish_at": "2026-12-18T00:17:00+00:00",
-    "timestamp": "2026-12-18T00:17:00+00:00"
-  },
-  {
-    "id": "f61be39bc99e",
-    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKNXp5RlJneVFMZEVBbXJPSERWS09QVE9QSEc0aUo5QlVjSXdZR0Q1U3ZLVlhKMk91ckp6OTRJWXRPNkFtMW9pQlZnU05xeFlXSk9EZmRBQUZyRFY2Q1ZDb2VmLXY?oc=5\nウクライナは奮闘して『クジラ作戦』で集落を奪還したが、ロシアが空爆を強化したというキーウからの報告がある。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "奮闘ウクライナ「クジラ作戦」集落奪還も ロシアは空爆強化…キーウからの報告 - Infoseek",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKNXp5RlJneVFMZEVBbXJPSERWS09QVE9QSEc0aUo5QlVjSXdZR0Q1U3ZLVlhKMk91ckp6OTRJWXRPNkFtMW9pQlZnU05xeFlXSk9EZmRBQUZyRFY2Q1ZDb2VmLXY?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG8",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T03:05:01.315411+00:00",
-    "publish_at": "2026-12-17T21:17:00+00:00",
-    "timestamp": "2026-12-17T21:17:00+00:00"
-  },
-  {
-    "id": "bbfc068cfdcd",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNakFUa0N2VnUwSnBVT2hMS0dPdEpDQU1PRWZnemxpRVlRSFVHWTl1Z1BtcUpfVWhOLXJsd3dkeEVVc2pNZkdjWlhySzFXRUhVSkJfNFIxWjRZM3F0UE5zZU4yUmJ2d2ZjbHlfNlVJQTBiMFNTVGV5cXYwTEV1WjdEdTlrUEhYeWc?oc=5\nロシア軍艦はリビア沖で沈没し、ウクライナ側はこれを攻撃によるものとしてゼレンスキー氏が発表したという。\n「自由に慣れた都市の主となりながら、それを打ち砕かぬ者は、やがてその都市に打ち砕かれると覚悟せよ。」\n『君主論 cap.V』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシア軍艦がリビア沖で沈没、ウクライナが攻撃とゼレンスキー氏発表 フォトギャラリー | TBS CROSS DIG with Bloomberg - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNakFUa0N2VnUwSnBVT2hMS0dPdEpDQU1PRWZnemxpRVlRSFVHWTl1Z1BtcUpfVWhOLXJsd3dkeEVVc2pNZkdjWlhySzFXRUhVSkJfNFIxWjRZM3F0UE5zZU4yUmJ2d2ZjbHlfNlVJQTBiMFNTVGV5cXYwTEV1WjdEdTlrUEhYeWc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "P05",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T02:59:44.856403+00:00",
-    "publish_at": "2026-12-17T18:17:00+00:00",
-    "timestamp": "2026-12-17T18:17:00+00:00"
-  },
-  {
-    "id": "c06e07db67b2",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nd0ZucHUxT1JNSG5lYVhOWExIZDFicHJzOWpaREx2aTVPZHl3dmZnTF9OWklSUEJoSkZXOFBFakJVNTBhWjlmekZjV3pVcEdPSkNSRmpZNA?oc=5\n小泉防衛大臣は辞任を問われ、『防衛省の長である私が責任は逃れることない』と述べたという。\n「事を勧める先頭に立つことには危険が伴い、それが異例であればあるほど、危険は大きい。」\n『リウィウス論 III.35』",
-    "theme": "consiglio",
-    "score": 8,
-    "source": "Google News 検索 安全保障",
-    "source_title": "小泉防衛大臣 辞任覚悟問われ「防衛省の長である私が責任は逃れることない」 当初の報告は自衛隊OBから聴取 陸自“私的な訓練”死亡 - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nd0ZucHUxT1JNSG5lYVhOWExIZDFicHJzOWpaREx2aTVPZHl3dmZnTF9OWklSUEJoSkZXOFBFakJVNTBhWjlmekZjV3pVcEdPSkNSRmpZNA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "consiglio"
-    ],
-    "quote_id": "D3.35",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T02:52:53.977571+00:00",
-    "publish_at": "2026-12-17T15:17:00+00:00",
-    "timestamp": "2026-12-17T15:17:00+00:00"
   }
 ]
