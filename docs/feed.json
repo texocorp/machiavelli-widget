@@ -1,5 +1,46 @@
 [
   {
+    "id": "91447db450f8",
+    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15NDRSdnZ2SEIwLWp5bTJFd0FpUm9sWjdmMll1SFdpR2phXzhGNVFmeGxrU0M1dWd2SWhlU3lhX1ZYWjYxREdRT1hpWlpmTTNGWFIxcHlxbDlDaU9PbDlpa3dURlpnTzVIUUM0RXFaOUtCM0VNWFVxZzR3?oc=5\nウクライナは一時停戦を前にクリミア橋を攻撃し、その交通を完全に遮断したという。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ウクライナがクリミア橋を攻撃「交通を完全に遮断」 一時停戦を前に攻撃の応酬 - テレ朝NEWS",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15NDRSdnZ2SEIwLWp5bTJFd0FpUm9sWjdmMll1SFdpR2phXzhGNVFmeGxrU0M1dWd2SWhlU3lhX1ZYWjYxREdRT1hpWlpmTTNGWFIxcHlxbDlDaU9PbDlpa3dURlpnTzVIUUM0RXFaOUtCM0VNWFVxZzR3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D3.40",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T01:24:29.765134+00:00",
+    "publish_at": "2026-12-22T00:17:00+00:00",
+    "timestamp": "2026-12-22T00:17:00+00:00"
+  },
+  {
+    "id": "00e24a93aee4",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MY09uWWNIOFR4ZGEwbmEzQXUzS3F0aFpNa0dlWElwTFdyUEdXYUZ4VjNZaUhNMXRyZEFTWWx2ckNZT1cwalJHMGJUVXcxTnNuQXcycHpBdjRsY2tOLXlCSXFn?oc=5\nウクライナはクリミア大橋を再度攻撃する可能性があり、道路橋の一部が崩落しているという報道がある。\n「敵に読まれたと気づいたなら、策を変えよ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 国際(World)",
+    "source_title": "ウクライナがクリミア大橋再攻撃か…道路橋が一部崩落、一時停戦前に破壊試みている可能性 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MY09uWWNIOFR4ZGEwbmEzQXUzS3F0aFpNa0dlWElwTFdyUEdXYUZ4VjNZaUhNMXRyZEFTWWx2ckNZT1cwalJHMGJUVXcxTnNuQXcycHpBdjRsY2tOLXlCSXFn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "AG9",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-21T01:17:50.270362+00:00",
+    "publish_at": "2026-12-21T21:17:00+00:00",
+    "timestamp": "2026-12-21T21:17:00+00:00"
+  },
+  {
     "id": "4476341266a7",
     "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15MHBRVzdHLUZGZngyVjJBYkwybjFMeEhoajZnV2daQ2xUczB4azRWQ1dmWWJuMV9Bamw1cDJtQzhjTnJOOUpqcHg5SHREREtuR01fZnBFdFRuMmV3a2ZEcWdn?oc=5\n日本は防衛費増額を改めて要求され、米国防総省は全面的な肯定から修正した補足声明を発表しているという。\n「他人の武具は、身から滑り落ちるか、重くのしかかるか、締めつけるかのいずれかである。」\n『君主論 cap.XIII』",
     "theme": "alleanze_dipendenza",
@@ -714,25 +755,5 @@
     "generated_at": "2026-12-16T21:48:21.391606+00:00",
     "publish_at": "2026-12-17T09:17:00+00:00",
     "timestamp": "2026-12-17T09:17:00+00:00"
-  },
-  {
-    "id": "5ea0aa44b828",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwem9ITmxZSS1MVVRrcy1BZ2lYZkU2OFV2TlBIX19NN2EyWW1TdmJSYlEzaEV0d3VvcjdZb1RJXzdQRTBBRVl4TGY1QUtIN2w5c0Q3OUU4QTVQZmRmMkRPYm90UFhGU3hER2pvdHVDS2N1VHk4ckNUSmp4OTlnVm8?oc=5\n米中首脳会談の前、北朝鮮の金正恩委員長は核施設を訪問し、核態勢強化のための追加措置を取ったという。\n「ローマ人は、従属する者たちを裁かねばならぬ事態に際し、中途半端な道を避けた。」\n『リウィウス論 II.23』",
-    "theme": "paura_amore",
-    "score": 8,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "米中首脳会談を前に核施設を訪問した金正恩委員長…北朝鮮「核態勢強化に向け追加措置」（中央日報日本語版） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwem9ITmxZSS1MVVRrcy1BZ2lYZkU2OFV2TlBIX19NN2EyWW1TdmJSYlEzaEV0d3VvcjdZb1RJXzdQRTBBRVl4TGY1QUtIN2w5c0Q3OUU4QTVQZmRmMkRPYm90UFhGU3hER2pvdHVDS2N1VHk4ckNUSmp4OTlnVm8?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "paura_amore",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D2.23",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-16T13:36:12.292099+00:00",
-    "publish_at": "2026-12-17T06:17:00+00:00",
-    "timestamp": "2026-12-17T06:17:00+00:00"
   }
 ]
