@@ -1,5 +1,61 @@
 [
   {
+    "id": "94e427b3d3b5",
+    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XYnhySUFtM0ZhUS1qZlRCTXl4M2RLOGFfSlNXQmZ6SlZuUUc4cW1oTVdpUUFKc29iMmRZbVR6cmdIbzNaV1JRSHp6ZTJRcFBhOTcxR2FERVo?oc=5\n孤独な少女と老猫が描く迫りくる別れに対して、反響を呼んでいるという。\n「私が猫と戯れているとき、私が猫で暇をつぶしている以上に、猫のほうが私で暇をつぶしていないと、誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
+    "theme": "soi",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "“死期が視える力”を持つ孤独な少女と、彼女に寄り添う老猫…迫りくる別れを描いた切なくも優しい物語に反響 - WEBザテレビジョン",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XYnhySUFtM0ZhUS1qZlRCTXl4M2RLOGFfSlNXQmZ6SlZuUUc4cW1oTVdpUUFKc29iMmRZbVR6cmdIbzNaV1JRSHp6ZTJRcFBhOTcxR2FERVo?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "II.12e",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T16:57:33.100143+00:00",
+    "publish_at": "2026-12-23T16:17:00+00:00",
+    "timestamp": "2026-12-23T16:17:00+00:00"
+  },
+  {
+    "id": "5f6b7f6eed0b",
+    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nNGxJTThQblNpaHpFZS1YTDB0eUJ5NEpNQWVzVU9STFRDQWdEMmF6ZlRxbGdfb1JfajNKVm5LcVVuNUVlT3FjbmtnY0xDUQ?oc=5\n猫社会学で考える現代人が猫に心を奪われる切実な理由は、猫好きは幸福度が高く孤独を感じにくいかもしれないという。\n「自分の存在を偽りなく享受するすべを知ること、それこそ完全な、いわば神のごとき完成である。」\n『エセー III.13「経験について」』",
+    "theme": "soi",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "猫好きは幸福度が高く孤独を感じにくい？ 「猫社会学」で考える、現代人が猫に心を奪われる切実な理由 - ダ・ヴィンチWeb",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nNGxJTThQblNpaHpFZS1YTDB0eUJ5NEpNQWVzVU9STFRDQWdEMmF6ZlRxbGdfb1JfajNKVm5LcVVuNUVlT3FjbmtnY0xDUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "III.13g",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T16:55:54.230130+00:00",
+    "publish_at": "2026-12-23T13:17:00+00:00",
+    "timestamp": "2026-12-23T13:17:00+00:00"
+  },
+  {
+    "id": "f44ac4f0edfa",
+    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QWHlRRHNSVlpOUl9aVHoyZGYySUEwWklPaWhfTDA0ZlhpQlM1SFU1dUd4eDFzZm1RMHIxUzk5VkQ5Nmxla1llNGc2OGVkSk5UTFBfakJtaXBNMFRNOVVBdGFmajluY3pYdnNYRmtpVXpZQmFtWHRv?oc=5\n認知症の早期発見に銀行口座が使われる新研究だが、老後の資産とプライバシーの間にはジレンマがあるという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
+    "theme": "medecine",
+    "score": 10,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "認知症の早期発見、銀行口座がカギ－老後の資産を守る新研究とプライバシーのジレンマ - Bloomberg.com",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QWHlRRHNSVlpOUl9aVHoyZGYySUEwWklPaWhfTDA0ZlhpQlM1SFU1dUd4eDFzZm1RMHIxUzk5VkQ5Nmxla1llNGc2OGVkSk5UTFBfakJtaXBNMFRNOVVBdGFmajluY3pYdnNYRmtpVXpZQmFtWHRv?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "savoir",
+      "soi"
+    ],
+    "quote_id": "I.3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T16:51:59.908246+00:00",
+    "publish_at": "2026-12-23T10:17:00+00:00",
+    "timestamp": "2026-12-23T10:17:00+00:00"
+  },
+  {
     "id": "1d955f2a430f",
     "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OalR0Zm9IVzIxZjBkcHFjNW56SU5oRXVGMHlRMG1OdFVrdmlta3dEY2pXSi1qVFVIMm5Bc012c1gwVWJYcEduU0JvOVd5N3FmMW5DU01YQUo3NENON2RFa1VlWi0wQkU0?oc=5\n高額医療費集団において肥満との関連も調べ、中心の10疾患を特定したという。\n「健康へ導いてくれる道ならば、どんな道であれ、私にとって険しすぎることも高すぎることもない。」\n『エセー II.37「子が父に似ることについて」』",
     "theme": "medecine",
@@ -648,62 +704,5 @@
     "generated_at": "2026-12-18T09:45:29.805551+00:00",
     "publish_at": "2026-12-19T01:17:00+00:00",
     "timestamp": "2026-12-19T01:17:00+00:00"
-  },
-  {
-    "id": "cabc000dea5d",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRkR2UTY3X1JMTHd5b2o4ZHpDS1JkU3lmMGE0dk5YQzVsN3J6elhWX2RYMER1NzN1bmhMeG80V0ZfNUxWVDRUM3ZOZWh5dG9mbGNBWVBXS0VlNWZkcGpYRTA0ek13LXNCTHE1Y0VkSm1DZ2pIWTJUS1otUmc0bHNVem5FWDRTckU?oc=5\n不正横行の福岡県議会では、元幹部が証言し、過剰な忖度の実態が明らかになったという。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
-    "theme": "lois",
-    "score": 2,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "事務局元幹部が証言「公文書偽造になるという感覚はなかった…感覚が麻痺していった」 不正横行の福岡県議会 事務局巻き込んだ“過剰な忖度”の実態 - 日テレNEWS NNN",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRkR2UTY3X1JMTHd5b2o4ZHpDS1JkU3lmMGE0dk5YQzVsN3J6elhWX2RYMER1NzN1bmhMeG80V0ZfNUxWVDRUM3ZOZWh5dG9mbGNBWVBXS0VlNWZkcGpYRTA0ek13LXNCTHE1Y0VkSm1DZ2pIWTJUS1otUmc0bHNVem5FWDRTckU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "I.39b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T23:00:42.555067+00:00",
-    "publish_at": "2026-12-18T22:17:00+00:00",
-    "timestamp": "2026-12-18T22:17:00+00:00"
-  },
-  {
-    "id": "b5f8cdc38048",
-    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NVlRaQ3RDVkNsTGkzMkctSVF3UzdVZHlzTzNtMjdGdXV5S0NIRDIzS2NMSDdPTzBXNXRGQzFjbFV6aV8zYUtuQndUeEdiRTdoUkVWLWlSRHg?oc=5\n京都府立医科大学の研究グループが開発した推定手法を用いて、京都府内の市町村間で健康寿命に6～8年の差があることが示された。\n「自然の流れに逆らって来るものは、どれも厭わしいかもしれない。だが自然に従って来るものは、いつも快いはずである。」\n『エセー III.13「経験について」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "「健康寿命」京都府内の市町村で6～8年の差 京都府立医科大学の研究グループが推定手法を開発 - 京都新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NVlRaQ3RDVkNsTGkzMkctSVF3UzdVZHlzTzNtMjdGdXV5S0NIRDIzS2NMSDdPTzBXNXRGQzFjbFV6aV8zYUtuQndUeEdiRTdoUkVWLWlSRHg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine",
-      "savoir",
-      "presomption"
-    ],
-    "quote_id": "III.13j",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T22:56:17.153042+00:00",
-    "publish_at": "2026-12-18T19:17:00+00:00",
-    "timestamp": "2026-12-18T19:17:00+00:00"
-  },
-  {
-    "id": "849508d6f94f",
-    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LWTBFNVB6OWR2OXd2aEpiOUhGMWpJcGV2cUhQc212N3pKQW1lVGcyOF9LWTFRdUdSOXgwc0xPRHBsZzJUMGNQNUR5X2YzQnJlbjBHTGNkaDF6czlYeVNraGh1ZUZFSVppQUtZdkR3NjQ2Zw?oc=5\n埼玉県警の警察官が拳銃と実弾を駅ロッカーに置かせ、押収偽装を行なったという。\n「もし嘘が真実と同じく一つの顔しか持たないなら、事はもっと楽であろう。嘘つきの言うことの反対を確かなものと受け取ればよいのだから。だが真実の裏側には十万の姿があり、果てしない広がりがある。」\n『エセー I.9「嘘つきについて」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 国内",
-    "source_title": "埼玉県警警察官、拳銃と実弾を駅ロッカーに置かせ押収偽装…事件関係者と画策・捜査情報漏らした疑いも - 読売新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LWTBFNVB6OWR2OXd2aEpiOUhGMWpJcGV2cUhQc212N3pKQW1lVGcyOF9LWTFRdUdSOXgwc0xPRHBsZzJUMGNQNUR5X2YzQnJlbjBHTGNkaDF6czlYeVNraGh1ZUZFSVppQUtZdkR3NjQ2Zw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "I.9",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T22:52:09.025200+00:00",
-    "publish_at": "2026-12-18T16:17:00+00:00",
-    "timestamp": "2026-12-18T16:17:00+00:00"
   }
 ]
