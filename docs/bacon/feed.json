@@ -1,5 +1,68 @@
 [
   {
+    "id": "92416ff7234e",
+    "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RSUZEd2JtZFJwX3FMU2d2SEZPZmpGaHE0X0NzdUZrLW5kZHlYcjlmQnY4R0xHUU1kX0kwNUdOSU81TXFKWFlmOUNvMW1fRHBQamhVOTc4U05EYlpWazdZNEg5d3NnUVFFSGc?oc=5\n三井住友銀行アプリの不具合修正と同日に不正出金問題でSNSがざわつき、同行が事情を聞いたという。\n「思考の中の疑惑は、鳥の中の蝙蝠のようなもので、いつも薄明かりの中を飛ぶ。」\n『随筆集』第31篇「疑惑について」",
+    "original": "Suspicions amongst thoughts, are like bats amongst birds, they ever fly by twilight.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "三井住友銀行アプリ、不具合修正と同日に不正出金報道でSNSざわつく…… 同行に聞いた - ITmedia",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RSUZEd2JtZFJwX3FMU2d2SEZPZmpGaHE0X0NzdUZrLW5kZHlYcjlmQnY4R0xHUU1kX0kwNUdOSU81TXFKWFlmOUNvMW1fRHBQamhVOTc4U05EYlpWazdZNEg5d3NnUVFFSGc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "E31a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T09:14:43.343506+00:00",
+    "publish_at": "2026-12-23T08:17:00+00:00",
+    "timestamp": "2026-12-23T08:17:00+00:00"
+  },
+  {
+    "id": "b1e75fc8a1a2",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREFPbHRvRldBS2YtVTFkamthZnJCV1hfVTcxaDM1SEwteGhwRzlyY2RkT2luYWRVTFVzVXoxSDJCejhaTTZBZGp6RUR3ODFWNGpEbk5JNUpJYUZYV0pnelZFV1pfVUVvcEhyUjNLUnZNckJEVm9JUTBqNHZ1MXZKbVQyYXUyTi01?oc=5\nYahoo!ニュースは「偽情報対策の新組織に漂う既視感：日本ファクトチェックセンターの失敗の総括は何処へ？ #エキスパートトピ」と報じた。\n「だが、あなたがたの事態が悪いのが、事柄そのものの力によるのではなく、あなたがたの誤りによるのであれば、その誤りを捨て、あるいは正すことで、事態が大きく好転すると望みうる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム94",
+    "original": "Sed cum rerum vestrarum status, non a vi ipsa rerum, sed ab erroribus vestris male se habeat; sperandum est, illis erroribus missis aut correctis, magnam rerum in melius mutationem fieri posse.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "偽情報対策の新組織に漂う既視感：日本ファクトチェックセンターの失敗の総括は何処へ？ #エキスパートトピ - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREFPbHRvRldBS2YtVTFkamthZnJCV1hfVTcxaDM1SEwteGhwRzlyY2RkT2luYWRVTFVzVXoxSDJCejhaTTZBZGp6RUR3ODFWNGpEbk5JNUpJYUZYV0pnelZFV1pfVUVvcEhyUjNLUnZNckJEVm9JUTBqNHZ1MXZKbVQyYXUyTi01?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "NO1.94",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T09:06:47.197555+00:00",
+    "publish_at": "2026-12-23T05:17:00+00:00",
+    "timestamp": "2026-12-23T05:17:00+00:00"
+  },
+  {
+    "id": "c1ce1f80ced4",
+    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QMFBadWlUMjQybktYeU1nQnpTWWd4QlFyZXA3eDZ0V2xRcTZlbVlWRzFoajhaY2FhbHNtR1otYkZESGFQSFFHQklGNlNlcUlPX3NsdFo0T21GNmcxZWJfUjB6dW5iWE5nVHJ2TlhpYUJOZw?oc=5\n生成AIが自社について誤った回答をしていないかを判定する『誤情報チェック』機能をUser Insightに追加した。\n「彼らは野心と気取りをもってそれを示し、仮面をかぶせたように形を整えて人々の前に出す。あたかもあらゆる点で完全で、完成に至っているかのように。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
+    "original": "Illi enim ea ambitione et affectatione eas proponunt, atque in eum modum efformatas ac veluti personatas in hominum conspectum producunt, ac si illae omni ex parte perfectae essent et ad exitum perductae.",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 偽情報・言説",
+    "source_title": "生成AIが自社について誤った回答をしていないかを判定する「誤情報チェック」機能をUser Insightに追加 - Infoseek",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QMFBadWlUMjQybktYeU1nQnpTWWd4QlFyZXA3eDZ0V2xRcTZlbVlWRzFoajhaY2FhbHNtR1otYkZESGFQSFFHQklGNlNlcUlPX3NsdFo0T21GNmcxZWJfUjB6dW5iWE5nVHJ2TlhpYUJOZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "NO1.86a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T09:00:27.347812+00:00",
+    "publish_at": "2026-12-23T02:17:00+00:00",
+    "timestamp": "2026-12-23T02:17:00+00:00"
+  },
+  {
     "id": "c4e45d4500bb",
     "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Q19HLVlVMTd2Y05CVmFjWUlJb1VVNVA0SDI2V3BsRzdqVzVjd29HWWV2N3p4SnZEYkgtVXEtcHZ3WkFmUE5MWFBWV0FQUlNpaG9YZ195TE4yXzBS?oc=5\n山陽新聞は「藤田ニコル、お宮参りに行っただけで… SNS炎上で得た臨時収入の額明かす『私はネットのエサ』」と報じた。\n「そして嫉妬は、噂と評判によっていつも倍加する。」\n『随筆集』第9篇「嫉妬について」",
     "original": "… and envy ever redoubleth from speech and fame.",
@@ -738,68 +801,5 @@
     "generated_at": "2026-12-17T18:43:39.471225+00:00",
     "publish_at": "2026-12-18T17:17:00+00:00",
     "timestamp": "2026-12-18T17:17:00+00:00"
-  },
-  {
-    "id": "b6ea5b80e468",
-    "text": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdU5jV3E3X2lqcmM2b09BQnpUMVNHcFE2Mk16Uk5qeVVraWNBazJIWG9pZWU0ZlZNTjhnS1hnMXJTT3VKUTVCT3YyZ25zSWFaYTgwY3kwOXpHam1rNWVNaEN1RE9ZNjNGLV8zWm90Q2dHVWtwSGg4RjdHSk1XZFB0clRfcTVManJTSV9CczFpcUk?oc=5\n日本ファクトチェックセンター (JFC)は「滝川クリステル氏は免許が2025年10月に失効していた? 拡散した動画は根拠を示さず」と報じた。\n「真理は、移ろいやすいある時代の幸運にではなく、永遠なる自然と経験の光に求められねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム56",
-    "original": "… veritas autem non a felicitate temporis alicujus, quae res varia est; sed a lumine naturae et experientiae, quod aeternum est, petenda est.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "滝川クリステル氏は免許が2025年10月に失効していた? 拡散した動画は根拠を示さず - 日本ファクトチェックセンター (JFC)",
-    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdU5jV3E3X2lqcmM2b09BQnpUMVNHcFE2Mk16Uk5qeVVraWNBazJIWG9pZWU0ZlZNTjhnS1hnMXJTT3VKUTVCT3YyZ25zSWFaYTgwY3kwOXpHam1rNWVNaEN1RE9ZNjNGLV8zWm90Q2dHVWtwSGg4RjdHSk1XZFB0clRfcTVManJTSV9CczFpcUk?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "experientia"
-    ],
-    "quote_id": "NO1.56b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T18:29:35.191813+00:00",
-    "publish_at": "2026-12-18T14:17:00+00:00",
-    "timestamp": "2026-12-18T14:17:00+00:00"
-  },
-  {
-    "id": "811be3f51ee3",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaWlWa1RfeWQ4R0FpS2pZZGYwZmpWUjNVM2dqUkozUWo2dl9DUlFtZm5kM25aNU9vWGZjQ1FNNlBGRDdLaDI4ZGdBalFQVkhSQ05uNEdHdDNsYVYxeldKY0ZBdXFBTHc3RmpQVENzRy15NVdvd3lHY2R6VHVWZzA?oc=5\nディープフェイクを根絶しない『一掃ショー』というものがある。\n「空言を弄し空想にふける人々にも事欠かなかった。彼らは、一部は信じやすさから、一部は欺きから、人類を約束で押しつぶしてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム87",
-    "original": "Neque enim defuerunt homines vaniloqui et phantastici, qui partim ex credulitate, partim ex impostura, genus humanum promissis onerarunt …",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "ディープフェイクを根絶しない「一掃ショー」 - Unite.AI",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaWlWa1RfeWQ4R0FpS2pZZGYwZmpWUjNVM2dqUkozUWo2dl9DUlFtZm5kM25aNU9vWGZjQ1FNNlBGRDdLaDI4ZGdBalFQVkhSQ05uNEdHdDNsYVYxeldKY0ZBdXFBTHc3RmpQVENzRy15NVdvd3lHY2R6VHVWZzA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "NO1.87",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T13:19:34.753179+00:00",
-    "publish_at": "2026-12-18T11:17:00+00:00",
-    "timestamp": "2026-12-18T11:17:00+00:00"
-  },
-  {
-    "id": "2b96346e0e43",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54ZlZlOHFxWDM2VUt0Ymk4NTlqdmJaZ1haWklCNVJXelBtYkdjNDdSX1RoaFlJNnpWeG5qTHY2czFSZHR3b3BneVF0aTRPS2MtZGhmdnJ2SjlVR25pUTNzc3N4NA?oc=5\n時事ドットコムは「『陰謀論』配信者、不適切５割 政府広報に起用で―時事世論調査：時事ドットコム」と報じた。\n「人間の知性は、その性質から、事物のうちに実際に見出す以上の秩序と均整を、たやすく想定してしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム45",
-    "original": "Intellectus humanus ex proprietate sua facile supponit majorem ordinem et aequalitatem in rebus, quam invenit …",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 17,
-    "source": "Google News 偽情報・言説",
-    "source_title": "「陰謀論」配信者、不適切５割 政府広報に起用で―時事世論調査：時事ドットコム - 時事ドットコム",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54ZlZlOHFxWDM2VUt0Ymk4NTlqdmJaZ1haWklCNVJXelBtYkdjNDdSX1RoaFlJNnpWeG5qTHY2czFSZHR3b3BneVF0aTRPS2MtZGhmdnJ2SjlVR25pUTNzc3N4NA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "NO1.45",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T13:14:00.124873+00:00",
-    "publish_at": "2026-12-18T08:17:00+00:00",
-    "timestamp": "2026-12-18T08:17:00+00:00"
   }
 ]
