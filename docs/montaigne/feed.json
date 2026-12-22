@@ -1,5 +1,43 @@
 [
   {
+    "id": "1d955f2a430f",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OalR0Zm9IVzIxZjBkcHFjNW56SU5oRXVGMHlRMG1OdFVrdmlta3dEY2pXSi1qVFVIMm5Bc012c1gwVWJYcEduU0JvOVd5N3FmMW5DU01YQUo3NENON2RFa1VlWi0wQkU0?oc=5\n高額医療費集団において肥満との関連も調べ、中心の10疾患を特定したという。\n「健康へ導いてくれる道ならば、どんな道であれ、私にとって険しすぎることも高すぎることもない。」\n『エセー II.37「子が父に似ることについて」』",
+    "theme": "medecine",
+    "score": 4,
+    "source": "Google News 健康",
+    "source_title": "高額医療費集団の多疾患併存、中心の10疾患を特定 肥満との関連も｜ニュース - 保健指導リソースガイド",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OalR0Zm9IVzIxZjBkcHFjNW56SU5oRXVGMHlRMG1OdFVrdmlta3dEY2pXSi1qVFVIMm5Bc012c1gwVWJYcEduU0JvOVd5N3FmMW5DU01YQUo3NENON2RFa1VlWi0wQkU0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine"
+    ],
+    "quote_id": "II.37c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T09:10:23.205265+00:00",
+    "publish_at": "2026-12-23T07:17:00+00:00",
+    "timestamp": "2026-12-23T07:17:00+00:00"
+  },
+  {
+    "id": "45ad0717a5e7",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zUGpmSFFKUk1zUFRrUnhpQnZjTUd1cHczMlZ4c3dhZjlLb1lXV2lFZTk1UE1mV3QyZ2JmdHQ1SmFyU0JxQkRTMUN4NmVHTk15TjhEUzJYVVR1MFk4Y3RZaVRGNUZxQ01xVUVVMjFlMUpCTF9EX1hqczBCMlhwdlU?oc=5\nネイチャーが中国研究者の論文を撤回した事件で、関連する臨床試験において６歳女児が亡くなった。\n「医学は実例と経験によって形づくられる。私の意見もまた同じである。」\n『エセー II.37「子が父に似ることについて」』",
+    "theme": "mort",
+    "score": 6,
+    "source": "Google News 科学",
+    "source_title": "ネイチャーが中国研究者の論文撤回 関連の臨床試験で6歳女児が死亡（朝日新聞） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zUGpmSFFKUk1zUFRrUnhpQnZjTUd1cHczMlZ4c3dhZjlLb1lXV2lFZTk1UE1mV3QyZ2JmdHQ1SmFyU0JxQkRTMUN4NmVHTk15TjhEUzJYVVR1MFk4Y3RZaVRGNUZxQ01xVUVVMjFlMUpCTF9EX1hqczBCMlhwdlU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "savoir",
+      "inconstance"
+    ],
+    "quote_id": "II.37b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T09:06:36.945950+00:00",
+    "publish_at": "2026-12-23T04:17:00+00:00",
+    "timestamp": "2026-12-23T04:17:00+00:00"
+  },
+  {
     "id": "0592d6b0e97b",
     "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5Q1kxdy00VU1pcjdNeFdHVFFyNHRkNEJJR0l0OE43QTZ0V3d5RlF5MnlCRVcyZXNIYl96UzI2UVI0X3FtMVR3MW9rbXk1Q2hGdzc2M1pmelpIQVgyZlA1eWVXbWxmMGs?oc=5\nAIブームや米政治まで含めた市場を揺るがす2027年の想定外シナリオがまとめられているという。\n「自分に理解できないものを軽んじるのは、愚かな無謀さを伴うばかりか、重大な結果を招く危険な大胆さである。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
     "theme": "presomption",
@@ -667,43 +705,5 @@
     "generated_at": "2026-12-17T22:52:09.025200+00:00",
     "publish_at": "2026-12-18T16:17:00+00:00",
     "timestamp": "2026-12-18T16:17:00+00:00"
-  },
-  {
-    "id": "5a6a6b2b6481",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGMTZvR0J5NjBfcm1xNjFFNXUxZkN5ck9vZzl0OU1lU1lCeXJaTjF6am1MbDA3NW5Ielp5Y3gxblR5ZzRfdnZDZFhMQ1dwMHZKQ042dVI3NTlhQ2NIeGZjcFFRZDNXV1ZaYWFraw?oc=5\n地震で被害を受けたミスターマックス松橋店が営業を再開し、客は『ずっと待ってた』という。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 世相",
-    "source_title": "「ずっと待ってた」 地震被害のミスターマックス松橋店が営業再開 家電などを求め長い行列 - KAB 熊本朝日放送",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGMTZvR0J5NjBfcm1xNjFFNXUxZkN5ck9vZzl0OU1lU1lCeXJaTjF6am1MbDA3NW5Ielp5Y3gxblR5ZzRfdnZDZFhMQ1dwMHZKQ042dVI3NTlhQ2NIeGZjcFFRZDNXV1ZaYWFraw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "peur"
-    ],
-    "quote_id": "II.15",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T13:20:26.168479+00:00",
-    "publish_at": "2026-12-18T13:17:00+00:00",
-    "timestamp": "2026-12-18T13:17:00+00:00"
-  },
-  {
-    "id": "e6bd383d3ad2",
-    "text": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9sd202VUZMRVIzaExGOXRXc1MxbmxTanBGZ3o3a3dtMlVXdjk1ZW1oUlVISXlpZDRHcVFnc29lSmpuZzV5dzU5X2ZR?oc=5\n県内唯一の薬学部は高いストレート合格率を持ち、偏差値だけでは測れない実力があるという。\n「誰がより多く知っているかではなく、誰がよりよく知っているかを問うべきであった。」\n『エセー I.25「衒学について」』",
-    "theme": "medecine",
-    "score": 4,
-    "source": "Google News 検索 教育",
-    "source_title": "偏差値だけでは測れない薬学部の実力 県内唯一の薬学部、高いストレート合格率 高崎健康福祉大学薬学部長・松岡功氏に聞く - みんなの学校新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9sd202VUZMRVIzaExGOXRXc1MxbmxTanBGZ3o3a3dtMlVXdjk1ZW1oUlVISXlpZDRHcVFnc29lSmpuZzV5dzU5X2ZR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "savoir"
-    ],
-    "quote_id": "I.25b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T13:16:57.310908+00:00",
-    "publish_at": "2026-12-18T10:17:00+00:00",
-    "timestamp": "2026-12-18T10:17:00+00:00"
   }
 ]
