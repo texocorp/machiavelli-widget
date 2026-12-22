@@ -1,5 +1,45 @@
 [
   {
+    "id": "c2a14760f063",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOXJXZkNvUHVFWExlaEJFZzlhQ1Q1V0dCR2dpbFFNN0w2MXJRaVhOaEYtM3pNejkxV3RFb2I2SFk4S3doSzJiNnc2Vk1uby1Qdk96ODBSV0xzS0VLbTRDMm9TQWg4c1VJaXF3SG9zcnZwbGhKTkFia3VNYWJqc3VKVEtOU191MFcy?oc=5\nウクライナ軍がクリミア大橋の残った鉄道橋を攻撃し、命中弾は20発以上あったが崩落はしなかった。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "クリミア大橋の残った鉄道橋をウクライナ軍が攻撃、命中弾20発以上も崩落はせず（JSF） - エキスパート - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOXJXZkNvUHVFWExlaEJFZzlhQ1Q1V0dCR2dpbFFNN0w2MXJRaVhOaEYtM3pNejkxV3RFb2I2SFk4S3doSzJiNnc2Vk1uby1Qdk96ODBSV0xzS0VLbTRDMm9TQWg4c1VJaXF3SG9zcnZwbGhKTkFia3VNYWJqc3VKVEtOU191MFcy?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D2.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T17:08:25.835865+00:00",
+    "publish_at": "2026-12-23T12:17:00+00:00",
+    "timestamp": "2026-12-23T12:17:00+00:00"
+  },
+  {
+    "id": "bcb56a46a294",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zc2JCSTNTS2g1UmRLeVl5eGk2Y0xjdzV0Z1htMUk4U0VmX0JKNWp6SE5WNmh3WHRnQVRmM093X3h2UjRfaFRjSXBYZUtGSFNXQkdtQWdsZkp6NTRzMWROZE9NY243WGxoaEpiRw?oc=5\nイラン革命防衛隊は、クウェートにある米軍関連基地を攻撃すると発表したという。\n「世間で言われるのとは違い、金銭は戦争の要ではない。」\n『リウィウス論 II.10』",
+    "theme": "guerra",
+    "score": 18,
+    "source": "Google News 国際(World)",
+    "source_title": "イラン革命防衛隊、クウェートの米軍関連基地を攻撃と発表 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zc2JCSTNTS2g1UmRLeVl5eGk2Y0xjdzV0Z1htMUk4U0VmX0JKNWp6SE5WNmh3WHRnQVRmM093X3h2UjRfaFRjSXBYZUtGSFNXQkdtQWdsZkp6NTRzMWROZE9NY243WGxoaEpiRw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "economia"
+    ],
+    "quote_id": "GU2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T16:07:34.643023+00:00",
+    "publish_at": "2026-12-23T09:17:00+00:00",
+    "timestamp": "2026-12-23T09:17:00+00:00"
+  },
+  {
     "id": "0bc466a6196c",
     "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XVGVMQjA1V3JEbE9VZEJranVMaE1ZSHduSUdIc21MRXBVS1BkWUxndWZaZEwySFpBWS1IMGw3ZXNTRklrZjEwVnZsaV84QklXbldkNGlLMHdvX1NLSFRqWjZn?oc=5\nイスラエルがハマスに対し、3ヶ月以内の武装解除を要求するとともに、軍事行動を示唆した。\n「獣の性を巧みに用いるべき君主は、狐と獅子の両者を範とせねばならぬ。獅子は罠を見破れず、狐は狼を退けられぬ。」\n『君主論 cap.XVIII』",
     "theme": "inganno_simulazione",
@@ -699,66 +739,5 @@
     "generated_at": "2026-12-18T00:51:43.324659+00:00",
     "publish_at": "2026-12-19T00:17:00+00:00",
     "timestamp": "2026-12-19T00:17:00+00:00"
-  },
-  {
-    "id": "ea30e4300b5e",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sc0JWLTBQalNfNEhtZGhqSWR5Q0VsTFBsaGI2OExMa1k4WlFZSEV4RS1HM2dGQmN2anJZaUxpVUx2T24ySHVaWkQwNTdqaW5yQ1dhdVdVQQ?oc=5\nイスラエル新首相は、イランへの攻撃再開をめぐるトランプ大統領との初会談を控え、両首脳の判断が注目されているという。\n「敵が是が非でも決戦を挑んでくるとき、指揮官はそれを避けることはできぬ。」\n『リウィウス論 III.10』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中東",
-    "source_title": "イスラエル新首相 22日にトランプ大統領と初会談へ イランへの攻撃再開をめぐる両首脳の判断が焦点 - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sc0JWLTBQalNfNEhtZGhqSWR5Q0VsTFBsaGI2OExMa1k4WlFZSEV4RS1HM2dGQmN2anJZaUxpVUx2T24ySHVaWkQwNTdqaW5yQ1dhdVdVQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D3.10",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T00:41:01.646574+00:00",
-    "publish_at": "2026-12-18T21:17:00+00:00",
-    "timestamp": "2026-12-18T21:17:00+00:00"
-  },
-  {
-    "id": "d607d7b98132",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaTHBYaHNYTlVZLUpkQmx4ckJ5c2M4VDU2ODdHWFp0eVBLQmszVllOQmZqY2tDR2dUX0dBY0VnU2JpX2VJcXJucVNUM0NsZFNNakhXRm5WZDRMd0hSbVR3?oc=5\nイラン軍当局者は近い将来、米艦艇への先制攻撃の可能性もあると示唆したという。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
-    "theme": "guerra",
-    "score": 23,
-    "source": "Google News 国際(World)",
-    "source_title": "イラン軍当局者「近い将来 米艦艇に先制攻撃の可能性も」 - NHKニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaTHBYaHNYTlVZLUpkQmx4ckJ5c2M4VDU2ODdHWFp0eVBLQmszVllOQmZqY2tDR2dUX0dBY0VnU2JpX2VJcXJucVNUM0NsZFNNakhXRm5WZDRMd0hSbVR3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D1.46",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T00:36:41.273260+00:00",
-    "publish_at": "2026-12-18T18:17:00+00:00",
-    "timestamp": "2026-12-18T18:17:00+00:00"
-  },
-  {
-    "id": "8c016d438b68",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XNWlFXzY2aFp6Yjd2TmZhUHRWSlctRVBlaWlJelNQZzJhWFJNbFpRUzZFRjliQmxMNzhBdEFsbm4xX2Vld3B4MkVVcDhHM2EtWUVjVWZ2djMxMWNpSG9uMWRNMjhGcHVtTnhQcmJVeFNIcGlRaEJZbHhaQW5JbFk?oc=5\nウクライナ軍がロシア軍の兵器や補給拠点を装甲車や地上無人ロボットなどで相次いで攻撃し、その戦闘映像が公開された。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "装甲車から地上無人ロボットまで...ウクライナ軍がロシア軍の兵器や補給拠点を相次いで攻撃、その戦闘映像 - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XNWlFXzY2aFp6Yjd2TmZhUHRWSlctRVBlaWlJelNQZzJhWFJNbFpRUzZFRjliQmxMNzhBdEFsbm4xX2Vld3B4MkVVcDhHM2EtWUVjVWZ2djMxMWNpSG9uMWRNMjhGcHVtTnhQcmJVeFNIcGlRaEJZbHhaQW5JbFk?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "armi_proprie"
-    ],
-    "quote_id": "AP2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T16:47:22.506577+00:00",
-    "publish_at": "2026-12-18T15:17:00+00:00",
-    "timestamp": "2026-12-18T15:17:00+00:00"
   }
 ]
