@@ -1,5 +1,67 @@
 [
   {
+    "id": "45b51c95c7ff",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xdi1fLVRQb3NtS0tkSGdhS0tQcmpaNVNkTzJPZzNCcll3SDJzbTNzQW5SSWpUdWhEVHQ5Rk16OFRTNGtKQVpsY2QtSFNXY1ZIQm15TWpVdURUVU8wSHk5bmJqZ3RGUEE2bEJ2Wg?oc=5\n米国における国防権限法の今期の廃案可能性が示唆され、対イラン攻撃を巡って与野党間で対立が生じている。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
+    "theme": "guerra",
+    "score": 9,
+    "source": "Google News 検索 中東",
+    "source_title": "米国防権限法、今期廃案の可能性 対イラン攻撃巡り与野党対立 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xdi1fLVRQb3NtS0tkSGdhS0tQcmpaNVNkTzJPZzNCcll3SDJzbTNzQW5SSWpUdWhEVHQ5Rk16OFRTNGtKQVpsY2QtSFNXY1ZIQm15TWpVdURUVU8wSHk5bmJqZ3RGUEE2bEJ2Wg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia",
+      "armi_proprie"
+    ],
+    "quote_id": "AP2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T01:01:18.833846+00:00",
+    "publish_at": "2026-12-23T00:17:00+00:00",
+    "timestamp": "2026-12-23T00:17:00+00:00"
+  },
+  {
+    "id": "b8c4385d43f4",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52SGdSdUtxTlYxSHplclVvVFJmTVB0U3VfNmpTYzNRR1A4em90RUhiLTdEWC1CQ0VmZzN6VEZpRjN6SjREYVd0QUdvX1hZaE5KVGZlRzFrQ0tsdWtPbjdr0gFkQVVfeXFMTmU5bmdNdjR6WG9rVHRfenkycTczSElqTkZPbHIzY1lMSkxKcUxoVmRFaEtac00wNjM3cE0zdTZZVkJQai1nbVRDSWFiajlZbkpEU2N2aE9CVTFoZW9Vamw4SFpuWg?oc=5\nフーシ派はイエメンへの空爆に対する報復として、サウジのガス会社を攻撃したという。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "フーシ派、サウジのガス会社を攻撃 イエメン空爆への報復 - Infoseek",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52SGdSdUtxTlYxSHplclVvVFJmTVB0U3VfNmpTYzNRR1A4em90RUhiLTdEWC1CQ0VmZzN6VEZpRjN6SjREYVd0QUdvX1hZaE5KVGZlRzFrQ0tsdWtPbjdr0gFkQVVfeXFMTmU5bmdNdjR6WG9rVHRfenkycTczSElqTkZPbHIzY1lMSkxKcUxoVmRFaEtac00wNjM3cE0zdTZZVkJQai1nbVRDSWFiajlZbkpEU2N2aE9CVTFoZW9Vamw4SFpuWg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia"
+    ],
+    "quote_id": "ID2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T00:54:46.748499+00:00",
+    "publish_at": "2026-12-22T21:17:00+00:00",
+    "timestamp": "2026-12-22T21:17:00+00:00"
+  },
+  {
+    "id": "7f37497ead98",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfbUhERS1lSEluYWZiV1VpZXlYcXVFUHV3UnhONG95a3I1ZDh2eXg5TGM1YjJWVzJnQ2FXdzFMQ2JHMF9GUGpxNm1CeEZSQ2MzNzBIMEQxMnlrT2I3VjZUckwtc1M1YmdVeElWb09tN3h6M252UUt5ampuLVhIbGM?oc=5\n北朝鮮は党序列を超えた異例の席次を設け、崔善姫外相を金正恩総書記と同じ最前列に並べたという。\n「人は懐柔するか、さもなくば抹殺するかのどちらかでなければならぬ。軽い危害には報復できても、重い危害には報復できぬからである。」\n『君主論 cap.III』",
+    "theme": "paura_amore",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "北朝鮮・崔善姫外相、金正恩総書記と同じ最前列に…党序列を超えた異例の席次（KOREA WAVE） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfbUhERS1lSEluYWZiV1VpZXlYcXVFUHV3UnhONG95a3I1ZDh2eXg5TGM1YjJWVzJnQ2FXdzFMQ2JHMF9GUGpxNm1CeEZSQ2MzNzBIMEQxMnlrT2I3VjZUckwtc1M1YmdVeElWb09tN3h6M252UUt5ampuLVhIbGM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "paura_amore",
+      "inganno_simulazione",
+      "armi_proprie"
+    ],
+    "quote_id": "P03a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T00:47:46.505664+00:00",
+    "publish_at": "2026-12-22T18:17:00+00:00",
+    "timestamp": "2026-12-22T18:17:00+00:00"
+  },
+  {
     "id": "cdcacd9aec42",
     "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NLXJrR1NNSGtod1RVc3VZNEQ2cFJQZC1seWF1ZU9qbVR1dVExUG9UN29zakJGcDhLV1BKMUIyZ2tVREFQRHEzbFNMVTc3MzY5NWhZ?oc=5\nウクライナはクリミア半島とロシア本土を結ぶ橋を攻撃し、その結果鉄道の運行が停止したという。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
     "theme": "guerra",
@@ -693,44 +755,5 @@
     "generated_at": "2026-12-17T11:08:41.134653+00:00",
     "publish_at": "2026-12-18T09:17:00+00:00",
     "timestamp": "2026-12-18T09:17:00+00:00"
-  },
-  {
-    "id": "8f136c2a318c",
-    "text": "https://news.google.com/rss/articles/CBMirANBVV95cUxPbG1oQ2s5Z0VSZXQ3RXRhUW11N2pkNVVMT29seEYtbnViRWdIRmVEaGpiOVpTZ3RERUlNWVYzWm5ac3lKRXZ5WndxdEoxQXdMX3hqazFVWGs4QTdycjlrRHlRbVdfLXppNmtnYWVIaENCOXNMVENNbmNTM2NaZ0Qwd2VWQUJqdUJFdmRPTHZkRkV0ZE5lbUlSRi13Mk9NWWE3c0lZTkk1a2M5MzM4YXU4UEJkLTNpS3VVMmJaQ3BQMkNKSVhHeWtTeW8xeHJTMUJ3SDhWRzlQWWFueVRodTNEMW1vMDlodnJQUnhMR0pNX3AxemVOcXVpaUZFeGxiZEQ0NVptZlhlWDZLYWFrMEY1RWJURFR5M1NsN2ZkeDR4OS1NZ2FERm1OUTJNODBUYjVkMDlndE5USGwzR3B6YnluY0ZRdE1QbjJ3Y2M4Ti1JYUY1aDQydjVHYzRzUERKdkEyT0ZicTRJQlpIYzVadHlyblZ0Zmlma2lkSTh1UUdBaGNWTUJzNW9mQ3VDRGtxc21pOGxSbS1sU2hzclJqVXlDUENZSTVLMndEVXJYMw?oc=5\nガザ情勢への懸念から、PalantirのAI採用を見送るよう、抗議者らは防衛省に要求したという。\n「多数の民衆は、一人の君主よりも賢明であり、より一貫している。」\n『リウィウス論 I.58』",
-    "theme": "popolo_principe",
-    "score": 7,
-    "source": "Google News 検索 中東",
-    "source_title": "ガザ情勢への懸念から抗議者らが防衛省にPalantirのAI採用見送りを要求 - アラブニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMirANBVV95cUxPbG1oQ2s5Z0VSZXQ3RXRhUW11N2pkNVVMT29seEYtbnViRWdIRmVEaGpiOVpTZ3RERUlNWVYzWm5ac3lKRXZ5WndxdEoxQXdMX3hqazFVWGs4QTdycjlrRHlRbVdfLXppNmtnYWVIaENCOXNMVENNbmNTM2NaZ0Qwd2VWQUJqdUJFdmRPTHZkRkV0ZE5lbUlSRi13Mk9NWWE3c0lZTkk1a2M5MzM4YXU4UEJkLTNpS3VVMmJaQ3BQMkNKSVhHeWtTeW8xeHJTMUJ3SDhWRzlQWWFueVRodTNEMW1vMDlodnJQUnhMR0pNX3AxemVOcXVpaUZFeGxiZEQ0NVptZlhlWDZLYWFrMEY1RWJURFR5M1NsN2ZkeDR4OS1NZ2FERm1OUTJNODBUYjVkMDlndE5USGwzR3B6YnluY0ZRdE1QbjJ3Y2M4Ti1JYUY1aDQydjVHYzRzUERKdkEyT0ZicTRJQlpIYzVadHlyblZ0Zmlma2lkSTh1UUdBaGNWTUJzNW9mQ3VDRGtxc21pOGxSbS1sU2hzclJqVXlDUENZSTVLMndEVXJYMw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "popolo_principe"
-    ],
-    "quote_id": "PP3",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T10:47:19.569156+00:00",
-    "publish_at": "2026-12-18T06:17:00+00:00",
-    "timestamp": "2026-12-18T06:17:00+00:00"
-  },
-  {
-    "id": "80c252a8c7de",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVHBqQkdpR2J6SUNKN2lIV0RyLTJYUE1LYjhvOUx6RURrLTQ4MGV2bHMxeXZsYVdpbUN0bVUyTksxTTNIYmFyb3FlUHM1NDEyazhmc1FyOS1lZw?oc=5\n北朝鮮は韓国への攻撃手段増強を検討しており、金与正氏は警告射撃に対抗すると主張しているという。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
-    "theme": "guerra",
-    "score": 7,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "北朝鮮、韓国へ攻撃手段増強検討 金与正氏「警告射撃に対抗」主張 - 山陽新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVHBqQkdpR2J6SUNKN2lIV0RyLTJYUE1LYjhvOUx6RURrLTQ4MGV2bHMxeXZsYVdpbUN0bVUyTksxTTNIYmFyb3FlUHM1NDEyazhmc1FyOS1lZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore"
-    ],
-    "quote_id": "ID2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T03:22:20.308175+00:00",
-    "publish_at": "2026-12-18T03:17:00+00:00",
-    "timestamp": "2026-12-18T03:17:00+00:00"
   }
 ]
