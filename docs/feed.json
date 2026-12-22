@@ -1,5 +1,46 @@
 [
   {
+    "id": "793c3c98aaa8",
+    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDhWelNyM1YyMW1pdnNLYWtlTlpIdkZ6WDFkekR5NnI2aWN4T1laUDBoczlRQjF5ZU4wR0FNTEFNMmttdmNfLXpKTzFKWE5yb0RxWElxaXMwTGR3WW1uMFNjaWY1ODJHZ2ZYWHhfaHVKNnQ3d0xsQm5IT0w2cG5haThhdEY4dw?oc=5\nウクライナが新型の国産弾道ミサイルを用いて初めて攻撃に成功し、ゼレンスキー氏がこれを表明した。\n「尋常な手段では決して得られぬものも、勢いと大胆さによってしばしば得られる。」\n『リウィウス論 III.44』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ウクライナ、新型国産弾道ミサイルで初の攻撃成功＝ゼレンスキー氏 - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDhWelNyM1YyMW1pdnNLYWtlTlpIdkZ6WDFkekR5NnI2aWN4T1laUDBoczlRQjF5ZU4wR0FNTEFNMmttdmNfLXpKTzFKWE5yb0RxWElxaXMwTGR3WW1uMFNjaWY1ODJHZ2ZYWHhfaHVKNnQ3d0xsQm5IT0w2cG5haThhdEY4dw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D3.44",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T22:37:24.842905+00:00",
+    "publish_at": "2026-12-23T18:17:00+00:00",
+    "timestamp": "2026-12-23T18:17:00+00:00"
+  },
+  {
+    "id": "13cd39602fa4",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EVXZ2b2VHdXVJOWVQdUxfMEhQUUktdFlNNmNlRG5IMWdSalBqTDVGUV9KM1VxZ2hQeUNVUXhCTXRscXkxVlRJT2VjbVNTQ0VQVy13UU14TEQydkNGYnF0ZUFET3NyNTNQT0xWdTU1ZGhKMmRGNHd3MENnVWxrS1U?oc=5\n南方軍は発表した通り、米軍がキューバ近海で訓練を実施中だという。\n「君主たる者、やむを得ぬ場合を除き、他国を攻めるために己より強大な者と手を組んではならぬ。勝てば、汝はその者の虜囚となるからだ。」\n『君主論 cap.XXI』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "米軍、キューバ近海で訓練中 南方軍が発表（CNN.co.jp） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EVXZ2b2VHdXVJOWVQdUxfMEhQUUktdFlNNmNlRG5IMWdSalBqTDVGUV9KM1VxZ2hQeUNVUXhCTXRscXkxVlRJT2VjbVNTQ0VQVy13UU14TEQydkNGYnF0ZUFET3NyNTNQT0xWdTU1ZGhKMmRGNHd3MENnVWxrS1U?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "alleanze_dipendenza",
+      "economia"
+    ],
+    "quote_id": "AD1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T21:49:18.212015+00:00",
+    "publish_at": "2026-12-23T15:17:00+00:00",
+    "timestamp": "2026-12-23T15:17:00+00:00"
+  },
+  {
     "id": "c2a14760f063",
     "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOXJXZkNvUHVFWExlaEJFZzlhQ1Q1V0dCR2dpbFFNN0w2MXJRaVhOaEYtM3pNejkxV3RFb2I2SFk4S3doSzJiNnc2Vk1uby1Qdk96ODBSV0xzS0VLbTRDMm9TQWg4c1VJaXF3SG9zcnZwbGhKTkFia3VNYWJqc3VKVEtOU191MFcy?oc=5\nウクライナ軍がクリミア大橋の残った鉄道橋を攻撃し、命中弾は20発以上あったが崩落はしなかった。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
     "theme": "guerra",
@@ -697,47 +738,5 @@
     "generated_at": "2026-12-18T15:07:09.732975+00:00",
     "publish_at": "2026-12-19T06:17:00+00:00",
     "timestamp": "2026-12-19T06:17:00+00:00"
-  },
-  {
-    "id": "6929aebf8a4c",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QVFMxbzRmYjJ6ZUtSc0ZKN1p2SzV3R0RXZkNDaVpKLXRjck5pY0VsVkdGUmVfVGVoTjdIQWFodEJLS0R0ejdUNjJ0cXBHNWZPaW84N0VZbUJuRDNDTVBjcC1aRQ?oc=5\nトランプ氏が発表した台湾に関する発言について、米国側が『不正確』と述べた。\n「侮蔑と罵倒は、それを用いる者への憎しみを生むだけで、何の得にもならぬ。」\n『リウィウス論 II.26』",
-    "theme": "alleanze_dipendenza",
-    "score": 6,
-    "source": "Google News 国際(World)",
-    "source_title": "米、中国発表は「不正確」 トランプ氏の台湾発言：時事ドットコム - 時事ドットコム",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QVFMxbzRmYjJ6ZUtSc0ZKN1p2SzV3R0RXZkNDaVpKLXRjck5pY0VsVkdGUmVfVGVoTjdIQWFodEJLS0R0ejdUNjJ0cXBHNWZPaW84N0VZbUJuRDNDTVBjcC1aRQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "inganno_simulazione",
-      "economia",
-      "consiglio"
-    ],
-    "quote_id": "D2.26",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T14:45:25.646899+00:00",
-    "publish_at": "2026-12-19T03:17:00+00:00",
-    "timestamp": "2026-12-19T03:17:00+00:00"
-  },
-  {
-    "id": "f3c8597326a8",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZmNobl9jSVFjNW5ySTVnTUp6a1B2Yk5EVWg3ZW4xdFgzTEc5dXlWMnV5c1BYZHU2NUhkTXhUWGVNZUdfRFplYjNfV0pJU1BtTTBWNzI4dk9fQ2o0UEhuZ2xsOGc2V2VGclVHREhNbHdZZWF2aEVTOWtnRkVaUmM?oc=5\nトランプ大統領は22日にフロリダでイスラエル新首相との初会談に臨むという。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中東",
-    "source_title": "トランプ大統領、イスラエル新首相と22日にフロリダで初会談…イラン戦争の転換点となるか（中央日報日本語版） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZmNobl9jSVFjNW5ySTVnTUp6a1B2Yk5EVWg3ZW4xdFgzTEc5dXlWMnV5c1BYZHU2NUhkTXhUWGVNZUdfRFplYjNfV0pJU1BtTTBWNzI4dk9fQ2o0UEhuZ2xsOGc2V2VGclVHREhNbHdZZWF2aEVTOWtnRkVaUmM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D2.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T00:51:43.324659+00:00",
-    "publish_at": "2026-12-19T00:17:00+00:00",
-    "timestamp": "2026-12-19T00:17:00+00:00"
   }
 ]
