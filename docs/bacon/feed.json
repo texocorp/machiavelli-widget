@@ -1,5 +1,46 @@
 [
   {
+    "id": "c4e45d4500bb",
+    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Q19HLVlVMTd2Y05CVmFjWUlJb1VVNVA0SDI2V3BsRzdqVzVjd29HWWV2N3p4SnZEYkgtVXEtcHZ3WkFmUE5MWFBWV0FQUlNpaG9YZ195TE4yXzBS?oc=5\n山陽新聞は「藤田ニコル、お宮参りに行っただけで… SNS炎上で得た臨時収入の額明かす『私はネットのエサ』」と報じた。\n「そして嫉妬は、噂と評判によっていつも倍加する。」\n『随筆集』第9篇「嫉妬について」",
+    "original": "… and envy ever redoubleth from speech and fame.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "藤田ニコル、お宮参りに行っただけで… SNS炎上で得た臨時収入の額明かす「私はネットのエサ」 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Q19HLVlVMTd2Y05CVmFjWUlJb1VVNVA0SDI2V3BsRzdqVzVjd29HWWV2N3p4SnZEYkgtVXEtcHZ3WkFmUE5MWFBWV0FQUlNpaG9YZ195TE4yXzBS?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "E9a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T01:46:38.454810+00:00",
+    "publish_at": "2026-12-22T23:17:00+00:00",
+    "timestamp": "2026-12-22T23:17:00+00:00"
+  },
+  {
+    "id": "0bf132131842",
+    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xVmhyVmZRU0RKdnN4SjRLT1RNck4wRDkwNlhlaXM1WlZCYU5YTnFIN0ZtQ3VENWtrNUVtZXBKT04wVlFBRGZKRUU2WUtCY0xscFlQZG5hTFBJRmZ3bnlwTDVBcE5KcWJvS3cySVYzSHM2c2FjWW040gF8QVVfeXFMTjFnVTJRdTBXLTcyeG10MTd2bWV4Nmdzb1NkVnJzSU02TVhFd243ZU5sOUV4ZTU3YUphUlRLSTlYYTZDMGV3cFV1eWRzTFVpMEdGMUFGX21LNlZxMm4tM2hmclRpV1FUcExVZ3N6SWJSLXRZdURobHpub09ReQ?oc=5\nUser Insightが生成AIの誤情報チェック機能でハルシネーションを自動判定した。\n「空言を弄し空想にふける人々にも事欠かなかった。彼らは、一部は信じやすさから、一部は欺きから、人類を約束で押しつぶしてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム87",
+    "original": "Neque enim defuerunt homines vaniloqui et phantastici, qui partim ex credulitate, partim ex impostura, genus humanum promissis onerarunt …",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 16,
+    "source": "Google News 偽情報・言説",
+    "source_title": "User Insightに生成AIの「誤情報チェック」機能、ハルシネーションを自動判定 - ｄメニューニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xVmhyVmZRU0RKdnN4SjRLT1RNck4wRDkwNlhlaXM1WlZCYU5YTnFIN0ZtQ3VENWtrNUVtZXBKT04wVlFBRGZKRUU2WUtCY0xscFlQZG5hTFBJRmZ3bnlwTDVBcE5KcWJvS3cySVYzSHM2c2FjWW040gF8QVVfeXFMTjFnVTJRdTBXLTcyeG10MTd2bWV4Nmdzb1NkVnJzSU02TVhFd243ZU5sOUV4ZTU3YUphUlRLSTlYYTZDMGV3cFV1eWRzTFVpMEdGMUFGX21LNlZxMm4tM2hmclRpV1FUcExVZ3N6SWJSLXRZdURobHpub09ReQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "potentia"
+    ],
+    "quote_id": "NO1.87",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-22T01:30:27.189548+00:00",
+    "publish_at": "2026-12-22T20:17:00+00:00",
+    "timestamp": "2026-12-22T20:17:00+00:00"
+  },
+  {
     "id": "041920ab0cc1",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44aFJqdlVEMWtPYUZ0Qzg3WENYYlpjakJFRldiYVR5eUw1cmRRZDFEUEg3YXhfQml1a0RqVkdncHVDUEpuck1wWGlRSFlFY3VzTDlNQ0hmUjZQd25pcVNDSTh0NEs0Xzl5V1ZNYi1UVEttaHlhemhsYzctalVRMzA?oc=5\nGoogle DeepMindの責任者が退社し、ヒトが見抜けるのは『あと半年〜1年』という見解が出されたという。\n「どの技術においても、その担い手たちは自分の技術の非力を自然のせいにし、自分の技術が達しえないことを、その技術の名において自然界では不可能だと宣告する。」\n『ノヴム・オルガヌム』第1巻 アフォリズム88",
     "original": "… ut in qualibet arte authores artis suae infirmitatem in naturae calumniam vertant; et quod ars ipsorum non assequitur, id ex eadem arte impossibile in natura pronunciant.",
@@ -760,48 +801,5 @@
     "generated_at": "2026-12-17T13:14:00.124873+00:00",
     "publish_at": "2026-12-18T08:17:00+00:00",
     "timestamp": "2026-12-18T08:17:00+00:00"
-  },
-  {
-    "id": "466d3f7a724a",
-    "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QVjhZOXR3d3ltcWp2QjQ5OFpST3QxcnRlSkpoZk1PS05mRUhXVDNnNzRKaV96cDZCVTgzNFJ1YXljS09LT29mNy1Gc1pHakFCV0NYU1lCRmlFS21PRlpPRWhOWHlkRzF4V0E?oc=5\n人間とAIの共生プロジェクト『ことほぎの郷』が宗教とAIで孤独や不安に向き合うために始動し、効果検証データブックも公開されているという。\n「しるしの中で、果実から取るしるしほど確かで高貴なものはない。果実と生み出された成果こそが、学説の真実の保証人のようなものだからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム73",
-    "original": "Inter signa, nullum magis certum aut nobile est, quam quod ex fructibus. Fructus enim et opera inventa pro veritate philosophiarum velut sponsores et fidejussores sunt.",
-    "original_lang": "la",
-    "theme": "experientia",
-    "score": 10,
-    "source": "Google News 陰謀論・スピリチュアル",
-    "source_title": "宗教×AIで孤独や不安に向き合う！ 人間とAIの共生プロジェクト『ことほぎの郷』が始動、効果検証データブックも公開 - AppBank",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QVjhZOXR3d3ltcWp2QjQ5OFpST3QxcnRlSkpoZk1PS05mRUhXVDNnNzRKaV96cDZCVTgzNFJ1YXljS09LT29mNy1Gc1pHakFCV0NYU1lCRmlFS21PRlpPRWhOWHlkRzF4V0E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "experientia",
-      "potentia",
-      "tribus"
-    ],
-    "quote_id": "NO1.73",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T06:14:24.524870+00:00",
-    "publish_at": "2026-12-18T05:17:00+00:00",
-    "timestamp": "2026-12-18T05:17:00+00:00"
-  },
-  {
-    "id": "567722a6d1c7",
-    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOWm1jZlFoQm1NMWlmREdvLTlIQndieXFjSGRuOEIxYWdCUlg5TlpGdXIzNFdxRnlNMXl5czctcm1OUkJWQTU2ZkVEcHRnaWRjVnJ4TnNPUzJoU0RRaDVfS3hKNnpWajNjdkM5aWlMbG5QWjZvVlphdUVR?oc=5\nトランプ氏がAIは米国と中国が先行すると述べ、過剰規制を否定しつつ中国の対応次第とした上で半導体分野での合意の可能性を示した。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
-    "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 12,
-    "source": "Google News 検索 米国の外交",
-    "source_title": "トランプ氏「AIは米中が先行」 過剰規制否定も「中国次第」 半導体分野で合意か - テレ朝NEWS",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOWm1jZlFoQm1NMWlmREdvLTlIQndieXFjSGRuOEIxYWdCUlg5TlpGdXIzNFdxRnlNMXl5czctcm1OUkJWQTU2ZkVEcHRnaWRjVnJ4TnNPUzJoU0RRaDVfS3hKNnpWajNjdkM5aWlMbG5QWjZvVlphdUVR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "NO1.129b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-17T06:00:32.366758+00:00",
-    "publish_at": "2026-12-18T02:17:00+00:00",
-    "timestamp": "2026-12-18T02:17:00+00:00"
   }
 ]
