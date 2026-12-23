@@ -1,5 +1,67 @@
 [
   {
+    "id": "df06c93c5014",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xUUxURHV3YlFzVG05RHM4a3g1S2hqVGJRcXNDc0pCTENqay1mSEZLQl9lNU1mRk9sV25BdnROY2I2dWlmWHE3dTMtRVJUMzdidjZWZ3owOUM5VkY5NW1z?oc=5\nライブドアニュースは「便乗でまた燃える ヒカル恋人の炎上から読み解くSNSの構造」と報じた。\n「舞台のための作り話は、歴史に基づく真の話よりも整って優美であり、人が望むとおりのものになっている。」\n『ノヴム・オルガヌム』第1巻 アフォリズム62",
+    "original": "… ut narrationes fictae ad scenam narrationibus ex historia veris concinniores sint et elegantiores, et quales quis magis vellet.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "便乗でまた燃える ヒカル恋人の炎上から読み解くSNSの構造 - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xUUxURHV3YlFzVG05RHM4a3g1S2hqVGJRcXNDc0pCTENqay1mSEZLQl9lNU1mRk9sV25BdnROY2I2dWlmWHE3dTMtRVJUMzdidjZWZ3owOUM5VkY5NW1z?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama"
+    ],
+    "quote_id": "NO1.62",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T17:42:30.937354+00:00",
+    "publish_at": "2026-12-24T17:17:00+00:00",
+    "timestamp": "2026-12-24T17:17:00+00:00"
+  },
+  {
+    "id": "b5b5d42072d1",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Yc0k4aDloWWVKdDg3QW0tcGpSVU5BWVpvanY0YXhTT0h1NXpJa1hOZG1NRldjVElfQVR5cFFudndzaFU1blV6bFE2Nm1Td1UweHQwa2VCS2FwMTN6MEhR?oc=5\n櫻井健太が、社員の個人反論で再び炎上する事態を避けようとして、発生前に決めるべきことを教えるという。\n「言葉はまさしく知性に暴力を加え、すべてをかき乱し、人々を空しく果てしない論争と作り話へと導く。」\n『ノヴム・オルガヌム』第1巻 アフォリズム43",
+    "original": "Sed verba plane vim faciunt intellectui, et omnia turbant; et homines ad inanes et innumeras controversias et commenta deducunt.",
+    "original_lang": "la",
+    "theme": "fama",
+    "score": 12,
+    "source": "Google News SNS・報道",
+    "source_title": "社員の個人反論で2度目の炎上が起きる？SNS教育講演家櫻井健太が教える発生前に決めるべき4つのこと - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Yc0k4aDloWWVKdDg3QW0tcGpSVU5BWVpvanY0YXhTT0h1NXpJa1hOZG1NRldjVElfQVR5cFFudndzaFU1blV6bFE2Nm1Td1UweHQwa2VCS2FwMTN6MEhR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "studium"
+    ],
+    "quote_id": "NO1.43b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T17:30:39.586272+00:00",
+    "publish_at": "2026-12-24T14:17:00+00:00",
+    "timestamp": "2026-12-24T14:17:00+00:00"
+  },
+  {
+    "id": "6f3553a28729",
+    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IWnpsMzlRTnVocWtXdFRWMXNpakRGaUxxbmd5ZXY4aFJ3UEZWb0QyaW9zQlFFZWhjUTJMdmR1Q3F6MnlIeEhZanFXTXRoNUg5MWlHWW9IYUE?oc=5\n岡山南高新聞部が地域でメディアリテラシー講座を行い、SNS偽情報への対処啓発に取り組んでいるという。\n「反駁し論破するために読むな。信じ込み、鵜呑みにするためでもなく、話の種を見つけるためでもなく、量り、考えるために読め。」\n『随筆集』第50篇「学問について」",
+    "original": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
+    "original_lang": "en",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "ＳＮＳ偽情報への対処啓発 岡山南高新聞部、地域でメディアリテラシー講座 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IWnpsMzlRTnVocWtXdFRWMXNpakRGaUxxbmd5ZXY4aFJ3UEZWb0QyaW9zQlFFZWhjUTJMdmR1Q3F6MnlIeEhZanFXTXRoNUg5MWlHWW9IYUE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "fama"
+    ],
+    "quote_id": "E50a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T17:24:56.211142+00:00",
+    "publish_at": "2026-12-24T11:17:00+00:00",
+    "timestamp": "2026-12-24T11:17:00+00:00"
+  },
+  {
     "id": "8aaead6c0e3b",
     "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDdSLUJ1UlpVZW1IX3JkT1hucjZDNFVrSTZObzJwdE5KMUVTaDROR1ZVZjl4YkxRZVJzY214NFhQMDNvQldoMVhoaXRLMkctcHpVOFZpa3pocExLQzFkWjBaMFVkSlFyUjc3NWRHR0VSX0dtTlhfTFpmRmNFbGoxUFprLUlVU3fSAYMBQVVfeXFMTVlEUWJBRG9fa21ZdXUzbERKbjN6UXlUWDhnZXRpUDJkUUxtaU9ZT1h4eUoxNFVKb3BIdmhWQnpEWDVXYVVjcnNyODBIQ3FMWTJTYldzS0FudmxPRjBHNTJJbnFoSEpwSXhxQWI5Y3cxbmctT2VKcExnM0xmZ2hhVE05U2M?oc=5\nウンジョンの『ジェイン』たちがデザイン盗用や情報漏洩、悪質デマなど数々の卑劣な罠に翻弄されている。\n「だが市場のイドラこそ、すべての中で最も厄介である。それは言葉と名前との結びつきを通じて、知性に忍び込んでいる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム59",
     "original": "At idola fori omnium molestissima sunt; quae ex foedere verborum et nominum se insinuarunt in intellectum.",
@@ -734,68 +796,5 @@
     "generated_at": "2026-12-19T06:32:10.215552+00:00",
     "publish_at": "2026-12-20T02:17:00+00:00",
     "timestamp": "2026-12-20T02:17:00+00:00"
-  },
-  {
-    "id": "5f40d29a8273",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mVTFaQzRuaXJGOXV6TnE5Zlo3Vml6bTZYSnNkbDFLM1Y2TlZ5cFMzWU1sREhwVE1qc21vZXlpMWRua0xVYzN5MGFVVl9RanA4S1JhRDZQam9TcS0wQ0Z0RjlhWGtQNFotRk9UcDZZOGNiaU5RS2c2WnFnalh6MDA?oc=5\n読売新聞オンラインは「大麻乱用の少年が増加、中学生ら８５人を摘発・補導…『害ない』『依存性ない』ＳＮＳでの誤情報の拡散一因か？１０年前比で４倍近くに」と報じた。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
-    "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "大麻乱用の少年が増加、中学生ら８５人を摘発・補導…「害ない」「依存性ない」ＳＮＳでの誤情報の拡散一因か？１０年前比で４倍近くに（読売新聞オンライン） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mVTFaQzRuaXJGOXV6TnE5Zlo3Vml6bTZYSnNkbDFLM1Y2TlZ5cFMzWU1sREhwVE1qc21vZXlpMWRua0xVYzN5MGFVVl9RanA4S1JhRDZQam9TcS0wQ0Z0RjlhWGtQNFotRk9UcDZZOGNiaU5RS2c2WnFnalh6MDA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama",
-      "specus"
-    ],
-    "quote_id": "E1b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T06:20:05.829873+00:00",
-    "publish_at": "2026-12-19T23:17:00+00:00",
-    "timestamp": "2026-12-19T23:17:00+00:00"
-  },
-  {
-    "id": "510807e2d70b",
-    "text": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTnQ2OUJNSXpNMkJzNFU4a3JSdjhfQ3lpMXFsVHF1OFVvOWRaRXZXSG1xUmpfWDZnU05sZXQzNE9hT296U3Fwbm1iZVdqc1h4YnB3ZmJSTndNZ0oyeGVqSjdzNllOY0lNai1TTlRNNG5EVGlvYUpHczJPVkwxUURVWExhTzIxN3IzWnpEaXVqQi16YkJHUXdOTjFMNURDN0dmRDdGeGpYZlhCU0xGdy1TSTBwaFFVMWN1NHZ1Szd3dUdyMmRpZDBHR21wVDVVZ3JacDdUSDdYUWZHVGYzYUF5cXZHWlAta1JJaUNSYVY3UzFQQQ?oc=5\n放送メディア通信委員会はファクトチェック強化を条件に、MBNを5年間の再承認としたという。\n「政治の事柄においては、よい方への変化でさえ、混乱を招くゆえに疑われる。政治は論証にではなく、権威と同意と評判と意見とに拠って立つからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム90",
-    "original": "Verum in rebus civilibus mutatio etiam in melius suspecta est ob perturbationem; cum civilia authoritate, consensu, fama, et opinione, non demonstratione, nitantur.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "放送メディア通信委員会、MBNを5年間再承認 ファクトチェック強化を条件付与 - 디지털투데이",
-    "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTnQ2OUJNSXpNMkJzNFU4a3JSdjhfQ3lpMXFsVHF1OFVvOWRaRXZXSG1xUmpfWDZnU05sZXQzNE9hT296U3Fwbm1iZVdqc1h4YnB3ZmJSTndNZ0oyeGVqSjdzNllOY0lNai1TTlRNNG5EVGlvYUpHczJPVkwxUURVWExhTzIxN3IzWnpEaXVqQi16YkJHUXdOTjFMNURDN0dmRDdGeGpYZlhCU0xGdy1TSTBwaFFVMWN1NHZ1Szd3dUdyMmRpZDBHR21wVDVVZ3JacDdUSDdYUWZHVGYzYUF5cXZHWlAta1JJaUNSYVY3UzFQQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "NO1.90",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T20:45:39.761134+00:00",
-    "publish_at": "2026-12-19T20:17:00+00:00",
-    "timestamp": "2026-12-19T20:17:00+00:00"
-  },
-  {
-    "id": "ad72f3c9109a",
-    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXZHVrVGl2aTRhdEJEWVFHWGlqeFd5dTlhQ29CbFBFcWhTdlRtYTBoUFZRU3dqSUYxRTZxMEk4WDNMRzdpS2pfN1RIMmg5X0Y0ajdEYWFTMmlRZzRnXzFmVjRfUWs?oc=5\n佐賀新聞は「陰謀論系の政府広報起用に苦言 自民小林政調会長『適切発信を』 | | 全国のニュース」と報じた。\n「舞台のための作り話は、歴史に基づく真の話よりも整って優美であり、人が望むとおりのものになっている。」\n『ノヴム・オルガヌム』第1巻 アフォリズム62",
-    "original": "… ut narrationes fictae ad scenam narrationibus ex historia veris concinniores sint et elegantiores, et quales quis magis vellet.",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "陰謀論系の政府広報起用に苦言 自民小林政調会長「適切発信を」 | | 全国のニュース - 佐賀新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXZHVrVGl2aTRhdEJEWVFHWGlqeFd5dTlhQ29CbFBFcWhTdlRtYTBoUFZRU3dqSUYxRTZxMEk4WDNMRzdpS2pfN1RIMmg5X0Y0ajdEYWFTMmlRZzRnXzFmVjRfUWs?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "NO1.62",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T20:39:54.623502+00:00",
-    "publish_at": "2026-12-19T17:17:00+00:00",
-    "timestamp": "2026-12-19T17:17:00+00:00"
   }
 ]
