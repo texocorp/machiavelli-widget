@@ -1,5 +1,67 @@
 [
   {
+    "id": "901fbfaf3a98",
+    "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56WDZVQlIxUUltRFVlc2R3NXdUTHJCLXFxY3lHdHV1X1NmdXBOajRLY0xlX29uYUpRNHU5bm5tdUQ0dnBSOG9EZ0p6U3FkR1VPcEpSa2thVnJKeEQ2YzFFcE05VC1iZHF3aFNnWG1zTQ?oc=5\n立花孝志氏は二審で兵庫県議の名誉毀損訴えに勝訴したが、街頭演説でデマを流したという。\n「心がおのずから集める疑惑は羽音にすぎない。だが他人の作り話や囁きによって人為的に育てられ、頭に吹き込まれた疑惑には、針がある。」\n『随筆集』第31篇「疑惑について」",
+    "original": "Suspicions that the mind of itself gathers, are but buzzes; but suspicions that are artificially nourished, and put into men's heads, by the tales and whisperings of others, have stings.",
+    "original_lang": "en",
+    "theme": "superstitio",
+    "score": 8,
+    "source": "Google News 偽情報・言説",
+    "source_title": "名誉毀損、二審も兵庫県議勝訴 立花孝志氏、街頭演説でデマ - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56WDZVQlIxUUltRFVlc2R3NXdUTHJCLXFxY3lHdHV1X1NmdXBOajRLY0xlX29uYUpRNHU5bm5tdUQ0dnBSOG9EZ0p6U3FkR1VPcEpSa2thVnJKeEQ2YzFFcE05VC1iZHF3aFNnWG1zTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio"
+    ],
+    "quote_id": "E31c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T04:09:39.011415+00:00",
+    "publish_at": "2026-12-24T02:17:00+00:00",
+    "timestamp": "2026-12-24T02:17:00+00:00"
+  },
+  {
+    "id": "04c023f93085",
+    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52VXJBSkRKc2hwaTRSWjVtaEZwVngxcE1oTm05RmxvSlAxYXVkUFlKY21LTjBVdWo1R3JwT0JSTlZrX0hnTVdRVFBBU1ZKWDJueVNSWjhXLTVPanAtbk1LOTF0NzRNUQ?oc=5\n福岡県議会の自民『5人衆』が海外視察の不適切行為を行ったとして、県議団から姿を消したという。\n「順境は悪徳をいちばんよく露わにし、逆境は美徳をいちばんよく露わにする。」\n『随筆集』第5篇「逆境について」",
+    "original": "Prosperity doth best discover vice, but adversity doth best discover virtue.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News 国内",
+    "source_title": "福岡県議会の自民「５人衆」失墜、県議団から姿消す…海外視察の不適切行為や金銭授受疑惑 - 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52VXJBSkRKc2hwaTRSWjVtaEZwVngxcE1oTm05RmxvSlAxYXVkUFlKY21LTjBVdWo1R3JwT0JSTlZrX0hnTVdRVFBBU1ZKWDJueVNSWjhXLTVPanAtbk1LOTF0NzRNUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "tribus"
+    ],
+    "quote_id": "E5",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T03:41:01.825014+00:00",
+    "publish_at": "2026-12-23T23:17:00+00:00",
+    "timestamp": "2026-12-23T23:17:00+00:00"
+  },
+  {
+    "id": "438dafee65f8",
+    "text": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE11RGREdjdBTG5KdG9yZ1JIUk9zeENLYWpoenpaZ0RHT0duSWJ5YWJ3VE9ZR0JqUnhjc2VhNmRWYkJwNkItbXc?oc=5\n女子プロゴルフ新人たちは、絶対ダメな市販の薬を始めとするリスクある行動について、4日間の座学で学ぶという。\n「習慣は人の生活を司る第一の為政者であるから、人はあらゆる手を尽くして、よい習慣を身につけるよう努めるべきである。」\n『随筆集』第39篇「習慣と教育について」",
+    "original": "Therefore, since custom is the principal magistrate of man's life, let men by all means endeavor, to obtain good customs.",
+    "original_lang": "en",
+    "theme": "fama",
+    "score": 10,
+    "source": "Google News SNS・報道",
+    "source_title": "絶対ダメな「市販の薬」に「寝る前スマホ」「SNS炎上」…女子プロゴルフ新人たちが4日間の座学で学ぶ現実 - THE ANSWER",
+    "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE11RGREdjdBTG5KdG9yZ1JIUk9zeENLYWpoenpaZ0RHT0duSWJ5YWJ3VE9ZR0JqUnhjc2VhNmRWYkJwNkItbXc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "fama",
+      "specus"
+    ],
+    "quote_id": "E39a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T02:59:57.038647+00:00",
+    "publish_at": "2026-12-23T20:17:00+00:00",
+    "timestamp": "2026-12-23T20:17:00+00:00"
+  },
+  {
     "id": "4703f788a3a6",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IRFpoOHR3NWpaVXNlMzRiazRvQmp1djRhc2czcHY3M0FibGJ4WGl2cVRKODFWRlNyYXA0cURZTXRaTy1YdXRaVU12V3A4V2VzYmlzQjhzUWhRS2RrdkJaNDItSXI4dkNpSVJZUXVCYmhmNkVPODE0MTdpeG1VQTA?oc=5\n米政治専門家は、トランプ時代は終焉を迎えると予言したという。\n「真理は権威の娘ではなく、時の娘であると言われるのはもっともである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム84",
     "original": "Recte enim Veritas Temporis filia dicitur, non Authoritatis.",
@@ -736,70 +798,5 @@
     "generated_at": "2026-12-18T16:18:21.705311+00:00",
     "publish_at": "2026-12-19T11:17:00+00:00",
     "timestamp": "2026-12-19T11:17:00+00:00"
-  },
-  {
-    "id": "f54727f6f269",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RZW1LUWxrM0J4LTdKY2E3akRjWm5CdXlSRU9TTmNOVG94TUNNR2tyYnVPUG00N3dPa3RKcjRFdm1KOFptMUx4VDBqT0tpa1hLTVRr?oc=5\n東京新聞は「片山さつき財務相が『わかり易く出来てます！』と動画紹介…陰謀論も扱う投稿主の危うさ」と報じた。\n「迷信の主人は民衆であり、あらゆる迷信において、賢者が愚者に従う。」\n『随筆集』第17篇「迷信について」",
-    "original": "The master of superstition, is the people; and in all superstition, wise men follow fools …",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "片山さつき財務相が「わかり易く出来てます！」と動画紹介…陰謀論も扱う投稿主の危うさ - 東京新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RZW1LUWxrM0J4LTdKY2E3akRjWm5CdXlSRU9TTmNOVG94TUNNR2tyYnVPUG00N3dPa3RKcjRFdm1KOFptMUx4VDBqT0tpa1hLTVRr?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E17b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T10:00:52.988216+00:00",
-    "publish_at": "2026-12-19T08:17:00+00:00",
-    "timestamp": "2026-12-19T08:17:00+00:00"
-  },
-  {
-    "id": "683e5866465e",
-    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QeU9nbG5QeHlVbmZyeXIwM2pBeFlJVkRjSWZVZXhNSjhsZDJiYlZJS1hXa1RZdXVTb2RNX0JRMTdGSm14SWdYdkVPbE13Z3hWTXVHQzROSVVjUUFVT3pKVlFOSlAtdw?oc=5\nニコニコニュースは「画像に記録した『生成AI学習拒否』はSNS投稿後も残るのか？ 次世代SNS『Writter』、世界標準のC2PA方式を」と報じた。\n「印刷術、火薬、羅針盤。この三つが、世界における事物の様相と状態を一変させた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
-    "original": "Artis nimirum Imprimendi, Pulveris Tormentarii, et Acus Nauticae. Haec enim tria rerum faciem et statum in orbe terrarum mutaverunt …",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News 生成AIの論争",
-    "source_title": "画像に記録した「生成AI学習拒否」はSNS投稿後も残るのか？ 次世代SNS「Writter」、世界標準のC2PA方式を - ニコニコニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QeU9nbG5QeHlVbmZyeXIwM2pBeFlJVkRjSWZVZXhNSjhsZDJiYlZJS1hXa1RZdXVTb2RNX0JRMTdGSm14SWdYdkVPbE13Z3hWTXVHQzROSVVjUUFVT3pKVlFOSlAtdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia",
-      "novitas",
-      "specus"
-    ],
-    "quote_id": "NO1.129a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T09:54:24.118757+00:00",
-    "publish_at": "2026-12-19T05:17:00+00:00",
-    "timestamp": "2026-12-19T05:17:00+00:00"
-  },
-  {
-    "id": "27de97188bce",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xREdXSjNoYlVpeFBzbWhOMFN3VG9PNkxENVJmS0pVeUtfZllEazVXZlp6T0IzaFozczEyM3FjWXRQSlBUMGVKeGFIYkhoWlE0OGFqRlhLLVVGdw?oc=5\nジェフ・クルーム氏はディープフェイク検出ツールの精度がコイントス並みであり、今や頼れるのは昔ながらのサイバー衛生習慣だけだと述べた。\n「習慣は人の生活を司る第一の為政者であるから、人はあらゆる手を尽くして、よい習慣を身につけるよう努めるべきである。」\n『随筆集』第39篇「習慣と教育について」",
-    "original": "Therefore, since custom is the principal magistrate of man's life, let men by all means endeavor, to obtain good customs.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 12,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "ジェフ・クルーム氏：ディープフェイク検出ツールはコイントス並みの精度、今や頼れるのは昔ながらのサイバー衛生習慣だけ - BigGo ファイナンス",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xREdXSjNoYlVpeFBzbWhOMFN3VG9PNkxENVJmS0pVeUtfZllEazVXZlp6T0IzaFozczEyM3FjWXRQSlBUMGVKeGFIYkhoWlE0OGFqRlhLLVVGdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "specus"
-    ],
-    "quote_id": "E39a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T02:35:12.053242+00:00",
-    "publish_at": "2026-12-19T02:17:00+00:00",
-    "timestamp": "2026-12-19T02:17:00+00:00"
   }
 ]
