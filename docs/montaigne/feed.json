@@ -1,5 +1,62 @@
 [
   {
+    "id": "c53815ebd766",
+    "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pbS1LN0NLc1ZkWjZ2d0syWG9fM2lUM1plcTdicTJWZVpzNmVlNlpZQ1J3R0FFQjhDYWtVWFEwZHRkT3FvSjN0YnlUbEhWbmI1RHZFamV4RGliRmVGSjFRRVI0MVV3ckV3d0E?oc=5\nキオクシアや星野リゾートが常識を覆す動きを見せる中、AI企業も狙われているという。\n「そこから何を学ぶべきか。二つの説のどちらが正しいかに心を煩わすには及ばぬ、ということではないか。千年後に第三の説が現れて、先の二つを覆さぬと誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
+    "theme": "presomption",
+    "score": 4,
+    "source": "Google News 検索 学説・未知",
+    "source_title": "常識を覆すキオクシア／星野リゾート、訪日客減に先手／狙われるAI企業（2026年12月22日版） - 日経ビジネス電子版",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pbS1LN0NLc1ZkWjZ2d0syWG9fM2lUM1plcTdicTJWZVpzNmVlNlpZQ1J3R0FFQjhDYWtVWFEwZHRkT3FvSjN0YnlUbEhWbmI1RHZFamV4RGliRmVGSjFRRVI0MVV3ckV3d0E?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "presomption",
+      "profit",
+      "coutume"
+    ],
+    "quote_id": "II.12f",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T10:18:25.646428+00:00",
+    "publish_at": "2026-12-24T10:17:00+00:00",
+    "timestamp": "2026-12-24T10:17:00+00:00"
+  },
+  {
+    "id": "3fbbdaf81ff4",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GbmNSNVpaYTlJTklMbm9YUWJDQkhiSGczLXFycHNGNVJtQVM1bWhhWFpFT3dBV2lheFE2MzNFV1dHVkhlNk94YmttR0ktSWNFLXdmTA?oc=5\n前任者のパワハラ問題で辞職した北名古屋市教育長の後任として、愛教大・森弘徳教授を起用するという。\n「学問の手前にある、いろはの無知があり、学問の後に来る、博士の無知がある、と言ってもよさそうだ。後者は学問そのものが作り出し、生み出す無知である。」\n『エセー I.54「むなしい精緻さについて」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 職場",
+    "source_title": "北名古屋市教育長に愛教大・森弘徳教授を起用へ 前任はパワハラ問題で10月に辞職 - 中日新聞Web",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GbmNSNVpaYTlJTklMbm9YUWJDQkhiSGczLXFycHNGNVJtQVM1bWhhWFpFT3dBV2lheFE2MzNFV1dHVkhlNk94YmttR0ktSWNFLXdmTA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "I.54",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T10:15:14.014122+00:00",
+    "publish_at": "2026-12-24T07:17:00+00:00",
+    "timestamp": "2026-12-24T07:17:00+00:00"
+  },
+  {
+    "id": "7e67d105ebbb",
+    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QWVVldTlKOHlTRXAxUXB3bXQ0VEFObVV6YUl0eUJ3VVpHVkpwSF9lSlpLdTRqaUowT1gwY0JROEpnWjN3SXAyX29yMjVwcDVkZFIyaEdaNzUydw?oc=5\n外国人客が行列を成す焼き魚定食は、チャットGPTも推す日本の伝統的な朝食の魅力であるという。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
+    "theme": "autrui",
+    "score": 8,
+    "source": "Google News 検索 世相",
+    "source_title": "ラーメンでもスシでもない！ 「焼き魚定食」に外国人客が行列 チャットGPTも勧める“日本の伝統的な朝食”の魅力とは〈2026年特選スペシャル〉 - AERA DIGITAL",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QWVVldTlKOHlTRXAxUXB3bXQ0VEFObVV6YUl0eUJ3VVpHVkpwSF9lSlpLdTRqaUowT1gwY0JROEpnWjN3SXAyX29yMjVwcDVkZFIyaEdaNzUydw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "autrui",
+      "coutume"
+    ],
+    "quote_id": "II.15",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T10:11:33.315704+00:00",
+    "publish_at": "2026-12-24T04:17:00+00:00",
+    "timestamp": "2026-12-24T04:17:00+00:00"
+  },
+  {
     "id": "92868e4f6f3c",
     "text": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlJDOFotSVJ1N3lhOW1GNGk3bEpwX3p5QUFXQUxzU2hGWGd1VVhJVC1Pdzk5Z3hnakxLMzJleEdCMktiTkV2WDVxdTRDcFNHYnJxT0V3Z3VYQkJYblV5Q1FpMWxheFJKcThVN1lkWFl2dGNhN2Z3Uk5YN3FQUG9sV09CczNQZTFUdXNN?oc=5\n広陵高野球部の集団暴力が過度な同調圧力だと認定されたという。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
     "theme": "cruaute",
@@ -646,60 +703,5 @@
     "generated_at": "2026-12-19T00:34:39.314289+00:00",
     "publish_at": "2026-12-19T19:17:00+00:00",
     "timestamp": "2026-12-19T19:17:00+00:00"
-  },
-  {
-    "id": "d41f3d845966",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBya3JqekpQT3RsaWE3bjFIem5QWEp1bEgzM08tX1NVcHAzY3F0bDZHeWc2OHhHUTgxNXk3LWhrMEZtSkdxZjJKbXJXUkhSaHA1NVVFZlVMRVI3QTR2OHMxREt6Tk9IbU51?oc=5\nエクボは、電磁気学の未解明現象に迫るプレスリリースでボールモーターの共同研究パートナーを募集しているという。\n「知りたいという欲望ほど、自然な欲望はない。」\n『エセー III.13「経験について」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "プレスリリース：エクボ：電磁気学の未解明現象に迫る ボールモーターの共同研究パートナーを募集（PR TIMES） - 毎日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBya3JqekpQT3RsaWE3bjFIem5QWEp1bEgzM08tX1NVcHAzY3F0bDZHeWc2OHhHUTgxNXk3LWhrMEZtSkdxZjJKbXJXUkhSaHA1NVVFZlVMRVI3QTR2OHMxREt6Tk9IbU51?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "III.13h",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T16:28:28.227468+00:00",
-    "publish_at": "2026-12-19T16:17:00+00:00",
-    "timestamp": "2026-12-19T16:17:00+00:00"
-  },
-  {
-    "id": "d03c2a19e739",
-    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PQTVDZVdHcklfbVFWallZVFBwLWFRZnY2UEtReDhBRzFLSng1RzFoaENQa19PRlF6aFVzbGpZWmU5dVh0YjN6ZHlUTWplNTVYN1E?oc=5\n故キム・ナムジュ詩人は、故に『南民戦事件』再審で無罪となり、拷問の影響が認定されたという。\n「死んだ人間を食うより、生きた人間を食うほうがよほど野蛮だと私は思う。」\n『エセー I.31「人食い人種について」』",
-    "theme": "cruaute",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "故キム・ナムジュ詩人、「南民戦事件」再審控訴審でも無罪…「拷問の影響」を認定 - 매일경제",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PQTVDZVdHcklfbVFWallZVFBwLWFRZnY2UEtReDhBRzFLSng1RzFoaENQa19PRlF6aFVzbGpZWmU5dVh0YjN6ZHlUTWplNTVYN1E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "lois"
-    ],
-    "quote_id": "I.31c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T16:24:47.551517+00:00",
-    "publish_at": "2026-12-19T13:17:00+00:00",
-    "timestamp": "2026-12-19T13:17:00+00:00"
-  },
-  {
-    "id": "533484347095",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wd2trZDdnQjRSVW52bGZreDZnS1ZpMzh1cDdaRkZXZlJBT2lqWGZlbVdyVEpLSk8xeGxkTmlJWUlFTFVlRDczb2o4OUtIb2lFLU5NNkFDc08wM2RTX3M1aGpKamNuRnl4LU1HV05uZ2ZCWjliQjJrWG9FUXFUZk0?oc=5\n女子高生は家族の暴言と親友の裏切りを味わい、過食に走るという。\n「なぜ彼を愛したのかと問い詰められても、それは『彼だったから、私だったから』と答えるほかに言い表せないと感じる。」\n『エセー I.28「友情について」』",
-    "theme": "soi",
-    "score": 6,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "「豚みてぇにがっつくな」家族の暴言と親友の裏切り→過食に走る女子高生のリアルな孤独（ウォーカープラス） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wd2trZDdnQjRSVW52bGZreDZnS1ZpMzh1cDdaRkZXZlJBT2lqWGZlbVdyVEpLSk8xeGxkTmlJWUlFTFVlRDczb2o4OUtIb2lFLU5NNkFDc08wM2RTX3M1aGpKamNuRnl4LU1HV05uZ2ZCWjliQjJrWG9FUXFUZk0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "I.28",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T16:19:32.099117+00:00",
-    "publish_at": "2026-12-19T10:17:00+00:00",
-    "timestamp": "2026-12-19T10:17:00+00:00"
   }
 ]
