@@ -1,5 +1,39 @@
 [
   {
+    "id": "e36388029ed6",
+    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSW5EMnkwcHRhcjB4MnE5SWdaZXAxcWNaXzN1aFFIY2VKOWVpMnVwaVRYdmxBMTI4bmdNekJMbGt6SlhyQ0pmb1hSTXNFMDFuSEJzcWdrb3JDcE9leHRJWVQyM0tIeFBpaU1N?oc=5\nカスハラ対応に関わる管理職1,020人を対象にした調査で、対策整備は8割超が前進している一方、約9割が顧客と従業員の『食い違い』を経験しており判断に迷う実態が浮き彫りになった。\n「この考えは、問いのかたちでこそ確かに捉えられる――『私は何を知っているか?』」\n『エセー II.12「レーモン・スボンの弁護」』",
+    "theme": "inconstance",
+    "score": 1,
+    "source": "Google News 検索 職場",
+    "source_title": "【カスハラ対応に関わる管理職1,020人に調査】対策整備は8割超が前進、それでも約9割が顧客と従業員の「食い違い」を経験。判断に迷うの実態が浮き彫りに！ - PR TIMES",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSW5EMnkwcHRhcjB4MnE5SWdaZXAxcWNaXzN1aFFIY2VKOWVpMnVwaVRYdmxBMTI4bmdNekJMbGt6SlhyQ0pmb1hSTXNFMDFuSEJzcWdrb3JDcE9leHRJWVQyM0tIeFBpaU1N?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "II.12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T23:05:27.372854+00:00",
+    "publish_at": "2026-12-24T22:17:00+00:00",
+    "timestamp": "2026-12-24T22:17:00+00:00"
+  },
+  {
+    "id": "d5ff124bb488",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KQzFsaWZXSTlmSk9oYmx4ZkVyQXg0dGt6OFdkaGFoaWJKZDJWeGFvQld6ck1zMEd5azNUQk4wOUlrWGZtMWk1Um4xOGJVVVlGdWxZM3ZzeDUyWVhXSURKbGdxUG13Y0JGSGNzV2RKZnV6eGd5dDZ2QkFPYlZnQVE?oc=5\n都市部で平日の通勤がコロナ前の水準に戻り、テレワークから出社回帰が進んでいるという。\n「我々はひどく愚かだ。『あの人は無為に一生を過ごした』『今日は何もしなかった』などと言う。何だって、あなたは生きたではないか。それこそあなたの務めのうちで、最も根本的であるばかりか、最も輝かしいものなのだ。」\n『エセー III.13「経験について」』",
+    "theme": "nouveaute",
+    "score": 2,
+    "source": "Google News 検索 職場",
+    "source_title": "テレワークからの「出社回帰」進む 都市部で平日の通勤はコロナ前の水準に 休日の「外出率」は初めて半数を下回る 国交省「全国都市交通特性調査」（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KQzFsaWZXSTlmSk9oYmx4ZkVyQXg0dGt6OFdkaGFoaWJKZDJWeGFvQld6ck1zMEd5azNUQk4wOUlrWGZtMWk1Um4xOGJVVVlGdWxZM3ZzeDUyWVhXSURKbGdxUG13Y0JGSGNzV2RKZnV6eGd5dDZ2QkFPYlZnQVE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "nouveaute"
+    ],
+    "quote_id": "III.13q",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T23:02:48.720700+00:00",
+    "publish_at": "2026-12-24T19:17:00+00:00",
+    "timestamp": "2026-12-24T19:17:00+00:00"
+  },
+  {
     "id": "d0de553285ba",
     "text": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXJUa3MxTWxWeXNzX2tEWUNsempPUklFMUFqRlROYUVOcktaWjZBdUVxN3dtNlFyVkwxTzhrSXVDQXhMS1g3TjBCMGZZNlE4RC1XMzZMdzNscldjTmpjMl8zbmpCRG41QVJSRjRhenlVVFk1ckN6SHNTWk54U3RpLQ?oc=5\n孤独死現場が放置される問題に対し、『死後福祉』へ法や制度を整備する動きがあるという。\n「奇跡とは、自然の在り方によるのではなく、自然についての我々の無知によるものである。慣れは、我々の判断の目を眠らせる。」\n『エセー I.23「慣習について」』",
     "theme": "mort",
@@ -667,41 +701,5 @@
     "generated_at": "2026-12-19T12:31:48.921697+00:00",
     "publish_at": "2026-12-20T07:17:00+00:00",
     "timestamp": "2026-12-20T07:17:00+00:00"
-  },
-  {
-    "id": "9f3ff4cc4c00",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTFGa1R0QWJ0aFl3a1pONC10ZldaNy15Z29kbjM3ZDE4MU5nUU5BMHZvMndZQzcxRm5VUnJrc2V4MHJvVlZTY3dZZmRHNlRuVTlmR2ZybHZuTGpBSU0wZjZsUG85ajhNTENFUmpoS1UxWHJwd01pWlZUaGlINThKT1V1NEhoYWpl?oc=5\n北見で、葬儀や相続などの終活に関する講座や相談会のフェアが開催された。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "葬儀・相続など終活テーマに講座や相談会 北見でフェア開催 - 北海道新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTFGa1R0QWJ0aFl3a1pONC10ZldaNy15Z29kbjM3ZDE4MU5nUU5BMHZvMndZQzcxRm5VUnJrc2V4MHJvVlZTY3dZZmRHNlRuVTlmR2ZybHZuTGpBSU0wZjZsUG85ajhNTENFUmpoS1UxWHJwd01pWlZUaGlINThKT1V1NEhoYWpl?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort"
-    ],
-    "quote_id": "I.20d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T06:20:50.080426+00:00",
-    "publish_at": "2026-12-20T04:17:00+00:00",
-    "timestamp": "2026-12-20T04:17:00+00:00"
-  },
-  {
-    "id": "2b0bfcdc6b2a",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd1NMWmNsYlM2ZnNLWGZ4WVlMdHBxTnY3bXZZeFVBTnBZdC11QjM5NXJDVnQtOEJhY1VVMlY2X2NoMzhMN3g0T3hJdmt3Ui00c3FEcVd2NDlPTkU4di1kOUpSQWZDT1M1dVpXdkpIcWlIeWF3dkp4RFA1ZDFVaEVhVGNtdGJxUnZrd1JKWnJn?oc=5\n定年後に孤独になる人と毎日が充実する人の間に決定的な違いがある。\n「他の人々があなたに場所を譲ったように、あなたも他の人々に場所を譲りなさい。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "soi",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "定年後、孤独になる人と、毎日が充実する人の決定的な違い (ダイヤモンド・オンライン) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd1NMWmNsYlM2ZnNLWGZ4WVlMdHBxTnY3bXZZeFVBTnBZdC11QjM5NXJDVnQtOEJhY1VVMlY2X2NoMzhMN3g0T3hJdmt3Ui00c3FEcVd2NDlPTkU4di1kOUpSQWZDT1M1dVpXdkpIcWlIeWF3dkp4RFA1ZDFVaEVhVGNtdGJxUnZrd1JKWnJn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "I.20e",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T06:17:58.222819+00:00",
-    "publish_at": "2026-12-20T01:17:00+00:00",
-    "timestamp": "2026-12-20T01:17:00+00:00"
   }
 ]
