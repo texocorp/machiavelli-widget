@@ -1,5 +1,44 @@
 [
   {
+    "id": "2217892655ee",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ubnNaTldFU2xoeG5rUTR1RFc1ZEFDaEJweEVPdDY4QjFVbXgyV0lJYXk5d0xXNFdNNXZmelFMV3hNU2RnVlZGbFJMRVBhXy1jRUNScWVPSFhXRGNsVWU3RHRYSk5nb0Jh?oc=5\nイランがクウェートの米軍防空システムを攻撃し、領空侵犯への対抗措置とした。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中東",
+    "source_title": "イラン、クウェートの米軍防空システム攻撃 領空侵犯に対抗措置 - 毎日新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ubnNaTldFU2xoeG5rUTR1RFc1ZEFDaEJweEVPdDY4QjFVbXgyV0lJYXk5d0xXNFdNNXZmelFMV3hNU2RnVlZGbFJMRVBhXy1jRUNScWVPSFhXRGNsVWU3RHRYSk5nb0Jh?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "FV2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T03:05:45.573050+00:00",
+    "publish_at": "2026-12-24T00:17:00+00:00",
+    "timestamp": "2026-12-24T00:17:00+00:00"
+  },
+  {
+    "id": "2da26b1f5509",
+    "text": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUQ1RTdDYW0yVVZNMFFVdGM0NHE0ODRXaWMtVmxuMGpHbzlqNTRBTmZTSUNCdVVRaEd1N0JZTFFnVkZQZzdlaE9JWDhxSVdHVk5NWjAtQXp5UTQ3OGxuVnVUYlh2YmM2aGtXaU9fRFhETWRPeDBwVGJvb0UwRFZaRFZwUko?oc=5\nウクライナ製のミサイルでロシアを攻撃し、これが初成功したことをゼレンスキー大統領が発表した。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ウクライナ製ミサイルで攻撃…ロシアへの攻撃で初成功 ゼレンスキー大統領が発表 - 日テレNEWS NNN",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUQ1RTdDYW0yVVZNMFFVdGM0NHE0ODRXaWMtVmxuMGpHbzlqNTRBTmZTSUNCdVVRaEd1N0JZTFFnVkZQZzdlaE9JWDhxSVdHVk5NWjAtQXp5UTQ3OGxuVnVUYlh2YmM2aGtXaU9fRFhETWRPeDBwVGJvb0UwRFZaRFZwUko?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG8",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T02:42:58.085091+00:00",
+    "publish_at": "2026-12-23T21:17:00+00:00",
+    "timestamp": "2026-12-23T21:17:00+00:00"
+  },
+  {
     "id": "793c3c98aaa8",
     "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDhWelNyM1YyMW1pdnNLYWtlTlpIdkZ6WDFkekR5NnI2aWN4T1laUDBoczlRQjF5ZU4wR0FNTEFNMmttdmNfLXpKTzFKWE5yb0RxWElxaXMwTGR3WW1uMFNjaWY1ODJHZ2ZYWHhfaHVKNnQ3d0xsQm5IT0w2cG5haThhdEY4dw?oc=5\nウクライナが新型の国産弾道ミサイルを用いて初めて攻撃に成功し、ゼレンスキー氏がこれを表明した。\n「尋常な手段では決して得られぬものも、勢いと大胆さによってしばしば得られる。」\n『リウィウス論 III.44』",
     "theme": "guerra",
@@ -721,22 +760,5 @@
     "generated_at": "2026-12-18T15:25:27.813221+00:00",
     "publish_at": "2026-12-19T09:17:00+00:00",
     "timestamp": "2026-12-19T09:17:00+00:00"
-  },
-  {
-    "id": "6af1ec2b38f7",
-    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CV1ZLcVlUVmdCZkl4X0s5Z09ZdGFSbGRESWRHeklEQmJkS3I2a1NQVk9GNjM3d0RCaDhtMmg1dHdGNXFNT2s1TUp5REg1YmMyc2dWOWRvYWJHVkl60gFUQVVfeXFMTUhMenZpS2xOam4wOFpkal81RGdRV0NWSXN0ZTJsR0hlS0lwZk9vQUU3WFlXZ3B3RjJOcG80UTNsQWhtbElUajlMSHpNQ21CVHVoQ1l2?oc=5\n北朝鮮は金正恩総書記の公開活動のうち約4割が軍事関連で、韓国側がその集計を公表しているという。\n「国家を設計し法を定める者は、すべての人間は邪悪であると前提せねばならぬ。」\n『リウィウス論 I.3』",
-    "theme": "necessita",
-    "score": 6,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "北朝鮮・金正恩総書記、2026年の公開活動は12月15日までに152回…4割が軍事関連、韓国統一省が集計 - AFPBB News",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CV1ZLcVlUVmdCZkl4X0s5Z09ZdGFSbGRESWRHeklEQmJkS3I2a1NQVk9GNjM3d0RCaDhtMmg1dHdGNXFNT2s1TUp5REg1YmMyc2dWOWRvYWJHVkl60gFUQVVfeXFMTUhMenZpS2xOam4wOFpkal81RGdRV0NWSXN0ZTJsR0hlS0lwZk9vQUU3WFlXZ3B3RjJOcG80UTNsQWhtbElUajlMSHpNQ21CVHVoQ1l2?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "D1.3a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T15:07:09.732975+00:00",
-    "publish_at": "2026-12-19T06:17:00+00:00",
-    "timestamp": "2026-12-19T06:17:00+00:00"
   }
 ]
