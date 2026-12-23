@@ -1,5 +1,46 @@
 [
   {
+    "id": "8aaead6c0e3b",
+    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDdSLUJ1UlpVZW1IX3JkT1hucjZDNFVrSTZObzJwdE5KMUVTaDROR1ZVZjl4YkxRZVJzY214NFhQMDNvQldoMVhoaXRLMkctcHpVOFZpa3pocExLQzFkWjBaMFVkSlFyUjc3NWRHR0VSX0dtTlhfTFpmRmNFbGoxUFprLUlVU3fSAYMBQVVfeXFMTVlEUWJBRG9fa21ZdXUzbERKbjN6UXlUWDhnZXRpUDJkUUxtaU9ZT1h4eUoxNFVKb3BIdmhWQnpEWDVXYVVjcnNyODBIQ3FMWTJTYldzS0FudmxPRjBHNTJJbnFoSEpwSXhxQWI5Y3cxbmctT2VKcExnM0xmZ2hhVE05U2M?oc=5\nウンジョンの『ジェイン』たちがデザイン盗用や情報漏洩、悪質デマなど数々の卑劣な罠に翻弄されている。\n「だが市場のイドラこそ、すべての中で最も厄介である。それは言葉と名前との結びつきを通じて、知性に忍び込んでいる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム59",
+    "original": "At idola fori omnium molestissima sunt; quae ex foedere verborum et nominum se insinuarunt in intellectum.",
+    "original_lang": "la",
+    "theme": "superstitio",
+    "score": 8,
+    "source": "Google News 偽情報・言説",
+    "source_title": "＜今週の「女王の家」＞デザイン盗用、情報漏洩、悪質デマ…どこまでも卑劣な罠の数々に翻弄されるウンジョン“ジェイン”たち - ｄメニューニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDdSLUJ1UlpVZW1IX3JkT1hucjZDNFVrSTZObzJwdE5KMUVTaDROR1ZVZjl4YkxRZVJzY214NFhQMDNvQldoMVhoaXRLMkctcHpVOFZpa3pocExLQzFkWjBaMFVkSlFyUjc3NWRHR0VSX0dtTlhfTFpmRmNFbGoxUFprLUlVU3fSAYMBQVVfeXFMTVlEUWJBRG9fa21ZdXUzbERKbjN6UXlUWDhnZXRpUDJkUUxtaU9ZT1h4eUoxNFVKb3BIdmhWQnpEWDVXYVVjcnNyODBIQ3FMWTJTYldzS0FudmxPRjBHNTJJbnFoSEpwSXhxQWI5Y3cxbmctT2VKcExnM0xmZ2hhVE05U2M?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "superstitio"
+    ],
+    "quote_id": "NO1.59a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T10:59:40.387956+00:00",
+    "publish_at": "2026-12-24T08:17:00+00:00",
+    "timestamp": "2026-12-24T08:17:00+00:00"
+  },
+  {
+    "id": "e2a03bc4c160",
+    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52WnU1RU9sTWlFSFdmQ1RuNFAyMzVlTUR5dlNFRXlEck9wa1ZTTmRtWXJ0NlhGTS1HX2ItVnh3RlBsSWlKeE9SaWVDN1hpdWhBWXhCcmJjNnJRd21xR1E?oc=5\n益若つばさが悪質なフェイクニュースに対して怒りを示し、デマ情報に乗っかる人物もいるとした。\n「人間の知性は、ひとたび気に入ったもの(受け容れられ信じられているから、あるいは心地よいから)に、ほかのすべてを引き寄せ、それを支持し一致させようとする。」\n『ノヴム・オルガヌム』第1巻 アフォリズム46",
+    "original": "Intellectus humanus in iis quae semel placuerunt (aut quia recepta sunt et credita, aut quia delectant), alia etiam omnia trahit ad suffragationem et consensum cum illis …",
+    "original_lang": "la",
+    "theme": "simulatio",
+    "score": 12,
+    "source": "Google News 偽情報・言説",
+    "source_title": "益若つばさが悪質なフェイクニュースに怒り デマ情報に乗っかる人物も (2026年12月23日掲載) - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52WnU1RU9sTWlFSFdmQ1RuNFAyMzVlTUR5dlNFRXlEck9wa1ZTTmRtWXJ0NlhGTS1HX2ItVnh3RlBsSWlKeE9SaWVDN1hpdWhBWXhCcmJjNnJRd21xR1E?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "simulatio",
+      "superstitio"
+    ],
+    "quote_id": "NO1.46a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T10:15:53.404923+00:00",
+    "publish_at": "2026-12-24T05:17:00+00:00",
+    "timestamp": "2026-12-24T05:17:00+00:00"
+  },
+  {
     "id": "901fbfaf3a98",
     "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56WDZVQlIxUUltRFVlc2R3NXdUTHJCLXFxY3lHdHV1X1NmdXBOajRLY0xlX29uYUpRNHU5bm5tdUQ0dnBSOG9EZ0p6U3FkR1VPcEpSa2thVnJKeEQ2YzFFcE05VC1iZHF3aFNnWG1zTQ?oc=5\n立花孝志氏は二審で兵庫県議の名誉毀損訴えに勝訴したが、街頭演説でデマを流したという。\n「心がおのずから集める疑惑は羽音にすぎない。だが他人の作り話や囁きによって人為的に育てられ、頭に吹き込まれた疑惑には、針がある。」\n『随筆集』第31篇「疑惑について」",
     "original": "Suspicions that the mind of itself gathers, are but buzzes; but suspicions that are artificially nourished, and put into men's heads, by the tales and whisperings of others, have stings.",
@@ -756,47 +797,5 @@
     "generated_at": "2026-12-18T20:39:54.623502+00:00",
     "publish_at": "2026-12-19T17:17:00+00:00",
     "timestamp": "2026-12-19T17:17:00+00:00"
-  },
-  {
-    "id": "9f5f754a0cff",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZWRhcmNudUh5RkJNcERzT2xYWVhjSjFHVGhiOUxPRGpBdDA2T1lFaWtWaE4wd2xWWUt0QmNoYU1ONkswVlZSM0hoVVVuMGd5cFBrWk1tMVRuNmhJRDlldGZLN0RDT0pBRmxCeV9EOER6YURSSDVTdlhHUDdmVXc?oc=5\n立花孝志氏が民主制の存立基盤を危うくしかねないと主張した発言がデマであると判断されたという。\n「心がおのずから集める疑惑は羽音にすぎない。だが他人の作り話や囁きによって人為的に育てられ、頭に吹き込まれた疑惑には、針がある。」\n『随筆集』第31篇「疑惑について」",
-    "original": "Suspicions that the mind of itself gathers, are but buzzes; but suspicions that are artificially nourished, and put into men's heads, by the tales and whisperings of others, have stings.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "兵庫県知事選挙巡る立花孝志氏の演説、２審も「発言はデマ」と判断…「民主制の存立基盤を危うくしかねない」 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZWRhcmNudUh5RkJNcERzT2xYWVhjSjFHVGhiOUxPRGpBdDA2T1lFaWtWaE4wd2xWWUt0QmNoYU1ONkswVlZSM0hoVVVuMGd5cFBrWk1tMVRuNmhJRDlldGZLN0RDT0pBRmxCeV9EOER6YURSSDVTdlhHUDdmVXc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fori"
-    ],
-    "quote_id": "E31c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T16:28:55.565319+00:00",
-    "publish_at": "2026-12-19T14:17:00+00:00",
-    "timestamp": "2026-12-19T14:17:00+00:00"
-  },
-  {
-    "id": "a087feddb5e9",
-    "text": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVURqenFuZmEteXVPVF9TeVM0M3RUa2VwNEYyU0ZFRnRsMEZoUHVlTlhiX3JWQkN2eWprSXhFc3JHNHlNVEd6emhKYmVRSlRlcmcySEFQUXc1Y09jUU5teFRHZ1dseWtpaXU1Q0syZ3JpT3Y3dmRfRzVlNThEbzJMVHJNY01KakQxSjB30gGQAUFVX3lxTE5reERJQy12VWlYM09ZLXFPRXowc19XNk1hbE9qa2t6ZVdSN2c1Y1ptbEN4dGRPZzI5RlBReDFWdGNpNFdRMlZvX1ZnR0xwNHUxTVRxXzdQbVNuV0lvVjZCSE9IdjllLUhDVTlYeWt3YXZodjVJNEFKRjl2VGRyWjhwTTZWb1U3YkZOUGRfR0E4LQ?oc=5\nｄメニューニュースは「『張家界大峡谷ガラス橋崩落』AI偽動画作成・拡散、被告に懲役8月判決―中国」と報じた。\n「それが一般の人々からのものであれば、たいていは偽りで値打ちが無く、徳のある人よりも、むしろ虚栄の人に付き従う。」\n『随筆集』第53篇「称賛について」",
-    "original": "If it be from the common people, it is commonly false and naught; and rather followeth vain persons, than virtuous.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "「張家界大峡谷ガラス橋崩落」AI偽動画作成・拡散、被告に懲役8月判決―中国 - ｄメニューニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVURqenFuZmEteXVPVF9TeVM0M3RUa2VwNEYyU0ZFRnRsMEZoUHVlTlhiX3JWQkN2eWprSXhFc3JHNHlNVEd6emhKYmVRSlRlcmcySEFQUXc1Y09jUU5teFRHZ1dseWtpaXU1Q0syZ3JpT3Y3dmRfRzVlNThEbzJMVHJNY01KakQxSjB30gGQAUFVX3lxTE5reERJQy12VWlYM09ZLXFPRXowc19XNk1hbE9qa2t6ZVdSN2c1Y1ptbEN4dGRPZzI5RlBReDFWdGNpNFdRMlZvX1ZnR0xwNHUxTVRxXzdQbVNuV0lvVjZCSE9IdjllLUhDVTlYeWt3YXZodjVJNEFKRjl2VGRyWjhwTTZWb1U3YkZOUGRfR0E4LQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "E53b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T16:18:21.705311+00:00",
-    "publish_at": "2026-12-19T11:17:00+00:00",
-    "timestamp": "2026-12-19T11:17:00+00:00"
   }
 ]
