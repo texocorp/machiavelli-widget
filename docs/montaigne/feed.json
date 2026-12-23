@@ -1,5 +1,44 @@
 [
   {
+    "id": "d0de553285ba",
+    "text": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXJUa3MxTWxWeXNzX2tEWUNsempPUklFMUFqRlROYUVOcktaWjZBdUVxN3dtNlFyVkwxTzhrSXVDQXhMS1g3TjBCMGZZNlE4RC1XMzZMdzNscldjTmpjMl8zbmpCRG41QVJSRjRhenlVVFk1ckN6SHNTWk54U3RpLQ?oc=5\n孤独死現場が放置される問題に対し、『死後福祉』へ法や制度を整備する動きがあるという。\n「奇跡とは、自然の在り方によるのではなく、自然についての我々の無知によるものである。慣れは、我々の判断の目を眠らせる。」\n『エセー I.23「慣習について」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "放置される孤独死現場…「死後福祉」へ法・制度整備を - 조선일보",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXJUa3MxTWxWeXNzX2tEWUNsempPUklFMUFqRlROYUVOcktaWjZBdUVxN3dtNlFyVkwxTzhrSXVDQXhMS1g3TjBCMGZZNlE4RC1XMzZMdzNscldjTmpjMl8zbmpCRG41QVJSRjRhenlVVFk1ckN6SHNTWk54U3RpLQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "soi"
+    ],
+    "quote_id": "I.23d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T17:28:08.513350+00:00",
+    "publish_at": "2026-12-24T16:17:00+00:00",
+    "timestamp": "2026-12-24T16:17:00+00:00"
+  },
+  {
+    "id": "21ff0aa0d644",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGbUNuR050VVEtazdWbTRiLTR6Q1BlLXNHeDZzTzJQM1BQQ0Q5QXJlRU95Nzd6UG12X0Q1djZMaGN4UWxNUERtYkFVU2stRnp4SUZyY1JqVnp0aEItZTlYenpncUlBc2lOSjFOaEJHdmU1V0RKcTdyMHp0ODZlQjQ?oc=5\n町長は職員に対し『5年の時効になるまで黙っているしかない』『行きたければ行けよ、できんかろう』と言ったという。\n「法はしばしば愚か者によって作られる。さらにしばしば、平等を憎むあまり公正を欠く人々によって作られる。」\n『エセー III.13「経験について」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 国内",
+    "source_title": "立山町長の発言をパワハラと認定 未徴収分を徴収すべきと進言した町職員に「5年の時効になるまで黙っているしかない」「 行きたければ行けよ、できんかろう」 自らの給料80％減額条例案を可決（FNNプライムオンライン） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGbUNuR050VVEtazdWbTRiLTR6Q1BlLXNHeDZzTzJQM1BQQ0Q5QXJlRU95Nzd6UG12X0Q1djZMaGN4UWxNUERtYkFVU2stRnp4SUZyY1JqVnp0aEItZTlYenpncUlBc2lOSjFOaEJHdmU1V0RKcTdyMHp0ODZlQjQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "profit",
+      "vanite"
+    ],
+    "quote_id": "III.13b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T17:25:14.133214+00:00",
+    "publish_at": "2026-12-24T13:17:00+00:00",
+    "timestamp": "2026-12-24T13:17:00+00:00"
+  },
+  {
     "id": "c53815ebd766",
     "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pbS1LN0NLc1ZkWjZ2d0syWG9fM2lUM1plcTdicTJWZVpzNmVlNlpZQ1J3R0FFQjhDYWtVWFEwZHRkT3FvSjN0YnlUbEhWbmI1RHZFamV4RGliRmVGSjFRRVI0MVV3ckV3d0E?oc=5\nキオクシアや星野リゾートが常識を覆す動きを見せる中、AI企業も狙われているという。\n「そこから何を学ぶべきか。二つの説のどちらが正しいかに心を煩わすには及ばぬ、ということではないか。千年後に第三の説が現れて、先の二つを覆さぬと誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
     "theme": "presomption",
@@ -664,44 +703,5 @@
     "generated_at": "2026-12-19T06:17:58.222819+00:00",
     "publish_at": "2026-12-20T01:17:00+00:00",
     "timestamp": "2026-12-20T01:17:00+00:00"
-  },
-  {
-    "id": "ed63f3853f45",
-    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fY3BBc1ZzZ0ZndUFjNXBXYUZjaG84VmNJc0p2NFRuTGVxZDVBS1RuZjFJc09PTTJRVEllNm0tM0ZleHFETnc3bmZPZw?oc=5\n旧天竜林業高の元校長が贈収賄で有罪判決を受け、その再審請求について裁判所が今年度内に可否を決める方針を示した。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
-    "theme": "lois",
-    "score": 8,
-    "source": "Google News 検索 裁き",
-    "source_title": "旧天竜林業高巡る贈収賄事件で有罪…元校長の再審請求で裁判所が“今年度内”に可否決める方針示す(浜松市) - TVer",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fY3BBc1ZzZ0ZndUFjNXBXYUZjaG84VmNJc0p2NFRuTGVxZDVBS1RuZjFJc09PTTJRVEllNm0tM0ZleHFETnc3bmZPZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "II.5",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T00:46:16.200913+00:00",
-    "publish_at": "2026-12-19T22:17:00+00:00",
-    "timestamp": "2026-12-19T22:17:00+00:00"
-  },
-  {
-    "id": "de3154e70095",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFZYT1JWU01hUmZWaC14RkxYeW56bkt2LWlLemxRS0VrX0xfVENDa0tNMG51UkxfbWFtYjUxZ0Z0aUNQaXd2Yl9BT2VtZjhFVGZSZ1QxWEhHRkRscXpacjJfeERVR09SWWNXNVZwcHFDdkhrN3lWSXlIcmVPLTRpa3U4dVZmU2Jk?oc=5\n創立100周年を迎えた滝学園長は、『伝統と挑戦』をテーマに、幅広い教養やAI教育など入試改革を語るという。\n「世界は探究の学校にすぎない。的を射止めた者ではなく、最も見事な走りを見せた者が勝つのだ。」\n『エセー III.8「談論の術について」』",
-    "theme": "savoir",
-    "score": 12,
-    "source": "Google News 検索 教育",
-    "source_title": "幅広い教養、入試改革、AI教育…創立100周年の滝学園長が語る「伝統と挑戦」…中学受験特集（読売新聞オンライン） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFZYT1JWU01hUmZWaC14RkxYeW56bkt2LWlLemxRS0VrX0xfVENDa0tNMG51UkxfbWFtYjUxZ0Z0aUNQaXd2Yl9BT2VtZjhFVGZSZ1QxWEhHRkRscXpacjJfeERVR09SWWNXNVZwcHFDdkhrN3lWSXlIcmVPLTRpa3U4dVZmU2Jk?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "presomption",
-      "coutume",
-      "nouveaute"
-    ],
-    "quote_id": "III.8c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T00:34:39.314289+00:00",
-    "publish_at": "2026-12-19T19:17:00+00:00",
-    "timestamp": "2026-12-19T19:17:00+00:00"
   }
 ]
