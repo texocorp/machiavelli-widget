@@ -1,5 +1,60 @@
 [
   {
+    "id": "92868e4f6f3c",
+    "text": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlJDOFotSVJ1N3lhOW1GNGk3bEpwX3p5QUFXQUxzU2hGWGd1VVhJVC1Pdzk5Z3hnakxLMzJleEdCMktiTkV2WDVxdTRDcFNHYnJxT0V3Z3VYQkJYblV5Q1FpMWxheFJKcThVN1lkWFl2dGNhN2Z3Uk5YN3FQUG9sV09CczNQZTFUdXNN?oc=5\n広陵高野球部の集団暴力が過度な同調圧力だと認定されたという。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 検索 慣習・同調",
+    "source_title": "広陵高野球部の集団暴力はいじめ 第三者委認定「過度な同調圧力」（共同通信）のコメント一覧 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlJDOFotSVJ1N3lhOW1GNGk3bEpwX3p5QUFXQUxzU2hGWGd1VVhJVC1Pdzk5Z3hnakxLMzJleEdCMktiTkV2WDVxdTRDcFNHYnJxT0V3Z3VYQkJYblV5Q1FpMWxheFJKcThVN1lkWFl2dGNhN2Z3Uk5YN3FQUG9sV09CczNQZTFUdXNN?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "coutume"
+    ],
+    "quote_id": "I.39b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T02:32:19.472470+00:00",
+    "publish_at": "2026-12-24T01:17:00+00:00",
+    "timestamp": "2026-12-24T01:17:00+00:00"
+  },
+  {
+    "id": "6bb55633ec8a",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFhjdFAyVld4RTRzM2RsR3V0NG9PcHYwTF9pdUVRTGRGcUFpOTFsMHpqaEo2Z1NfMGVTWlhZU280U3QyUzRrSGd3bTlsYTFOVmRkUDludnBFeDBSVzYtVWtqNUh3UGNFVVhVdW9BazVSTC0zTUd2aW1TTUJnWUhrRExUZXF6cmcx?oc=5\n偏差値4050台の学校で難化する人気校について、分析のプロが2027年度を予測するという。\n「誰がより多く知っているかではなく、誰がよりよく知っているかを問うべきであった。」\n『エセー I.25「衒学について」』",
+    "theme": "savoir",
+    "score": 8,
+    "source": "Google News 検索 教育",
+    "source_title": "難化する「偏差値4050台」の学校はどれ？ 分析のプロが予測する2027年度の人気校（ダイヤモンド教育ラボ） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFhjdFAyVld4RTRzM2RsR3V0NG9PcHYwTF9pdUVRTGRGcUFpOTFsMHpqaEo2Z1NfMGVTWlhZU280U3QyUzRrSGd3bTlsYTFOVmRkUDludnBFeDBSVzYtVWtqNUh3UGNFVVhVdW9BazVSTC0zTUd2aW1TTUJnWUhrRExUZXF6cmcx?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "I.25b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T02:29:58.568233+00:00",
+    "publish_at": "2026-12-23T22:17:00+00:00",
+    "timestamp": "2026-12-23T22:17:00+00:00"
+  },
+  {
+    "id": "0fe526aac8d7",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDSjJ5Tk01YXRtakFpZXgxZF8weGFPbFAyNlNMVklEZm42U184czlkTDZNN1lYUzdydXg0ZHZsbUZITGN3UmplYVZGUzlmLWctZUtFZnhaRWtWdFZGdHpGUXB6N1ZONzVLU1dSY1BhSXZGdVk5NEJGeVJBSlBOOWc?oc=5\n韓国政府は、末期患者の尊厳ある最期に向け、延命治療中止の対象を拡大して推進するという。\n「我々は死を案じて生をかき乱し、生を案じて死をかき乱す。」\n『エセー III.12「人相について」』",
+    "theme": "medecine",
+    "score": 8,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "韓国政府、末期患者にも「延命治療中止」を推進…尊厳ある最期、対象を拡大へ（中央日報日本語版） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDSjJ5Tk01YXRtakFpZXgxZF8weGFPbFAyNlNMVklEZm42U184czlkTDZNN1lYUzdydXg0ZHZsbUZITGN3UmplYVZGUzlmLWctZUtFZnhaRWtWdFZGdHpGUXB6N1ZONzVLU1dSY1BhSXZGdVk5NEJGeVJBSlBOOWc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine"
+    ],
+    "quote_id": "III.12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-23T02:26:39.603771+00:00",
+    "publish_at": "2026-12-23T19:17:00+00:00",
+    "timestamp": "2026-12-23T19:17:00+00:00"
+  },
+  {
     "id": "94e427b3d3b5",
     "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XYnhySUFtM0ZhUS1qZlRCTXl4M2RLOGFfSlNXQmZ6SlZuUUc4cW1oTVdpUUFKc29iMmRZbVR6cmdIbzNaV1JRSHp6ZTJRcFBhOTcxR2FERVo?oc=5\n孤独な少女と老猫が描く迫りくる別れに対して、反響を呼んでいるという。\n「私が猫と戯れているとき、私が猫で暇をつぶしている以上に、猫のほうが私で暇をつぶしていないと、誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
     "theme": "soi",
@@ -646,63 +701,5 @@
     "generated_at": "2026-12-18T16:19:32.099117+00:00",
     "publish_at": "2026-12-19T10:17:00+00:00",
     "timestamp": "2026-12-19T10:17:00+00:00"
-  },
-  {
-    "id": "59ccc9a84f87",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtdHd0cVp0c1RIcGFfV0RCMUgydmhxLVRkVmx3SGx1czNMYzA0aU45MUI0dXkyZVlBa2ROajNFYnBmSDR5YkxZMWlhaHFzLUJQQl9fWlZR?oc=5\n鳴門市のカスハラ防止条例案に対して、議員が修正案を提出した。\n「法はしばしば愚か者によって作られる。さらにしばしば、平等を憎むあまり公正を欠く人々によって作られる。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 2,
-    "source": "Google News 検索 職場",
-    "source_title": "鳴門市のカスハラ防止条例案に議員が修正案提出 - 徳島新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtdHd0cVp0c1RIcGFfV0RCMUgydmhxLVRkVmx3SGx1czNMYzA0aU45MUI0dXkyZVlBa2ROajNFYnBmSDR5YkxZMWlhaHFzLUJQQl9fWlZR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "III.13b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T09:52:50.929617+00:00",
-    "publish_at": "2026-12-19T07:17:00+00:00",
-    "timestamp": "2026-12-19T07:17:00+00:00"
-  },
-  {
-    "id": "aca11b001f84",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VckVJZ29DSjdMQ3Q1R3lRUG9ybjJmM3VuYU9LUF95UWNDZ3l2UU5kcjIyMWN5V2lhQm1UQW40RUxNNXFFLTR6MTk1T0w2V2pybGR0ZG1kSUJOOF9wOXk3YXVpMFJyMVFvXzN2UmwtcmkyWUExTVBxZ3ZpUjVHTVE?oc=5\n松村沙友理は家族の将来について話し、『老後どこで暮らすかを結構考える』と述べたという。\n「習慣は第二の天性であり、天性に劣らず強い。」\n『エセー III.10「自分の意志を節約することについて」』",
-    "theme": "soi",
-    "score": 2,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "松村沙友理、家族の将来像を語る「老後どこで暮らすかを結構考える。地方に移住したりもいいな」＜この最低な夫婦の終わり＞ - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VckVJZ29DSjdMQ3Q1R3lRUG9ybjJmM3VuYU9LUF95UWNDZ3l2UU5kcjIyMWN5V2lhQm1UQW40RUxNNXFFLTR6MTk1T0w2V2pybGR0ZG1kSUJOOF9wOXk3YXVpMFJyMVFvXzN2UmwtcmkyWUExTVBxZ3ZpUjVHTVE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "III.10d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T09:51:23.746849+00:00",
-    "publish_at": "2026-12-19T04:17:00+00:00",
-    "timestamp": "2026-12-19T04:17:00+00:00"
-  },
-  {
-    "id": "4c4130096fe9",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aTHduTlMwQVpTeU12S0JrN2VXR2FIb0Q2dGwtNTNIVHBLU2VfWEhDNVVIaHQxUzlOVVZRSV8zeml2Y3VFSmxhbUNnZG9lTUY0eGpUaEoyTGJRc3prbnpkSHNWN1hLYU8xYkVELVRvbkE2ZXNab0c1eDZtaThVRDA?oc=5\n運動部の寮で不祥事が続いたため、監督の泊まり込みや全寮制廃止など改革が進むという。\n「民にその古い慣わしを侮らせるのはたやすい。それを企てて成し遂げなかった者はいない。だが壊したものの代わりに、より良い状態を打ち立てることとなると、企てた者の多くが徒労に終わった。」\n『エセー II.17「うぬぼれについて」』",
-    "theme": "cruaute",
-    "score": 4,
-    "source": "Google News 検索 教育",
-    "source_title": "いじめ・暴力・違法薬物など不祥事つづく運動部の寮、改革すすむ…全寮制を廃止・監督泊まり込み （読売新聞オンライン） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aTHduTlMwQVpTeU12S0JrN2VXR2FIb0Q2dGwtNTNIVHBLU2VfWEhDNVVIaHQxUzlOVVZRSV8zeml2Y3VFSmxhbUNnZG9lTUY0eGpUaEoyTGJRc3prbnpkSHNWN1hLYU8xYkVELVRvbkE2ZXNab0c1eDZtaThVRDA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "lois",
-      "medecine",
-      "vanite",
-      "nouveaute"
-    ],
-    "quote_id": "II.17c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-18T09:45:29.805551+00:00",
-    "publish_at": "2026-12-19T01:17:00+00:00",
-    "timestamp": "2026-12-19T01:17:00+00:00"
   }
 ]
