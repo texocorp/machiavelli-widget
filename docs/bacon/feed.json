@@ -1,5 +1,49 @@
 [
   {
+    "id": "86fc571ce11d",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXRUVtVTVyeDVIczl6WV9iNWEwQjMwbGFsWlZrQnpEV3d4d0NiY3Roa3dEY01pY2NTQXp0d05IT0E3VHBiMElxcmhqT19ZV2VRY2NBOERvbzdSb2lIUEhrYzhwYXJCMUJQbWFxWg?oc=5\n大学院生菊池みくりさんが、人工知能学会全国大会優秀賞を受賞したという。\n「人々はこれまで、経験にはわずかしか留まらず、それを軽くかすめただけで、知恵をめぐらす思索と注釈には限りない時間を費やしてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム112",
+    "original": "Homines enim adhuc parvam in Experientia moram fecerunt, et eam leviter perstrinxerunt, sed in meditationibus et commentationibus ingenii infinitum tempus contriverunt.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 14,
+    "source": "Google News AI利活用・技術",
+    "source_title": "大学院生 菊池みくりさんが人工知能学会全国大会優秀賞を受賞！ - 横浜市立大学",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXRUVtVTVyeDVIczl6WV9iNWEwQjMwbGFsWlZrQnpEV3d4d0NiY3Roa3dEY01pY2NTQXp0d05IT0E3VHBiMElxcmhqT19ZV2VRY2NBOERvbzdSb2lIUEhrYzhwYXJCMUJQbWFxWg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "theatri"
+    ],
+    "quote_id": "NO1.112",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T23:42:29.715641+00:00",
+    "publish_at": "2026-12-25T23:17:00+00:00",
+    "timestamp": "2026-12-25T23:17:00+00:00"
+  },
+  {
+    "id": "b389f4ee7fa3",
+    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXckhlRFF3NmtWREhfelF3cVVwRWdFNnFvVVNfSHcyMnpBczFPSzFNZVFYeFdRckpfSWVESDF6Q2kxOXgwOWZ1ZDA1aklSQUp0b3pGeU5GczRWUU9zUW5Vdkd3cWNOOXdLemx3cTcya1JnbXA3?oc=5\nAIが捏造した偽論文が、昨年に12万8,000件に及ぶ数で引用された。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
+    "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
+    "original_lang": "en",
+    "theme": "studium",
+    "score": 16,
+    "source": "Google News 研究不正・論文",
+    "source_title": "AIが捏造した偽論文、昨年12万8,000件が引用される - BigGo ファイナンス",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXckhlRFF3NmtWREhfelF3cVVwRWdFNnFvVVNfSHcyMnpBczFPSzFNZVFYeFdRckpfSWVESDF6Q2kxOXgwOWZ1ZDA1aklSQUp0b3pGeU5GczRWUU9zUW5Vdkd3cWNOOXdLemx3cTcya1JnbXA3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "simulatio"
+    ],
+    "quote_id": "E1b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T23:34:46.767586+00:00",
+    "publish_at": "2026-12-25T20:17:00+00:00",
+    "timestamp": "2026-12-25T20:17:00+00:00"
+  },
+  {
     "id": "b5bdf72711c1",
     "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVZUU3M5MWZQZ3ZZNEZvY2FzdFc5d1Z1ZHhaMFR5b2V5cVZ0MXM2WWNEcTdMclN5N1lvc2VaMktNemFudlROVFBPRzZ0NHdqeXF5RmtBQVpGNUxHb3BXd19wbVlmdWFlZmY0N1NHdTg2Y0NQUkc5TVZKX0MwdkdFLVZseUFZcnp2eUE5Q2ZB?oc=5\n生成AIはパンフレットの制作などにも活用され、デジタル技術によって教育現場が変わりつつあるという。\n「印刷術、火薬、羅針盤。この三つが、世界における事物の様相と状態を一変させた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
     "original": "Artis nimirum Imprimendi, Pulveris Tormentarii, et Acus Nauticae. Haec enim tria rerum faciem et statum in orbe terrarum mutaverunt …",
@@ -757,47 +801,5 @@
     "generated_at": "2026-12-20T13:26:15.505321+00:00",
     "publish_at": "2026-12-21T08:17:00+00:00",
     "timestamp": "2026-12-21T08:17:00+00:00"
-  },
-  {
-    "id": "ab8d9197a4f0",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44UUw3WGM5cUgxZXJ3V0RKZkxQVGFaSW9PN25nZEJocDFua1ZXY2Rkbk4xWnVlOXJPVElSVVBTa1BNdEdmOUM3NE9yUktWb2JkQW9DOEYxY21VSTQ1M3pQVm5TdVdORy1ROVNwNkF3?oc=5\n国民民主党と自由党は合流を否定し、こんなことを書くのもバカバカしいのですがと述べたという。\n「人間の知性はとめどなく膨らみ、立ち止まることも落ち着くこともできず、さらに先を求める。だが、それは空しい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム48",
-    "original": "Gliscit intellectus humanus, neque consistere aut acquiescere potis est, sed ulterius petit; at frustra.",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "玉木雄一郎氏「こんなことを書くのもバカバカしいのですが」国民民主党と自由党の合流を否定「デマを拡散しないで」 - au Webポータル",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44UUw3WGM5cUgxZXJ3V0RKZkxQVGFaSW9PN25nZEJocDFua1ZXY2Rkbk4xWnVlOXJPVElSVVBTa1BNdEdmOUM3NE9yUktWb2JkQW9DOEYxY21VSTQ1M3pQVm5TdVdORy1ROVNwNkF3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "NO1.48",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T06:39:12.955443+00:00",
-    "publish_at": "2026-12-21T05:17:00+00:00",
-    "timestamp": "2026-12-21T05:17:00+00:00"
-  },
-  {
-    "id": "82ee2c874735",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IdFZjN2p1X2owem03WGc1VjVFbzdEVWMydFhPdWd2SnVtMXRKcmtrQkRjbkxKeXlKWkNjU2ZaT3hsS090QUtPVERFa1BnYW9wdmh6MG1yZ2Z4SXlscHAwVHpvVXhjYmtqOGdrYU02U0tndWNUZkJJT2tMc0VBTDA?oc=5\n顔面にピアス20個をした緑髪ギャル（23）は、SNSでの誹謗中傷やデマ拡散、就活での不採用といった炎上後の日々の中で、本当に伝えたかったことを語るという。\n「最も危険な不満とは、実際の痛みよりも恐れのほうが大きい不満である。」\n『随筆集』第15篇「騒乱と動揺について」",
-    "original": "… for they are the most dangerous discontentments, where the fear is greater than the feeling.",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 22,
-    "source": "Google News 偽情報・言説",
-    "source_title": "顔面ピアス20個》「就活30社不採用」で炎上→SNSで誹謗中傷殺到、デマも拡散され…緑髪ギャル（23）が語る、炎上後の日々と“本当に伝えたかったこと”（文春オンライン - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IdFZjN2p1X2owem03WGc1VjVFbzdEVWMydFhPdWd2SnVtMXRKcmtrQkRjbkxKeXlKWkNjU2ZaT3hsS090QUtPVERFa1BnYW9wdmh6MG1yZ2Z4SXlscHAwVHpvVXhjYmtqOGdrYU02U0tndWNUZkJJT2tMc0VBTDA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E15c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T06:27:39.877923+00:00",
-    "publish_at": "2026-12-21T02:17:00+00:00",
-    "timestamp": "2026-12-21T02:17:00+00:00"
   }
 ]
