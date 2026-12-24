@@ -1,5 +1,82 @@
 [
   {
+    "id": "a16c72d061aa",
+    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nWjlHZWVsN281eXdXblRRazNNTVFWbWU5YXRZR01GUldVejFHbFZRSEVCOEg0Z2l3M0xCMmtPUWEyd05YdGVLYVFKbVJvQQ?oc=5\nロシアとウクライナの間で48時間の停戦の第1回目が始まり、停戦継続を求める声が相次ぎ、ロシアは合意違反を346件確認したと主張している。\n「賢慮ある君主は、信義を守ることが己に不利益となるとき、これを守ってはならぬし、守るべきでもない。」\n『君主論 cap.XVIII』",
+    "theme": "inganno_simulazione",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシアとウクライナ48時間停戦の1回目が始まる 停戦継続を求める声相次ぐ ロシアが合意違反346件確認と主張も - FNNプライムオンライン",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nWjlHZWVsN281eXdXblRRazNNTVFWbWU5YXRZR01GUldVejFHbFZRSEVCOEg0Z2l3M0xCMmtPUWEyd05YdGVLYVFKbVJvQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "inganno_simulazione"
+    ],
+    "quote_id": "IS2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T19:21:56.104261+00:00",
+    "publish_at": "2026-12-25T15:17:00+00:00",
+    "timestamp": "2026-12-25T15:17:00+00:00"
+  },
+  {
+    "id": "653199973457",
+    "text": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2U4SUJZRXVuRFZEWG5jX2N0anhuLTdTcE80S0lUSjJEaHE1dThTS20wWFVpTjZ6ZFluejlYcFRfcVV2UUlEN3A3X0Jwc1gwdEZvSkZXdE1obF9MNlFwYVJrczRhekN5OUl0dHZEdUdnemlRdm1VcXlJMEZva1cwQUR5WldaNFRYSVQ0NlRrcTQzdFNWTGlRaXpXLTVQTjRGRVh4ejd3aVpJeVIwRHBFQUZBSdIBuAFBVV95cUxOZEhtNHJqQzQ0M0lDT0t0WFNhRWFPUDRGcmMxV2JrX2czYVFqbm91bEVueVpxbDFmVFNnVjA1QmtqYl9JcVRYUHF3aTNQTUhRWUozRjdmMmU4dm1sUVlLMlJjRjlUU2lmMHFobHdoR1haTkJXTDlKT0hnajFjVXJqenE3NGZDSUtkbl9DYWhFc2RhTGg4TFUxdXZvTF9PeXh5M3lMdC1XSEtBQ1ZXa0VrSjNfSWJXZks0?oc=5\nロシア軍がウクライナ南部ヘルソンで無人機を使って住民を攻撃した。\n「秩序が整わず、ローマ人の力量に倣わぬ国家にとって、領土の獲得は栄達ではなく破滅のもととなる。」\n『リウィウス論 II.19』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ウクライナ南部ヘルソンでロシア軍、無人機で住民を攻撃 - ウクルインフォルム通信",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2U4SUJZRXVuRFZEWG5jX2N0anhuLTdTcE80S0lUSjJEaHE1dThTS20wWFVpTjZ6ZFluejlYcFRfcVV2UUlEN3A3X0Jwc1gwdEZvSkZXdE1obF9MNlFwYVJrczRhekN5OUl0dHZEdUdnemlRdm1VcXlJMEZva1cwQUR5WldaNFRYSVQ0NlRrcTQzdFNWTGlRaXpXLTVQTjRGRVh4ejd3aVpJeVIwRHBFQUZBSdIBuAFBVV95cUxOZEhtNHJqQzQ0M0lDT0t0WFNhRWFPUDRGcmMxV2JrX2czYVFqbm91bEVueVpxbDFmVFNnVjA1QmtqYl9JcVRYUHF3aTNQTUhRWUozRjdmMmU4dm1sUVlLMlJjRjlUU2lmMHFobHdoR1haTkJXTDlKT0hnajFjVXJqenE3NGZDSUtkbl9DYWhFc2RhTGg4TFUxdXZvTF9PeXh5M3lMdC1XSEtBQ1ZXa0VrSjNfSWJXZks0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D2.19",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T19:03:22.558734+00:00",
+    "publish_at": "2026-12-25T12:17:00+00:00",
+    "timestamp": "2026-12-25T12:17:00+00:00"
+  },
+  {
+    "id": "c4ab865fb28b",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNeUZzSENlc1FQVnlQU2dsZDBaaFFrYjFGTnl0QWhaUU5aMWc4YWFoRTlCZ20wUFo0UE5oczBpWG00eEdYTFNiSEEwWEpUNk9aWXpRZDE4T1d4QzlJRkFoU25B?oc=5\nロシアとウクライナはクリスマスを機に48時間の停戦を始めたが、双方は互いに相手の違反を主張しているという。\n「大物の間では、新たな恩恵が古い恨みを忘れさせると信じる者は、思い違いをしている。」\n『君主論 cap.VII』",
+    "theme": "alleanze_dipendenza",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシアとウクライナが４８時間の「クリスマス停戦」、米軍が履行状況を監視か…双方が「停戦違反」主張 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNeUZzSENlc1FQVnlQU2dsZDBaaFFrYjFGTnl0QWhaUU5aMWc4YWFoRTlCZ20wUFo0UE5oczBpWG00eEdYTFNiSEEwWEpUNk9aWXpRZDE4T1d4QzlJRkFoU25B?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "inganno_simulazione"
+    ],
+    "quote_id": "P07",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T17:55:01.348245+00:00",
+    "publish_at": "2026-12-25T09:17:00+00:00",
+    "timestamp": "2026-12-25T09:17:00+00:00"
+  },
+  {
+    "id": "ddd2c12dadad",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX1BJMDVlRTluZEVRNlJ6OVdhZlhLRXJRRmtQS0wxOF9CM2d5M1lpVGU4UzdWRWkwU2pWZWV2Rnl3VjZoajFyaVZuTXhOZFRHZExhOXg0WDdfQklTVlRySWNqbUctRk5yLXJMdWlkVzI0ZXJ6LWhTVzZDVFRkRDZwQ2VsMWRoTEp4?oc=5\nロシア軍の拠点は新型弾道ミサイルによって直撃され、着弾の瞬間を捉えた映像も公開されているという。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 国際(World)",
+    "source_title": "ロシア軍の拠点に新型弾道ミサイルが「直撃」 着弾の瞬間を捉えた映像が公開 ドローンにない利点とは - carview!",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX1BJMDVlRTluZEVRNlJ6OVdhZlhLRXJRRmtQS0wxOF9CM2d5M1lpVGU4UzdWRWkwU2pWZWV2Rnl3VjZoajFyaVZuTXhOZFRHZExhOXg0WDdfQklTVlRySWNqbUctRk5yLXJMdWlkVzI0ZXJ6LWhTVzZDVFRkRDZwQ2VsMWRoTEp4?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG7",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T17:48:49.959612+00:00",
+    "publish_at": "2026-12-25T06:17:00+00:00",
+    "timestamp": "2026-12-25T06:17:00+00:00"
+  },
+  {
     "id": "1cfeb74725b0",
     "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VcXNUZGQ4QmNNT0xBbkhraTdKbGgzOExYc3ZKY1NIbjZFUWFOSjFLTXRwd25GbU5rZDM0N0RuZkQ4RzlySFNCX2lWM1dwTkY4MEJoelIySEpyR2NY0gFiQVVfeXFMT1hFaXhIeWVTelQwQUtlS3ppa0pJcUdDN195R05SWnhuZXY0M3lCQWF6YXY0cHpxRWJoR2lmVkg1RmtTV09saW9KTUdIbkp6WXVIMk5oVDZ4THNYSUxpUklOQlE?oc=5\nクリスマス停戦の直前にロシアが攻撃を行い、キーウでは住宅や幼稚園などに被害が出た。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
     "theme": "guerra",
@@ -664,65 +741,5 @@
     "generated_at": "2026-12-20T06:18:49.316091+00:00",
     "publish_at": "2026-12-21T03:17:00+00:00",
     "timestamp": "2026-12-21T03:17:00+00:00"
-  },
-  {
-    "id": "3e64a7840eac",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TZjNFNlYwbEUwV3NhQTFFdGxvU3FJU3gtdEtOZTFfaldVZ3pkLVlMREpkd0ZJbWNHMWM2UF9vUW4wVW1KNC0tWlI4SFFjUG85VUpva1BwLS1MRVNKX2VHM0pGUFo2ZDMzQWEyS2tKSWhZTW1kZUE?oc=5\nウクライナ軍はロシア南部の最大級であるイルスキー製油所を攻撃し、同所で火災が発生しているという。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシア南部最大級のイルスキー製油所を攻撃 ウクライナ軍 火災が発生 - 産経ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TZjNFNlYwbEUwV3NhQTFFdGxvU3FJU3gtdEtOZTFfaldVZ3pkLVlMREpkd0ZJbWNHMWM2UF9vUW4wVW1KNC0tWlI4SFFjUG85VUpva1BwLS1MRVNKX2VHM0pGUFo2ZDMzQWEyS2tKSWhZTW1kZUE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia"
-    ],
-    "quote_id": "AG1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T02:07:08.307782+00:00",
-    "publish_at": "2026-12-21T00:17:00+00:00",
-    "timestamp": "2026-12-21T00:17:00+00:00"
-  },
-  {
-    "id": "bea293fd107a",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBOU1XZ2owMFV0YVBmSGFKcTFfRVlMUzIwVExDbzBIU2lwRnhfTFkxZmdTamZ3cWtoRWZIUTB1Vkx5Q2NienBOSmc0QWwxT2RsRkk2MUc0NFVmcnpORWl0SmtIVEsyLU550gFuQVVfeXFMT01WYVZPdW5wc0h3aUVOejhCS2xCUEdwbndFbm91Mlk5R1JHYlByWUxQYkdqN2xVWVJWQVM5U3ZnZ3lGa2Z2LVNrdmJmYmVSM1g0cmdNT0xqZVlJNHBubjJ3QjFhekNsR1J1NHJuY0E?oc=5\nウクライナ軍はロシア軍用飛行場を攻撃して歴史的教会も炎上させ、年末年始の停戦延長には不透明感が漂っているという。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナ軍がロシア軍用飛行場を攻撃、歴史的教会も炎上　年末年始の停戦延長に不透明感 - Infoseek",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBOU1XZ2owMFV0YVBmSGFKcTFfRVlMUzIwVExDbzBIU2lwRnhfTFkxZmdTamZ3cWtoRWZIUTB1Vkx5Q2NienBOSmc0QWwxT2RsRkk2MUc0NFVmcnpORWl0SmtIVEsyLU550gFuQVVfeXFMT01WYVZPdW5wc0h3aUVOejhCS2xCUEdwbndFbm91Mlk5R1JHYlByWUxQYkdqN2xVWVJWQVM5U3ZnZ3lGa2Z2LVNrdmJmYmVSM1g0cmdNT0xqZVlJNHBubjJ3QjFhekNsR1J1NHJuY0E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "AG3",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T01:31:44.023563+00:00",
-    "publish_at": "2026-12-20T21:17:00+00:00",
-    "timestamp": "2026-12-20T21:17:00+00:00"
-  },
-  {
-    "id": "25276c1ab3e0",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ocnM3cnZFSlZHVDNjYmRJbVZFZTZ5OTJ6alBHV05Fc3o1UWwxOVVaYWFrNmgxRHdWdnlnVUpnT1doRklPVDQ4YnplZ0ZGakhmeG5DVE4xUkE1Qm9GMlNyeE93?oc=5\nトランプ氏は米中首脳会談での台湾問題の議論はごくわずかだったと述べ、考えてみれば驚くべきことだと語ったという。\n「誰もが汝の外見を見るが、汝の実像を知る者はわずかである。」\n『君主論 cap.XVIII』",
-    "theme": "inganno_simulazione",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "トランプ氏、米中首脳会談での台湾問題の議論は「ごくわずかだった」「考えてみれば驚くべきことだ」 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ocnM3cnZFSlZHVDNjYmRJbVZFZTZ5OTJ6alBHV05Fc3o1UWwxOVVaYWFrNmgxRHdWdnlnVUpnT1doRklPVDQ4YnplZ0ZGakhmeG5DVE4xUkE1Qm9GMlNyeE93?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione",
-      "imperi_declino"
-    ],
-    "quote_id": "P18b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T19:15:08.256721+00:00",
-    "publish_at": "2026-12-20T18:17:00+00:00",
-    "timestamp": "2026-12-20T18:17:00+00:00"
   }
 ]
