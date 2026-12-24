@@ -1,5 +1,47 @@
 [
   {
+    "id": "b5bdf72711c1",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVZUU3M5MWZQZ3ZZNEZvY2FzdFc5d1Z1ZHhaMFR5b2V5cVZ0MXM2WWNEcTdMclN5N1lvc2VaMktNemFudlROVFBPRzZ0NHdqeXF5RmtBQVpGNUxHb3BXd19wbVlmdWFlZmY0N1NHdTg2Y0NQUkc5TVZKX0MwdkdFLVZseUFZcnp2eUE5Q2ZB?oc=5\n生成AIはパンフレットの制作などにも活用され、デジタル技術によって教育現場が変わりつつあるという。\n「印刷術、火薬、羅針盤。この三つが、世界における事物の様相と状態を一変させた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "Artis nimirum Imprimendi, Pulveris Tormentarii, et Acus Nauticae. Haec enim tria rerum faciem et statum in orbe terrarum mutaverunt …",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 15,
+    "source": "Google News AI・研究政策",
+    "source_title": "生成AI活用しパンフレット制作も…デジタル技術で変わる教育現場はいま (ＫＹＴ鹿児島読売テレビ) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVZUU3M5MWZQZ3ZZNEZvY2FzdFc5d1Z1ZHhaMFR5b2V5cVZ0MXM2WWNEcTdMclN5N1lvc2VaMktNemFudlROVFBPRzZ0NHdqeXF5RmtBQVpGNUxHb3BXd19wbVlmdWFlZmY0N1NHdTg2Y0NQUkc5TVZKX0MwdkdFLVZseUFZcnp2eUE5Q2ZB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia"
+    ],
+    "quote_id": "NO1.129a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T19:00:43.340974+00:00",
+    "publish_at": "2026-12-25T17:17:00+00:00",
+    "timestamp": "2026-12-25T17:17:00+00:00"
+  },
+  {
+    "id": "5fd23c2b0acc",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yYW5sOUw0Unl1QkdjYUFEazd0SFVRdjFmOWpIRHRsR2EtSVVESG9nWGdkUWptSk04bTB3bWszcmVaTVZPX2hlQ2xpQU84TmFHYlc2a2dHZ2oyb21EanBTWjZCMFBUb2lVOHBDUQ?oc=5\n茨城高専の学生が国際学術会議で最優秀発表賞を受賞するということが報道されたという。\n「最後に、学問や技術が悪意や奢侈などへと堕落させられると異を唱える者がいても、それに心を動かされる必要はない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "Postremo, siquis depravationem scientiarum et artium ad malitiam et luxuriam et similia objecerit; id neminem moveat.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 15,
+    "source": "Google News AI・研究政策",
+    "source_title": "茨城高専の学生が国際学術会議で最優秀発表賞を受賞 - KEK｜高エネルギー加速器研究機構",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yYW5sOUw0Unl1QkdjYUFEazd0SFVRdjFmOWpIRHRsR2EtSVVESG9nWGdkUWptSk04bTB3bWszcmVaTVZPX2hlQ2xpQU84TmFHYlc2a2dHZ2oyb21EanBTWjZCMFBUb2lVOHBDUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia"
+    ],
+    "quote_id": "NO1.129d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T18:49:44.193521+00:00",
+    "publish_at": "2026-12-25T14:17:00+00:00",
+    "timestamp": "2026-12-25T14:17:00+00:00"
+  },
+  {
     "id": "b3848e4f1383",
     "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MWVJZaUNjZ0d3SF91YUpGYWtBQWVYSmlwSGp6bldwSkRFYTQyUnZ4MHhfdGtfSUN2MXJrNFNQcjRfblg1ZE5GY2FPMXVzUEtVVmJ0YTlfRTgyTko3UW9pbmxKcHotN25rYkNsVnFB?oc=5\nClaudeに著作権歌詞を出力させる検証結果を、AI研究者が公開したという。\n「必要なだけのことを知り、それでもなお自分は十分には知っていないと考えるほうが、十分に知っていると考えながら、必要なことを何一つ知らないよりもよい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム126",
     "original": "Atque melius est scire quantum opus sit, et tamen nos non penitus scire putare, quam penitus scire nos putare, et tamen nil eorum quae opus est scire.",
@@ -757,46 +799,5 @@
     "generated_at": "2026-12-20T06:27:39.877923+00:00",
     "publish_at": "2026-12-21T02:17:00+00:00",
     "timestamp": "2026-12-21T02:17:00+00:00"
-  },
-  {
-    "id": "518fa292241c",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnJLU01CWTlSZ1NCc1UzRmk5Z29DWlBFdXJvR25XVGNHdjQ1V3AtYUdCTVhsenhkVXUwdjlFaENqUVV5UFJzeHo3SGZNdFVJV3BvRmVHSzNwU1FEal93cTFSRmQyYmVaOW9iY2ozYnJPSGhxbXpLTUhJR1pmUF95YTJweWVIX0xf?oc=5\n北海道新聞デジタルは「中国共産党宣伝にSNS著名人 アメとムチで世論操作」と報じた。\n「だがアリストテレスの哲学に同意した者の大多数は、先入見と他人の権威とによって、自らをそれに隷属させたのである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム77",
-    "original": "At numerus longe maximus eorum, qui in Aristotelis philosophiam consenserunt, ex praejudicio et authoritate aliorum se illi mancipavit …",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "中国共産党宣伝にSNS著名人 アメとムチで世論操作 - 北海道新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnJLU01CWTlSZ1NCc1UzRmk5Z29DWlBFdXJvR25XVGNHdjQ1V3AtYUdCTVhsenhkVXUwdjlFaENqUVV5UFJzeHo3SGZNdFVJV3BvRmVHSzNwU1FEal93cTFSRmQyYmVaOW9iY2ozYnJPSGhxbXpLTUhJR1pmUF95YTJweWVIX0xf?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "NO1.77",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T01:25:53.920202+00:00",
-    "publish_at": "2026-12-20T23:17:00+00:00",
-    "timestamp": "2026-12-20T23:17:00+00:00"
-  },
-  {
-    "id": "9bf5b3b91d49",
-    "text": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MTU9CcW1TU2ktSzJjX0N3TmFqZmJTanB5Q0pQWG9oNHVuX3dwYUVVenJPc0c5eEZjYm5n?oc=5\nHowl.linkは「兵庫県知事選挙はデマと誹謗中傷だらけ？最大の被害者は斎藤知事！丸尾まき立花孝志の裁判！」と報じた。\n「第二に、もっともらしい推測や曖昧な言い伝えが、しばしば予言へと姿を変える。」\n『随筆集』第35篇「予言について」",
-    "original": "The second is, that probable conjectures, or obscure traditions, many times turn themselves into prophecies …",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 12,
-    "source": "Google News 偽情報・言説",
-    "source_title": "兵庫県知事選挙はデマと誹謗中傷だらけ？最大の被害者は斎藤知事！丸尾まき立花孝志の裁判！ - Howl.link",
-    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MTU9CcW1TU2ktSzJjX0N3TmFqZmJTanB5Q0pQWG9oNHVuX3dwYUVVenJPc0c5eEZjYm5n?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E35b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T01:04:30.546214+00:00",
-    "publish_at": "2026-12-20T20:17:00+00:00",
-    "timestamp": "2026-12-20T20:17:00+00:00"
   }
 ]
