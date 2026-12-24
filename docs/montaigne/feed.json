@@ -1,5 +1,81 @@
 [
   {
+    "id": "0b6688d899b0",
+    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80RTZ1YzRGRm1SVFR1QUVrTDI3UVhrdks2MzVqVU5yRzVoQWhrWGhzQUFwemlVTEF5eFR1amVtaGk2ZU42NzVLRWQyZGFFa3pTMGxtYzlyVVZRWTJRNk1fQW5aRmxsUQ?oc=5\n高校教育改革への国費で大臣が折衝し、最大3年間の合意に達したという。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "高校教育改革に国費1,004億円、大臣折衝で合意…最大3年間 - リセマム",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80RTZ1YzRGRm1SVFR1QUVrTDI3UVhrdks2MzVqVU5yRzVoQWhrWGhzQUFwemlVTEF5eFR1amVtaGk2ZU42NzVLRWQyZGFFa3pTMGxtYzlyVVZRWTJRNk1fQW5aRmxsUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "nouveaute"
+    ],
+    "quote_id": "I.26a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T11:42:39.151324+00:00",
+    "publish_at": "2026-12-25T10:17:00+00:00",
+    "timestamp": "2026-12-25T10:17:00+00:00"
+  },
+  {
+    "id": "d9d3329829bf",
+    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jU0FIY1pMMG5Ld2kxQ2o4Q2VCV0FwUl9CbzZVeGtXN3VrcmZaYndHa3BBM0ZTTEtjenYzSXNSOUdYdk9qdllBdDM5TTN6SklsbDV1YmQ1RWZaZw?oc=5\n50代からの何を備えればいいかを、お金や住まい・健康など1冊にまとめた本が発売されたという。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "50代から何を備えればいい？ お金・住まい・健康・終活・人づきあいを1冊に 『おひとりさまの老後の知りたいことが全部のってる本』発売 - オリコンニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jU0FIY1pMMG5Ld2kxQ2o4Q2VCV0FwUl9CbzZVeGtXN3VrcmZaYndHa3BBM0ZTTEtjenYzSXNSOUdYdk9qdllBdDM5TTN6SklsbDV1YmQ1RWZaZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "medecine",
+      "soi"
+    ],
+    "quote_id": "I.20d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T11:38:14.274406+00:00",
+    "publish_at": "2026-12-25T07:17:00+00:00",
+    "timestamp": "2026-12-25T07:17:00+00:00"
+  },
+  {
+    "id": "749e3b0df577",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wSGVrQS1pLXZkMVoydUdOb3pDMjFsVFRiYWRtV21HQkQ5M3EtMjhGUjNJTWVqYVB1RkhvU0JPWi1XWlZtaDhnNXhQd0RPYmY5LTZjeThKQUhORUpOTm1sYVVtNzV6eTh0ZzRnUzFBVm1YOTFRT3c?oc=5\n仕事も趣味も生涯現役であり、健康寿命を見据えたホリスティック医療を取り入れるという。\n「自然の流れに逆らって来るものは、どれも厭わしいかもしれない。だが自然に従って来るものは、いつも快いはずである。」\n『エセー III.13「経験について」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "仕事も趣味も生涯現役！ 健康寿命を見据えた「ホリスティック医療」 - サンスポ",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wSGVrQS1pLXZkMVoydUdOb3pDMjFsVFRiYWRtV21HQkQ5M3EtMjhGUjNJTWVqYVB1RkhvU0JPWi1XWlZtaDhnNXhQd0RPYmY5LTZjeThKQUhORUpOTm1sYVVtNzV6eTh0ZzRnUzFBVm1YOTFRT3c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "medecine"
+    ],
+    "quote_id": "III.13j",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T11:35:38.470230+00:00",
+    "publish_at": "2026-12-25T04:17:00+00:00",
+    "timestamp": "2026-12-25T04:17:00+00:00"
+  },
+  {
+    "id": "e28c76c15643",
+    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JOEM4VEdIVEFDbGxISjVjNDBsWTBkNGM2UEJnT3B4eWdqYy1TRkV0LXZKQmwtcU83bXFDaWlObDlaTXdHdFlHbmdMV1NhWlpZSGc?oc=5\n『東ベルリン事件』の故ユン・イサン作曲家は、再審で無罪判決を受けると伝えられている。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
+    "theme": "lois",
+    "score": 8,
+    "source": "Google News 検索 裁き",
+    "source_title": "「東ベルリン事件」の故ユン・イサン作曲家、再審で無罪判決 - 매일경제",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JOEM4VEdIVEFDbGxISjVjNDBsWTBkNGM2UEJnT3B4eWdqYy1TRkV0LXZKQmwtcU83bXFDaWlObDlaTXdHdFlHbmdMV1NhWlpZSGc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "II.5",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T11:32:53.166167+00:00",
+    "publish_at": "2026-12-25T01:17:00+00:00",
+    "timestamp": "2026-12-25T01:17:00+00:00"
+  },
+  {
     "id": "e36388029ed6",
     "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSW5EMnkwcHRhcjB4MnE5SWdaZXAxcWNaXzN1aFFIY2VKOWVpMnVwaVRYdmxBMTI4bmdNekJMbGt6SlhyQ0pmb1hSTXNFMDFuSEJzcWdrb3JDcE9leHRJWVQyM0tIeFBpaU1N?oc=5\nカスハラ対応に関わる管理職1,020人を対象にした調査で、対策整備は8割超が前進している一方、約9割が顧客と従業員の『食い違い』を経験しており判断に迷う実態が浮き彫りになった。\n「この考えは、問いのかたちでこそ確かに捉えられる――『私は何を知っているか?』」\n『エセー II.12「レーモン・スボンの弁護」』",
     "theme": "inconstance",
@@ -630,76 +706,5 @@
     "generated_at": "2026-12-20T01:02:59.137244+00:00",
     "publish_at": "2026-12-20T19:17:00+00:00",
     "timestamp": "2026-12-20T19:17:00+00:00"
-  },
-  {
-    "id": "2e9b71189bd8",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONXJ1LWFDczBTUjRpeUxzV29KNWJQSkd4ZDlsSG5raEQ5T3Z4RlNnOERzdEMxSjZOTkR0czFZT1VTYkktWVhRaThHUk5EZElpcmNMN3NleHpTekl6ZFJRZ2x3aTZxNEpHcXRxckt6engySGtyRnVGSVhxY3VPY1VRUVpCaUpoVXJaOEt0OVFB?oc=5\n朝の悪習慣をワースト1とされ、もっと早く変えておけばよかったと老後に悔やむという。\n「まことに慣習とは、荒々しく、しかも裏切りに満ちた教師である。」\n『エセー I.23「慣習について」』",
-    "theme": "soi",
-    "score": 0,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "老後「もっと早く変えておけばよかった」と悔やむ朝の悪習慣・ワースト1 (ダイヤモンド・オンライン) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONXJ1LWFDczBTUjRpeUxzV29KNWJQSkd4ZDlsSG5raEQ5T3Z4RlNnOERzdEMxSjZOTkR0czFZT1VTYkktWVhRaThHUk5EZElpcmNMN3NleHpTekl6ZFJRZ2x3aTZxNEpHcXRxckt6engySGtyRnVGSVhxY3VPY1VRUVpCaUpoVXJaOEt0OVFB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "I.23a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T17:46:06.053061+00:00",
-    "publish_at": "2026-12-20T16:17:00+00:00",
-    "timestamp": "2026-12-20T16:17:00+00:00"
-  },
-  {
-    "id": "d1c81e8fee91",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GVUpuNFFnS3dTYWE5cG1iTVZiZE1tRkg0TUJiMW1MTlA4dFE5NTFxaVgySU94YkRlYXBfalRNank3cV80RjluWHhDQjhvNGRHMGI3Q0NFd3NFTmFiZk9TNlcxSXZfTGpSYVpOdzFrQnVudjYwUXFXVDdod3FPYzA?oc=5\n剣道部主将としてリーダー格の渡辺優樹被告が死刑判決を受け、知人らの証言でつづる転落の軌跡があるという。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
-    "theme": "lois",
-    "score": 8,
-    "source": "Google News 国内",
-    "source_title": "剣道部主将の優等生が死刑判決「ルフィ」リーダー格の渡辺優樹被告「キャデラック乗ってる」ススキノで変貌か 知人らの証言でつづる転落の軌跡 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GVUpuNFFnS3dTYWE5cG1iTVZiZE1tRkg0TUJiMW1MTlA4dFE5NTFxaVgySU94YkRlYXBfalRNank3cV80RjluWHhDQjhvNGRHMGI3Q0NFd3NFTmFiZk9TNlcxSXZfTGpSYVpOdzFrQnVudjYwUXFXVDdod3FPYzA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "II.11b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T17:41:09.814630+00:00",
-    "publish_at": "2026-12-20T13:17:00+00:00",
-    "timestamp": "2026-12-20T13:17:00+00:00"
-  },
-  {
-    "id": "31b37945d049",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJVGZuVUttVkVHemhGZGJKb1FzdFVJeDROLW9lS3h0bnpsUGUyTEZfOXZZWnAyamJBZ2FWYWcyLUxVeFgzcjZ5NXFVMnUwZlBSV0hrVkhLdW5vVVVEMlk0?oc=5\n睡眠不足が太りやすさにつながる理由を、成長ホルモンや自律神経と睡眠時間の関係から解説する。\n「踊るときは踊り、眠るときは眠る。」\n『エセー III.13「経験について」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 健康",
-    "source_title": "睡眠不足が太りやすさや食べすぎにつながる理由とは？成長ホルモンや自律神経と睡眠時間の関係を解説 - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJVGZuVUttVkVHemhGZGJKb1FzdFVJeDROLW9lS3h0bnpsUGUyTEZfOXZZWnAyamJBZ2FWYWcyLUxVeFgzcjZ5NXFVMnUwZlBSV0hrVkhLdW5vVVVEMlk0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "III.13r",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T12:36:45.397628+00:00",
-    "publish_at": "2026-12-20T10:17:00+00:00",
-    "timestamp": "2026-12-20T10:17:00+00:00"
-  },
-  {
-    "id": "3397385daa3e",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jRWVGZGFzOXVNQmd3dlJMWTFwaWJVRVBtVjhUM3lXQzI3bkF2LWVlbzhPSE9pVmx0cDNob1V6RmQtWE5Qdk0wTUNYV0lGdzlYUlRaTXNRU2lwSnFnZ0RBd1VaQ211LWQ4UldDNWpURWhYMzBvTldYWmZCUGlOQnM?oc=5\n少子化のため生徒募集を停止する新田青雲中等教育学校が、行われた最後の一般入試であるという。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
-    "theme": "savoir",
-    "score": 12,
-    "source": "Google News 検索 教育",
-    "source_title": "少子化で生徒募集停止へ 新田青雲中等教育学校 最後の一般入試（eat愛媛朝日テレビ） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jRWVGZGFzOXVNQmd3dlJMWTFwaWJVRVBtVjhUM3lXQzI3bkF2LWVlbzhPSE9pVmx0cDNob1V6RmQtWE5Qdk0wTUNYV0lGdzlYUlRaTXNRU2lwSnFnZ0RBd1VaQ211LWQ4UldDNWpURWhYMzBvTldYWmZCUGlOQnM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "soi"
-    ],
-    "quote_id": "I.26a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T12:31:48.921697+00:00",
-    "publish_at": "2026-12-20T07:17:00+00:00",
-    "timestamp": "2026-12-20T07:17:00+00:00"
   }
 ]
