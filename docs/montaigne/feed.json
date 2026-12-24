@@ -1,5 +1,41 @@
 [
   {
+    "id": "5e1c9303cc46",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xS1VLU2VLYkJDajVUd1E4ZTZBbFhUdlRXa0ZxYUx1NDJIeVVDN21ZQlFHWmNldzU0QkNSb1JZS2FEbkRuTFpjZ0E3YWdSdUI2TjE1Rg?oc=5\n元自民県連幹事長は、私的流用の背任罪で在宅起訴されたとさいたま地検は発表したという。\n「市長とモンテーニュとは、いつもはっきり分かたれた二人であった。」\n『エセー III.10「自分の意志を節約することについて」』",
+    "theme": "lois",
+    "score": 2,
+    "source": "Google News 検索 職場",
+    "source_title": "元自民県連幹事長を在宅起訴＝私的流用の背任罪―さいたま地検 - 時事通信ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xS1VLU2VLYkJDajVUd1E4ZTZBbFhUdlRXa0ZxYUx1NDJIeVVDN21ZQlFHWmNldzU0QkNSb1JZS2FEbkRuTFpjZ0E3YWdSdUI2TjE1Rg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "III.10a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T18:55:14.613821+00:00",
+    "publish_at": "2026-12-25T16:17:00+00:00",
+    "timestamp": "2026-12-25T16:17:00+00:00"
+  },
+  {
+    "id": "b5f2112ed958",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42Q0lWZGtqNHItRUlvbEpNbmNkYlhTTnhIRWVBd3FWbDRNN2dJZDNnVlBSbXM5bFN1OHlvb0g5Q1E3UDF1R3BORm1DZFlrOWpvc1RiVklfcUxMcmhGTWpQcFZnNDJaa1J2NW5ILWJuSDJJTDJLWGRXeGlYT1hPb0U?oc=5\n看取りから20年近く経った落合恵子さんには、まだ後悔が消えないという。\n「死に方を知らなくとも、気にすることはない。その時になれば、自然がすっかり十分に教えてくれる。」\n『エセー III.12「人相について」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 健康",
+    "source_title": "看取りから20年近く。後悔が消えない落合恵子さんに「いいんだよ。ありがとう」と母の声が（家庭画報.com） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42Q0lWZGtqNHItRUlvbEpNbmNkYlhTTnhIRWVBd3FWbDRNN2dJZDNnVlBSbXM5bFN1OHlvb0g5Q1E3UDF1R3BORm1DZFlrOWpvc1RiVklfcUxMcmhGTWpQcFZnNDJaa1J2NW5ILWJuSDJJTDJLWGRXeGlYT1hPb0U?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort"
+    ],
+    "quote_id": "III.12b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T18:50:14.129898+00:00",
+    "publish_at": "2026-12-25T13:17:00+00:00",
+    "timestamp": "2026-12-25T13:17:00+00:00"
+  },
+  {
     "id": "0b6688d899b0",
     "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80RTZ1YzRGRm1SVFR1QUVrTDI3UVhrdks2MzVqVU5yRzVoQWhrWGhzQUFwemlVTEF5eFR1amVtaGk2ZU42NzVLRWQyZGFFa3pTMGxtYzlyVVZRWTJRNk1fQW5aRmxsUQ?oc=5\n高校教育改革への国費で大臣が折衝し、最大3年間の合意に達したという。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
     "theme": "savoir",
@@ -667,44 +703,5 @@
     "generated_at": "2026-12-20T06:26:08.349288+00:00",
     "publish_at": "2026-12-21T01:17:00+00:00",
     "timestamp": "2026-12-21T01:17:00+00:00"
-  },
-  {
-    "id": "9f1703dbe8c2",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IOU9iLW0ydlJBRkdSRTZySjRGRVpuZjFTZEtFSGlSWFZEQXNZMXpTYjI5elZCYlZPZUlndW85NmdndXZlMEdjWUhaWkYxSElfWGdmZXF1ZXFIUlVHalhfaEFn?oc=5\n秋田県の高校入試で制度変更検討が進み、発表時期を前倒しする考えもあるという。\n「国家を苦しめるものは、新奇な改変をおいてほかにない。変化だけが、不正と専横に形を与えるのだ。」\n『エセー III.9「むなしさについて」』",
-    "theme": "savoir",
-    "score": 0,
-    "source": "Google News 検索 教育",
-    "source_title": "秋田県の高校入試、制度変更検討へ 時期前倒しなど視野 ２０２７年度中に発表 - 秋田魁新報電子版",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IOU9iLW0ydlJBRkdSRTZySjRGRVpuZjFTZEtFSGlSWFZEQXNZMXpTYjI5elZCYlZPZUlndW85NmdndXZlMEdjWUhaWkYxSElfWGdmZXF1ZXFIUlVHalhfaEFn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "inconstance"
-    ],
-    "quote_id": "III.9",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T01:06:38.457507+00:00",
-    "publish_at": "2026-12-20T22:17:00+00:00",
-    "timestamp": "2026-12-20T22:17:00+00:00"
-  },
-  {
-    "id": "25b7ab8a3b8e",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PaFZvR3NreUI4SVAzZ3lWLVRKRDhuYl9MekFzYU5tdTE3eFNNOGlxTjhpNnZPYVRJUERVX0s0M2dFVWJuZE1Ja25aSl9hcmhRSUp1TVV6R3M1VlRoZjZVV1Rzaw?oc=5\n岡山県総社市の市長が保護猫を秘書官に任じ、里親募集が一転してSNSで反響を呼んでいるという。\n「我々と我々自身との間には、我々と他人との間と同じほどの違いがある。」\n『エセー II.1「我々の行為の一貫しなさについて」』",
-    "theme": "opinion",
-    "score": 2,
-    "source": "Google News 検索 世相",
-    "source_title": "保護猫、市長「秘書官」に 里親募集が一転、ＳＮＳで反響―岡山県総社市 - 時事ドットコム",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PaFZvR3NreUI4SVAzZ3lWLVRKRDhuYl9MekFzYU5tdTE3eFNNOGlxTjhpNnZPYVRJUERVX0s0M2dFVWJuZE1Ja25aSl9hcmhRSUp1TVV6R3M1VlRoZjZVV1Rzaw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "opinion",
-      "vanite",
-      "inconstance"
-    ],
-    "quote_id": "II.1b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T01:02:59.137244+00:00",
-    "publish_at": "2026-12-20T19:17:00+00:00",
-    "timestamp": "2026-12-20T19:17:00+00:00"
   }
 ]
