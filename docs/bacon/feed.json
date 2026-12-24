@@ -1,5 +1,91 @@
 [
   {
+    "id": "b3848e4f1383",
+    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MWVJZaUNjZ0d3SF91YUpGYWtBQWVYSmlwSGp6bldwSkRFYTQyUnZ4MHhfdGtfSUN2MXJrNFNQcjRfblg1ZE5GY2FPMXVzUEtVVmJ0YTlfRTgyTko3UW9pbmxKcHotN25rYkNsVnFB?oc=5\nClaudeに著作権歌詞を出力させる検証結果を、AI研究者が公開したという。\n「必要なだけのことを知り、それでもなお自分は十分には知っていないと考えるほうが、十分に知っていると考えながら、必要なことを何一つ知らないよりもよい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム126",
+    "original": "Atque melius est scire quantum opus sit, et tamen nos non penitus scire putare, quam penitus scire nos putare, et tamen nil eorum quae opus est scire.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 16,
+    "source": "Google News 生成AIの論争",
+    "source_title": "Claudeに「？？？」で著作権歌詞を出力、AI研究者が検証結果を公開 - Dosya Haber",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MWVJZaUNjZ0d3SF91YUpGYWtBQWVYSmlwSGp6bldwSkRFYTQyUnZ4MHhfdGtfSUN2MXJrNFNQcjRfblg1ZE5GY2FPMXVzUEtVVmJ0YTlfRTgyTko3UW9pbmxKcHotN25rYkNsVnFB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "experientia"
+    ],
+    "quote_id": "NO1.126",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T12:00:13.402778+00:00",
+    "publish_at": "2026-12-25T11:17:00+00:00",
+    "timestamp": "2026-12-25T11:17:00+00:00"
+  },
+  {
+    "id": "214ed3479a9f",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90eXZVQmhyR1ItbTM4RkdHRFBwUmVqdVowYVpSRnZIVzhXZld1Zm1hZW1IQk5fUE94OWRXUlRmMmlaZTBoWHlkLXNqQ3pfanlqdEZMeGtkOWZySUJRNFYtWm9ubGpxRGM?oc=5\n九州産業大学は「川口俊郎名誉教授の研究成果が国際学術誌に掲載」と報じた。\n「しるしの中で、果実から取るしるしほど確かで高貴なものはない。果実と生み出された成果こそが、学説の真実の保証人のようなものだからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム73",
+    "original": "Inter signa, nullum magis certum aut nobile est, quam quod ex fructibus. Fructus enim et opera inventa pro veritate philosophiarum velut sponsores et fidejussores sunt.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 16,
+    "source": "Google News 学術・研究",
+    "source_title": "川口俊郎名誉教授の研究成果が国際学術誌に掲載 - 九州産業大学",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90eXZVQmhyR1ItbTM4RkdHRFBwUmVqdVowYVpSRnZIVzhXZld1Zm1hZW1IQk5fUE94OWRXUlRmMmlaZTBoWHlkLXNqQ3pfanlqdEZMeGtkOWZySUJRNFYtWm9ubGpxRGM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "theatri"
+    ],
+    "quote_id": "NO1.73",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T11:50:39.307901+00:00",
+    "publish_at": "2026-12-25T08:17:00+00:00",
+    "timestamp": "2026-12-25T08:17:00+00:00"
+  },
+  {
+    "id": "657677bc0c18",
+    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tSEhwdUJpQ1E2aUdEYUd4Y0ltOGl6enczYXo2Mk1rcnY5UjRWQXkteF9NajdEXzhJSFlQVDcxVEdJVGhJVEMxR2liOE1ZMXlzcXF3?oc=5\n京都大学と日立は、材料研究から実用化までのプロセスをAIで加速させるための共同プロジェクトを開始した。\n「物事の始めと着手の時をよく見計らうことほど、大きな知恵はない。」\n『随筆集』第21篇「遅延について」",
+    "original": "There is surely no greater wisdom, than well to time the beginnings, and onsets, of things.",
+    "original_lang": "en",
+    "theme": "studium",
+    "score": 16,
+    "source": "Google News 学術・研究",
+    "source_title": "京都大学と日立、材料研究から実用化までをAIで加速させる共同プロジェクト開始 - ZDNET Japan",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tSEhwdUJpQ1E2aUdEYUd4Y0ltOGl6enczYXo2Mk1rcnY5UjRWQXkteF9NajdEXzhJSFlQVDcxVEdJVGhJVEMxR2liOE1ZMXlzcXF3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "E21b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T11:44:11.814480+00:00",
+    "publish_at": "2026-12-25T05:17:00+00:00",
+    "timestamp": "2026-12-25T05:17:00+00:00"
+  },
+  {
+    "id": "707464330b04",
+    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tNTJobFhGWXdfalJfOWxNRHhtdWlxdnRKSm1oUmpaelY5RTFsSzJsaVdsYXJrWFhiejBYeG45TGFqbFNkTHk5RjdwMy1WQlgyaDZDRnpnWWZjQ1c0dnV6OFNIRl9UWDUwa2liQnhMZ3otaEt2?oc=5\n韓国政府が初めて『リーダー級国家科学技術者』に指定した17人のうち、論文に疑義がある3人を追加検証すると発表した。\n「自然誌の中の多くの実験は、誤って信じられ受け入れられることがありうるが、それらは、原因と公理が見出されると、まもなく容易に消し去られ、退けられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム118",
+    "original": "… multa in historia naturali experimenta falso credi et recipi posse, quae paulo post a causis et axiomatibus inventis facile expunguntur et rejiciuntur.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 18,
+    "source": "Google News AI・研究政策",
+    "source_title": "韓国政府、初の「リーダー級国家科学技術者」17人を指定…論文に疑義の3人は追加検証 - BigGo ファイナンス",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tNTJobFhGWXdfalJfOWxNRHhtdWlxdnRKSm1oUmpaelY5RTFsSzJsaVdsYXJrWFhiejBYeG45TGFqbFNkTHk5RjdwMy1WQlgyaDZDRnpnWWZjQ1c0dnV6OFNIRl9UWDUwa2liQnhMZ3otaEt2?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "experientia"
+    ],
+    "quote_id": "NO1.118",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T11:34:38.648283+00:00",
+    "publish_at": "2026-12-25T02:17:00+00:00",
+    "timestamp": "2026-12-25T02:17:00+00:00"
+  },
+  {
     "id": "1e295c038912",
     "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKS3pvTFhSRFZ3aEhweGJTdGdHclVqeGNncm1ZNzJrdFlZR3IwY2ZqVkpJeTBXLUlOazVFbTlLbHlVaXdHU0FwVXlVTUxuTlpvZGo3Z205WVRMUnlKS2hMdVgwQW1oM1U?oc=5\n神奈川県横須賀市は生成ＡＩを使って災害現場に対応する実証実験を行い、手応えを感じたという。\n「だが、およそ最良の論証は経験である。ただし、それが実験そのものに即している限りにおいてである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム70",
     "original": "Sed demonstratio longe optima est experientia; modo haereat in ipso experimento.",
@@ -712,90 +798,5 @@
     "generated_at": "2026-12-20T01:04:30.546214+00:00",
     "publish_at": "2026-12-20T20:17:00+00:00",
     "timestamp": "2026-12-20T20:17:00+00:00"
-  },
-  {
-    "id": "f0cc639d01e8",
-    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVHZYbEpoRlZiTDhEdXI1Rm5WOEc1WmYyUk15Vlk3alNJR2tTYW9QLW9odDQyZXllZWhlRnNUbHA3UUh6Nk04bnVmcVJsSmFDYkhRcWF5N09BOGZQb3NwRDVBUlc?oc=5\n政府が陰謀論系配信者を政府広報に起用し若年層へ発信したが、その姿勢に対して批判が相次いでいるという。\n「物事は、一度目か二度目かに揺さぶられる。助言の議論の上で揉まれなければ、運命の波の上で揉まれることになる。」\n『随筆集』第20篇「助言について」",
-    "original": "Things will have their first, or second agitation: if they be not tossed upon the arguments of counsel, they will be tossed upon the waves of fortune …",
-    "original_lang": "en",
-    "theme": "superstitio",
-    "score": 9,
-    "source": "Google News 偽情報・言説",
-    "source_title": "政府広報に陰謀論系配信者を起用 若年層へ発信、批判相次ぐ | | 全国のニュース - 佐賀新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVHZYbEpoRlZiTDhEdXI1Rm5WOEc1WmYyUk15Vlk3alNJR2tTYW9QLW9odDQyZXllZWhlRnNUbHA3UUh6Nk04bnVmcVJsSmFDYkhRcWF5N09BOGZQb3NwRDVBUlc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "E20c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T18:15:10.154539+00:00",
-    "publish_at": "2026-12-20T17:17:00+00:00",
-    "timestamp": "2026-12-20T17:17:00+00:00"
-  },
-  {
-    "id": "7b6b23d77909",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FVTZobms2eUdOck8tSEdKNVZHYmVLNFVtS2lPTS1NQlBDYjZadkNwaVhlWGRVRnFKM1FJT1JkTG5DWWF2Y05CYUE1RUZEZFR5S2l2U0c1Smd5YzF0ZnJZ?oc=5\nチバテレ＋プラスは、人が確認した約70万件の家電データを参照する誤情報を抑えたAIチャットを追加したという。\n「経験派は蟻のように、ただ集めて使うだけである。理論派は蜘蛛のように、自分の中から網を紡ぐ。だが蜜蜂のやり方はその中間にあり、庭や野の花から材料を集めながら、それを自らの力で変え、消化する。」\n『ノヴム・オルガヌム』第1巻 アフォリズム95",
-    "original": "Empirici, formicae more, congerunt tantum, et utuntur: rationales, aranearum more, telas ex se conficiunt: apis vero ratio media est, quae materiam ex floribus horti et agri elicit; sed tamen eam propria facultate vertit et digerit.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 14,
-    "source": "Google News 偽情報・言説",
-    "source_title": "「トリセツ家電保証プラス」に家電特化型AIチャット機能を追加 ご家庭の家電をまとめて保証するテクニカルサポート一体型サービスに新機能 人が確認した約70万件の家電データを参照 誤情報を抑えたAIチャットで家電の困りごとを手軽に相談 | チバテレ＋プラス - 千葉テレビ放送株式会社",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FVTZobms2eUdOck8tSEdKNVZHYmVLNFVtS2lPTS1NQlBDYjZadkNwaVhlWGRVRnFKM1FJT1JkTG5DWWF2Y05CYUE1RUZEZFR5S2l2U0c1Smd5YzF0ZnJZ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "experientia",
-      "potentia"
-    ],
-    "quote_id": "NO1.95",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T17:41:23.202966+00:00",
-    "publish_at": "2026-12-20T14:17:00+00:00",
-    "timestamp": "2026-12-20T14:17:00+00:00"
-  },
-  {
-    "id": "3363babab920",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWSFllbUs5TktlTFNzX2NVa01YWW1HVnVyancyUU9xc2tiT2k0TUZZYjFTLXQxZVJwRjRhVjB1VnZkUWl6NHFIdlFfRkw3Vjc4S2l1SVRTS3E4R3NOTUhv?oc=5\nライブドアニュースは「櫻井健太氏が解説する善意の投稿がなぜ炎上するのか」と報じた。\n「言葉はまさしく知性に暴力を加え、すべてをかき乱し、人々を空しく果てしない論争と作り話へと導く。」\n『ノヴム・オルガヌム』第1巻 アフォリズム43",
-    "original": "Sed verba plane vim faciunt intellectui, et omnia turbant; et homines ad inanes et innumeras controversias et commenta deducunt.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "櫻井健太氏が解説する善意の投稿がなぜ炎上するのか - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWSFllbUs5TktlTFNzX2NVa01YWW1HVnVyancyUU9xc2tiT2k0TUZZYjFTLXQxZVJwRjRhVjB1VnZkUWl6NHFIdlFfRkw3Vjc4S2l1SVRTS3E4R3NOTUhv?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "NO1.43b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T12:49:56.541145+00:00",
-    "publish_at": "2026-12-20T11:17:00+00:00",
-    "timestamp": "2026-12-20T11:17:00+00:00"
-  },
-  {
-    "id": "69dc64bcda4d",
-    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aQzBQYmxOeGhBVWF4MW9kV1NqN1VTU3VFN2kyTWZ3U091U2E4aXNJMTlXNG94V1JpOGY2bjVXVWZCcFB1MVdDYUVud3NjNTRUc3lPOFJFWV9UQ0NlbWNFV2U5RnphYWxORjlJ?oc=5\nチャットGPTが不正に利用され、親ロシアの世論操作が行われた。\n「自分が表に出たくない事柄では、世間の名を借りるのが狡猾の一手である。「世間ではこう言っている」とか「こんな噂がある」と言うように。」\n『随筆集』第22篇「狡猾について」",
-    "original": "In things that a man would not be seen in himself, it is a point of cunning, to borrow the name of the world; as to say, The world says, or There is a speech abroad.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 14,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "ＡＩで親ロシア世論操作 チャットＧＰＴ不正利用 - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aQzBQYmxOeGhBVWF4MW9kV1NqN1VTU3VFN2kyTWZ3U091U2E4aXNJMTlXNG94V1JpOGY2bjVXVWZCcFB1MVdDYUVud3NjNTRUc3lPOFJFWV9UQ0NlbWNFV2U5RnphYWxORjlJ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "E22b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T12:33:40.973367+00:00",
-    "publish_at": "2026-12-20T08:17:00+00:00",
-    "timestamp": "2026-12-20T08:17:00+00:00"
   }
 ]
