@@ -1,5 +1,47 @@
 [
   {
+    "id": "1e295c038912",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKS3pvTFhSRFZ3aEhweGJTdGdHclVqeGNncm1ZNzJrdFlZR3IwY2ZqVkpJeTBXLUlOazVFbTlLbHlVaXdHU0FwVXlVTUxuTlpvZGo3Z205WVRMUnlKS2hMdVgwQW1oM1U?oc=5\n神奈川県横須賀市は生成ＡＩを使って災害現場に対応する実証実験を行い、手応えを感じたという。\n「だが、およそ最良の論証は経験である。ただし、それが実験そのものに即している限りにおいてである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム70",
+    "original": "Sed demonstratio longe optima est experientia; modo haereat in ipso experimento.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 16,
+    "source": "Google News AI利活用・技術",
+    "source_title": "生成ＡＩを使って災害現場対応 神奈川県横須賀市が実証実験で手応え - 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKS3pvTFhSRFZ3aEhweGJTdGdHclVqeGNncm1ZNzJrdFlZR3IwY2ZqVkpJeTBXLUlOazVFbTlLbHlVaXdHU0FwVXlVTUxuTlpvZGo3Z205WVRMUnlKS2hMdVgwQW1oM1U?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "experientia"
+    ],
+    "quote_id": "NO1.70",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T02:03:36.474860+00:00",
+    "publish_at": "2026-12-24T23:17:00+00:00",
+    "timestamp": "2026-12-24T23:17:00+00:00"
+  },
+  {
+    "id": "b7df935d1187",
+    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2UzF5NUh6VDNBSndHTFBSaUVRTFg2T3JzalpOdzA5OTZTb2JmdDBac2hac2NrQUJjbnRoQzdEeWJKZ2RIczlYTmNOb1JKOGdTcXFDMU9VMlQ?oc=5\n日仏の若手AI研究者がパリで合同ワークショップを開催したという。\n「探しもせず別のことをしていた人々が、偶然か機会によって多くの有用なものを見つけたのなら、同じ人々が探し、それに取り組み、しかも衝動的にでなく筋道と順序をもってすれば、はるかに多くが見つかるに違いないことは、誰も疑えない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム108",
+    "original": "… si hominibus non quaerentibus, et aliud agentibus, multa utilia, tanquam casu quodam aut per occasionem, inventa sint; nemini dubium esse posse, quin iisdem quaerentibus et hoc agentibus, idque via et ordine, non impetu et desultorie, longe plura detegi necesse sit.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 20,
+    "source": "Google News AI・研究政策",
+    "source_title": "日仏の若手AI研究者による合同ワークショップをパリで開催 - 科学技術振興機構（JST）",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2UzF5NUh6VDNBSndHTFBSaUVRTFg2T3JzalpOdzA5OTZTb2JmdDBac2hac2NrQUJjbnRoQzdEeWJKZ2RIczlYTmNOb1JKOGdTcXFDMU9VMlQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia"
+    ],
+    "quote_id": "NO1.108",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-24T01:53:45.084891+00:00",
+    "publish_at": "2026-12-24T20:17:00+00:00",
+    "timestamp": "2026-12-24T20:17:00+00:00"
+  },
+  {
     "id": "df06c93c5014",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xUUxURHV3YlFzVG05RHM4a3g1S2hqVGJRcXNDc0pCTENqay1mSEZLQl9lNU1mRk9sV25BdnROY2I2dWlmWHE3dTMtRVJUMzdidjZWZ3owOUM5VkY5NW1z?oc=5\nライブドアニュースは「便乗でまた燃える ヒカル恋人の炎上から読み解くSNSの構造」と報じた。\n「舞台のための作り話は、歴史に基づく真の話よりも整って優美であり、人が望むとおりのものになっている。」\n『ノヴム・オルガヌム』第1巻 アフォリズム62",
     "original": "… ut narrationes fictae ad scenam narrationibus ex historia veris concinniores sint et elegantiores, et quales quis magis vellet.",
@@ -755,46 +797,5 @@
     "generated_at": "2026-12-19T12:33:40.973367+00:00",
     "publish_at": "2026-12-20T08:17:00+00:00",
     "timestamp": "2026-12-20T08:17:00+00:00"
-  },
-  {
-    "id": "5001a5110046",
-    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWdnNfVjYtZC1YYzNiOWxnRW0zUERWYkd4SEl1dDNkWVNadVFXRDQyOGw0NUthSnFPd21tR0ZrNnhCODVJd19VU2MtMVQ1cWthTnNKcktId0tsbW80Y3RyN1ljbEE5ZVlrU194aVVtUGxROWpQR2lsbUdR?oc=5\nライブドアニュースは「ヴァンビ逮捕後も周りが語り出す…SNS教育講演家・櫻井健太が警鐘を鳴らす伝聞情報による二次被害の怖さ」と報じた。\n「ところが学者たちは、まことに怠惰で安易にも、経験についての噂、いわばその風評やそよ風を、自説を打ち立て裏づけるために取り込み、しかもそれに正規の証言の重みを与えてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム98",
-    "original": "Sed contra homines docti (supini sane et faciles) rumores quosdam experientiae, et quasi famas et auras ejus, ad philosophiam suam vel constituendam vel confirmandam exceperunt, atque illis nihilominus pondus legitimi testimonii attribuerunt.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "ヴァンビ逮捕後も周りが語り出す…SNS教育講演家・櫻井健太が警鐘を鳴らす伝聞情報による二次被害の怖さ - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWdnNfVjYtZC1YYzNiOWxnRW0zUERWYkd4SEl1dDNkWVNadVFXRDQyOGw0NUthSnFPd21tR0ZrNnhCODVJd19VU2MtMVQ1cWthTnNKcktId0tsbW80Y3RyN1ljbEE5ZVlrU194aVVtUGxROWpQR2lsbUdR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "studium"
-    ],
-    "quote_id": "NO1.98",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T07:20:24.546772+00:00",
-    "publish_at": "2026-12-20T05:17:00+00:00",
-    "timestamp": "2026-12-20T05:17:00+00:00"
-  },
-  {
-    "id": "6dae988f6cc6",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRWGllbDk3Rm5yd0duNG1tdFVaeFRLNnZ2R1luOGQ3cTdId3VxMXlCcGIyU25ZVVFKeHBXT3FGdkU0SFR4TDljZGRGcjk5VDl2S3VxTGYtc2pfWTdDMmpr?oc=5\n報道は怒りが事実を変えていくと捉え、馬喰町駅事件の報道批判からSNSの拡散過程や情報の誇張が浮かび上がっているという。\n「人間の知性は、事物の光を受ける歪んだ鏡のようなものであり、自らの性質を事物の性質に混ぜ合わせて、それを歪め、染めてしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム41",
-    "original": "Estque intellectus humanus instar speculi inaequalis ad radios rerum, qui suam naturam naturae rerum immiscet, eamque distorquet et inficit.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 13,
-    "source": "Google News SNS・報道",
-    "source_title": "怒りが事実を変えていく。馬喰町駅事件の報道批判から紐解くSNS拡散の過程と情報の誇張 - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRWGllbDk3Rm5yd0duNG1tdFVaeFRLNnZ2R1luOGQ3cTdId3VxMXlCcGIyU25ZVVFKeHBXT3FGdkU0SFR4TDljZGRGcjk5VDl2S3VxTGYtc2pfWTdDMmpr?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "NO1.41b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-19T06:32:10.215552+00:00",
-    "publish_at": "2026-12-20T02:17:00+00:00",
-    "timestamp": "2026-12-20T02:17:00+00:00"
   }
 ]
