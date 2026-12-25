@@ -1,5 +1,67 @@
 [
   {
+    "id": "bdbd45dcd0ae",
+    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uT1ZjQzVtczNpTWI4bWY4ME1FZFM1SEp4LVhqOWRqR1Ezc2FKSDRraTkxbjZtUWp6UWY2cWc0NWg3aEYzbzRpZFlOVFJfUQ?oc=5\nProductZineが549名の調査結果をまとめた『BtoB UI/UX白書2026』を生成AI時代の設計・開発の判断材料として公開した。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 13,
+    "source": "Google News AI利活用・技術",
+    "source_title": "生成AI時代の設計・開発の判断材料に、549名調査の「BtoB UI/UX白書 2026」が公開|ProductZine - CodeZine",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uT1ZjQzVtczNpTWI4bWY4ME1FZFM1SEp4LVhqOWRqR1Ezc2FKSDRraTkxbjZtUWp6UWY2cWc0NWg3aEYzbzRpZFlOVFJfUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "NO1.129b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T14:39:04.292457+00:00",
+    "publish_at": "2026-12-26T14:17:00+00:00",
+    "timestamp": "2026-12-26T14:17:00+00:00"
+  },
+  {
+    "id": "09626f8139da",
+    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KMUVoaldmeWV0RVVPUWRuZnhHdGVFOEdPbXpEWUpJUGRxd0xIQ0JJd3FaazRVdDRiMG1BQThWLXdJUnFvMEhiRS1WREg5M29IR28zdUNMNWVVNDBHQmxWVXhxazFUYkE5QzNV?oc=5\nVincent Cummings氏が、英語で学ぶ日本の仏教と神道についての特別講義を開催したという。\n「ある才は古きものへの賛嘆に、ある才は新しきものへの愛着と抱擁に、溺れている。」\n『ノヴム・オルガヌム』第1巻 アフォリズム56",
+    "original": "Reperiuntur ingenia alia in admirationem antiquitatis, alia in amorem et amplexum novitatis effusa …",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 14,
+    "source": "Google News 宗教・思想",
+    "source_title": "英語で学ぶ日本の仏教と神道 Vincent Cummings氏による特別講義を開催 - 埼玉大学",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KMUVoaldmeWV0RVVPUWRuZnhHdGVFOEdPbXpEWUpJUGRxd0xIQ0JJd3FaazRVdDRiMG1BQThWLXdJUnFvMEhiRS1WREg5M29IR28zdUNMNWVVNDBHQmxWVXhxazFUYkE5QzNV?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium"
+    ],
+    "quote_id": "NO1.56a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T14:18:46.181407+00:00",
+    "publish_at": "2026-12-26T11:17:00+00:00",
+    "timestamp": "2026-12-26T11:17:00+00:00"
+  },
+  {
+    "id": "b226037f11a8",
+    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MZGRrb1Q2bGVqTEY2WkIwSFZQa1kyTlg1aU9EWXF2UlQzSjJtd1VROHgyZHBVdUJUYnVMTm9LTV9YdC1ka1FmQ0JqNS1NQjgtS3o3aUFYR0RYLUpieG5WR25VaUZIZw?oc=5\nAIがでっち上げた参考文献が、1年間で12万8000件以上の学術論文に入り込んだと推計されているという。\n「ところが学者たちは、まことに怠惰で安易にも、経験についての噂、いわばその風評やそよ風を、自説を打ち立て裏づけるために取り込み、しかもそれに正規の証言の重みを与えてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム98",
+    "original": "Sed contra homines docti (supini sane et faciles) rumores quosdam experientiae, et quasi famas et auras ejus, ad philosophiam suam vel constituendam vel confirmandam exceperunt, atque illis nihilominus pondus legitimi testimonii attribuerunt.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 16,
+    "source": "Google News 研究不正・論文",
+    "source_title": "AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計 - GIGAZINE",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MZGRrb1Q2bGVqTEY2WkIwSFZQa1kyTlg1aU9EWXF2UlQzSjJtd1VROHgyZHBVdUJUYnVMTm9LTV9YdC1ka1FmQ0JqNS1NQjgtS3o3aUFYR0RYLUpieG5WR25VaUZIZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia"
+    ],
+    "quote_id": "NO1.98",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T13:59:17.667672+00:00",
+    "publish_at": "2026-12-26T08:17:00+00:00",
+    "timestamp": "2026-12-26T08:17:00+00:00"
+  },
+  {
     "id": "10e5495a7492",
     "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wdTBsU3F1QlVjWTJHQmZONjBjeEEzVVo2ZTFSU3NYanJqYTY2ZEJsOTRrdGF1dXA3Zm5aVnZ3bTNtbW54RXdzTTc1R1o?oc=5\n宗教者や研究者から子どもたちへ、AI時代を“生きる”というテーマでメッセージが伝えられるという。\n「多く問う者は、多く学び、そして多く人を満足させる。」\n『随筆集』第32篇「談論について」",
     "original": "… he that questioneth much, shall learn much, and content much …",
@@ -740,68 +802,5 @@
     "generated_at": "2026-12-21T02:26:48.228141+00:00",
     "publish_at": "2026-12-21T23:17:00+00:00",
     "timestamp": "2026-12-21T23:17:00+00:00"
-  },
-  {
-    "id": "1d571c2c93c0",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXFYYlE4RGs2MVo5N0ROdE9iSmtwbEloTm1aUzhNY1gxMkxJbjZRVFp3ZnUtWERiWmVTN0lCbGF0N1h4UEF1ZkVSY3NWVDRXVk1TYlZVbS1DTkpHX2EzcU41Wl9ta0FQQVBCYmZ3d29Ta0hDY09LMWdMVUlsU3pHSWw2SGxaSFpvUFZ0TnZR?oc=5\nYahoo!ニュースは「〝服を脱がすアプリ〟なぜAI画像の『印』は性的ディープフェイクの被害者を守れないのか(尾藤克之)へのコメント」と報じた。\n「人間は自然の下僕にして解釈者であり、自然の秩序について、事実によってであれ精神によってであれ観察しただけのことを為し、理解する。それ以上は知らず、為し得ない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム1",
-    "original": "Homo, naturae minister et interpres, tantum facit et intelligit quantum de naturae ordine re vel mente observaverit: nec amplius scit, aut potest.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 16,
-    "source": "Google News 情報操作・偽動画",
-    "source_title": "〝服を脱がすアプリ〟なぜAI画像の「印」は性的ディープフェイクの被害者を守れないのか(尾藤克之)へのコメント - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXFYYlE4RGs2MVo5N0ROdE9iSmtwbEloTm1aUzhNY1gxMkxJbjZRVFp3ZnUtWERiWmVTN0lCbGF0N1h4UEF1ZkVSY3NWVDRXVk1TYlZVbS1DTkpHX2EzcU41Wl9ta0FQQVBCYmZ3d29Ta0hDY09LMWdMVUlsU3pHSWw2SGxaSFpvUFZ0TnZR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia"
-    ],
-    "quote_id": "NO1.1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T02:19:12.168705+00:00",
-    "publish_at": "2026-12-21T20:17:00+00:00",
-    "timestamp": "2026-12-21T20:17:00+00:00"
-  },
-  {
-    "id": "d39e58cf160d",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYWTU2NUNMYzRVRVMyRHMza3lsYWkxdmlDTUd5Nm9idlp0RktVSVJkdjFITnNLa01zM2RrOXNYNmtjbTBUdVVvQTMzb0FBa3BHOVdicktmYjkxbXhrb1FKQ2p3RQ?oc=5\nF1王者のアントネッリに対しSNS上で誹謗中傷が行われ、メルセデスの代表はそれを政治的な意図によるものではないと否定した。\n「それゆえ賢明な為政者はみな、行動や計画そのものに対するのと同じほど、風評にも目を光らせ、心を配るべきである。」\n『随筆集』断章「風評について」",
-    "original": "Therefore let all wise governors have as great a watch and care over fames, as they have of the actions and designs themselves.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News SNS・報道",
-    "source_title": "F1王者アントネッリにSNSで誹謗中傷 メルセデス代表が政治的意図を否定 - F1-Gate.com",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYWTU2NUNMYzRVRVMyRHMza3lsYWkxdmlDTUd5Nm9idlp0RktVSVJkdjFITnNLa01zM2RrOXNYNmtjbTBUdVVvQTMzb0FBa3BHOVdicktmYjkxbXhrb1FKQ2p3RQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E59b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T18:37:02.324342+00:00",
-    "publish_at": "2026-12-21T17:17:00+00:00",
-    "timestamp": "2026-12-21T17:17:00+00:00"
-  },
-  {
-    "id": "eb7061ac52c8",
-    "text": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TdjJZQXV1ZkVaMnNoM1Y3eUVnQ3NtbDd3Q2l5Qng1eUxNa1dobk9GQnBmZzZscWRzY29B?oc=5\n仙台の専門学校で『外国人100人乱闘』という投稿がSNSで炎上し、学校側はお詫びをしたという。\n「隠し立ては、弱々しい策略、あるいは知恵にすぎない。いつ真実を語るべきかを知り、それを実行するには、強い知恵と強い心がいるからである。」\n『随筆集』第6篇「偽装と隠し立てについて」",
-    "original": "Dissimulation is but a faint kind of policy, or wisdom; for it asketh a strong wit, and a strong heart, to know when to tell truth, and to do it.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 13,
-    "source": "Google News SNS・報道",
-    "source_title": "仙台の専門学校で「外国人100人乱闘」 SNS炎上でお詫び 投稿者「隠蔽体質」と批判 | Tweeter BreakingＮews－ツイッ速！ - Howl.link",
-    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TdjJZQXV1ZkVaMnNoM1Y3eUVnQ3NtbDd3Q2l5Qng1eUxNa1dobk9GQnBmZzZscWRzY29B?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama",
-      "studium"
-    ],
-    "quote_id": "E6",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T18:30:04.734609+00:00",
-    "publish_at": "2026-12-21T14:17:00+00:00",
-    "timestamp": "2026-12-21T14:17:00+00:00"
   }
 ]
