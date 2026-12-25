@@ -1,5 +1,90 @@
 [
   {
+    "id": "9b36af0e7082",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85cmdDVnZURGNHMFgtcG1FSUZzbGpVUFJRZm1JVjI2c0NxaTUza2RNWl9FNEMzcFR1Ymg4WXBkMWtFQXFqeHFLVlV0T2poWmNRRW1YRHRpbzMxdFpPVjMw?oc=5\nプーチンの歴史認識に基づく思考回路から、なぜロシアがウクライナとの戦争を終わらせないのかという問いがなされた。\n「必要から戦う理由がなくなれば、人は野心のために戦う。」\n『リウィウス論 I.37』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "なぜ、ロシアはウクライナとの戦争をやめないのか？プーチンの「歴史認識」から見える思考回路 - Wedge ONLINE(ウェッジ・オンライン)",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85cmdDVnZURGNHMFgtcG1FSUZzbGpVUFJRZm1JVjI2c0NxaTUza2RNWl9FNEMzcFR1Ymg4WXBkMWtFQXFqeHFLVlV0T2poWmNRRW1YRHRpbzMxdFpPVjMw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D1.37b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T11:14:02.642555+00:00",
+    "publish_at": "2026-12-26T09:17:00+00:00",
+    "timestamp": "2026-12-26T09:17:00+00:00"
+  },
+  {
+    "id": "c65fb7eeea92",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xX2M3MzN6X2tHTWJwc3hYdjBSeFJ2aTZrQzJjRGpJcTV5SDhTeTJjUmlTbDFkby1DZmd0SUZORW9XX3BlZ2hhNks5OXMwZHU3aUpDRXRLN2J5V2R4SXNXM2N5TWdxcklFb2Y3SzZiYmpQUFZZU0NRVWtRb1I3N2c?oc=5\nイラン革命防衛隊は、ホルムズ海峡で米軍の無人艇を破壊したと主張しているという。\n「勝者は、苦難を共にせぬ疑わしき友を欲せず、敗者もまた、剣を執って運命を共にせぬ者を迎え入れはしない。」\n『君主論 cap.XXI』",
+    "theme": "alleanze_dipendenza",
+    "score": 10,
+    "source": "Google News 検索 中東",
+    "source_title": "イラン革命防衛隊「ホルムズ海峡で米軍の無人艇を破壊」と主張（中央日報日本語版） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xX2M3MzN6X2tHTWJwc3hYdjBSeFJ2aTZrQzJjRGpJcTV5SDhTeTJjUmlTbDFkby1DZmd0SUZORW9XX3BlZ2hhNks5OXMwZHU3aUpDRXRLN2J5V2R4SXNXM2N5TWdxcklFb2Y3SzZiYmpQUFZZU0NRVWtRb1I3N2c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "NT2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T10:58:03.189931+00:00",
+    "publish_at": "2026-12-26T06:17:00+00:00",
+    "timestamp": "2026-12-26T06:17:00+00:00"
+  },
+  {
+    "id": "5fd7b57542a6",
+    "text": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVZnRHR6eW9faU9TZlBNVFFZMHdiRWJNbFp2LXpkcm54UXRuOEdZRmM5U2FELW9nb2ZEVkVnRUlqLUhqWFRiNXhld0FoWjRlTl9wR3NkTFFLdWNYOWhqMW8zejFqNlNycUYyNVRFaXhfbWF3d3Rud21UV2k5V1ZoX0pzbHl2TUVIM09Cc2hfYnk0bF9YNzFjbklaTlBqZllGb2dz0gGoAUFVX3lxTE9iWlVpMU5xNnNuMm0tUHdGcHB0b0VocmJoV3pBbU13MXA4QjZfOHY2TjJScmlmU3BCUVhiYVl5MjZoQmlXZUsxdUtUVU9KX0N5VGJsODBtSkNNazNfNDdGdTFnUXFCN3pzWm94OHc5aHEwSFJ5QWxjTFlGVWJsOTFFRzhMaGdNc0U4Z1ZfRWhpN29JSGNQNDBCckVaM1dxRHY3WnpuZmtFSg?oc=5\n米国防総省はサイバー戦略を発表し、中国を最も困難な標的に挙げながら、AIの実戦配備を含めた任務全般の強化を図った。\n「新旧を問わず、あらゆる国家の主たる土台は、良き法と良き軍備である。」\n『君主論 cap.XII』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 国際(World)",
+    "source_title": "米国防総省がサイバー戦略発表　中国が「最も困難な標的」　任務全般でAIの実戦配備 - ｄメニューニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVZnRHR6eW9faU9TZlBNVFFZMHdiRWJNbFp2LXpkcm54UXRuOEdZRmM5U2FELW9nb2ZEVkVnRUlqLUhqWFRiNXhld0FoWjRlTl9wR3NkTFFLdWNYOWhqMW8zejFqNlNycUYyNVRFaXhfbWF3d3Rud21UV2k5V1ZoX0pzbHl2TUVIM09Cc2hfYnk0bF9YNzFjbklaTlBqZllGb2dz0gGoAUFVX3lxTE9iWlVpMU5xNnNuMm0tUHdGcHB0b0VocmJoV3pBbU13MXA4QjZfOHY2TjJScmlmU3BCUVhiYVl5MjZoQmlXZUsxdUtUVU9KX0N5VGJsODBtSkNNazNfNDdGdTFnUXFCN3pzWm94OHc5aHEwSFJ5QWxjTFlGVWJsOTFFRzhMaGdNc0U4Z1ZfRWhpN29JSGNQNDBCckVaM1dxRHY3WnpuZmtFSg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "economia",
+      "armi_proprie"
+    ],
+    "quote_id": "P12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T10:34:24.025808+00:00",
+    "publish_at": "2026-12-26T03:17:00+00:00",
+    "timestamp": "2026-12-26T03:17:00+00:00"
+  },
+  {
+    "id": "b2a509b1fa5d",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SLXlvbGVQOUlRUW5NZEtZNWdhcHVBMjdaYTlpRU9PLUVCNURVQW5zaHVtNlM0QVBpV096VVhlT0pRdmc0UmlFUm5ySk1lOWFYdnFFeThYbHNIWG9Eb2VndFhn?oc=5\nトランプ氏はキューバへの武力行使について数週間以内の判断を示し、カリブ海では米軍が訓練を行っているという。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 21,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ氏、キューバへの武力行使は「数週間以内に判断」…カリブ海では米軍が海上・水陸両用訓練 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SLXlvbGVQOUlRUW5NZEtZNWdhcHVBMjdaYTlpRU9PLUVCNURVQW5zaHVtNlM0QVBpV096VVhlT0pRdmc0UmlFUm5ySk1lOWFYdnFFeThYbHNIWG9Eb2VndFhn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "economia",
+      "consiglio",
+      "armi_proprie"
+    ],
+    "quote_id": "AG13",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T10:29:41.229493+00:00",
+    "publish_at": "2026-12-26T00:17:00+00:00",
+    "timestamp": "2026-12-26T00:17:00+00:00"
+  },
+  {
     "id": "bc8a47a0aff7",
     "text": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSmZPNElhTXBxczZMbTlHY09rOUIxWnh0Wl9qX1puc3A2eWhpZ2V3VHdWUXcyM3FUVHRHZmJOVFdVd3podV9zYzNjYjZjYWZ1V0RsX0pCemVsQzBmZlYyN2RNY1dDbGtsa3k4eUFsaGgtbEFuekhCWFhWQVQ4VWpZV0ROcmE4ZkFrempWb3lKdF_SAYwBQVVfeXFMT05zR3A0ZHZocklCNWtPemNPckZHQU0zVWtlRXU1UnpLZ2o2ak9Qc1ZPRVh2SjdUdlRYTlV3OXJFZGZGQVUyUVZsUkE4NnpzUUp6OEVULUc3QXJKMjhzUXRpdEVSMWJzX0VQX3U0X0tacjRnZFB0a252ZVpQa2lVMDVValdtU1RpemVQckU?oc=5\n北朝鮮はロシアへの武器供給を事実上中断し、ドローン戦争での需要減少に対応したという。\n「敵に読まれたと気づいたなら、策を変えよ。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -682,85 +767,5 @@
     "generated_at": "2026-12-20T23:06:58.117782+00:00",
     "publish_at": "2026-12-21T18:17:00+00:00",
     "timestamp": "2026-12-21T18:17:00+00:00"
-  },
-  {
-    "id": "94a69b13748b",
-    "text": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkIxUmVjZUR1VVlyU1pSLWV4LUxxV3VFbDAxcFhwX1ZoSDEzR3dadDJYYWFZZ09FWkJqSUJfaE9ScGZPemZjd2ZHdTVhaVNBY2FJMzFDOXdkai1rMDIxMUxLTkFZaDlZTXFNbGNrZlota0o5cE5rbzd6UzlwMWc4NVIyNmlxRi1sMVhzWnNPSkg2VWdIOG1yWlcwSnBNakVkbWlDaTVyb0tkV2lPQUNNZnBwNFFBX0RzSXJSZEg3SXNVa19icUHSAcsBQVVfeXFMT2dXYjY2OEFmY19GR25tbFF3RWJZOFNuOHRSOFhaQzR2Rlp5V2l5eVZ4dGFzb0E2TjhmLW1nLWFKeEFyc2Q5ZWFmeHVJamtab00tbUM3NF9TSmdYbjl0OGNrVl9IdGF5X3o4ZmFPX2M4ZmVSUVRSZDQ3NEVHNHpXYXZDODEzMkxyNldKNl95MUdVMW5TWkM2TGMybDJPMTgzZFJzazlSRzVQOHJFTXJRUmQ5dVRpY3VwMmUtUjNnVEVBSXVMVzZGUjJqOGs?oc=5\nウクライナの参謀本部が、ウクライナ防衛戦力がケルチ橋の鉄道部分を攻撃したと発表した。\n「祖国は、恥辱をもってであれ栄光をもってであれ守らねばならぬ。いかなる仕方であれ、守られればそれでよい。」\n『リウィウス論 III.41』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 安全保障",
-    "source_title": "ウクライナ防衛戦力、ケルチ橋の鉄道部分を攻撃＝参謀本部 - ウクルインフォルム通信",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkIxUmVjZUR1VVlyU1pSLWV4LUxxV3VFbDAxcFhwX1ZoSDEzR3dadDJYYWFZZ09FWkJqSUJfaE9ScGZPemZjd2ZHdTVhaVNBY2FJMzFDOXdkai1rMDIxMUxLTkFZaDlZTXFNbGNrZlota0o5cE5rbzd6UzlwMWc4NVIyNmlxRi1sMVhzWnNPSkg2VWdIOG1yWlcwSnBNakVkbWlDaTVyb0tkV2lPQUNNZnBwNFFBX0RzSXJSZEg3SXNVa19icUHSAcsBQVVfeXFMT2dXYjY2OEFmY19GR25tbFF3RWJZOFNuOHRSOFhaQzR2Rlp5V2l5eVZ4dGFzb0E2TjhmLW1nLWFKeEFyc2Q5ZWFmeHVJamtab00tbUM3NF9TSmdYbjl0OGNrVl9IdGF5X3o4ZmFPX2M4ZmVSUVRSZDQ3NEVHNHpXYXZDODEzMkxyNldKNl95MUdVMW5TWkM2TGMybDJPMTgzZFJzazlSRzVQOHJFTXJRUmQ5dVRpY3VwMmUtUjNnVEVBSXVMVzZGUjJqOGs?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "NE1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T22:08:50.198745+00:00",
-    "publish_at": "2026-12-21T15:17:00+00:00",
-    "timestamp": "2026-12-21T15:17:00+00:00"
-  },
-  {
-    "id": "ee4912be10b4",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRV90UUxFWm9wdUhnbTdMTFZCQlZPT0ljLS1xaUprX2VVeWlLUGpHa2d4UVNyTGJGcmxUYkxxdXBjNzRyeXluMHZjWi1HcTBmRHZjbEJnak5NdWFlWXZ2M1VHWUJaOWR3VWZDci1MUEdpYVVqS1pCSGgyZFhDTUYzMEZnMFRpZkta?oc=5\n北朝鮮は軍事技術をNATOの最前線に持ち込み、金正恩がベラルーシとの条約を批准したという。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 朝鮮半島",
-    "source_title": "北朝鮮の軍事技術がNATO最前線に 金正恩がベラルーシとの条約批准（金賢） - エキスパート - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRV90UUxFWm9wdUhnbTdMTFZCQlZPT0ljLS1xaUprX2VVeWlLUGpHa2d4UVNyTGJGcmxUYkxxdXBjNzRyeXluMHZjWi1HcTBmRHZjbEJnak5NdWFlWXZ2M1VHWUJaOWR3VWZDci1MUEdpYVVqS1pCSGgyZFhDTUYzMEZnMFRpZkta?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "AG6",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T12:48:25.585727+00:00",
-    "publish_at": "2026-12-21T12:17:00+00:00",
-    "timestamp": "2026-12-21T12:17:00+00:00"
-  },
-  {
-    "id": "7d29075541ce",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPSUdTR0czRk5hWmlNcllSRjVlOERMOW51Y2VTWWJ2N1ltXzRFN2hTTm5iLTZteDJzbVVCa3VvclJPaGhqZnFrQ3Y3aVRLaHh1SUpDTmxyVQ?oc=5\n国連憲章を脅かす米国の攻撃に対し、イランのアラグチ外相が記者会見で国際法違反を訴えているという。\n「あらゆる面で善人として振る舞おうとする者は、善人ならざる多くの者の間にあって、滅びるほかない。」\n『君主論 cap.XV』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中東",
-    "source_title": "国連本部で記者会見するイランのアラグチ外相＝9月、米ニューヨーク（共同） - 国連憲章を脅かす米国 イラン攻撃は国際法違反 アッバス・アラグチ外相 - 写真・画像(1/2) - 西日本新聞me",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPSUdTR0czRk5hWmlNcllSRjVlOERMOW51Y2VTWWJ2N1ltXzRFN2hTTm5iLTZteDJzbVVCa3VvclJPaGhqZnFrQ3Y3aVRLaHh1SUpDTmxyVQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "P15b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T12:36:22.313525+00:00",
-    "publish_at": "2026-12-21T09:17:00+00:00",
-    "timestamp": "2026-12-21T09:17:00+00:00"
-  },
-  {
-    "id": "87b5bc190863",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SRkFid1J4bVU1enZJMmlHQzJRLWhIRTVtV3pzTUc4M0N1aERtRzUzb25ScE5qSzV5VXg1RlNaUWUyZWlld1ZyX28yQUkzUFp2NkczVFRhc1VrYU40X0gtSGFQaWJkN2xUY0VFSQ?oc=5\nイランやウクライナで、1機数百ドルのドローンが日常を戦場に変え、報復行動の連鎖が生じている。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 国際(World)",
-    "source_title": "1機数百ドルのドローン、日常を戦場に イランやウクライナで報復連鎖 - 日本経済新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SRkFid1J4bVU1enZJMmlHQzJRLWhIRTVtV3pzTUc4M0N1aERtRzUzb25ScE5qSzV5VXg1RlNaUWUyZWlld1ZyX28yQUkzUFp2NkczVFRhc1VrYU40X0gtSGFQaWJkN2xUY0VFSQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia",
-      "armi_proprie"
-    ],
-    "quote_id": "AG13",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T06:32:45.359496+00:00",
-    "publish_at": "2026-12-21T06:17:00+00:00",
-    "timestamp": "2026-12-21T06:17:00+00:00"
   }
 ]
