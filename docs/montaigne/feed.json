@@ -1,5 +1,44 @@
 [
   {
+    "id": "8b88ded24669",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EZzA4OHRBaVJiUzZqNzdnaVQzUnpEWkhRTmJtMWhQMEtRc3FBM21MUkVHTG9fQTZfVGZxM0dUZUYzcFphYUl5YmRsU2NJMEFDS29ETXFKYlNseTdBc3lYTGprM25uMVgwQ1BodVhLRHFudDhiWlE?oc=5\nFRUITS ZIPPERは事務所でのいじめ等の憶測否定を明らかにしたという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "FRUITS ZIPPER、事務所がいじめ等の憶測否定 誹謗中傷に法的措置へ - サンスポ",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EZzA4OHRBaVJiUzZqNzdnaVQzUnpEWkhRTmJtMWhQMEtRc3FBM21MUkVHTG9fQTZfVGZxM0dUZUYzcFphYUl5YmRsU2NJMEFDS29ETXFKYlNseTdBc3lYTGprM25uMVgwQ1BodVhLRHFudDhiWlE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "opinion"
+    ],
+    "quote_id": "III.8a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T20:00:46.289096+00:00",
+    "publish_at": "2026-12-26T19:17:00+00:00",
+    "timestamp": "2026-12-26T19:17:00+00:00"
+  },
+  {
+    "id": "aa410d7dcb11",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnduTU1qai1zWEh1NnlIVW9zUUJ1d2cycUVycHNfNDgtZ1NSMm5sN1puM1RzZzlUY2c3VjNlOFpQa3h4TjNGay1MWnJTUmF5eFhtRFRPYnVWb1E0MkpCWnc1YlYxdEtQX0RuRGZKbFVWNXRjMTZSZXFRbmJYSUE?oc=5\nハンセン病患者の家族が受けた差別や偏見は、家族訴訟の原告団副団長が三重・津市で講演したという。\n「人はみな、自分の習慣にないものを野蛮と呼ぶ。」\n『エセー I.31「人食い人種について」』",
+    "theme": "medecine",
+    "score": 8,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "ハンセン病患者の家族が受けた差別や偏見 家族訴訟の原告団副団長が講演 三重・津市（三重テレビ放送） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnduTU1qai1zWEh1NnlIVW9zUUJ1d2cycUVycHNfNDgtZ1NSMm5sN1puM1RzZzlUY2c3VjNlOFpQa3h4TjNGay1MWnJTUmF5eFhtRFRPYnVWb1E0MkpCWnc1YlYxdEtQX0RuRGZKbFVWNXRjMTZSZXFRbmJYSUE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "autrui",
+      "soi"
+    ],
+    "quote_id": "I.31a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T19:53:24.561275+00:00",
+    "publish_at": "2026-12-26T16:17:00+00:00",
+    "timestamp": "2026-12-26T16:17:00+00:00"
+  },
+  {
     "id": "cc5c0392ea92",
     "text": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ3FHMkUxY19RQVFkUnVQZkFNeUlqT0N2dGdGRDIxWV9xNld4SFFic19zMGUtMnNDSm9ISkp4NmlRc1A1RHEweDU5eWpNb3VJeDRDdC12aFJPT1NYMVdGSHZzd1JGM1NBcnptQ2VDSzBkUTdWRVhNN0FGbVBmTzJXZm8zYllwbWw1QWkyc04xRVFNTWRIMk1ZcTRQNUNqYkhSUzh0VA?oc=5\n警備担当者が人種差別発言を主張してアメックスCEOを提訴しているという。\n「理性の規則に照らせば、彼らを野蛮と呼ぶこともできよう。だが我々に照らしてではない。我々はあらゆる種類の野蛮において彼らを凌いでいるのだから。」\n『エセー I.31「人食い人種について」』",
     "theme": "autrui",
@@ -670,43 +709,5 @@
     "generated_at": "2026-12-21T09:10:33.868777+00:00",
     "publish_at": "2026-12-22T04:17:00+00:00",
     "timestamp": "2026-12-22T04:17:00+00:00"
-  },
-  {
-    "id": "cf4fe7c1fbfd",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95eVp3NlMwQkowUHR3SDFjTHVORkZ4RGQtekVMN0JRZ0c2WjFRbkVCclJZVFBsQjlGcVhzMWwwTUFkREJYM2hKUEpReDhaWnJKR3c1bEJ0d0k3cUVWdVlwMTVrYTVhSWxILUVvZnJULTJBZjRMaW9jV2hYMFFOWkk?oc=5\n無罪を勝ち取った女性は、往復6時間かけても面会はわずか30分であり、刑務所に通うという。\n「受け容れられてきた法を改めることに、それがどんな法であれ、揺り動かす害を上回るほどの明白な益があるかは、大いに疑わしい。」\n『エセー I.23「慣習について」』",
-    "theme": "lois",
-    "score": 6,
-    "source": "Google News 検索 裁き",
-    "source_title": "往復６時間かけて、面会わずか３０分…無罪を勝ち取った女性が刑務所に通う理由 「再審制度の法改正は、誰のためですか？」給料の大半を注ぐ先は（47NEWS） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95eVp3NlMwQkowUHR3SDFjTHVORkZ4RGQtekVMN0JRZ0c2WjFRbkVCclJZVFBsQjlGcVhzMWwwTUFkREJYM2hKUEpReDhaWnJKR3c1bEJ0d0k3cUVWdVlwMTVrYTVhSWxILUVvZnJULTJBZjRMaW9jV2hYMFFOWkk?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "profit",
-      "nouveaute"
-    ],
-    "quote_id": "I.23c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T09:01:40.189085+00:00",
-    "publish_at": "2026-12-22T01:17:00+00:00",
-    "timestamp": "2026-12-22T01:17:00+00:00"
-  },
-  {
-    "id": "51936b1cea3a",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaGhGUXc5Z1RjcmRFaW1VMHlhUW00R2RMMUk5NWhjUGduR1V6OUpFQjBRVV96RnRrci1KNUtJS1VNcDlqZkpqMzFoekwzQ2RUd1lVNVdhYVJ0b09QV2xNeUJYWlhYaEhWRkZyczhyMmJOZXJCYUpjQXloU1JpTmc0Q01BeUNOdw?oc=5\n特別相談窓口を岡山労働局が開設し、ハラスメント撲滅に努めるという。\n「役はきちんと演じねばならぬ。だが借り物の人物の役としてだ。仮面や外見を真の本質としてはならず、借り物を自分のものとしてはならぬ。」\n『エセー III.10「自分の意志を節約することについて」』",
-    "theme": "cruaute",
-    "score": 1,
-    "source": "Google News 検索 職場",
-    "source_title": "ハラスメント撲滅へ 強化月間（１２月）に合わせ特別相談窓口 岡山労働局が開設 ２５年度パワハラ、セクハラ過去最多 - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaGhGUXc5Z1RjcmRFaW1VMHlhUW00R2RMMUk5NWhjUGduR1V6OUpFQjBRVV96RnRrci1KNUtJS1VNcDlqZkpqMzFoekwzQ2RUd1lVNVdhYVJ0b09QV2xNeUJYWlhYaEhWRkZyczhyMmJOZXJCYUpjQXloU1JpTmc0Q01BeUNOdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute"
-    ],
-    "quote_id": "III.10b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T22:33:14.359503+00:00",
-    "publish_at": "2026-12-21T22:17:00+00:00",
-    "timestamp": "2026-12-21T22:17:00+00:00"
   }
 ]
