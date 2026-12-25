@@ -1,5 +1,61 @@
 [
   {
+    "id": "cc5c0392ea92",
+    "text": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ3FHMkUxY19RQVFkUnVQZkFNeUlqT0N2dGdGRDIxWV9xNld4SFFic19zMGUtMnNDSm9ISkp4NmlRc1A1RHEweDU5eWpNb3VJeDRDdC12aFJPT1NYMVdGSHZzd1JGM1NBcnptQ2VDSzBkUTdWRVhNN0FGbVBmTzJXZm8zYllwbWw1QWkyc04xRVFNTWRIMk1ZcTRQNUNqYkhSUzh0VA?oc=5\n警備担当者が人種差別発言を主張してアメックスCEOを提訴しているという。\n「理性の規則に照らせば、彼らを野蛮と呼ぶこともできよう。だが我々に照らしてではない。我々はあらゆる種類の野蛮において彼らを凌いでいるのだから。」\n『エセー I.31「人食い人種について」』",
+    "theme": "autrui",
+    "score": 4,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "アメックスCEOを提訴、警備担当者が人種差別発言を主張 - WSJ",
+    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ3FHMkUxY19RQVFkUnVQZkFNeUlqT0N2dGdGRDIxWV9xNld4SFFic19zMGUtMnNDSm9ISkp4NmlRc1A1RHEweDU5eWpNb3VJeDRDdC12aFJPT1NYMVdGSHZzd1JGM1NBcnptQ2VDSzBkUTdWRVhNN0FGbVBmTzJXZm8zYllwbWw1QWkyc04xRVFNTWRIMk1ZcTRQNUNqYkhSUzh0VA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "autrui"
+    ],
+    "quote_id": "I.31b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T14:08:53.374162+00:00",
+    "publish_at": "2026-12-26T13:17:00+00:00",
+    "timestamp": "2026-12-26T13:17:00+00:00"
+  },
+  {
+    "id": "203b682ef13e",
+    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGek5SOGdWYVVBRGxBMEpHSDl2VmNIU2pEWml1LUxXUC1HeXR2YTk0aUJleTg3QllkVTMwX18wMzBuLURKWHhOY2Fsd0pHWnFvV1hkcHNidlprajJKNVQ2Qk95Zm0wdw?oc=5\n東京西徳洲会病院は臨床研修病院の指定を取り消され、研修医の臨床研修が偽装されていたという。\n「もし嘘が真実と同じく一つの顔しか持たないなら、事はもっと楽であろう。嘘つきの言うことの反対を確かなものと受け取ればよいのだから。だが真実の裏側には十万の姿があり、果てしない広がりがある。」\n『エセー I.9「嘘つきについて」』",
+    "theme": "medecine",
+    "score": 4,
+    "source": "Google News 国内",
+    "source_title": "研修医の臨床研修を偽装し修了認定、東京西徳洲会病院が全国初の「臨床研修病院」指定取り消し - 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGek5SOGdWYVVBRGxBMEpHSDl2VmNIU2pEWml1LUxXUC1HeXR2YTk0aUJleTg3QllkVTMwX18wMzBuLURKWHhOY2Fsd0pHWnFvV1hkcHNidlprajJKNVQ2Qk95Zm0wdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine"
+    ],
+    "quote_id": "I.9",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T14:04:18.316065+00:00",
+    "publish_at": "2026-12-26T10:17:00+00:00",
+    "timestamp": "2026-12-26T10:17:00+00:00"
+  },
+  {
+    "id": "fc9482ca9766",
+    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRDA2ZjRPTTQ4SUNkTjluWVhWc1pTRno3UjhmWndMemJDQ1JrRGZ0REJKbl9BanlnX0hJOEZqdFF4VmpCNjBFZ0RYbnNjLXJWWU1lSmF0aXI?oc=5\n日野町事件や湖東病院の患者死亡、そして冤罪事件の救済に21年間取り組んできた男性が、『人の弱みにつけ込んだ捜査』を許せないと訴えている。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
+    "theme": "lois",
+    "score": 12,
+    "source": "Google News 検索 裁き",
+    "source_title": "「人の弱みにつけ込んだ捜査許せない」 日野町事件・湖東病院患者死亡 冤罪事件救済に21年取り組んだ男性 - 京都新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRDA2ZjRPTTQ4SUNkTjluWVhWc1pTRno3UjhmWndMemJDQ1JrRGZ0REJKbl9BanlnX0hJOEZqdFF4VmpCNjBFZ0RYbnNjLXJWWU1lSmF0aXI?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "mort",
+      "medecine"
+    ],
+    "quote_id": "III.11a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T13:54:13.003718+00:00",
+    "publish_at": "2026-12-26T07:17:00+00:00",
+    "timestamp": "2026-12-26T07:17:00+00:00"
+  },
+  {
     "id": "c0099442118e",
     "text": "https://news.google.com/rss/articles/CBMiowZBVV95cUxQbmROcUt3UjRfVjJJclNLbEJ3M3llenhhNGVIVlB1ZUNDRWtERkxZUHlKRXJ6T05fR0loZGtHSFNCU0VRbzZaYkprQXNzelVpWXZFRFVDb0JZR1FKTHBHZG9VSDdFQlNSZk4wdmhSX3VlMy1vNHdFcDN5TVo3bVJ4ckE2Nm1mQVg1MlB3QlQyNFhkajk3NjE5RXNoVjRwM3NDd09fZzBYX1owejJuS3F6c2Q2NEE4b0JoZ1doWmppSzE1R0VsZTlEcy14WnNsZmRGVVJ6OHpfU0paQnBLNFlhMDZkZkN2Y0lMa3JVX0psSjZGQ3lCanNMTXZxNE51R2tETGhwc0l5ZVhucktudmF1V2F4bXRJYXI2amlwRngwc0lYSUdfUXFuQTlJazRlR1VrRk56bHlCa3Yyc3YySUpnNFZyaUF0U2xxdHF6Y25FWkRrZmphRXM2aks2Z2xHSERrd3NPY2haR1JGM3hHNktFNDdfZ25TUzh6Q2pScGFJSTBHclAyQmEyWE9nNEhVcEMxSlk3S2cyY0F4QnMtWXpFdHRIalFqWk5CUURVbEFpV2RfZlJDeGZUMXJWME0tVVZlaFdBRm9LQk9CWlp0Mm5DQ1V2eE5vdE5scDllMnlKYzlid0dXM21UbURBejQzeXcwYUJjYWRfOURDbGZyQ1hFWHN3TXBabHFoa1pGVy1ldC13eUlndGpMUGFRZGhMcldmVlFpdmxhZzNfVy1Ndm55QVA4M3hDeF8xZEhMMjlzazZVbmZsbFlxUXhuQ3hRbENSU21MaTlMWFdld1JaZ19MNmlOYnM2TFM2d3ViTlowdXlrSFNTRmlCTEYwVzhrWTVjcGZTS1J4c1NzelN4cjFTV1hpVkhYaXJJWHpuYVB1YnFLdFRGU0FPRVpNTUo5Ym8zTDhoWjdqZnlxbE02ajNlMmNURENVajIyUW5uWDEtQ0ZQakFSa2UtejVTZVdfbkhHanFGel9SUmN5UEVnOE5FZHRSQk1tV0VwdUdjSWpFRnVCa3NjazdlSlFpV0JzZTdiN3pLSkI5VDhheGUwVHFrcGRUSQ?oc=5\n長女の胸ぐらをつかみ現行犯逮捕された巨人の監督阿部慎之助は辞任し、テレビ出演に対して『娘より世間体を気にしている』と冷ややかな声が寄せられた。\n「自然から生まれると我々が言う良心の掟は、実は慣習から生まれる。」\n『エセー I.23「慣習について」』",
     "theme": "lois",
@@ -652,59 +708,5 @@
     "generated_at": "2026-12-20T22:33:14.359503+00:00",
     "publish_at": "2026-12-21T22:17:00+00:00",
     "timestamp": "2026-12-21T22:17:00+00:00"
-  },
-  {
-    "id": "3f29798a4bc8",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5adXlIMTFfVEoyb0U1cFBLcWJQUzNSVktUbWo3Q1EtMVJ5Zlo2TnBxLUhhRTBNZkkyMThCQmx6aGRVd1M4bFpEaWhBcFhGcmtmRlVrbGpVdENyLTQ0S1JEOUhIMXlLbjNRbE51YmM3ZC1IVXJld1otb29zTTJFb0E?oc=5\n余命1年の数学者が『最高の死』を探求し、『青柳教授の最高の死亡』が『月マガ』1号で連載開始という。\n「だが私の考えでは、死はたしかに生の終わりではあっても、生の目的ではない。生の果て、その末端ではあっても、目指すところではない。」\n『エセー III.12「人相について」』",
-    "theme": "mort",
-    "score": 2,
-    "source": "Google News 科学",
-    "source_title": "余命1年の数学者が「最高の死」を探求 『青柳教授の最高の死亡』が「月マガ」1号で連載開始（リアルサウンド） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5adXlIMTFfVEoyb0U1cFBLcWJQUzNSVktUbWo3Q1EtMVJ5Zlo2TnBxLUhhRTBNZkkyMThCQmx6aGRVd1M4bFpEaWhBcFhGcmtmRlVrbGpVdENyLTQ0S1JEOUhIMXlLbjNRbE51YmM3ZC1IVXJld1otb29zTTJFb0E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort"
-    ],
-    "quote_id": "III.12c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T22:31:20.596242+00:00",
-    "publish_at": "2026-12-21T19:17:00+00:00",
-    "timestamp": "2026-12-21T19:17:00+00:00"
-  },
-  {
-    "id": "58cb1dffc98b",
-    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IOXV1Y3NIWkcwc01DdDJQNUtZdkxhdmR5aHp0eTVKTkk3UEJmSUkySXE4cXBucmNWX1JiT285QkdzOHQ1NFFhNkNQOTViY2xNd2t2SWN2WXM?oc=5\n滋賀県大津市で多様性を認め合う教育を考えるシンポジウムが開かれ、排外的な反感が蔓延する今、目指す将来を探るという。\n「かくも多様な気質、宗派、判断、意見、法、慣習が、我々に自分たちのそれを健全に判断することを教え、我々の判断に、その不完全さと生まれつきの弱さを認めることを教える。」\n『エセー I.26「子供の教育について」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "滋賀県大津市で多様性認め合う教育考えるシンポ「排外的な反感が蔓延」する今、目指す将来は - 京都新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IOXV1Y3NIWkcwc01DdDJQNUtZdkxhdmR5aHp0eTVKTkk3UEJmSUkySXE4cXBucmNWX1JiT285QkdzOHQ1NFFhNkNQOTViY2xNd2t2SWN2WXM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir"
-    ],
-    "quote_id": "I.26d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T22:29:09.425135+00:00",
-    "publish_at": "2026-12-21T16:17:00+00:00",
-    "timestamp": "2026-12-21T16:17:00+00:00"
-  },
-  {
-    "id": "bf84d3df780c",
-    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XaDd2eEh4andBMldJT2tETENLRXpLdjhkS2FJOWFMaS1DWUVVNTFXdmFpZjB0bXdnZzQwemFwV3oyQVhxQVBoVVFjU2JZNU5yNVE?oc=5\n岡山市が企業向けに開いたセミナーでは、カスハラの具体策アドバイスを行ったという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
-    "theme": "profit",
-    "score": 0,
-    "source": "Google News 検索 職場",
-    "source_title": "カスハラの具体策アドバイス 岡山市、企業向けにセミナー - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XaDd2eEh4andBMldJT2tETENLRXpLdjhkS2FJOWFMaS1DWUVVNTFXdmFpZjB0bXdnZzQwemFwV3oyQVhxQVBoVVFjU2JZNU5yNVE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "profit"
-    ],
-    "quote_id": "III.8a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T13:34:00.633078+00:00",
-    "publish_at": "2026-12-21T13:17:00+00:00",
-    "timestamp": "2026-12-21T13:17:00+00:00"
   }
 ]
