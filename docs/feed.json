@@ -1,5 +1,48 @@
 [
   {
+    "id": "dbc1e3cd3d5a",
+    "text": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss\n一連の経済制裁とトランプ政権による軍事行動への脅威の高まりが、米カ間の緊張を新たな高みに押し上げている。\n「敵が是が非でも決戦を挑んでくるとき、指揮官はそれを避けることはできぬ。」\n『リウィウス論 III.10』",
+    "theme": "guerra",
+    "score": 6,
+    "source": "BBC World",
+    "source_title": "Why are tensions high between the US and Cuba right now?",
+    "source_title_ja": "なぜ今、米カ間の緊張が高まっているのか",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia",
+      "necessita"
+    ],
+    "quote_id": "D3.10",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T18:56:55.693860+00:00",
+    "publish_at": "2026-12-26T15:17:00+00:00",
+    "timestamp": "2026-12-26T15:17:00+00:00"
+  },
+  {
+    "id": "c53e65e742f0",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4eEwxb1lJZFN6WGc3ajZZMGdoRDR0R2ZyM1NfUUxuNFlKcVRjcUpxNTBlaUIwbHhkWXBQZ0NBdktLOXBGSlRPTzRaRXN4a3hicFhEamRva0M5TTlueXQxOTFtdTJncTJTTVI3Qg?oc=5\nイスラエル大統領は欧州との関係改善に乗り出し、孤立からの脱却を目指してインタビューに応じているという。\n「戦において、好機を見抜き、それをつかむことほど役立つものはない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "イスラエル大統領、孤立脱却へ「欧州と関係改善」 単独インタビュー - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4eEwxb1lJZFN6WGc3ajZZMGdoRDR0R2ZyM1NfUUxuNFlKcVRjcUpxNTBlaUIwbHhkWXBQZ0NBdktLOXBGSlRPTzRaRXN4a3hicFhEamRva0M5TTlueXQxOTFtdTJncTJTTVI3Qg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "economia",
+      "fortuna_virtu"
+    ],
+    "quote_id": "AG4",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T17:57:16.699765+00:00",
+    "publish_at": "2026-12-26T12:17:00+00:00",
+    "timestamp": "2026-12-26T12:17:00+00:00"
+  },
+  {
     "id": "9b36af0e7082",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85cmdDVnZURGNHMFgtcG1FSUZzbGpVUFJRZm1JVjI2c0NxaTUza2RNWl9FNEMzcFR1Ymg4WXBkMWtFQXFqeHFLVlV0T2poWmNRRW1YRHRpbzMxdFpPVjMw?oc=5\nプーチンの歴史認識に基づく思考回路から、なぜロシアがウクライナとの戦争を終わらせないのかという問いがなされた。\n「必要から戦う理由がなくなれば、人は野心のために戦う。」\n『リウィウス論 I.37』",
     "theme": "guerra",
@@ -705,67 +748,5 @@
     "generated_at": "2026-12-21T07:20:55.687491+00:00",
     "publish_at": "2026-12-22T03:17:00+00:00",
     "timestamp": "2026-12-22T03:17:00+00:00"
-  },
-  {
-    "id": "91447db450f8",
-    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15NDRSdnZ2SEIwLWp5bTJFd0FpUm9sWjdmMll1SFdpR2phXzhGNVFmeGxrU0M1dWd2SWhlU3lhX1ZYWjYxREdRT1hpWlpmTTNGWFIxcHlxbDlDaU9PbDlpa3dURlpnTzVIUUM0RXFaOUtCM0VNWFVxZzR3?oc=5\nウクライナは一時停戦を前にクリミア橋を攻撃し、その交通を完全に遮断したという。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナがクリミア橋を攻撃「交通を完全に遮断」 一時停戦を前に攻撃の応酬 - テレ朝NEWS",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15NDRSdnZ2SEIwLWp5bTJFd0FpUm9sWjdmMll1SFdpR2phXzhGNVFmeGxrU0M1dWd2SWhlU3lhX1ZYWjYxREdRT1hpWlpmTTNGWFIxcHlxbDlDaU9PbDlpa3dURlpnTzVIUUM0RXFaOUtCM0VNWFVxZzR3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D3.40",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T01:24:29.765134+00:00",
-    "publish_at": "2026-12-22T00:17:00+00:00",
-    "timestamp": "2026-12-22T00:17:00+00:00"
-  },
-  {
-    "id": "00e24a93aee4",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MY09uWWNIOFR4ZGEwbmEzQXUzS3F0aFpNa0dlWElwTFdyUEdXYUZ4VjNZaUhNMXRyZEFTWWx2ckNZT1cwalJHMGJUVXcxTnNuQXcycHpBdjRsY2tOLXlCSXFn?oc=5\nウクライナはクリミア大橋を再度攻撃する可能性があり、道路橋の一部が崩落しているという報道がある。\n「敵に読まれたと気づいたなら、策を変えよ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナがクリミア大橋再攻撃か…道路橋が一部崩落、一時停戦前に破壊試みている可能性 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MY09uWWNIOFR4ZGEwbmEzQXUzS3F0aFpNa0dlWElwTFdyUEdXYUZ4VjNZaUhNMXRyZEFTWWx2ckNZT1cwalJHMGJUVXcxTnNuQXcycHpBdjRsY2tOLXlCSXFn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione",
-      "economia"
-    ],
-    "quote_id": "AG9",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T01:17:50.270362+00:00",
-    "publish_at": "2026-12-21T21:17:00+00:00",
-    "timestamp": "2026-12-21T21:17:00+00:00"
-  },
-  {
-    "id": "4476341266a7",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15MHBRVzdHLUZGZngyVjJBYkwybjFMeEhoajZnV2daQ2xUczB4azRWQ1dmWWJuMV9Bamw1cDJtQzhjTnJOOUpqcHg5SHREREtuR01fZnBFdFRuMmV3a2ZEcWdn?oc=5\n日本は防衛費増額を改めて要求され、米国防総省は全面的な肯定から修正した補足声明を発表しているという。\n「他人の武具は、身から滑り落ちるか、重くのしかかるか、締めつけるかのいずれかである。」\n『君主論 cap.XIII』",
-    "theme": "alleanze_dipendenza",
-    "score": 7,
-    "source": "Google News 検索 安全保障",
-    "source_title": "安保３文書改定の日本に「防衛費増額」改めて要求、米国防総省が「補足声明」…全面的な肯定から修正 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15MHBRVzdHLUZGZngyVjJBYkwybjFMeEhoajZnV2daQ2xUczB4azRWQ1dmWWJuMV9Bamw1cDJtQzhjTnJOOUpqcHg5SHREREtuR01fZnBFdFRuMmV3a2ZEcWdn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "inganno_simulazione",
-      "armi_proprie"
-    ],
-    "quote_id": "P13b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-20T23:06:58.117782+00:00",
-    "publish_at": "2026-12-21T18:17:00+00:00",
-    "timestamp": "2026-12-21T18:17:00+00:00"
   }
 ]
