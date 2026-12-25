@@ -1,5 +1,49 @@
 [
   {
+    "id": "582600747b65",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aSVQtMmtvTXBkVW4wa3pkcWVwWFpiZmtRSmJwc0VVSmJsbEVMMHVZd29kVjRYNHhoWUpGUGN5TmxGTmR5RHN1SkdVelgwdHllZmhKekZ3RWFOSjRfb0w0R0tB?oc=5\nロシア製の巡航ミサイルであるか疑われる無人飛行物体を、ウクライナ支援国フィンランドの空軍が撃墜したという。\n「敵が大きな誤りを犯すのを見たら、その裏に罠が潜んでいると考えるべきである。」\n『リウィウス論 III.48』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "ウクライナを支援するフィンランドに「無人飛行物体」、ロシアの巡航ミサイルか…空軍が撃墜 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aSVQtMmtvTXBkVW4wa3pkcWVwWFpiZmtRSmJwc0VVSmJsbEVMMHVZd29kVjRYNHhoWUpGUGN5TmxGTmR5RHN1SkdVelgwdHllZmhKekZ3RWFOSjRfb0w0R0tB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "D3.48",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T22:56:47.206114+00:00",
+    "publish_at": "2026-12-26T21:17:00+00:00",
+    "timestamp": "2026-12-26T21:17:00+00:00"
+  },
+  {
+    "id": "237b03561e61",
+    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnRGTEFFbGFGTzhyN0VINmdyZnkyblNsWE9TUllGdzVRYV9NUGRGMjJHcDFqMk10N0RVTTJzZThwaUE0UlF1RDF5QzM3R1FJSWkzN1owZ0hvX2JYSjk5YVNZN2JmaldBMFFtVENaMzFUclU3SzlyVTVfM1J4SU5NTzNuRm1HckYtaXdZUg?oc=5\nトランプ政権はキューバへの攻撃を検討しており、ルビオ国務長官は慎重な姿勢を示しているという。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
+    "theme": "guerra",
+    "score": 11,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ政権がキューバ攻撃検討と米紙報道 圧力強化指示、ルビオ国務長官は慎重 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnRGTEFFbGFGTzhyN0VINmdyZnkyblNsWE9TUllGdzVRYV9NUGRGMjJHcDFqMk10N0RVTTJzZThwaUE0UlF1RDF5QzM3R1FJSWkzN1owZ0hvX2JYSjk5YVNZN2JmaldBMFFtVENaMzFUclU3SzlyVTVfM1J4SU5NTzNuRm1HckYtaXdZUg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "inganno_simulazione",
+      "economia",
+      "consiglio",
+      "armi_proprie"
+    ],
+    "quote_id": "D1.46",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-25T22:53:53.193190+00:00",
+    "publish_at": "2026-12-26T18:17:00+00:00",
+    "timestamp": "2026-12-26T18:17:00+00:00"
+  },
+  {
     "id": "dbc1e3cd3d5a",
     "text": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss\n一連の経済制裁とトランプ政権による軍事行動への脅威の高まりが、米カ間の緊張を新たな高みに押し上げている。\n「敵が是が非でも決戦を挑んでくるとき、指揮官はそれを避けることはできぬ。」\n『リウィウス論 III.10』",
     "theme": "guerra",
@@ -729,24 +773,5 @@
     "generated_at": "2026-12-21T07:57:03.850804+00:00",
     "publish_at": "2026-12-22T06:17:00+00:00",
     "timestamp": "2026-12-22T06:17:00+00:00"
-  },
-  {
-    "id": "6f8b40813cad",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfSEZhV1dPeEtZZTdlcW1wYjB0Z2FpUzJ6VnMwRzUzT3ZFa1dBMk1UUko4eW9sWW5sbzJkeElOOVZrZEFYRnFfSEtDTlhvcjkweFE5R2xtemowYkN1ODd5cThn?oc=5\nウクライナ軍は『クリミア大橋』の攻撃成功を発表し、同橋による輸送が完全に停止していることを強調したという。\n「賢明な指揮官は、味方の兵には戦わざるを得ぬ必要を課し、敵の兵からはそれを取り除くべきである。」\n『リウィウス論 III.12』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "「クリミア大橋」鉄道橋、ウクライナ軍が攻撃成功と発表…輸送が完全に停止していると強調 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfSEZhV1dPeEtZZTdlcW1wYjB0Z2FpUzJ6VnMwRzUzT3ZFa1dBMk1UUko4eW9sWW5sbzJkeElOOVZrZEFYRnFfSEtDTlhvcjkweFE5R2xtemowYkN1ODd5cThn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D3.12",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T07:20:55.687491+00:00",
-    "publish_at": "2026-12-22T03:17:00+00:00",
-    "timestamp": "2026-12-22T03:17:00+00:00"
   }
 ]
