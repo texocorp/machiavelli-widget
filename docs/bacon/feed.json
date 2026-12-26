@@ -1,5 +1,68 @@
 [
   {
+    "id": "404dff70466b",
+    "text": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPTi1GTXhLZElzYVIxMHZQT3c1bmlfY3M0MWcwUXV3Z01FakVZcjNzM0ZvOGdiRVYteDRqMFBTNXJ3Rl8za0FhcUs4U05vMXhWSEd6bWMxWkFESEhCZFhkZXQwQVFoMm0waEdUZmxJS2xZT2NtZU9rWWhvZjVoNXZKTDM1YTBRc3g2a3d4Q0h3bklCME9XUDFJYm5lX1J0VHdWeERZQzM5cWhJMmd2TTJZRmhHaXdMT09la2pFMTd6ZDhYWHgyZ0xIaUZGZmNQTXYzODZwTlJwMmJpYlJUclBMS1JiX2czejNlMmJrODNOSnM1Ql9vc2oxem9IYmdDZWNQZEhLdTZqMnRieTZnQVMzYlZ1TzV1WE9aeVZMR1d5dm9OdHlEbzd6cDQ2Q2dQMDZGc01Pcm9tSUtDVjJFbE9QRFNlX28yanpjM2tlVDVJNnMxdGZqdGNiLWdoNXZYYkJtUjB0WUcxcDgxSS1CXzRUVWV2T3NTOHVHRXJzcXY5b3IxWU5OYjE1cXliZ3lUbDZvN3dBZDJTa3RjR2YzQkNHLXFic3gwLUY2QTFPX0FCOHREZGI2LVNrVFA5TDdJRHp5OFJDOVlLU05GYmhUcXpBYzhqVmlkVW5VSGJPRFRrSkFZNGxPbXc?oc=5\nSmartNewsは「米FBI長官の生成AI動画に批判殺到 クリスマスイブの民家突入称揚で物議 | スマートニュース」と報じた。\n「失敗したときの恥辱が、やり遂げたときの名誉より大きいような企てに乗り出す者は、自分の名誉の下手な管理者である。」\n『随筆集』第55篇「名誉と名声について」",
+    "original": "A man is an ill husband of his honor, that entereth into any action, the failing wherein may disgrace him, more than the carrying of it through, can honor him.",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 13,
+    "source": "Google News AI・研究政策",
+    "source_title": "米FBI長官の生成AI動画に批判殺到 クリスマスイブの民家突入称揚で物議 | スマートニュース - SmartNews",
+    "source_url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPTi1GTXhLZElzYVIxMHZQT3c1bmlfY3M0MWcwUXV3Z01FakVZcjNzM0ZvOGdiRVYteDRqMFBTNXJ3Rl8za0FhcUs4U05vMXhWSEd6bWMxWkFESEhCZFhkZXQwQVFoMm0waEdUZmxJS2xZT2NtZU9rWWhvZjVoNXZKTDM1YTBRc3g2a3d4Q0h3bklCME9XUDFJYm5lX1J0VHdWeERZQzM5cWhJMmd2TTJZRmhHaXdMT09la2pFMTd6ZDhYWHgyZ0xIaUZGZmNQTXYzODZwTlJwMmJpYlJUclBMS1JiX2czejNlMmJrODNOSnM1Ql9vc2oxem9IYmdDZWNQZEhLdTZqMnRieTZnQVMzYlZ1TzV1WE9aeVZMR1d5dm9OdHlEbzd6cDQ2Q2dQMDZGc01Pcm9tSUtDVjJFbE9QRFNlX28yanpjM2tlVDVJNnMxdGZqdGNiLWdoNXZYYkJtUjB0WUcxcDgxSS1CXzRUVWV2T3NTOHVHRXJzcXY5b3IxWU5OYjE1cXliZ3lUbDZvN3dBZDJTa3RjR2YzQkNHLXFic3gwLUY2QTFPX0FCOHREZGI2LVNrVFA5TDdJRHp5OFJDOVlLU05GYmhUcXpBYzhqVmlkVW5VSGJPRFRrSkFZNGxPbXc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia"
+    ],
+    "quote_id": "E55",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T00:24:37.554456+00:00",
+    "publish_at": "2026-12-26T23:17:00+00:00",
+    "timestamp": "2026-12-26T23:17:00+00:00"
+  },
+  {
+    "id": "15ae273e358b",
+    "text": "http://www3.nhk.or.jp/news/html/20260803/k10015195091000.html\nJAXAは、台風の影響を受け、『みちびき7号機』の打ち上げを延期する方針を示したという。\n「自然は、服従することによってでなければ征服されない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム3",
+    "original": "Natura enim non nisi parendo vincitur …",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 13,
+    "source": "NHK科学・医療",
+    "source_title": "「みちびき7号機」7日の打ち上げは延期 台風影響で JAXA",
+    "source_url": "http://www3.nhk.or.jp/news/html/20260803/k10015195091000.html",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "NO1.3b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T00:18:40.391400+00:00",
+    "publish_at": "2026-12-26T20:17:00+00:00",
+    "timestamp": "2026-12-26T20:17:00+00:00"
+  },
+  {
+    "id": "c526675026c1",
+    "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ONXhWZURfcVlpZ2lTanpiNFpiWWlDZXhoTGtoV29sOEpWd3g2eHc4bnhxMVlOSDFYak5fWXlpWW5VeEtyTnFvdE8zYUEtSlYxM1RuUUNVNkl3WGRfNGN3WnYwS2phdkJaSVB4aHJnU2U?oc=5\n長野県民が普段どのくらい生成AIを使っているかを示す県民意識調査で、不安も判明したという。\n「最も危険な不満とは、実際の痛みよりも恐れのほうが大きい不満である。」\n『随筆集』第15篇「騒乱と動揺について」",
+    "original": "… for they are the most dangerous discontentments, where the fear is greater than the feeling.",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 13,
+    "source": "Google News AI利活用・技術",
+    "source_title": "「生成AI」長野県民は普段どのくらい使っている？ 県民意識調査で「不安」も判明 - 信濃毎日新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ONXhWZURfcVlpZ2lTanpiNFpiWWlDZXhoTGtoV29sOEpWd3g2eHc4bnhxMVlOSDFYak5fWXlpWW5VeEtyTnFvdE8zYUEtSlYxM1RuUUNVNkl3WGRfNGN3WnYwS2phdkJaSVB4aHJnU2U?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "tribus"
+    ],
+    "quote_id": "E15c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T00:09:21.138105+00:00",
+    "publish_at": "2026-12-26T17:17:00+00:00",
+    "timestamp": "2026-12-26T17:17:00+00:00"
+  },
+  {
     "id": "bdbd45dcd0ae",
     "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uT1ZjQzVtczNpTWI4bWY4ME1FZFM1SEp4LVhqOWRqR1Ezc2FKSDRraTkxbjZtUWp6UWY2cWc0NWg3aEYzbzRpZFlOVFJfUQ?oc=5\nProductZineが549名の調査結果をまとめた『BtoB UI/UX白書2026』を生成AI時代の設計・開発の判断材料として公開した。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
     "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
@@ -736,71 +799,5 @@
     "generated_at": "2026-12-21T09:22:12.332855+00:00",
     "publish_at": "2026-12-22T08:17:00+00:00",
     "timestamp": "2026-12-22T08:17:00+00:00"
-  },
-  {
-    "id": "335f2c67db2e",
-    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aZnBoYkRkYnpJMEJWTFpQNkVtR3c2dnhTcjk1WkpCYUk5MEdvVDNmNG54cmJkcVBqR1BxRHYtOEhQMFF2ZFo0OU00eFZPUQ?oc=5\nニラクがSNS運用時のラグを解消し、自動リスク判定AI『AI投稿チェッカー』を開発した。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
-    "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News SNS・報道",
-    "source_title": "ニラクがAIでリスク判定 SNS運用時のラグも解消 SNS運用の自動リスク判定AI『AI投稿チェッカー』 - グリーンべると",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aZnBoYkRkYnpJMEJWTFpQNkVtR3c2dnhTcjk1WkpCYUk5MEdvVDNmNG54cmJkcVBqR1BxRHYtOEhQMFF2ZFo0OU00eFZPUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia"
-    ],
-    "quote_id": "NO1.129b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T09:06:25.260478+00:00",
-    "publish_at": "2026-12-22T05:17:00+00:00",
-    "timestamp": "2026-12-22T05:17:00+00:00"
-  },
-  {
-    "id": "62a39bbffc70",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKcFc4UHFJSkdVdEZRbTFndXBBa1VJMDhaeTRTWTlXRXNKN3JURGl1d2JWMlRIUW1DVjIyX0VCV0JWRVo1eUE3Y2NBTURicFhWaXpwcWR4dXlXbGtQYUdaRXNsbVBqN2F6Znd2R2YwY3E0cjc2MGdRYzZ2MDkzaTQ?oc=5\nGoogle DeepMindの研究者が『AI版チェルノブイリ』に懸念を示し、開発ペースの調整を訴えて退職したという。\n「見せかけの迅速さは、仕事にとってありうる最も危険なものの一つである。」\n『随筆集』第25篇「迅速について」",
-    "original": "Affected dispatch is one of the most dangerous things to business that can be.",
-    "original_lang": "en",
-    "theme": "potentia",
-    "score": 13,
-    "source": "Google News 生成AIの論争",
-    "source_title": "Google DeepMindの研究者、「AI版チェルノブイリ」に懸念示し退職。開発ペースの調整必要と訴える（テクノエッジ） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKcFc4UHFJSkdVdEZRbTFndXBBa1VJMDhaeTRTWTlXRXNKN3JURGl1d2JWMlRIUW1DVjIyX0VCV0JWRVo1eUE3Y2NBTURicFhWaXpwcWR4dXlXbGtQYUdaRXNsbVBqN2F6Znd2R2YwY3E0cjc2MGdRYzZ2MDkzaTQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "studium",
-      "novitas",
-      "tribus"
-    ],
-    "quote_id": "E25a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T02:35:41.287967+00:00",
-    "publish_at": "2026-12-22T02:17:00+00:00",
-    "timestamp": "2026-12-22T02:17:00+00:00"
-  },
-  {
-    "id": "478e13cd829c",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41TzhUY05tZktxZUJWblp1LUhGX3pleHBWOW41Uzg1Y1NYUzZqeWFoZ1BlazhIbGktT3JueENidnczeEpTOHpZNGpXQzdTSFRhT1NKWVI2TQ?oc=5\n検察が生成AIを活用して取り調べ中の不適切な発言を検出するシステムを導入する方針を示し、取り調べの適正化を図ることを示した。\n「素手も、放任された知性も、大したことはできない。事は道具と補助によって成し遂げられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム2",
-    "original": "Nec manus nuda, nec intellectus sibi permissus, multum valet; instrumentis et auxiliis res perficitur …",
-    "original_lang": "la",
-    "theme": "fori",
-    "score": 14,
-    "source": "Google News AI・研究政策",
-    "source_title": "生成AI（人工知能）を活用したシステムのイメージ - 検察の不適切発言検出にAI導入へ 取り調べの適正化図る - 写真・画像(1/2) - 西日本新聞me",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41TzhUY05tZktxZUJWblp1LUhGX3pleHBWOW41Uzg1Y1NYUzZqeWFoZ1BlazhIbGktT3JueENidnczeEpTOHpZNGpXQzdTSFRhT1NKWVI2TQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fori",
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "NO1.2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T02:26:48.228141+00:00",
-    "publish_at": "2026-12-21T23:17:00+00:00",
-    "timestamp": "2026-12-21T23:17:00+00:00"
   }
 ]
