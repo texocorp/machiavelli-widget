@@ -1,5 +1,25 @@
 [
   {
+    "id": "046371ac078b",
+    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDVmLVJNMlU4dC1ReEV4Y0VueGdpdXdoUlFaOHlxN2Uya0FYaVhlMUV3WXlpaUNHYnplaTV0ODU4X0l2eTQwUXRBWE5COTJvOVpNOGRyUkptY29PSDBjZ2JoQW9yOFV2c0lETXh4V3VzYVZCUndkNG9uX2EwR2FkN0pJYWZuNld5Z244OQ?oc=5\nウクライナの首都がクリスマスの停戦終了から1時間後に弾道ミサイル攻撃を受けた。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 国際(World)",
+    "source_title": "ウクライナの首都に弾道ミサイル攻撃 クリスマス停戦終了の1時間後 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDVmLVJNMlU4dC1ReEV4Y0VueGdpdXdoUlFaOHlxN2Uya0FYaVhlMUV3WXlpaUNHYnplaTV0ODU4X0l2eTQwUXRBWE5COTJvOVpNOGRyUkptY29PSDBjZ2JoQW9yOFV2c0lETXh4V3VzYVZCUndkNG9uX2EwR2FkN0pJYWZuNld5Z244OQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "ID2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T09:56:46.935910+00:00",
+    "publish_at": "2026-12-27T00:17:00+00:00",
+    "timestamp": "2026-12-27T00:17:00+00:00"
+  },
+  {
     "id": "582600747b65",
     "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aSVQtMmtvTXBkVW4wa3pkcWVwWFpiZmtRSmJwc0VVSmJsbEVMMHVZd29kVjRYNHhoWUpGUGN5TmxGTmR5RHN1SkdVelgwdHllZmhKekZ3RWFOSjRfb0w0R0tB?oc=5\nロシア製の巡航ミサイルであるか疑われる無人飛行物体を、ウクライナ支援国フィンランドの空軍が撃墜したという。\n「敵が大きな誤りを犯すのを見たら、その裏に罠が潜んでいると考えるべきである。」\n『リウィウス論 III.48』",
     "theme": "guerra",
@@ -695,83 +715,5 @@
     "generated_at": "2026-12-22T00:47:46.505664+00:00",
     "publish_at": "2026-12-22T18:17:00+00:00",
     "timestamp": "2026-12-22T18:17:00+00:00"
-  },
-  {
-    "id": "cdcacd9aec42",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NLXJrR1NNSGtod1RVc3VZNEQ2cFJQZC1seWF1ZU9qbVR1dVExUG9UN29zakJGcDhLV1BKMUIyZ2tVREFQRHEzbFNMVTc3MzY5NWhZ?oc=5\nウクライナはクリミア半島とロシア本土を結ぶ橋を攻撃し、その結果鉄道の運行が停止したという。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "クリミア半島とロシア本土結ぶ橋、ウクライナが攻撃 鉄道の運行が停止に - CNN.co.jp",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NLXJrR1NNSGtod1RVc3VZNEQ2cFJQZC1seWF1ZU9qbVR1dVExUG9UN29zakJGcDhLV1BKMUIyZ2tVREFQRHEzbFNMVTc3MzY5NWhZ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D1.46",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T19:13:33.587436+00:00",
-    "publish_at": "2026-12-22T15:17:00+00:00",
-    "timestamp": "2026-12-22T15:17:00+00:00"
-  },
-  {
-    "id": "a957905c87ef",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TMlk2Q19GT0ZpZEc0RHZueWVVVDhXMlFnRTdyTXN1aUZEZlZ6YTdPMXNrcmZOalJTN0FBb2V3RjNiNkoxWldoMmVWc2VXRkpkYXlEY1g0dW9uUm5OTUt2NS1GRmh2NjRXaFFzSA?oc=5\n中国がAIの分断に反対すると表明し、新たな組織を立ち上げて米国との国際秩序の主導権を争う動きを見せた。\n「分裂した都市は一つにまとめねばならぬ。都市を保つには分裂させておけばよいという考えは誤りである。」\n『リウィウス論 III.27』",
-    "theme": "alleanze_dipendenza",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "中国「AIの分断に反対」 新組織始動、米国と国際秩序の主導権争う - 日本経済新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TMlk2Q19GT0ZpZEc0RHZueWVVVDhXMlFnRTdyTXN1aUZEZlZ6YTdPMXNrcmZOalJTN0FBb2V3RjNiNkoxWldoMmVWc2VXRkpkYXlEY1g0dW9uUm5OTUt2NS1GRmh2NjRXaFFzSA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "inganno_simulazione",
-      "imperi_declino",
-      "popolo_principe",
-      "economia"
-    ],
-    "quote_id": "D3.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T18:55:28.563224+00:00",
-    "publish_at": "2026-12-22T12:17:00+00:00",
-    "timestamp": "2026-12-22T12:17:00+00:00"
-  },
-  {
-    "id": "4c32a0b15145",
-    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mMjF3MzJUSHZUdHpuRzhPLUMtdFU5N2Fpd1hyV0t2THR5aU9DdDNaNWdrRzBPQmR0S2poNGxJZk9wNlZ3MmpxandVOFpUeGpGUjI0b2YyMEJWa0gzRjVxStIBZkFVX3lxTE1ISEhnX25BZTc0NDVyNW02WlJrZ0pKaURyREprRVBGZ3lnTk9kaUV4TzNhYUFNdTkzTHJfTEN6clF4V2dmREgwTDNFZDZNZlljemtnYkd1TU5UbnI3bkQxaGp2SUl0Zw?oc=5\nウクライナはクリミア橋をさらに攻撃し、鉄道輸送の停止を招いたという。\n「自由に慣れた都市の主となりながら、それを打ち砕かぬ者は、やがてその都市に打ち砕かれると覚悟せよ。」\n『君主論 cap.V』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナがクリミア橋をさらに攻撃、鉄道輸送が停止と - BBC",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mMjF3MzJUSHZUdHpuRzhPLUMtdFU5N2Fpd1hyV0t2THR5aU9DdDNaNWdrRzBPQmR0S2poNGxJZk9wNlZ3MmpxandVOFpUeGpGUjI0b2YyMEJWa0gzRjVxStIBZkFVX3lxTE1ISEhnX25BZTc0NDVyNW02WlJrZ0pKaURyREprRVBGZ3lnTk9kaUV4TzNhYUFNdTkzTHJfTEN6clF4V2dmREgwTDNFZDZNZlljemtnYkd1TU5UbnI3bkQxaGp2SUl0Zw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "P05",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T18:15:16.343549+00:00",
-    "publish_at": "2026-12-22T09:17:00+00:00",
-    "timestamp": "2026-12-22T09:17:00+00:00"
-  },
-  {
-    "id": "adcf84b7162b",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yTnhRT0NPc3YzS19BcmRQUkdmd0NmUFI5Mlp0Sm05cTRYRC1oNzlrLS04U1JScU5TeTZLcnRTeXpNLV90YTREdjVncHF2Qm1nU3Jod09wOE80Z2hIekQ2UUktR3ZWQTQ?oc=5\n防衛省が自衛隊員死亡事件を2か月半発表しなかったことについて、84％の人が問題だと答えた。\n「災いを早くに見抜けず、誰の目にも明らかになるまで育ててしまえば、もはや打つ手はない。」\n『君主論 cap.III』",
-    "theme": "necessita",
-    "score": 8,
-    "source": "Google News 検索 安全保障",
-    "source_title": "防衛省が自衛隊員死亡事件を2か月半発表しなかったことに、84％の人が「問題だ」と答えました - やさしい朝日新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yTnhRT0NPc3YzS19BcmRQUkdmd0NmUFI5Mlp0Sm05cTRYRC1oNzlrLS04U1JScU5TeTZLcnRTeXpNLV90YTREdjVncHF2Qm1nU3Jod09wOE80Z2hIekQ2UUktR3ZWQTQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "P03d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T07:57:03.850804+00:00",
-    "publish_at": "2026-12-22T06:17:00+00:00",
-    "timestamp": "2026-12-22T06:17:00+00:00"
   }
 ]
