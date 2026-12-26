@@ -1,5 +1,46 @@
 [
   {
+    "id": "5eddfd9c636b",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEaU9vZ2NPU0NndGNnZUNVLWpSb19zNmdCYm5IMkxGRWlRTW1wWkh3RUxDY1JSUHNJUXN6bFZBUm1Da3VSMG43OHNzcS1kRlVreFg4MW5mMThFTFhWRDAwSVdiek5ibWRlUTNkSzBEZUZMOHFnNVVGb0FnSmpyRXM?oc=5\nAIや量子コンピュータによる暗号解読に対応できるかが問われ、金融システムやビットコインの安全性が脅かされている。\n「確かなことは、物質は絶えず流転し、決して留まらないということである。」\n『随筆集』第58篇「事物の転変について」",
+    "original": "Certain it is, that the matter is in a perpetual flux, and never at a stay.",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 12,
+    "source": "Google News AI利活用・技術",
+    "source_title": "AIや量子コンピュータの「暗号解読」に対応できるか？脅かされる金融システムやビットコインの安全性（ダイヤモンド・オンライン） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEaU9vZ2NPU0NndGNnZUNVLWpSb19zNmdCYm5IMkxGRWlRTW1wWkh3RUxDY1JSUHNJUXN6bFZBUm1Da3VSMG43OHNzcS1kRlVreFg4MW5mMThFTFhWRDAwSVdiek5ibWRlUTNkSzBEZUZMOHFnNVVGb0FnSmpyRXM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia"
+    ],
+    "quote_id": "E58",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T06:19:06.136773+00:00",
+    "publish_at": "2026-12-27T05:17:00+00:00",
+    "timestamp": "2026-12-27T05:17:00+00:00"
+  },
+  {
+    "id": "98f706988aec",
+    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JRnNoNU01UTVWZWlRWDlRVm9vVzdkMWNURUhfdlZLV0l6RDM4MWZIRHVyXzVNOXBzalBmZTJrRmE2LUJMUG4ySXJrS3pwcVBKcGJFX0pUWldFVVZwVTJPcGd3a3g?oc=5\n読売新聞は「ノーベル賞の硤合憲三さん、結果が出なくても『３年間は我慢。その上で考えて』…学生向け講演で」と報じた。\n「それゆえ知性は、探究に堪えきれずに難しいものを退け、希望を狭めるがゆえに醒めたものを退ける。」\n『ノヴム・オルガヌム』第1巻 アフォリズム49",
+    "original": "Rejicit itaque difficilia, ob inquirendi impatientiam; sobria, quia coarctant spem …",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 14,
+    "source": "Google News 国内",
+    "source_title": "ノーベル賞の硤合憲三さん、結果が出なくても「３年間は我慢。その上で考えて」…学生向け講演で - 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JRnNoNU01UTVWZWlRWDlRVm9vVzdkMWNURUhfdlZLV0l6RDM4MWZIRHVyXzVNOXBzalBmZTJrRmE2LUJMUG4ySXJrS3pwcVBKcGJFX0pUWldFVVZwVTJPcGd3a3g?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "experientia"
+    ],
+    "quote_id": "NO1.49c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T06:05:11.079649+00:00",
+    "publish_at": "2026-12-27T02:17:00+00:00",
+    "timestamp": "2026-12-27T02:17:00+00:00"
+  },
+  {
     "id": "404dff70466b",
     "text": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPTi1GTXhLZElzYVIxMHZQT3c1bmlfY3M0MWcwUXV3Z01FakVZcjNzM0ZvOGdiRVYteDRqMFBTNXJ3Rl8za0FhcUs4U05vMXhWSEd6bWMxWkFESEhCZFhkZXQwQVFoMm0waEdUZmxJS2xZT2NtZU9rWWhvZjVoNXZKTDM1YTBRc3g2a3d4Q0h3bklCME9XUDFJYm5lX1J0VHdWeERZQzM5cWhJMmd2TTJZRmhHaXdMT09la2pFMTd6ZDhYWHgyZ0xIaUZGZmNQTXYzODZwTlJwMmJpYlJUclBMS1JiX2czejNlMmJrODNOSnM1Ql9vc2oxem9IYmdDZWNQZEhLdTZqMnRieTZnQVMzYlZ1TzV1WE9aeVZMR1d5dm9OdHlEbzd6cDQ2Q2dQMDZGc01Pcm9tSUtDVjJFbE9QRFNlX28yanpjM2tlVDVJNnMxdGZqdGNiLWdoNXZYYkJtUjB0WUcxcDgxSS1CXzRUVWV2T3NTOHVHRXJzcXY5b3IxWU5OYjE1cXliZ3lUbDZvN3dBZDJTa3RjR2YzQkNHLXFic3gwLUY2QTFPX0FCOHREZGI2LVNrVFA5TDdJRHp5OFJDOVlLU05GYmhUcXpBYzhqVmlkVW5VSGJPRFRrSkFZNGxPbXc?oc=5\nSmartNewsは「米FBI長官の生成AI動画に批判殺到 クリスマスイブの民家突入称揚で物議 | スマートニュース」と報じた。\n「失敗したときの恥辱が、やり遂げたときの名誉より大きいような企てに乗り出す者は、自分の名誉の下手な管理者である。」\n『随筆集』第55篇「名誉と名声について」",
     "original": "A man is an ill husband of his honor, that entereth into any action, the failing wherein may disgrace him, more than the carrying of it through, can honor him.",
@@ -757,47 +798,5 @@
     "generated_at": "2026-12-21T19:27:55.526761+00:00",
     "publish_at": "2026-12-22T14:17:00+00:00",
     "timestamp": "2026-12-22T14:17:00+00:00"
-  },
-  {
-    "id": "88dabf405de3",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90WmdFOHIwVnk1d2w3T1BYQW1VQ1ByRVluclhoMVBuWVEzYkhNcWRyb19RLWoxZ1ZTYjd0Y0VCSWdFM0ZXd0Y1TkdwSjdXY0lvTzBvd0pyM2lBVFRuR3BMVVY2N1V3RFdpU01KQXhBbHhKV2ZDbjhVVW9WcHh3ZVE?oc=5\nセルビア軍需工場の爆発に関しロシアの関与疑惑があることを踏まえ、EUは深い懸念を示しているという。\n「知ることが少ないことほど、人に多くを疑わせるものはない。」\n『随筆集』第31篇「疑惑について」",
-    "original": "There is nothing makes a man suspect much, more than to know little …",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "ロシア関与疑惑に「深い懸念」 セルビア軍需工場爆発 EU（時事通信） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90WmdFOHIwVnk1d2w3T1BYQW1VQ1ByRVluclhoMVBuWVEzYkhNcWRyb19RLWoxZ1ZTYjd0Y0VCSWdFM0ZXd0Y1TkdwSjdXY0lvTzBvd0pyM2lBVFRuR3BMVVY2N1V3RFdpU01KQXhBbHhKV2ZDbjhVVW9WcHh3ZVE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "experientia",
-      "tribus"
-    ],
-    "quote_id": "E31b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T19:10:05.674201+00:00",
-    "publish_at": "2026-12-22T11:17:00+00:00",
-    "timestamp": "2026-12-22T11:17:00+00:00"
-  },
-  {
-    "id": "781b557bbf3c",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlhjWm9ibEE2c1EtNnp3Slpub2owdFZUY2xsX2xzNHo1ZER4QkNXVmlCZ2c5MDNEcjRPbDVYWDdxdkN0ajBLMEItY1Izb2Y0ZnZtR3BiMmd6dDM4d2pnMFNmc2tVdG5oQ1hTVVlxUFJuUmdLMnEtZ0lDQnVFcU9USFlqRS0wVHNySlo1VUdB?oc=5\n藤田ニコルがお宮参りでSNSで炎上し、『おこぼれ』を9万円もらいましたと告白したという。\n「人間の本性には、概して賢者よりも愚者の部分が多い。それゆえ人の心の愚かな部分をとらえる能力こそ、最も強力なのである。」\n『随筆集』第12篇「大胆について」",
-    "original": "There is in human nature generally, more of the fool than of the wise; and therefore those faculties, by which the foolish part of men's minds is taken, are most potent.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "藤田ニコル、お宮参りでSNS炎上 “おこぼれ”を告白「9万円もらいました」 (ENCOUNT) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlhjWm9ibEE2c1EtNnp3Slpub2owdFZUY2xsX2xzNHo1ZER4QkNXVmlCZ2c5MDNEcjRPbDVYWDdxdkN0ajBLMEItY1Izb2Y0ZnZtR3BiMmd6dDM4d2pnMFNmc2tVdG5oQ1hTVVlxUFJuUmdLMnEtZ0lDQnVFcU9USFlqRS0wVHNySlo1VUdB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "E12a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T09:22:12.332855+00:00",
-    "publish_at": "2026-12-22T08:17:00+00:00",
-    "timestamp": "2026-12-22T08:17:00+00:00"
   }
 ]
