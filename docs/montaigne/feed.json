@@ -1,5 +1,43 @@
 [
   {
+    "id": "92d48bab1943",
+    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NU1Z4Sk9kbE5iODJYelF4bFh6RDMtSlBQVmNxVXppb0MxTzQyWVNmMkItWmRqQjk1ZE1FdUJ4SGRBeEU4Tnl0S1JfT2RpYUhmMl9NTVJXQjMzb2hSSWkwOFBkcC1nUjZEWTRBY0hwOTl0SjZrMGxvZVNB?oc=5\n福山市が『終活』に活用する同市版エンディングノートを無料で市民に配布した。\n「死をあらかじめ思うことは、自由をあらかじめ思うことである。死ぬことを学んだ者は、隷従することを忘れたのだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "mort",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "福山市版エンディングノート作製 「終活」に活用 市民に無料配布 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NU1Z4Sk9kbE5iODJYelF4bFh6RDMtSlBQVmNxVXppb0MxTzQyWVNmMkItWmRqQjk1ZE1FdUJ4SGRBeEU4Tnl0S1JfT2RpYUhmMl9NTVJXQjMzb2hSSWkwOFBkcC1nUjZEWTRBY0hwOTl0SjZrMGxvZVNB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort"
+    ],
+    "quote_id": "I.20b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T21:57:38.141849+00:00",
+    "publish_at": "2026-12-27T19:17:00+00:00",
+    "timestamp": "2026-12-27T19:17:00+00:00"
+  },
+  {
+    "id": "81f27f7b2221",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYMXdCdEh5U1RqSnNoM0NQNVJVb1ZZZ2N5SktkQ2t1aUdqX0dfZV9DNXBDQlZVSmtUV011V2ItZFloWnBxd2pLdXJnVTN3Q3d4SEw0VQ?oc=5\n能登半島地震で広域避難者団体が発足し、『もっと早くこんな場があったら』と孤独を支える交流の輪を作ったという。\n「人間ほど人づきあいを損ない、しかも人づきあいを求めるものはない。前者はその悪徳により、後者はその本性による。」\n『エセー I.39「孤独について」』",
+    "theme": "mort",
+    "score": 8,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "能登半島地震の広域避難者団体が発足 「もっと早くこんな場があったら」孤独支える交流の輪 - 中日新聞Web",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYMXdCdEh5U1RqSnNoM0NQNVJVb1ZZZ2N5SktkQ2t1aUdqX0dfZV9DNXBDQlZVSmtUV011V2ItZFloWnBxd2pLdXJnVTN3Q3d4SEw0VQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "soi",
+      "peur"
+    ],
+    "quote_id": "I.39c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T21:54:54.869294+00:00",
+    "publish_at": "2026-12-27T16:17:00+00:00",
+    "timestamp": "2026-12-27T16:17:00+00:00"
+  },
+  {
     "id": "2caf9f2a3582",
     "text": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwY19qbzhoQ1JsRllfbmY3dmF0U3hwYVlUTk83cGdIT01uRU8zVXAwdVVrZ3ZnMkUtMXVsWWJjNk9taGpaOWlleURNeVhMNjNQMGkzYVFlZ1AwSzdadnE1QlRNMWNWRlA2dVFWalN6bkljeXpfT1ZWSERLUk1sUdIBfkFVX3lxTFBwY19qbzhoQ1JsRllfbmY3dmF0U3hwYVlUTk83cGdIT01uRU8zVXAwdVVrZ3ZnMkUtMXVsWWJjNk9taGpaOWlleURNeVhMNjNQMGkzYVFlZ1AwSzdadnE1QlRNMWNWRlA2dVFWalN6bkljeXpfT1ZWSERLUk1sUQ?oc=5\n韓国SFの作品が、排外主義へ送る愛のカウンターとなりつつあるという。\n「私はすべての人間を同胞と思い、フランス人を抱擁するようにポーランド人をも抱擁する。国民としての絆を、普遍的で共通の絆より後に置くのだ。」\n『エセー III.9「むなしさについて」』",
     "theme": "presomption",
@@ -673,42 +711,5 @@
     "generated_at": "2026-12-22T09:06:36.945950+00:00",
     "publish_at": "2026-12-23T04:17:00+00:00",
     "timestamp": "2026-12-23T04:17:00+00:00"
-  },
-  {
-    "id": "0592d6b0e97b",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5Q1kxdy00VU1pcjdNeFdHVFFyNHRkNEJJR0l0OE43QTZ0V3d5RlF5MnlCRVcyZXNIYl96UzI2UVI0X3FtMVR3MW9rbXk1Q2hGdzc2M1pmelpIQVgyZlA1eWVXbWxmMGs?oc=5\nAIブームや米政治まで含めた市場を揺るがす2027年の想定外シナリオがまとめられているという。\n「自分に理解できないものを軽んじるのは、愚かな無謀さを伴うばかりか、重大な結果を招く危険な大胆さである。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
-    "theme": "presomption",
-    "score": 4,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "2027年の市場揺るがす17の｢想定外シナリオ｣－AIブームから米政治まで - TBS NEWS DIG",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5Q1kxdy00VU1pcjdNeFdHVFFyNHRkNEJJR0l0OE43QTZ0V3d5RlF5MnlCRVcyZXNIYl96UzI2UVI0X3FtMVR3MW9rbXk1Q2hGdzc2M1pmelpIQVgyZlA1eWVXbWxmMGs?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "presomption"
-    ],
-    "quote_id": "I.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T01:37:54.471945+00:00",
-    "publish_at": "2026-12-23T01:17:00+00:00",
-    "timestamp": "2026-12-23T01:17:00+00:00"
-  },
-  {
-    "id": "663e5cbb6454",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94Q2I5YnRqQk5ONHVsaWZoUHR6Y2ZFLWwtUFdfSUx1RXMzX0hyZGhxbm1TdnRPYS1YZTlhSjhjUDNZSGV3d3ZLV184d3ZVSFU2blNYd2QxNjM4NWdrRnpiSTJjdWkxUkRyYW9PSHM0bFFIaEtwUXBtVE9vZmZvRTA?oc=5\n教育委員会が認定した事案について、さらに詳しい調査が必要と判断されたという。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
-    "theme": "cruaute",
-    "score": 9,
-    "source": "Google News 検索 教育",
-    "source_title": "教育委員会がいじめと認定した事案 いわき市独自の再調査を実施へ さらに詳しい調査必要と判断 福島（福島テレビ） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94Q2I5YnRqQk5ONHVsaWZoUHR6Y2ZFLWwtUFdfSUx1RXMzX0hyZGhxbm1TdnRPYS1YZTlhSjhjUDNZSGV3d3ZLV184d3ZVSFU2blNYd2QxNjM4NWdrRnpiSTJjdWkxUkRyYW9PSHM0bFFIaEtwUXBtVE9vZmZvRTA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "savoir"
-    ],
-    "quote_id": "II.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T01:33:39.381514+00:00",
-    "publish_at": "2026-12-22T22:17:00+00:00",
-    "timestamp": "2026-12-22T22:17:00+00:00"
   }
 ]
