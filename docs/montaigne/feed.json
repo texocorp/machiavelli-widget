@@ -1,5 +1,63 @@
 [
   {
+    "id": "762c81aae57b",
+    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WUlpDYmtLZnctS2dnOFRKblBES3FZMDBJSDhaQWxmUVJMMWdrMDVpZzFWZ3FrbmV1NlRsdmdQYkhvYkZQV1pibFZROEVvS2ZEaVY5Zw?oc=5\n記者に『どうやって分かったの？言え』と問われた北名古屋市前教育長が辞職し、市長は就任の経緯を語ったという。\n「役はきちんと演じねばならぬ。だが借り物の人物の役としてだ。仮面や外見を真の本質としてはならず、借り物を自分のものとしてはならぬ。」\n『エセー III.10「自分の意志を節約することについて」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 職場",
+    "source_title": "「どうやって分かったの？言え」記者を詮索、パワハラ辞職の北名古屋市前教育長 市長が語った就任の経緯 - 中日新聞Web",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WUlpDYmtLZnctS2dnOFRKblBES3FZMDBJSDhaQWxmUVJMMWdrMDVpZzFWZ3FrbmV1NlRsdmdQYkhvYkZQV1pibFZROEVvS2ZEaVY5Zw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "vanite"
+    ],
+    "quote_id": "III.10b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T06:12:40.284186+00:00",
+    "publish_at": "2026-12-27T04:17:00+00:00",
+    "timestamp": "2026-12-27T04:17:00+00:00"
+  },
+  {
+    "id": "b465048877d2",
+    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tc1ZsNjQzUjA4VFk2LWZ2UmdVbERFeS0zdl83UWtZRkVfcVB3NXNHRHQ2UHptRUh5MXo4M3RhU3ZkZ1FCcmxZVUhxZkt6V0Z1M3VN?oc=5\n保護者会では、まともに生活している子たちを守ってという強い声が噴出したという。\n「病には通り道を与えてやるべきだ。好きにさせておく私のところでは、病はあまり長居しないように思う。」\n『エセー III.13「経験について」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 国内",
+    "source_title": "〈京都・教員7人が退職・長期休養の中学校〉「回し蹴りをされ、内出血をつくって帰ってきた」生徒への暴力被害の訴えも…保護者会で噴出した「まともに生活している子たちを守って」の声 - 集英社オンライン",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tc1ZsNjQzUjA4VFk2LWZ2UmdVbERFeS0zdl83UWtZRkVfcVB3NXNHRHQ2UHptRUh5MXo4M3RhU3ZkZ1FCcmxZVUhxZkt6V0Z1M3VN?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "savoir",
+      "peur"
+    ],
+    "quote_id": "III.13i",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T06:04:21.518085+00:00",
+    "publish_at": "2026-12-27T01:17:00+00:00",
+    "timestamp": "2026-12-27T01:17:00+00:00"
+  },
+  {
+    "id": "873b4cef7908",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pUUVuN1FKdGRsYUVGclliVzNrUklVWkZuSVRscVZWYl9PeUlob1l6VDU2WUx3T1ViM1MxLUdCU0JBMExNM1RMNWNkcDhqRkp6MlVVSkUyMG1Ha19Ic2pJZXVvQWYyTFFUZFFLZlZUN1pidjVHY001d1NBWGx6bW8?oc=5\n逮捕から58年後に再審無罪となった事件について、袴田ひで子さんは『巌だけ助かればいいのか』と問いかけながら死刑制度の廃止を訴え、神戸で講演を行った。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
+    "theme": "lois",
+    "score": 10,
+    "source": "Google News 検索 裁き",
+    "source_title": "逮捕から58年、再審無罪「巌だけ助かればいいのか？」袴田ひで子さん、死刑制度廃止訴え 神戸で講演 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pUUVuN1FKdGRsYUVGclliVzNrUklVWkZuSVRscVZWYl9PeUlob1l6VDU2WUx3T1ViM1MxLUdCU0JBMExNM1RMNWNkcDhqRkp6MlVVSkUyMG1Ha19Ic2pJZXVvQWYyTFFUZFFLZlZUN1pidjVHY001d1NBWGx6bW8?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "nouveaute"
+    ],
+    "quote_id": "II.11b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T05:58:49.461420+00:00",
+    "publish_at": "2026-12-26T22:17:00+00:00",
+    "timestamp": "2026-12-26T22:17:00+00:00"
+  },
+  {
     "id": "8b88ded24669",
     "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EZzA4OHRBaVJiUzZqNzdnaVQzUnpEWkhRTmJtMWhQMEtRc3FBM21MUkVHTG9fQTZfVGZxM0dUZUYzcFphYUl5YmRsU2NJMEFDS29ETXFKYlNseTdBc3lYTGprM25uMVgwQ1BodVhLRHFudDhiWlE?oc=5\nFRUITS ZIPPERは事務所でのいじめ等の憶測否定を明らかにしたという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
     "theme": "cruaute",
@@ -653,61 +711,5 @@
     "generated_at": "2026-12-21T19:10:29.431276+00:00",
     "publish_at": "2026-12-22T13:17:00+00:00",
     "timestamp": "2026-12-22T13:17:00+00:00"
-  },
-  {
-    "id": "29bc18974c65",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81WjA1eUNJeXl6azRwSGJBRXIwMjNEX25OWm8yNHRZRl9DNjVaU2hFa3BIZkNQeVNlR2tlVG5aeDR5Tm1BQk5VRUlnS0M3UUF6dTg0ckplZw?oc=5\n検察が取り調べの適正化のためにAIを運用開始すると発表した。\n「人間の理性は、両刃の危険な剣である。」\n『エセー II.17「うぬぼれについて」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "取り調べ適正化にＡＩ 検察、年度内に運用開始｜社会｜全国のニュース - 北國新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81WjA1eUNJeXl6azRwSGJBRXIwMjNEX25OWm8yNHRZRl9DNjVaU2hFa3BIZkNQeVNlR2tlVG5aeDR5Tm1BQk5VRUlnS0M3UUF6dTg0ckplZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "presomption"
-    ],
-    "quote_id": "II.17d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T19:03:29.583714+00:00",
-    "publish_at": "2026-12-22T10:17:00+00:00",
-    "timestamp": "2026-12-22T10:17:00+00:00"
-  },
-  {
-    "id": "56cd7566ef74",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iVjkxd3V0a3lPYWd6RU1OV3NkeVFZZDNJVFRJMzd4c3d4ZmpYazE2bmMyLWs0bUliMEFDcndnemE2dFRWTlpXQ0dKSXdOdkVsNnNoSHpnbHpsQUFmNDJXMTU0ZEt3My1vSURIVTBPMHlmSWVqUkd3U295VXhUQ3c?oc=5\nおならをしたとされた柴犬兄妹は、冤罪を着せられたという悲劇の末に兄弟ゲンカへと追い込まれた。\n「罪そのものより罪深い有罪判決を、私はいくつ見てきたことか。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 裁き",
-    "source_title": "「おならしたの誰!?」「犬だよ」冤罪を着せられた柴犬兄妹の悲劇…さらに犬を巡る兄弟ゲンカも勃発 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iVjkxd3V0a3lPYWd6RU1OV3NkeVFZZDNJVFRJMzd4c3d4ZmpYazE2bmMyLWs0bUliMEFDcndnemE2dFRWTlpXQ0dKSXdOdkVsNnNoSHpnbHpsQUFmNDJXMTU0ZEt3My1vSURIVTBPMHlmSWVqUkd3U295VXhUQ3c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "III.13n",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T09:26:53.064359+00:00",
-    "publish_at": "2026-12-22T07:17:00+00:00",
-    "timestamp": "2026-12-22T07:17:00+00:00"
-  },
-  {
-    "id": "1bdc402de487",
-    "text": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iWF9UdjBOMzZTRWIwUzhqdjBMUzI4elptdk55ZW1BSGFPZUY4RUNiX3oxNFJpUzNWVzl3Y2tjVWlNQ3hmaU9XblltMXpKYWNn?oc=5\n最高裁は『利益喪失』として訴えを却下し、仮釈放中の選挙人登録に関する違憲判決を破棄したという。\n「さて、法が信用を保っているのは、それが正しいからではなく、法であるからだ。それがその権威の神秘の基礎であって、ほかには何もない。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 国内",
-    "source_title": "仮釈放中の選挙人登録、訴え却下 「利益喪失」、違憲判決破棄 最高裁 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iWF9UdjBOMzZTRWIwUzhqdjBMUzI4elptdk55ZW1BSGFPZUY4RUNiX3oxNFJpUzNWVzl3Y2tjVWlNQ3hmaU9XblltMXpKYWNn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "profit"
-    ],
-    "quote_id": "III.13a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T09:10:33.868777+00:00",
-    "publish_at": "2026-12-22T04:17:00+00:00",
-    "timestamp": "2026-12-22T04:17:00+00:00"
   }
 ]
