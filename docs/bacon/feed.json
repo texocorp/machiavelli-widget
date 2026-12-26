@@ -1,5 +1,47 @@
 [
   {
+    "id": "c7c2af00d23d",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xeS1hZ0d5N3cxTFFWNVJNdXM2TW5aUGRYa3RUNU1acUEtUE9zeGJhaGVBejc2dU5jckFmVzVFSEh5WnRra1Ftb21tLTNSTTjSAVRBVV95cUxQUGNLNC11MEVxQWJQenZnaE1MZVJVNG8tYVR2Ym5WNE5RNnNIamNpYlFCNS1zX3FpRTFGemJCaE5RSnc4M2p3VEkzc2RYVUdwZUxITDA?oc=5\n聖飢魔IIが、全編に生成AIを活用した『押忍 -Os-』の活動絵巻を公開したという。\n「職人は、真理の探究には少しも心を配らず、自分の仕事に役立つもの以外には、心を向けることも手を伸ばすこともない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム99",
+    "original": "Mechanicus enim, de veritatis inquisitione nullo modo sollicitus, non ad alia quam quae operi suo subserviunt aut animum erigit aut manum porrigit.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 13,
+    "source": "Google News AI利活用・技術",
+    "source_title": "聖飢魔II、全編に生成AIを活用した「押忍-Os-」の活動絵巻（MV）を公開 - エンタメ特化型情報メディア スパイス",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xeS1hZ0d5N3cxTFFWNVJNdXM2TW5aUGRYa3RUNU1acUEtUE9zeGJhaGVBejc2dU5jckFmVzVFSEh5WnRra1Ftb21tLTNSTTjSAVRBVV95cUxQUGNLNC11MEVxQWJQenZnaE1MZVJVNG8tYVR2Ym5WNE5RNnNIamNpYlFCNS1zX3FpRTFGemJCaE5RSnc4M2p3VEkzc2RYVUdwZUxITDA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "fama"
+    ],
+    "quote_id": "NO1.99",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T13:21:08.082894+00:00",
+    "publish_at": "2026-12-27T11:17:00+00:00",
+    "timestamp": "2026-12-27T11:17:00+00:00"
+  },
+  {
+    "id": "7e6cd36ce565",
+    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gd3lhQUdTc0FyQWpPaHFFUDB5al9nVC1KdTE2d3RYVndpV0N1bF9YR09HOU1JQUZ3X1FEUjkwaVMwd3NUa29kRVpPdUZJT2V5alZJ?oc=5\n研究成果を事業化するための六つの仕事（技術評価、顧客検証、事業への引き継ぎなど）について解説している。\n「学問の真の正当な目標は、人間の生活に新たな発明と富を授けること以外にない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム81",
+    "original": "Meta autem scientiarum vera et legitima non alia est quam ut dotetur vita humana novis inventis et copiis.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 16,
+    "source": "Google News 学術・研究",
+    "source_title": "研究成果を事業にする六つの仕事――技術評価、顧客検証から事業への引き継ぎまで｜ZERO ─ 科学と事業のあいだ で - note",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gd3lhQUdTc0FyQWpPaHFFUDB5al9nVC1KdTE2d3RYVndpV0N1bF9YR09HOU1JQUZ3X1FEUjkwaVMwd3NUa29kRVpPdUZJT2V5alZJ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "experientia"
+    ],
+    "quote_id": "NO1.81",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-26T13:14:33.019024+00:00",
+    "publish_at": "2026-12-27T08:17:00+00:00",
+    "timestamp": "2026-12-27T08:17:00+00:00"
+  },
+  {
     "id": "5eddfd9c636b",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEaU9vZ2NPU0NndGNnZUNVLWpSb19zNmdCYm5IMkxGRWlRTW1wWkh3RUxDY1JSUHNJUXN6bFZBUm1Da3VSMG43OHNzcS1kRlVreFg4MW5mMThFTFhWRDAwSVdiek5ibWRlUTNkSzBEZUZMOHFnNVVGb0FnSmpyRXM?oc=5\nAIや量子コンピュータによる暗号解読に対応できるかが問われ、金融システムやビットコインの安全性が脅かされている。\n「確かなことは、物質は絶えず流転し、決して留まらないということである。」\n『随筆集』第58篇「事物の転変について」",
     "original": "Certain it is, that the matter is in a perpetual flux, and never at a stay.",
@@ -754,49 +796,5 @@
     "generated_at": "2026-12-22T01:30:27.189548+00:00",
     "publish_at": "2026-12-22T20:17:00+00:00",
     "timestamp": "2026-12-22T20:17:00+00:00"
-  },
-  {
-    "id": "041920ab0cc1",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44aFJqdlVEMWtPYUZ0Qzg3WENYYlpjakJFRldiYVR5eUw1cmRRZDFEUEg3YXhfQml1a0RqVkdncHVDUEpuck1wWGlRSFlFY3VzTDlNQ0hmUjZQd25pcVNDSTh0NEs0Xzl5V1ZNYi1UVEttaHlhemhsYzctalVRMzA?oc=5\nGoogle DeepMindの責任者が退社し、ヒトが見抜けるのは『あと半年〜1年』という見解が出されたという。\n「どの技術においても、その担い手たちは自分の技術の非力を自然のせいにし、自分の技術が達しえないことを、その技術の名において自然界では不可能だと宣告する。」\n『ノヴム・オルガヌム』第1巻 アフォリズム88",
-    "original": "… ut in qualibet arte authores artis suae infirmitatem in naturae calumniam vertant; et quod ars ipsorum non assequitur, id ex eadem arte impossibile in natura pronunciant.",
-    "original_lang": "la",
-    "theme": "simulatio",
-    "score": 10,
-    "source": "Google News テクノロジー",
-    "source_title": "AIの不正、ヒトが見抜けるのは「あと半年〜1年」--Google DeepMind研究チーム責任者が退社 開発減速求める - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44aFJqdlVEMWtPYUZ0Qzg3WENYYlpjakJFRldiYVR5eUw1cmRRZDFEUEg3YXhfQml1a0RqVkdncHVDUEpuck1wWGlRSFlFY3VzTDlNQ0hmUjZQd25pcVNDSTh0NEs0Xzl5V1ZNYi1UVEttaHlhemhsYzctalVRMzA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "potentia",
-      "studium",
-      "novitas"
-    ],
-    "quote_id": "NO1.88",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T19:45:35.548092+00:00",
-    "publish_at": "2026-12-22T17:17:00+00:00",
-    "timestamp": "2026-12-22T17:17:00+00:00"
-  },
-  {
-    "id": "95c1f7c4d8f6",
-    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMDNzczFDV2xuZ2JIaVphV3c4cXNsbG0zaTR2eUZYcmZmNm55SC1OMEttUml5TEJBV1RVSEFZQlA4ZWhGbHF0ZlZSZzdaTVVzMXRqOW5uVXJPVDVHQlhMcU93MUlCQQ?oc=5\n日本マイクロソフトは、生成AI時代の大学ICT基盤について議論することを示唆しているという。\n「学問の真の正当な目標は、人間の生活に新たな発明と富を授けること以外にない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム81",
-    "original": "Meta autem scientiarum vera et legitima non alia est quam ut dotetur vita humana novis inventis et copiis.",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 11,
-    "source": "Google News AI・研究政策",
-    "source_title": "生成AI時代の大学ICT基盤を議論…日本マイクロソフト - リセマム",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMDNzczFDV2xuZ2JIaVphV3c4cXNsbG0zaTR2eUZYcmZmNm55SC1OMEttUml5TEJBV1RVSEFZQlA4ZWhGbHF0ZlZSZzdaTVVzMXRqOW5uVXJPVDVHQlhMcU93MUlCQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "studium"
-    ],
-    "quote_id": "NO1.81",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-21T19:27:55.526761+00:00",
-    "publish_at": "2026-12-22T14:17:00+00:00",
-    "timestamp": "2026-12-22T14:17:00+00:00"
   }
 ]
