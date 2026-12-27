@@ -1,5 +1,70 @@
 [
   {
+    "id": "55f3c284f8af",
+    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81ZkxwZmNxaVBmYlBMRWduNTNNTjVQZWpqU0xqQ1NENGJEcUNieVdfQUVBSHB6ZExWLVZXb3BORmg0aWxfaXZKeVVrWQ?oc=5\n47NEWSは「韓国大学入試に見直し議論 導入30年、『AI時代へ』」と報じた。\n「古いものの上に新しいものを継ぎ足し、接ぎ木しても、学問の大きな進展は空しく待たれるだけである。根底からの建て直しがなされねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム31",
+    "original": "Frustra magnum expectatur augmentum in scientiis ex superinductione et insitione novorum super vetera; sed instauratio facienda est ab imis fundamentis …",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 12,
+    "source": "Google News 学術・研究",
+    "source_title": "韓国大学入試に見直し議論 導入30年、「AI時代へ」 - 47NEWS",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81ZkxwZmNxaVBmYlBMRWduNTNNTjVQZWpqU0xqQ1NENGJEcUNieVdfQUVBSHB6ZExWLVZXb3BORmg0aWxfaXZKeVVrWQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "NO1.31",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T09:20:29.917711+00:00",
+    "publish_at": "2026-12-28T08:17:00+00:00",
+    "timestamp": "2026-12-28T08:17:00+00:00"
+  },
+  {
+    "id": "5f96ebaf294d",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YUTRfRHpQY0RHVnJQREx4QzRXb1RYajdNLVVJN0gwUUg3cTY4aHNva3RSa1N2V3hGT1dPMlRUTGdVWmtmLTlvWnlyTHV6aERrX3dnRHg5aTUzOVVUNVBsaG5aOTBzQzREbjlvMEpycVhRZ0RoZ1RrTTVOTE5LUzA?oc=5\n朝日新聞は「AI活用した生物学の『新予想』270件公開 米大手が検証呼びかけ」と報じた。\n「自然の精妙さは、感覚と知性の精妙さを幾倍にも凌いでいる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム10",
+    "original": "Subtilitas naturae subtilitatem sensus et intellectus multis partibus superat …",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 13,
+    "source": "Google News 科学",
+    "source_title": "AI活用した生物学の「新予想」270件公開 米大手が検証呼びかけ（朝日新聞） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YUTRfRHpQY0RHVnJQREx4QzRXb1RYajdNLVVJN0gwUUg3cTY4aHNva3RSa1N2V3hGT1dPMlRUTGdVWmtmLTlvWnlyTHV6aERrX3dnRHg5aTUzOVVUNVBsaG5aOTBzQzREbjlvMEpycVhRZ0RoZ1RrTTVOTE5LUzA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "experientia"
+    ],
+    "quote_id": "NO1.10",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T09:14:18.923141+00:00",
+    "publish_at": "2026-12-28T05:17:00+00:00",
+    "timestamp": "2026-12-28T05:17:00+00:00"
+  },
+  {
+    "id": "2a04b0ace5e0",
+    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KaG1PNFlqZHp6TUR3c2c2ZVMxYmo2dEthb2E4bkx3aE5hTHFGOVRsSDNRMGRGdHB1d1ZxQVJPNHV0Vml4ZEd3Z25aQQ?oc=5\n매일경제は「蔚山大学校の学部生、世界3大AI学会で論文発表へ」と報じた。\n「真理は権威の娘ではなく、時の娘であると言われるのはもっともである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム84",
+    "original": "Recte enim Veritas Temporis filia dicitur, non Authoritatis.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 19,
+    "source": "Google News 学術・研究",
+    "source_title": "蔚山大学校の学部生、世界3大AI学会で論文発表へ - 매일경제",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KaG1PNFlqZHp6TUR3c2c2ZVMxYmo2dEthb2E4bkx3aE5hTHFGOVRsSDNRMGRGdHB1d1ZxQVJPNHV0Vml4ZEd3Z25aQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "theatri"
+    ],
+    "quote_id": "NO1.84b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T08:55:00.910587+00:00",
+    "publish_at": "2026-12-28T02:17:00+00:00",
+    "timestamp": "2026-12-28T02:17:00+00:00"
+  },
+  {
     "id": "a7e807ce09ce",
     "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mekkyS3hrYUF5c1JFdHJEOUZVOVN5d1VpQjFPWEMyZ2Z1NzU3cjA0SEVmMVBkM0ZORUtrQktualVTUC1FMExHdWtzVThsZw?oc=5\n『AIは人間のための技術となるのか』という問いで3時間議論し、静かな熱気に包まれたという。\n「洞窟のイドラは、各人に固有の心と体の性質から、また教育と習慣と偶然から生じる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム53",
     "original": "Idola specus ortum habent ex propria cujusque natura et animi et corporis; atque etiam ex educatione, et consuetudine, et fortuitis.",
@@ -734,69 +799,5 @@
     "generated_at": "2026-12-22T17:24:14.651295+00:00",
     "publish_at": "2026-12-23T17:17:00+00:00",
     "timestamp": "2026-12-23T17:17:00+00:00"
-  },
-  {
-    "id": "a8cf855f2603",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tUEpkVXltQl9JSnRxUGpGWl9lTmF0RzJVdWVuRGQyRkhmTmZrd1pLRWNHeXhXdDRINkp3M1B3VUxSN19yOHVpejJYSVpudjJOeEF1Smo5ZFpMckVVczhLM0tySnU4T3RKbExubGFjLUdZaHhNdjZQOG5TeUw4dEk?oc=5\nSmartFLASHは「池田エライザ、純白ドレス＆十字架ネクタイ姿をキャッチ…“物議”の陰謀論系YouTuberとの朝帰りも」と報じた。\n「人間の知性は、その性質から、事物のうちに実際に見出す以上の秩序と均整を、たやすく想定してしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム45",
-    "original": "Intellectus humanus ex proprietate sua facile supponit majorem ordinem et aequalitatem in rebus, quam invenit …",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 偽情報・言説",
-    "source_title": "池田エライザ、純白ドレス＆十字架ネクタイ姿をキャッチ…“物議”の陰謀論系YouTuberとの朝帰りも（SmartFLASH） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tUEpkVXltQl9JSnRxUGpGWl9lTmF0RzJVdWVuRGQyRkhmTmZrd1pLRWNHeXhXdDRINkp3M1B3VUxSN19yOHVpejJYSVpudjJOeEF1Smo5ZFpMckVVczhLM0tySnU4T3RKbExubGFjLUdZaHhNdjZQOG5TeUw4dEk?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio"
-    ],
-    "quote_id": "NO1.45",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T17:14:37.126818+00:00",
-    "publish_at": "2026-12-23T14:17:00+00:00",
-    "timestamp": "2026-12-23T14:17:00+00:00"
-  },
-  {
-    "id": "fb7fd2227e53",
-    "text": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM0p4S2xpSW40dnJnVHY3ZmV4SGo4cWRNNTN4ZW9LVXVoNWlCWlI0bzlhUTRMTWI2QUwxMlVsTVhfb29aanYza2lOMzlOWkRMR2NNVlQzYU5fbDhMX2lIeXFaeEtPcU1pbHo0MTVRR2tkU2ZLX0N3SjQ1YWxnb0o0TWtDT3B0R1k1Qy0xOEdTZFNsWFVqUUZJbTVSRkY3OEdiUEhMRFhPQ0NHd3lOcnM0bEpEdEFkc3c?oc=5\nMoomooは「市場の噂：AnthropicのAI開発減速方針、研究継続に伴い疑問符」と報じた。\n「そうした進歩は大多数の人々の理解を超えており、世俗の意見の風にたやすく吹き倒され、かき消されてしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム91",
-    "original": "Sunt enim illi supra captum maximae partis hominum, et ab opinionum vulgarium ventis facile obruuntur et extinguuntur.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 18,
-    "source": "Google News 風評・噂",
-    "source_title": "市場の噂：AnthropicのAI開発減速方針、研究継続に伴い疑問符 - Moomoo",
-    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM0p4S2xpSW40dnJnVHY3ZmV4SGo4cWRNNTN4ZW9LVXVoNWlCWlI0bzlhUTRMTWI2QUwxMlVsTVhfb29aanYza2lOMzlOWkRMR2NNVlQzYU5fbDhMX2lIeXFaeEtPcU1pbHo0MTVRR2tkU2ZLX0N3SjQ1YWxnb0o0TWtDT3B0R1k1Qy0xOEdTZFNsWFVqUUZJbTVSRkY3OEdiUEhMRFhPQ0NHd3lOcnM0bEpEdEFkc3c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "potentia",
-      "studium",
-      "novitas"
-    ],
-    "quote_id": "NO1.91",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T16:52:09.631720+00:00",
-    "publish_at": "2026-12-23T11:17:00+00:00",
-    "timestamp": "2026-12-23T11:17:00+00:00"
-  },
-  {
-    "id": "92416ff7234e",
-    "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RSUZEd2JtZFJwX3FMU2d2SEZPZmpGaHE0X0NzdUZrLW5kZHlYcjlmQnY4R0xHUU1kX0kwNUdOSU81TXFKWFlmOUNvMW1fRHBQamhVOTc4U05EYlpWazdZNEg5d3NnUVFFSGc?oc=5\n三井住友銀行アプリの不具合修正と同日に不正出金問題でSNSがざわつき、同行が事情を聞いたという。\n「思考の中の疑惑は、鳥の中の蝙蝠のようなもので、いつも薄明かりの中を飛ぶ。」\n『随筆集』第31篇「疑惑について」",
-    "original": "Suspicions amongst thoughts, are like bats amongst birds, they ever fly by twilight.",
-    "original_lang": "en",
-    "theme": "simulatio",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "三井住友銀行アプリ、不具合修正と同日に不正出金報道でSNSざわつく…… 同行に聞いた - ITmedia",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RSUZEd2JtZFJwX3FMU2d2SEZPZmpGaHE0X0NzdUZrLW5kZHlYcjlmQnY4R0xHUU1kX0kwNUdOSU81TXFKWFlmOUNvMW1fRHBQamhVOTc4U05EYlpWazdZNEg5d3NnUVFFSGc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "simulatio",
-      "fama"
-    ],
-    "quote_id": "E31a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T09:14:43.343506+00:00",
-    "publish_at": "2026-12-23T08:17:00+00:00",
-    "timestamp": "2026-12-23T08:17:00+00:00"
   }
 ]
