@@ -1,5 +1,45 @@
 [
   {
+    "id": "9289060a9f89",
+    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYcUVURlBoWFdyN01EMW5zdHd4dGJDZEpFUUllVUFOUmE4cUN2SHpoSndoTzVVVDlZU1ppVEktYmdMRk1tNjBoT0taN1BPWHBEdmRxZjVqUExaS0p0a3BsMlZXQ3dyQQ?oc=5\n出生率の目標値が相次いで廃止され、女性転出による上昇が実態を反映していないとされた。\n「民にその古い慣わしを侮らせるのはたやすい。それを企てて成し遂げなかった者はいない。だが壊したものの代わりに、より良い状態を打ち立てることとなると、企てた者の多くが徒労に終わった。」\n『エセー II.17「うぬぼれについて」』",
+    "theme": "nouveaute",
+    "score": 5,
+    "source": "Google News 国内",
+    "source_title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」 - 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYcUVURlBoWFdyN01EMW5zdHd4dGJDZEpFUUllVUFOUmE4cUN2SHpoSndoTzVVVDlZU1ppVEktYmdMRk1tNjBoT0taN1BPWHBEdmRxZjVqUExaS0p0a3BsMlZXQ3dyQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "nouveaute",
+      "soi",
+      "inconstance"
+    ],
+    "quote_id": "II.17c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T01:43:33.888885+00:00",
+    "publish_at": "2026-12-28T01:17:00+00:00",
+    "timestamp": "2026-12-28T01:17:00+00:00"
+  },
+  {
+    "id": "3985ac385166",
+    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zcmtDUXJkd3NhUWdSLVFYLVZNSDdFUlpmVVpIQ3paZXZjTXVGYVdqeVk3dDcwSl9sVGxQUDJObDhBSzBTUlN3UVAtdw?oc=5\n静岡市の公立中学校に通っていた兄妹がいじめを受けて不登校となり、『重大事態』に認定された問題で、保護者が第三者による調査を依頼していたことが明らかになったという。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
+    "theme": "cruaute",
+    "score": 9,
+    "source": "Google News 検索 教育",
+    "source_title": "日テレNEWS NNN 12月25日(金) 0:00 静岡市の公立中学校に通っていた兄妹がいじめを受けて不登校となり、「重大事態」に認定された問題で、保護者が第三者による調査を依頼していたことが明らかになりました。｜報道／ドキュメンタリー｜見逃し無料配信はTVer！ - TVer",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zcmtDUXJkd3NhUWdSLVFYLVZNSDdFUlpmVVpIQ3paZXZjTXVGYVdqeVk3dDcwSl9sVGxQUDJObDhBSzBTUlN3UVAtdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "opinion",
+      "savoir"
+    ],
+    "quote_id": "II.11",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T01:35:27.180449+00:00",
+    "publish_at": "2026-12-27T22:17:00+00:00",
+    "timestamp": "2026-12-27T22:17:00+00:00"
+  },
+  {
     "id": "92d48bab1943",
     "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NU1Z4Sk9kbE5iODJYelF4bFh6RDMtSlBQVmNxVXppb0MxTzQyWVNmMkItWmRqQjk1ZE1FdUJ4SGRBeEU4Tnl0S1JfT2RpYUhmMl9NTVJXQjMzb2hSSWkwOFBkcC1nUjZEWTRBY0hwOTl0SjZrMGxvZVNB?oc=5\n福山市が『終活』に活用する同市版エンディングノートを無料で市民に配布した。\n「死をあらかじめ思うことは、自由をあらかじめ思うことである。死ぬことを学んだ者は、隷従することを忘れたのだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
     "theme": "mort",
@@ -673,43 +713,5 @@
     "generated_at": "2026-12-22T16:51:59.908246+00:00",
     "publish_at": "2026-12-23T10:17:00+00:00",
     "timestamp": "2026-12-23T10:17:00+00:00"
-  },
-  {
-    "id": "1d955f2a430f",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OalR0Zm9IVzIxZjBkcHFjNW56SU5oRXVGMHlRMG1OdFVrdmlta3dEY2pXSi1qVFVIMm5Bc012c1gwVWJYcEduU0JvOVd5N3FmMW5DU01YQUo3NENON2RFa1VlWi0wQkU0?oc=5\n高額医療費集団において肥満との関連も調べ、中心の10疾患を特定したという。\n「健康へ導いてくれる道ならば、どんな道であれ、私にとって険しすぎることも高すぎることもない。」\n『エセー II.37「子が父に似ることについて」』",
-    "theme": "medecine",
-    "score": 4,
-    "source": "Google News 健康",
-    "source_title": "高額医療費集団の多疾患併存、中心の10疾患を特定 肥満との関連も｜ニュース - 保健指導リソースガイド",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OalR0Zm9IVzIxZjBkcHFjNW56SU5oRXVGMHlRMG1OdFVrdmlta3dEY2pXSi1qVFVIMm5Bc012c1gwVWJYcEduU0JvOVd5N3FmMW5DU01YQUo3NENON2RFa1VlWi0wQkU0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine"
-    ],
-    "quote_id": "II.37c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T09:10:23.205265+00:00",
-    "publish_at": "2026-12-23T07:17:00+00:00",
-    "timestamp": "2026-12-23T07:17:00+00:00"
-  },
-  {
-    "id": "45ad0717a5e7",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zUGpmSFFKUk1zUFRrUnhpQnZjTUd1cHczMlZ4c3dhZjlLb1lXV2lFZTk1UE1mV3QyZ2JmdHQ1SmFyU0JxQkRTMUN4NmVHTk15TjhEUzJYVVR1MFk4Y3RZaVRGNUZxQ01xVUVVMjFlMUpCTF9EX1hqczBCMlhwdlU?oc=5\nネイチャーが中国研究者の論文を撤回した事件で、関連する臨床試験において６歳女児が亡くなった。\n「医学は実例と経験によって形づくられる。私の意見もまた同じである。」\n『エセー II.37「子が父に似ることについて」』",
-    "theme": "mort",
-    "score": 6,
-    "source": "Google News 科学",
-    "source_title": "ネイチャーが中国研究者の論文撤回 関連の臨床試験で6歳女児が死亡（朝日新聞） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zUGpmSFFKUk1zUFRrUnhpQnZjTUd1cHczMlZ4c3dhZjlLb1lXV2lFZTk1UE1mV3QyZ2JmdHQ1SmFyU0JxQkRTMUN4NmVHTk15TjhEUzJYVVR1MFk4Y3RZaVRGNUZxQ01xVUVVMjFlMUpCTF9EX1hqczBCMlhwdlU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "savoir",
-      "inconstance"
-    ],
-    "quote_id": "II.37b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T09:06:36.945950+00:00",
-    "publish_at": "2026-12-23T04:17:00+00:00",
-    "timestamp": "2026-12-23T04:17:00+00:00"
   }
 ]
