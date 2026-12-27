@@ -1,5 +1,45 @@
 [
   {
+    "id": "9e56104950c5",
+    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93WmlzVWhfYWwtQ21VZWxpRVV4bk5wWE5Ydi1YOVgtXzAtMjRmSFJ2YUQtNDNhcjFNckg5ZnREYVkzZFdmaDJydVAweFpuY1ZIX0tya1lR?oc=5\nプーチンはロシアを追い詰めるウクライナのドローン攻撃に対し、たまらず企業の接収に動くという。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシアを絞り上げるウクライナのドローン攻撃、たまらず企業接収に動くプーチン、その時機に電撃訪露したCIA長官 - JBpress",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93WmlzVWhfYWwtQ21VZWxpRVV4bk5wWE5Ydi1YOVgtXzAtMjRmSFJ2YUQtNDNhcjFNckg5ZnREYVkzZFdmaDJydVAweFpuY1ZIX0tya1lR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione",
+      "consiglio"
+    ],
+    "quote_id": "AG3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T20:12:34.593348+00:00",
+    "publish_at": "2026-12-28T15:17:00+00:00",
+    "timestamp": "2026-12-28T15:17:00+00:00"
+  },
+  {
+    "id": "20df37d2de36",
+    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NWJYelV3X2xQVTgtazQzdlJpQkRZNkk4aHJfZWxaVUYwbE16Nnk5YWN4UklqVjRvTzJPR1NBTnVjaFZ3MVpRYUVEMDU1N01EWFJqdm1yX1NkRDQ1LWR4ajQ4WQ?oc=5\nイスラエルがレバノン首都近郊を攻撃し、ヒズボラの軍事部門トップが死亡した。\n「あらゆる人間の行い、とりわけ訴え出る法廷のない君主の行いにおいては、人は結果を見る。」\n『君主論 cap.XVIII』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 中東",
+    "source_title": "イスラエルがレバノン首都近郊攻撃 ヒズボラの軍事部門トップが死亡 新政権下で初 - テレ東BIZ",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NWJYelV3X2xQVTgtazQzdlJpQkRZNkk4aHJfZWxaVUYwbE16Nnk5YWN4UklqVjRvTzJPR1NBTnVjaFZ3MVpRYUVEMDU1N01EWFJqdm1yX1NkRDQ1LWR4ajQ4WQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "P18d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T19:52:07.125858+00:00",
+    "publish_at": "2026-12-28T12:17:00+00:00",
+    "timestamp": "2026-12-28T12:17:00+00:00"
+  },
+  {
     "id": "33481c02d5f2",
     "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQWC1wOTlUcFVRSEFwZ0tFbTFrZTgtZVU0R3VUNGpSRHByNzlOVFhFeDZJMk1ibG5TWGlXejZnUzRaWWI3YjJvUnowNjkxS0lRT1p3SExB?oc=5\nトランプから在韓米軍撤退という脅しを受けた韓国が本当に恐れるべきは、その撤退のみではないという。\n「傭兵と援軍は、無用であるだけでなく危険である。」\n『君主論 cap.XII』",
     "theme": "alleanze_dipendenza",
@@ -707,25 +747,5 @@
     "generated_at": "2026-12-23T09:57:39.837277+00:00",
     "publish_at": "2026-12-24T03:17:00+00:00",
     "timestamp": "2026-12-24T03:17:00+00:00"
-  },
-  {
-    "id": "2217892655ee",
-    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ubnNaTldFU2xoeG5rUTR1RFc1ZEFDaEJweEVPdDY4QjFVbXgyV0lJYXk5d0xXNFdNNXZmelFMV3hNU2RnVlZGbFJMRVBhXy1jRUNScWVPSFhXRGNsVWU3RHRYSk5nb0Jh?oc=5\nイランがクウェートの米軍防空システムを攻撃し、領空侵犯への対抗措置とした。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 中東",
-    "source_title": "イラン、クウェートの米軍防空システム攻撃 領空侵犯に対抗措置 - 毎日新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ubnNaTldFU2xoeG5rUTR1RFc1ZEFDaEJweEVPdDY4QjFVbXgyV0lJYXk5d0xXNFdNNXZmelFMV3hNU2RnVlZGbFJMRVBhXy1jRUNScWVPSFhXRGNsVWU3RHRYSk5nb0Jh?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "FV2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T03:05:45.573050+00:00",
-    "publish_at": "2026-12-24T00:17:00+00:00",
-    "timestamp": "2026-12-24T00:17:00+00:00"
   }
 ]
