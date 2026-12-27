@@ -1,5 +1,49 @@
 [
   {
+    "id": "c538cf7e4e16",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZnUxUzg4X0RLMzVWYndzTktsTzNYSmtsYWFjREZjMEhDSE5Tc1ZweDVMTlZ6b3FfU25Mc0txQ090bFZVdXdUVXNTUFAwRzFWa2Q4Rl9Dbk04aWcwYlVzRjR5SEh0Zm9TNl9vbXY3bGQ1QlNTR3FMMDNCZzBteUE?oc=5\nClaudeの研究制限に潜む『知の独占』リスクについて、AIを開発した企業が賢くなる可能性を問うている。\n「人間の知識と力とは一つに重なる。原因を知らなければ、結果を生み出すことはできないからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム3",
+    "original": "Scientia et potentia humana in idem coincidunt, quia ignoratio causae destituit effectum.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 12,
+    "source": "Google News 科学",
+    "source_title": "AIを開発した企業だけが賢くなる？ Claudeの研究制限に潜む「知の独占」リスク（アスキー） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZnUxUzg4X0RLMzVWYndzTktsTzNYSmtsYWFjREZjMEhDSE5Tc1ZweDVMTlZ6b3FfU25Mc0txQ090bFZVdXdUVXNTUFAwRzFWa2Q4Rl9Dbk04aWcwYlVzRjR5SEh0Zm9TNl9vbXY3bGQ1QlNTR3FMMDNCZzBteUE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "NO1.3a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T16:48:10.165572+00:00",
+    "publish_at": "2026-12-28T14:17:00+00:00",
+    "timestamp": "2026-12-28T14:17:00+00:00"
+  },
+  {
+    "id": "ea1e28980be1",
+    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94dnZqc25yTmJmWUtJMjIzVGd2dzlGUUhvWGZJQjJGNWZVWUxpMTA5TFlNekpKaTA0T291dHJBQUJvVU1mWW91YV91NkpsS1VCRWhtUkhDWHhmTFdZaFE?oc=5\nライブドアニュースは「J.Y. Park 陰謀論者との噂に言及 宗教団体を率い議論に (2026年12月27日掲載)」と報じた。\n「受け容れられ、あるいは考え出された哲学の数だけ芝居が作られ上演されてきたのであり、それらは作り物の、舞台の上の世界をこしらえたと我々は見る。」\n『ノヴム・オルガヌム』第1巻 アフォリズム44",
+    "original": "… quia quot philosophiae receptae aut inventae sunt, tot fabulas productas et actas censemus, quae mundos effecerunt fictitios et scenicos.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 15,
+    "source": "Google News 宗教・思想",
+    "source_title": "J.Y. Park 陰謀論者との噂に言及 宗教団体を率い議論に (2026年12月27日掲載) - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94dnZqc25yTmJmWUtJMjIzVGd2dzlGUUhvWGZJQjJGNWZVWUxpMTA5TFlNekpKaTA0T291dHJBQUJvVU1mWW91YV91NkpsS1VCRWhtUkhDWHhmTFdZaFE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "superstitio",
+      "fama"
+    ],
+    "quote_id": "NO1.44",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T16:28:23.008780+00:00",
+    "publish_at": "2026-12-28T11:17:00+00:00",
+    "timestamp": "2026-12-28T11:17:00+00:00"
+  },
+  {
     "id": "55f3c284f8af",
     "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81ZkxwZmNxaVBmYlBMRWduNTNNTjVQZWpqU0xqQ1NENGJEcUNieVdfQUVBSHB6ZExWLVZXb3BORmg0aWxfaXZKeVVrWQ?oc=5\n47NEWSは「韓国大学入試に見直し議論 導入30年、『AI時代へ』」と報じた。\n「古いものの上に新しいものを継ぎ足し、接ぎ木しても、学問の大きな進展は空しく待たれるだけである。根底からの建て直しがなされねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム31",
     "original": "Frustra magnum expectatur augmentum in scientiis ex superinductione et insitione novorum super vetera; sed instauratio facienda est ab imis fundamentis …",
@@ -757,47 +801,5 @@
     "generated_at": "2026-12-23T03:41:01.825014+00:00",
     "publish_at": "2026-12-23T23:17:00+00:00",
     "timestamp": "2026-12-23T23:17:00+00:00"
-  },
-  {
-    "id": "438dafee65f8",
-    "text": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE11RGREdjdBTG5KdG9yZ1JIUk9zeENLYWpoenpaZ0RHT0duSWJ5YWJ3VE9ZR0JqUnhjc2VhNmRWYkJwNkItbXc?oc=5\n女子プロゴルフ新人たちは、絶対ダメな市販の薬を始めとするリスクある行動について、4日間の座学で学ぶという。\n「習慣は人の生活を司る第一の為政者であるから、人はあらゆる手を尽くして、よい習慣を身につけるよう努めるべきである。」\n『随筆集』第39篇「習慣と教育について」",
-    "original": "Therefore, since custom is the principal magistrate of man's life, let men by all means endeavor, to obtain good customs.",
-    "original_lang": "en",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "絶対ダメな「市販の薬」に「寝る前スマホ」「SNS炎上」…女子プロゴルフ新人たちが4日間の座学で学ぶ現実 - THE ANSWER",
-    "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE11RGREdjdBTG5KdG9yZ1JIUk9zeENLYWpoenpaZ0RHT0duSWJ5YWJ3VE9ZR0JqUnhjc2VhNmRWYkJwNkItbXc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama",
-      "specus"
-    ],
-    "quote_id": "E39a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T02:59:57.038647+00:00",
-    "publish_at": "2026-12-23T20:17:00+00:00",
-    "timestamp": "2026-12-23T20:17:00+00:00"
-  },
-  {
-    "id": "4703f788a3a6",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IRFpoOHR3NWpaVXNlMzRiazRvQmp1djRhc2czcHY3M0FibGJ4WGl2cVRKODFWRlNyYXA0cURZTXRaTy1YdXRaVU12V3A4V2VzYmlzQjhzUWhRS2RrdkJaNDItSXI4dkNpSVJZUXVCYmhmNkVPODE0MTdpeG1VQTA?oc=5\n米政治専門家は、トランプ時代は終焉を迎えると予言したという。\n「真理は権威の娘ではなく、時の娘であると言われるのはもっともである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム84",
-    "original": "Recte enim Veritas Temporis filia dicitur, non Authoritatis.",
-    "original_lang": "la",
-    "theme": "superstitio",
-    "score": 10,
-    "source": "Google News 風評・噂",
-    "source_title": "トランプ時代は終焉を迎える 共和党議員の反乱、政権幹部への疑惑 米政治専門家「4月15日まで」と予言 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IRFpoOHR3NWpaVXNlMzRiazRvQmp1djRhc2czcHY3M0FibGJ4WGl2cVRKODFWRlNyYXA0cURZTXRaTy1YdXRaVU12V3A4V2VzYmlzQjhzUWhRS2RrdkJaNDItSXI4dkNpSVJZUXVCYmhmNkVPODE0MTdpeG1VQTA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "superstitio",
-      "theatri"
-    ],
-    "quote_id": "NO1.84b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T17:24:14.651295+00:00",
-    "publish_at": "2026-12-23T17:17:00+00:00",
-    "timestamp": "2026-12-23T17:17:00+00:00"
   }
 ]
