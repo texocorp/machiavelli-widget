@@ -1,5 +1,42 @@
 [
   {
+    "id": "aa683f37140a",
+    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE16YlFLRlI4TTlLd0ROVjRLdjJSZEVneWZHbFFfM3RrUjlnOGFvVENQSGFXRzgzdVc0cGZtUF9nalFOcl9YQzk3Qm9vTkxaMlRpWUlOTFZ3bHhSdEtaRWlTay02eEVnYVpETnhRYmNiT19zQQ?oc=5\n授業料は無償化された私立高校でも、体操服や修学旅行といった＜想定外＞の『隠れ教育費』がかかっているという。\n「自分に理解できないものを軽んじるのは、愚かな無謀さを伴うばかりか、重大な結果を招く危険な大胆さである。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 学説・未知",
+    "source_title": "授業料は無償化でも体操服や修学旅行など＜想定外＞の「隠れ教育費」…私立高校の学費滞納率、大阪が全国ワースト２ - 読売新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16YlFLRlI4TTlLd0ROVjRLdjJSZEVneWZHbFFfM3RrUjlnOGFvVENQSGFXRzgzdVc0cGZtUF9nalFOcl9YQzk3Qm9vTkxaMlRpWUlOTFZ3bHhSdEtaRWlTay02eEVnYVpETnhRYmNiT19zQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir",
+      "presomption"
+    ],
+    "quote_id": "I.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T08:59:10.238023+00:00",
+    "publish_at": "2026-12-28T07:17:00+00:00",
+    "timestamp": "2026-12-28T07:17:00+00:00"
+  },
+  {
+    "id": "5030f31e5bdc",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42dUJsbjh6MTZnWEVDZm52NmdmQ3RvaHdxWWpXOFo5ZzdQekVBTVpwb2NOOTFOVTZJNEZ0ZzdjcUwyY1phSHZxSEI3dGlSdnlqc2NNVUFBRjBMeVlIQmlPcnNiQ3YzX1k?oc=5\n静岡市立中の兄妹いじめ問題で、教委が誤った説明を行い、第三者調査もできないという。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
+    "theme": "cruaute",
+    "score": 5,
+    "source": "Google News 検索 教育",
+    "source_title": "静岡市立中の兄妹いじめ 教委が誤った説明 第三者調査「できない」 - 朝日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42dUJsbjh6MTZnWEVDZm52NmdmQ3RvaHdxWWpXOFo5ZzdQekVBTVpwb2NOOTFOVTZJNEZ0ZzdjcUwyY1phSHZxSEI3dGlSdnlqc2NNVUFBRjBMeVlIQmlPcnNiQ3YzX1k?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute"
+    ],
+    "quote_id": "II.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T08:53:55.227980+00:00",
+    "publish_at": "2026-12-28T04:17:00+00:00",
+    "timestamp": "2026-12-28T04:17:00+00:00"
+  },
+  {
     "id": "9289060a9f89",
     "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYcUVURlBoWFdyN01EMW5zdHd4dGJDZEpFUUllVUFOUmE4cUN2SHpoSndoTzVVVDlZU1ppVEktYmdMRk1tNjBoT0taN1BPWHBEdmRxZjVqUExaS0p0a3BsMlZXQ3dyQQ?oc=5\n出生率の目標値が相次いで廃止され、女性転出による上昇が実態を反映していないとされた。\n「民にその古い慣わしを侮らせるのはたやすい。それを企てて成し遂げなかった者はいない。だが壊したものの代わりに、より良い状態を打ち立てることとなると、企てた者の多くが徒労に終わった。」\n『エセー II.17「うぬぼれについて」』",
     "theme": "nouveaute",
@@ -675,43 +712,5 @@
     "generated_at": "2026-12-22T16:57:33.100143+00:00",
     "publish_at": "2026-12-23T16:17:00+00:00",
     "timestamp": "2026-12-23T16:17:00+00:00"
-  },
-  {
-    "id": "5f6b7f6eed0b",
-    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nNGxJTThQblNpaHpFZS1YTDB0eUJ5NEpNQWVzVU9STFRDQWdEMmF6ZlRxbGdfb1JfajNKVm5LcVVuNUVlT3FjbmtnY0xDUQ?oc=5\n猫社会学で考える現代人が猫に心を奪われる切実な理由は、猫好きは幸福度が高く孤独を感じにくいかもしれないという。\n「自分の存在を偽りなく享受するすべを知ること、それこそ完全な、いわば神のごとき完成である。」\n『エセー III.13「経験について」』",
-    "theme": "soi",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "猫好きは幸福度が高く孤独を感じにくい？ 「猫社会学」で考える、現代人が猫に心を奪われる切実な理由 - ダ・ヴィンチWeb",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nNGxJTThQblNpaHpFZS1YTDB0eUJ5NEpNQWVzVU9STFRDQWdEMmF6ZlRxbGdfb1JfajNKVm5LcVVuNUVlT3FjbmtnY0xDUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "III.13g",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T16:55:54.230130+00:00",
-    "publish_at": "2026-12-23T13:17:00+00:00",
-    "timestamp": "2026-12-23T13:17:00+00:00"
-  },
-  {
-    "id": "f44ac4f0edfa",
-    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QWHlRRHNSVlpOUl9aVHoyZGYySUEwWklPaWhfTDA0ZlhpQlM1SFU1dUd4eDFzZm1RMHIxUzk5VkQ5Nmxla1llNGc2OGVkSk5UTFBfakJtaXBNMFRNOVVBdGFmajluY3pYdnNYRmtpVXpZQmFtWHRv?oc=5\n認知症の早期発見に銀行口座が使われる新研究だが、老後の資産とプライバシーの間にはジレンマがあるという。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
-    "theme": "medecine",
-    "score": 10,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "認知症の早期発見、銀行口座がカギ－老後の資産を守る新研究とプライバシーのジレンマ - Bloomberg.com",
-    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QWHlRRHNSVlpOUl9aVHoyZGYySUEwWklPaWhfTDA0ZlhpQlM1SFU1dUd4eDFzZm1RMHIxUzk5VkQ5Nmxla1llNGc2OGVkSk5UTFBfakJtaXBNMFRNOVVBdGFmajluY3pYdnNYRmtpVXpZQmFtWHRv?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "savoir",
-      "soi"
-    ],
-    "quote_id": "I.3",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T16:51:59.908246+00:00",
-    "publish_at": "2026-12-23T10:17:00+00:00",
-    "timestamp": "2026-12-23T10:17:00+00:00"
   }
 ]
