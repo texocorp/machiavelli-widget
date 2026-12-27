@@ -1,5 +1,63 @@
 [
   {
+    "id": "33481c02d5f2",
+    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQWC1wOTlUcFVRSEFwZ0tFbTFrZTgtZVU0R3VUNGpSRHByNzlOVFhFeDZJMk1ibG5TWGlXejZnUzRaWWI3YjJvUnowNjkxS0lRT1p3SExB?oc=5\nトランプから在韓米軍撤退という脅しを受けた韓国が本当に恐れるべきは、その撤退のみではないという。\n「傭兵と援軍は、無用であるだけでなく危険である。」\n『君主論 cap.XII』",
+    "theme": "alleanze_dipendenza",
+    "score": 8,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプが李在明に突きつけた「在韓米軍撤退」の脅し、だが韓国が本当に恐れるべきは米軍撤退だけではない(1/4) - JBpress",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQWC1wOTlUcFVRSEFwZ0tFbTFrZTgtZVU0R3VUNGpSRHByNzlOVFhFeDZJMk1ibG5TWGlXejZnUzRaWWI3YjJvUnowNjkxS0lRT1p3SExB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "armi_proprie"
+    ],
+    "quote_id": "AP1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T16:16:32.531058+00:00",
+    "publish_at": "2026-12-28T09:17:00+00:00",
+    "timestamp": "2026-12-28T09:17:00+00:00"
+  },
+  {
+    "id": "22bc652d2104",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFBrUU5zMmJ2TTlBOFhwOURPWUVMdldhWFUzR19RaVFfbEZydlFxeDVLSWR4bDVCQWpWcHlQR3c0bFM0eEVOa1RZbzlwZHVGX3J3OC1ReVVrQUo4QmQzRVAtQ2d1VGZKZkFyS1JHNmFCbGQzM0FMZVJIbzZLTzYzYzFxV1Z2RjZZRXl3ZF9n?oc=5\nイスラエルはヒズボラ軍事部門トップを殺害し、中東各地で緊張が激化しているという。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 9,
+    "source": "Google News 検索 中東",
+    "source_title": "イスラエル、ヒズボラ軍事部門トップ殺害－中東各地で緊張激化 - Bloomberg.com",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFBrUU5zMmJ2TTlBOFhwOURPWUVMdldhWFUzR19RaVFfbEZydlFxeDVLSWR4bDVCQWpWcHlQR3c0bFM0eEVOa1RZbzlwZHVGX3J3OC1ReVVrQUo4QmQzRVAtQ2d1VGZKZkFyS1JHNmFCbGQzM0FMZVJIbzZLTzYzYzFxV1Z2RjZZRXl3ZF9n?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG6",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T16:10:23.057969+00:00",
+    "publish_at": "2026-12-28T06:17:00+00:00",
+    "timestamp": "2026-12-28T06:17:00+00:00"
+  },
+  {
+    "id": "9732e828a3d2",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByZE9EM01Id1NkNjZQZTRyYVFSTEFpdEZ1YUdWV2NSTXRwaFN4OWg3aTdDMmh6ZGlaZWY5SWNlNlBZc3N4SGFpdEFXOUpiZlBhOWFFUUoxQzMwTEsxTDBWUF9QUnZsdEE?oc=5\nイスラエルはヒズボラ軍事部門トップを殺害するとともに、新政権においても攻撃を継続しているという。\n「賢明な指揮官は、味方の兵には戦わざるを得ぬ必要を課し、敵の兵からはそれを取り除くべきである。」\n『リウィウス論 III.12』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 中東",
+    "source_title": "ヒズボラ軍事部門トップを殺害 イスラエル、新政権でも攻撃を継続 - 朝日新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByZE9EM01Id1NkNjZQZTRyYVFSTEFpdEZ1YUdWV2NSTXRwaFN4OWg3aTdDMmh6ZGlaZWY5SWNlNlBZc3N4SGFpdEFXOUpiZlBhOWFFUUoxQzMwTEsxTDBWUF9QUnZsdEE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D3.12",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T15:26:50.646607+00:00",
+    "publish_at": "2026-12-28T03:17:00+00:00",
+    "timestamp": "2026-12-28T03:17:00+00:00"
+  },
+  {
     "id": "087fea8e73f2",
     "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUTFLc202T2IwX0R0U2hadFNlSFpZT2dhOWE0RFM2Sks1dVhNR1JFZHhoRXd5YWxDOWVNUXVjSy0wSUIxNlJxWXI5bnR3NlRpdnBXZ0M0V2Fsb0M0aGZnanBObm11OE9DSFAzbkpfaWN0d003SU9fYXo2SG9XenhYSmhrWGtfdw?oc=5\nイスラエル軍は新政権下で初めてヒズボラ軍事部門トップを攻撃し、その安否は不明と報じられているという。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
     "theme": "guerra",
@@ -669,105 +727,5 @@
     "generated_at": "2026-12-23T03:05:45.573050+00:00",
     "publish_at": "2026-12-24T00:17:00+00:00",
     "timestamp": "2026-12-24T00:17:00+00:00"
-  },
-  {
-    "id": "2da26b1f5509",
-    "text": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUQ1RTdDYW0yVVZNMFFVdGM0NHE0ODRXaWMtVmxuMGpHbzlqNTRBTmZTSUNCdVVRaEd1N0JZTFFnVkZQZzdlaE9JWDhxSVdHVk5NWjAtQXp5UTQ3OGxuVnVUYlh2YmM2aGtXaU9fRFhETWRPeDBwVGJvb0UwRFZaRFZwUko?oc=5\nウクライナ製のミサイルでロシアを攻撃し、これが初成功したことをゼレンスキー大統領が発表した。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナ製ミサイルで攻撃…ロシアへの攻撃で初成功 ゼレンスキー大統領が発表 - 日テレNEWS NNN",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUQ1RTdDYW0yVVZNMFFVdGM0NHE0ODRXaWMtVmxuMGpHbzlqNTRBTmZTSUNCdVVRaEd1N0JZTFFnVkZQZzdlaE9JWDhxSVdHVk5NWjAtQXp5UTQ3OGxuVnVUYlh2YmM2aGtXaU9fRFhETWRPeDBwVGJvb0UwRFZaRFZwUko?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG8",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T02:42:58.085091+00:00",
-    "publish_at": "2026-12-23T21:17:00+00:00",
-    "timestamp": "2026-12-23T21:17:00+00:00"
-  },
-  {
-    "id": "793c3c98aaa8",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDhWelNyM1YyMW1pdnNLYWtlTlpIdkZ6WDFkekR5NnI2aWN4T1laUDBoczlRQjF5ZU4wR0FNTEFNMmttdmNfLXpKTzFKWE5yb0RxWElxaXMwTGR3WW1uMFNjaWY1ODJHZ2ZYWHhfaHVKNnQ3d0xsQm5IT0w2cG5haThhdEY4dw?oc=5\nウクライナが新型の国産弾道ミサイルを用いて初めて攻撃に成功し、ゼレンスキー氏がこれを表明した。\n「尋常な手段では決して得られぬものも、勢いと大胆さによってしばしば得られる。」\n『リウィウス論 III.44』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナ、新型国産弾道ミサイルで初の攻撃成功＝ゼレンスキー氏 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDhWelNyM1YyMW1pdnNLYWtlTlpIdkZ6WDFkekR5NnI2aWN4T1laUDBoczlRQjF5ZU4wR0FNTEFNMmttdmNfLXpKTzFKWE5yb0RxWElxaXMwTGR3WW1uMFNjaWY1ODJHZ2ZYWHhfaHVKNnQ3d0xsQm5IT0w2cG5haThhdEY4dw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D3.44",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T22:37:24.842905+00:00",
-    "publish_at": "2026-12-23T18:17:00+00:00",
-    "timestamp": "2026-12-23T18:17:00+00:00"
-  },
-  {
-    "id": "13cd39602fa4",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EVXZ2b2VHdXVJOWVQdUxfMEhQUUktdFlNNmNlRG5IMWdSalBqTDVGUV9KM1VxZ2hQeUNVUXhCTXRscXkxVlRJT2VjbVNTQ0VQVy13UU14TEQydkNGYnF0ZUFET3NyNTNQT0xWdTU1ZGhKMmRGNHd3MENnVWxrS1U?oc=5\n南方軍は発表した通り、米軍がキューバ近海で訓練を実施中だという。\n「君主たる者、やむを得ぬ場合を除き、他国を攻めるために己より強大な者と手を組んではならぬ。勝てば、汝はその者の虜囚となるからだ。」\n『君主論 cap.XXI』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "米軍、キューバ近海で訓練中 南方軍が発表（CNN.co.jp） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EVXZ2b2VHdXVJOWVQdUxfMEhQUUktdFlNNmNlRG5IMWdSalBqTDVGUV9KM1VxZ2hQeUNVUXhCTXRscXkxVlRJT2VjbVNTQ0VQVy13UU14TEQydkNGYnF0ZUFET3NyNTNQT0xWdTU1ZGhKMmRGNHd3MENnVWxrS1U?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "alleanze_dipendenza",
-      "economia"
-    ],
-    "quote_id": "AD1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T21:49:18.212015+00:00",
-    "publish_at": "2026-12-23T15:17:00+00:00",
-    "timestamp": "2026-12-23T15:17:00+00:00"
-  },
-  {
-    "id": "c2a14760f063",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOXJXZkNvUHVFWExlaEJFZzlhQ1Q1V0dCR2dpbFFNN0w2MXJRaVhOaEYtM3pNejkxV3RFb2I2SFk4S3doSzJiNnc2Vk1uby1Qdk96ODBSV0xzS0VLbTRDMm9TQWg4c1VJaXF3SG9zcnZwbGhKTkFia3VNYWJqc3VKVEtOU191MFcy?oc=5\nウクライナ軍がクリミア大橋の残った鉄道橋を攻撃し、命中弾は20発以上あったが崩落はしなかった。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "クリミア大橋の残った鉄道橋をウクライナ軍が攻撃、命中弾20発以上も崩落はせず（JSF） - エキスパート - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOXJXZkNvUHVFWExlaEJFZzlhQ1Q1V0dCR2dpbFFNN0w2MXJRaVhOaEYtM3pNejkxV3RFb2I2SFk4S3doSzJiNnc2Vk1uby1Qdk96ODBSV0xzS0VLbTRDMm9TQWg4c1VJaXF3SG9zcnZwbGhKTkFia3VNYWJqc3VKVEtOU191MFcy?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D2.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T17:08:25.835865+00:00",
-    "publish_at": "2026-12-23T12:17:00+00:00",
-    "timestamp": "2026-12-23T12:17:00+00:00"
-  },
-  {
-    "id": "bcb56a46a294",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zc2JCSTNTS2g1UmRLeVl5eGk2Y0xjdzV0Z1htMUk4U0VmX0JKNWp6SE5WNmh3WHRnQVRmM093X3h2UjRfaFRjSXBYZUtGSFNXQkdtQWdsZkp6NTRzMWROZE9NY243WGxoaEpiRw?oc=5\nイラン革命防衛隊は、クウェートにある米軍関連基地を攻撃すると発表したという。\n「世間で言われるのとは違い、金銭は戦争の要ではない。」\n『リウィウス論 II.10』",
-    "theme": "guerra",
-    "score": 18,
-    "source": "Google News 国際(World)",
-    "source_title": "イラン革命防衛隊、クウェートの米軍関連基地を攻撃と発表 - 日本経済新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zc2JCSTNTS2g1UmRLeVl5eGk2Y0xjdzV0Z1htMUk4U0VmX0JKNWp6SE5WNmh3WHRnQVRmM093X3h2UjRfaFRjSXBYZUtGSFNXQkdtQWdsZkp6NTRzMWROZE9NY243WGxoaEpiRw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "economia"
-    ],
-    "quote_id": "GU2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T16:07:34.643023+00:00",
-    "publish_at": "2026-12-23T09:17:00+00:00",
-    "timestamp": "2026-12-23T09:17:00+00:00"
   }
 ]
