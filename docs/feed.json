@@ -1,5 +1,64 @@
 [
   {
+    "id": "087fea8e73f2",
+    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUTFLc202T2IwX0R0U2hadFNlSFpZT2dhOWE0RFM2Sks1dVhNR1JFZHhoRXd5YWxDOWVNUXVjSy0wSUIxNlJxWXI5bnR3NlRpdnBXZ0M0V2Fsb0M0aGZnanBObm11OE9DSFAzbkpfaWN0d003SU9fYXo2SG9XenhYSmhrWGtfdw?oc=5\nイスラエル軍は新政権下で初めてヒズボラ軍事部門トップを攻撃し、その安否は不明と報じられているという。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 中東",
+    "source_title": "イスラエル軍がヒズボラ軍事部門トップを攻撃、新政権下で初 安否は「不明」 - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUTFLc202T2IwX0R0U2hadFNlSFpZT2dhOWE0RFM2Sks1dVhNR1JFZHhoRXd5YWxDOWVNUXVjSy0wSUIxNlJxWXI5bnR3NlRpdnBXZ0M0V2Fsb0M0aGZnanBObm11OE9DSFAzbkpfaWN0d003SU9fYXo2SG9XenhYSmhrWGtfdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "D2.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T01:32:21.819577+00:00",
+    "publish_at": "2026-12-28T00:17:00+00:00",
+    "timestamp": "2026-12-28T00:17:00+00:00"
+  },
+  {
+    "id": "81611a1700fb",
+    "text": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0s5OFZmeTZmWEkwaWp4ZGlPVlhrOUtSTkd5bUVWdXByMDRneFNrUFl2MWhnamRsQkFpcHd0RDJjdjc1Ym4yQ0N5UUVPM3A1ODc2Ylllc3YwR3V2d2wwQUpQUFctQk5hTGFrbG9NSXkxenR6bW1UOTZxNFVubmxEVWN6RHE?oc=5\nロシア軍がウクライナ全土への攻撃を再開し、各地で死傷者が発生した。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "クリスマス「停戦」が終了 ロシア軍、ウクライナ全土への攻撃再開 各地で死傷者（2026年12月26日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0s5OFZmeTZmWEkwaWp4ZGlPVlhrOUtSTkd5bUVWdXByMDRneFNrUFl2MWhnamRsQkFpcHd0RDJjdjc1Ym4yQ0N5UUVPM3A1ODc2Ylllc3YwR3V2d2wwQUpQUFctQk5hTGFrbG9NSXkxenR6bW1UOTZxNFVubmxEVWN6RHE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "FV2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T01:25:08.235492+00:00",
+    "publish_at": "2026-12-27T21:17:00+00:00",
+    "timestamp": "2026-12-27T21:17:00+00:00"
+  },
+  {
+    "id": "8f8c5c42ca1e",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFbGhibm1jZENyOUlkckh2SklocU5zRWRWOExaMDUwd3NIY2I5SEhLbDY4QWdkeFh0RXVHX1BjWUt5OEpESktlWlRpNnlEM3lyUHVRZm5lTQ?oc=5\nウクライナはキーウでロシアのミサイル攻撃を受け、停戦終了直後に戦闘が再開したという。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシアのミサイル攻撃を受けた建物の前に立つ救急隊員ら＝26日、ウクライナ・キーウ（ロイター＝共同） - Xマス停戦終了、ウクライナとロシアすぐ戦闘再開 キーウに弾道ミサイル、ロシア各地には無人機 - 写真・画像(1/2) - 西日本新聞me",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFbGhibm1jZENyOUlkckh2SklocU5zRWRWOExaMDUwd3NIY2I5SEhLbDY4QWdkeFh0RXVHX1BjWUt5OEpESktlWlRpNnlEM3lyUHVRZm5lTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "AG8",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T00:46:37.533019+00:00",
+    "publish_at": "2026-12-27T18:17:00+00:00",
+    "timestamp": "2026-12-27T18:17:00+00:00"
+  },
+  {
     "id": "5efe45a5bf51",
     "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fUnBqbllpUzhjU3djaHVTZkxVcTBXZjZqa0RyOXZOeEE2bEJHeXJtRElkcEtzdS1PSVB3SUxibks1ZjhPREdYSXIwdnh6TDNvaFJvbFRYaE9ZcVFmb2NhcjNPZw?oc=5\nロシア・ウクライナ間の停戦期間が終了し、露軍が発電所などを攻撃した。\n「尋常な手段では決して得られぬものも、勢いと大胆さによってしばしば得られる。」\n『リウィウス論 III.44』",
     "theme": "guerra",
@@ -710,69 +769,5 @@
     "generated_at": "2026-12-22T16:07:34.643023+00:00",
     "publish_at": "2026-12-23T09:17:00+00:00",
     "timestamp": "2026-12-23T09:17:00+00:00"
-  },
-  {
-    "id": "0bc466a6196c",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XVGVMQjA1V3JEbE9VZEJranVMaE1ZSHduSUdIc21MRXBVS1BkWUxndWZaZEwySFpBWS1IMGw3ZXNTRklrZjEwVnZsaV84QklXbldkNGlLMHdvX1NLSFRqWjZn?oc=5\nイスラエルがハマスに対し、3ヶ月以内の武装解除を要求するとともに、軍事行動を示唆した。\n「獣の性を巧みに用いるべき君主は、狐と獅子の両者を範とせねばならぬ。獅子は罠を見破れず、狐は狼を退けられぬ。」\n『君主論 cap.XVIII』",
-    "theme": "inganno_simulazione",
-    "score": 13,
-    "source": "Google News 国際(World)",
-    "source_title": "イスラエル、ハマスに3カ月以内の武装解除要求－軍事行動も示唆 - Infoseek",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XVGVMQjA1V3JEbE9VZEJranVMaE1ZSHduSUdIc21MRXBVS1BkWUxndWZaZEwySFpBWS1IMGw3ZXNTRklrZjEwVnZsaV84QklXbldkNGlLMHdvX1NLSFRqWjZn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione",
-      "economia",
-      "armi_proprie"
-    ],
-    "quote_id": "IS1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T08:00:04.881971+00:00",
-    "publish_at": "2026-12-23T06:17:00+00:00",
-    "timestamp": "2026-12-23T06:17:00+00:00"
-  },
-  {
-    "id": "8c74469243ce",
-    "text": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUlhmb2NhVy1FTVUtRjFjZ1FxMmxnb3VTblBFX3hEQV9MWkU4V1JpZ1kwRFlxZU1LSnBBemRpeVRmLW5mLXN6anMtTl9tQnpVZTJjVXBmTXIzNFR0YjdiaWZ4VHNTcnVzb3k2WlZad2U5dUt1M3d5bmxRUmZkZFBQWFJwdkpsS05aYUHSAY8BQVVfeXFMTU5NVHQzcDZXNFkya1RUMXJZYzNoY3JhOHo2alJtR3NQUlM4Wm5QbGQ3TGlMbmg0VmxzbnN1bC1sR2c5QjBXbnRjV0t1U2xfcHNsUkd5MVBFZDJyNllIZHFOc0o3Y2JFOE0yMmQ5V0NBYUlmT3hMQnFRMzE0VG1MTnBxeXBMbzVHa3BnUm9OWFk?oc=5\n金正恩氏は国家核態勢を強化し、敵対勢力を抑止することを目的としているという。\n「人は、恐れられている者よりも、愛されている者を害することにためらいが少ない。」\n『君主論 cap.XVII』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 国際(World)",
-    "source_title": "金正恩氏「国家核態勢を強化」　敵対勢力を抑止、日本念頭か - ｄメニューニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUlhmb2NhVy1FTVUtRjFjZ1FxMmxnb3VTblBFX3hEQV9MWkU4V1JpZ1kwRFlxZU1LSnBBemRpeVRmLW5mLXN6anMtTl9tQnpVZTJjVXBmTXIzNFR0YjdiaWZ4VHNTcnVzb3k2WlZad2U5dUt1M3d5bmxRUmZkZFBQWFJwdkpsS05aYUHSAY8BQVVfeXFMTU5NVHQzcDZXNFkya1RUMXJZYzNoY3JhOHo2alJtR3NQUlM4Wm5QbGQ3TGlMbmg0VmxzbnN1bC1sR2c5QjBXbnRjV0t1U2xfcHNsUkd5MVBFZDJyNllIZHFOc0o3Y2JFOE0yMmQ5V0NBYUlmT3hMQnFRMzE0VG1MTnBxeXBMbzVHa3BnUm9OWFk?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "imperi_declino",
-      "economia"
-    ],
-    "quote_id": "P17a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T07:33:01.254981+00:00",
-    "publish_at": "2026-12-23T03:17:00+00:00",
-    "timestamp": "2026-12-23T03:17:00+00:00"
-  },
-  {
-    "id": "45b51c95c7ff",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xdi1fLVRQb3NtS0tkSGdhS0tQcmpaNVNkTzJPZzNCcll3SDJzbTNzQW5SSWpUdWhEVHQ5Rk16OFRTNGtKQVpsY2QtSFNXY1ZIQm15TWpVdURUVU8wSHk5bmJqZ3RGUEE2bEJ2Wg?oc=5\n米国における国防権限法の今期の廃案可能性が示唆され、対イラン攻撃を巡って与野党間で対立が生じている。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
-    "theme": "guerra",
-    "score": 9,
-    "source": "Google News 検索 中東",
-    "source_title": "米国防権限法、今期廃案の可能性 対イラン攻撃巡り与野党対立 - 日本経済新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xdi1fLVRQb3NtS0tkSGdhS0tQcmpaNVNkTzJPZzNCcll3SDJzbTNzQW5SSWpUdWhEVHQ5Rk16OFRTNGtKQVpsY2QtSFNXY1ZIQm15TWpVdURUVU8wSHk5bmJqZ3RGUEE2bEJ2Wg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "economia",
-      "armi_proprie"
-    ],
-    "quote_id": "AP2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-22T01:01:18.833846+00:00",
-    "publish_at": "2026-12-23T00:17:00+00:00",
-    "timestamp": "2026-12-23T00:17:00+00:00"
   }
 ]
