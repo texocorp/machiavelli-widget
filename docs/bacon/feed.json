@@ -1,5 +1,69 @@
 [
   {
+    "id": "714a5d42c61c",
+    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wNzVrUlJnQlh3RzhKZ1IzWkhYWk1rVmFCMmJVZkxTNkNmUHRyUnJQaHA1ZGt6SDgwTjd2T1d3RERsMjFTb1gtS2Q1OHBsM1dQVDZweVJLVjVYaG5WUjVDUWxnNnRjbno3ZC1DYmxPVzZvYnFv?oc=5\nClaudeで開発されたエミュレーター『ratnes』が、理論上の限界タイムを数学的に証明したという。\n「彼らは野心と気取りをもってそれを示し、仮面をかぶせたように形を整えて人々の前に出す。あたかもあらゆる点で完全で、完成に至っているかのように。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
+    "original": "Illi enim ea ambitione et affectatione eas proponunt, atque in eum modum efformatas ac veluti personatas in hominum conspectum producunt, ac si illae omni ex parte perfectae essent et ad exitum perductae.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 14,
+    "source": "Google News 科学",
+    "source_title": "初代スーパーマリオを56.8秒でクリア判定。Claudeで開発のエミュレーター「ratnes」が理論上の限界タイムを数学的に証明？（生成AIクローズアップ） 1枚目の写真・画像 - テクノエッジ TechnoEdge",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wNzVrUlJnQlh3RzhKZ1IzWkhYWk1rVmFCMmJVZkxTNkNmUHRyUnJQaHA1ZGt6SDgwTjd2T1d3RERsMjFTb1gtS2Q1OHBsM1dQVDZweVJLVjVYaG5WUjVDUWxnNnRjbno3ZC1DYmxPVzZvYnFv?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "theatri",
+      "novitas"
+    ],
+    "quote_id": "NO1.86a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T19:32:48.223670+00:00",
+    "publish_at": "2026-12-29T17:17:00+00:00",
+    "timestamp": "2026-12-29T17:17:00+00:00"
+  },
+  {
+    "id": "45407570825f",
+    "text": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rYUZCUzhZd01mVXZkQWJBX1c1ZXdjYmtBWUozTWtSOVZSU19FUmU2dGIwMm5LRFNCcWpQZlZHb1FEYVdqaTFV?oc=5\nフロントロウは「生成AIによる架空の論文引用、2025年に約12万8,000件と推定」と報じた。\n「必要なだけのことを知り、それでもなお自分は十分には知っていないと考えるほうが、十分に知っていると考えながら、必要なことを何一つ知らないよりもよい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム126",
+    "original": "Atque melius est scire quantum opus sit, et tamen nos non penitus scire putare, quam penitus scire nos putare, et tamen nil eorum quae opus est scire.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 14,
+    "source": "Google News AI利活用・技術",
+    "source_title": "生成AIによる架空の論文引用、2025年に約12万8,000件と推定 - フロントロウ",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rYUZCUzhZd01mVXZkQWJBX1c1ZXdjYmtBWUozTWtSOVZSU19FUmU2dGIwMm5LRFNCcWpQZlZHb1FEYVdqaTFV?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia"
+    ],
+    "quote_id": "NO1.126",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T19:26:13.741696+00:00",
+    "publish_at": "2026-12-29T14:17:00+00:00",
+    "timestamp": "2026-12-29T14:17:00+00:00"
+  },
+  {
+    "id": "e82f41082d24",
+    "text": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5meWRfVVdpcGtoOUdkRHV3SURLaUVWWDdEQ0t1YUtwaGk1M0VucloyY0hRU0k4WFR5UHZiWFBTUHhIczZfY3lZ?oc=5\n戸田建設が都内で土木技術に関する研究発表会を開き、そのテーマとしてAIの活用推進を掲げた。\n「物事の始めと着手の時をよく見計らうことほど、大きな知恵はない。」\n『随筆集』第21篇「遅延について」",
+    "original": "There is surely no greater wisdom, than well to time the beginnings, and onsets, of things.",
+    "original_lang": "en",
+    "theme": "studium",
+    "score": 14,
+    "source": "Google News AI利活用・技術",
+    "source_title": "戸田建設／都内で土木技術研究発表会開く／ＡＩ活用推進テーマに - 日刊建設工業新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5meWRfVVdpcGtoOUdkRHV3SURLaUVWWDdEQ0t1YUtwaGk1M0VucloyY0hRU0k4WFR5UHZiWFBTUHhIczZfY3lZ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia"
+    ],
+    "quote_id": "E21b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T19:17:30.464344+00:00",
+    "publish_at": "2026-12-29T11:17:00+00:00",
+    "timestamp": "2026-12-29T11:17:00+00:00"
+  },
+  {
     "id": "0d9069f6d959",
     "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51eXRzRVZfVjNlRFZ1MXZzdGZjeXhGdWZNNUQwOFR4TUxXTXgxa2NJQ2EzaUh6N1FEUEFHaGdPcmpGNHJrQUtRUmVXQktRanFqODZ2bm9UOXZRMTVFeXR3TExzMG15MV9XSEFJeA?oc=5\n神戸薬科大学では『データは外に出さない』という方針でローカルAIを導入し、その活用を広げているという。\n「探しもせず別のことをしていた人々が、偶然か機会によって多くの有用なものを見つけたのなら、同じ人々が探し、それに取り組み、しかも衝動的にでなく筋道と順序をもってすれば、はるかに多くが見つかるに違いないことは、誰も疑えない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム108",
     "original": "… si hominibus non quaerentibus, et aliud agentibus, multa utilia, tanquam casu quodam aut per occasionem, inventa sint; nemini dubium esse posse, quin iisdem quaerentibus et hoc agentibus, idque via et ordine, non impetu et desultorie, longe plura detegi necesse sit.",
@@ -744,67 +808,5 @@
     "generated_at": "2026-12-24T11:34:38.648283+00:00",
     "publish_at": "2026-12-25T02:17:00+00:00",
     "timestamp": "2026-12-25T02:17:00+00:00"
-  },
-  {
-    "id": "1e295c038912",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKS3pvTFhSRFZ3aEhweGJTdGdHclVqeGNncm1ZNzJrdFlZR3IwY2ZqVkpJeTBXLUlOazVFbTlLbHlVaXdHU0FwVXlVTUxuTlpvZGo3Z205WVRMUnlKS2hMdVgwQW1oM1U?oc=5\n神奈川県横須賀市は生成ＡＩを使って災害現場に対応する実証実験を行い、手応えを感じたという。\n「だが、およそ最良の論証は経験である。ただし、それが実験そのものに即している限りにおいてである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム70",
-    "original": "Sed demonstratio longe optima est experientia; modo haereat in ipso experimento.",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 16,
-    "source": "Google News AI利活用・技術",
-    "source_title": "生成ＡＩを使って災害現場対応 神奈川県横須賀市が実証実験で手応え - 読売新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKS3pvTFhSRFZ3aEhweGJTdGdHclVqeGNncm1ZNzJrdFlZR3IwY2ZqVkpJeTBXLUlOazVFbTlLbHlVaXdHU0FwVXlVTUxuTlpvZGo3Z205WVRMUnlKS2hMdVgwQW1oM1U?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "experientia"
-    ],
-    "quote_id": "NO1.70",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T02:03:36.474860+00:00",
-    "publish_at": "2026-12-24T23:17:00+00:00",
-    "timestamp": "2026-12-24T23:17:00+00:00"
-  },
-  {
-    "id": "b7df935d1187",
-    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2UzF5NUh6VDNBSndHTFBSaUVRTFg2T3JzalpOdzA5OTZTb2JmdDBac2hac2NrQUJjbnRoQzdEeWJKZ2RIczlYTmNOb1JKOGdTcXFDMU9VMlQ?oc=5\n日仏の若手AI研究者がパリで合同ワークショップを開催したという。\n「探しもせず別のことをしていた人々が、偶然か機会によって多くの有用なものを見つけたのなら、同じ人々が探し、それに取り組み、しかも衝動的にでなく筋道と順序をもってすれば、はるかに多くが見つかるに違いないことは、誰も疑えない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム108",
-    "original": "… si hominibus non quaerentibus, et aliud agentibus, multa utilia, tanquam casu quodam aut per occasionem, inventa sint; nemini dubium esse posse, quin iisdem quaerentibus et hoc agentibus, idque via et ordine, non impetu et desultorie, longe plura detegi necesse sit.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 20,
-    "source": "Google News AI・研究政策",
-    "source_title": "日仏の若手AI研究者による合同ワークショップをパリで開催 - 科学技術振興機構（JST）",
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2UzF5NUh6VDNBSndHTFBSaUVRTFg2T3JzalpOdzA5OTZTb2JmdDBac2hac2NrQUJjbnRoQzdEeWJKZ2RIczlYTmNOb1JKOGdTcXFDMU9VMlQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia"
-    ],
-    "quote_id": "NO1.108",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T01:53:45.084891+00:00",
-    "publish_at": "2026-12-24T20:17:00+00:00",
-    "timestamp": "2026-12-24T20:17:00+00:00"
-  },
-  {
-    "id": "df06c93c5014",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xUUxURHV3YlFzVG05RHM4a3g1S2hqVGJRcXNDc0pCTENqay1mSEZLQl9lNU1mRk9sV25BdnROY2I2dWlmWHE3dTMtRVJUMzdidjZWZ3owOUM5VkY5NW1z?oc=5\nライブドアニュースは「便乗でまた燃える ヒカル恋人の炎上から読み解くSNSの構造」と報じた。\n「舞台のための作り話は、歴史に基づく真の話よりも整って優美であり、人が望むとおりのものになっている。」\n『ノヴム・オルガヌム』第1巻 アフォリズム62",
-    "original": "… ut narrationes fictae ad scenam narrationibus ex historia veris concinniores sint et elegantiores, et quales quis magis vellet.",
-    "original_lang": "la",
-    "theme": "fama",
-    "score": 10,
-    "source": "Google News SNS・報道",
-    "source_title": "便乗でまた燃える ヒカル恋人の炎上から読み解くSNSの構造 - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xUUxURHV3YlFzVG05RHM4a3g1S2hqVGJRcXNDc0pCTENqay1mSEZLQl9lNU1mRk9sV25BdnROY2I2dWlmWHE3dTMtRVJUMzdidjZWZ3owOUM5VkY5NW1z?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "fama"
-    ],
-    "quote_id": "NO1.62",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T17:42:30.937354+00:00",
-    "publish_at": "2026-12-24T17:17:00+00:00",
-    "timestamp": "2026-12-24T17:17:00+00:00"
   }
 ]
