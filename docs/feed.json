@@ -1,5 +1,25 @@
 [
   {
+    "id": "895b472a97ad",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ydzhuWTYzZ2theVlHNVpwdWdjcFZqdnFBeXJJV0NMVW05aDJxbUtrZkY5cVRUel8zZENPck1fNUpWd1Z0TVhfRW13al9SMG43eFIwTjRjWkxRbl94dVk4WW9ORVVqV3FsdkJxR3oyaG5scUZIa3hxRjlRTm9qQXM?oc=5\nキューバは外交関係断絶を表明し、自国の防衛権行使として米との関係を切ったという。\n「獣の性を巧みに用いるべき君主は、狐と獅子の両者を範とせねばならぬ。獅子は罠を見破れず、狐は狼を退けられぬ。」\n『君主論 cap.XVIII』",
+    "theme": "inganno_simulazione",
+    "score": 10,
+    "source": "Google News 検索 安全保障",
+    "source_title": "キューバ外相、米との外交関係断絶を表明 「自国防衛の権利ある」（ロイター） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ydzhuWTYzZ2theVlHNVpwdWdjcFZqdnFBeXJJV0NMVW05aDJxbUtrZkY5cVRUel8zZENPck1fNUpWd1Z0TVhfRW13al9SMG43eFIwTjRjWkxRbl94dVk4WW9ORVVqV3FsdkJxR3oyaG5scUZIa3hxRjlRTm9qQXM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "inganno_simulazione",
+      "armi_proprie"
+    ],
+    "quote_id": "IS1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T18:53:49.080741+00:00",
+    "publish_at": "2026-12-29T06:17:00+00:00",
+    "timestamp": "2026-12-29T06:17:00+00:00"
+  },
+  {
     "id": "c48bd3cd96d3",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIaFVjb1pDRnRqNC1aejFUZXNtdVZwMHRyeThjNUttS3NaekVlQWdxa2lxN3Z1UExfMUduazdoQ25NQlo0VzF4NHZma2NJNmoxWk9kVUduRzJSa3ZuMWRMZlJEbUFqZjNlX1JodnptWkVGVEEyaU5fY1ZERGM4bFE?oc=5\nロシアは恒久停戦に応じず、ウクライナの目的が軍再編にあると外相が述べたという。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -666,82 +686,5 @@
     "generated_at": "2026-12-24T11:30:33.452338+00:00",
     "publish_at": "2026-12-25T03:17:00+00:00",
     "timestamp": "2026-12-25T03:17:00+00:00"
-  },
-  {
-    "id": "a36353aeeac7",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xSDBKMm4wUGpkWUZMdlBQVVhJSl8tcnMtcGNWMF9PeUNscmRocUdURzBDYWFOQUV3Uk1oNzR0YVJFMHd2UjFIeWNOT0U3NFk3bDEtazFJRzllSVVEc093?oc=5\nパキスタンが過激派対策を名目にアフガニスタンに空爆を行い、対立が深まっているという。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 11,
-    "source": "Google News 国際(World)",
-    "source_title": "パキスタンがアフガニスタン空爆 過激派対策めぐり対立深まる - NHKニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xSDBKMm4wUGpkWUZMdlBQVVhJSl8tcnMtcGNWMF9PeUNscmRocUdURzBDYWFOQUV3Uk1oNzR0YVJFMHd2UjFIeWNOT0U3NFk3bDEtazFJRzllSVVEc093?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "consiglio"
-    ],
-    "quote_id": "AG1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T11:11:15.474152+00:00",
-    "publish_at": "2026-12-25T00:17:00+00:00",
-    "timestamp": "2026-12-25T00:17:00+00:00"
-  },
-  {
-    "id": "1602f2a92ff6",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjblJWNGZqZnVka3l4UmVkcnlSZldUWFBPS3dLb0JIQVdZblA5My1idE8tUWZtNzlZYU4tYURNbXNRYnVtd2N2R2ZHSTNrMGZ1ZFEyZHhQMnZqOXJ1MmdmMEpDSzFqQnBYcWlRcE42YWJSODRYYUktMjI4UGFoRVE?oc=5\nトランプ大統領はアイゼンコット首相との会談で、イランをすぐに攻撃する計画はないと表明したという。\n「優れた指揮官は、必要に迫られるか好機に招かれぬ限り、決して決戦に臨まぬ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 米国の外交",
-    "source_title": "トランプ大統領－アイゼンコット首相の初の首脳会談…「イランをすぐに攻撃する計画ない」（中央日報日本語版） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjblJWNGZqZnVka3l4UmVkcnlSZldUWFBPS3dLb0JIQVdZblA5My1idE8tUWZtNzlZYU4tYURNbXNRYnVtd2N2R2ZHSTNrMGZ1ZFEyZHhQMnZqOXJ1MmdmMEpDSzFqQnBYcWlRcE42YWJSODRYYUktMjI4UGFoRVE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "AG11",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T22:27:45.743413+00:00",
-    "publish_at": "2026-12-24T21:17:00+00:00",
-    "timestamp": "2026-12-24T21:17:00+00:00"
-  },
-  {
-    "id": "d0c13aedd7c7",
-    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JMjhXa1g2MTYwVVhhaEVmT2o4ck5OQk1hN3RaSVJhSVp5TlNfbHZ5NDZNTllsRFlLSWs2VmpaNTVMVW45T2xnZ3BPUzBLU0tvd3QzQlpnckhmMk51RWhzeXdLTnQ3SVFrSUtYVE1za0VLYlJDcG01Tzd3?oc=5\nロシアとウクライナの間で48時間のクリスマス停戦が開始され、直前の大規模攻撃により19人が死亡した。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシアとウクライナ48時間のクリスマス停戦開始 直前には大規模攻撃で19人死亡 - テレ朝NEWS",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JMjhXa1g2MTYwVVhhaEVmT2o4ck5OQk1hN3RaSVJhSVp5TlNfbHZ5NDZNTllsRFlLSWs2VmpaNTVMVW45T2xnZ3BPUzBLU0tvd3QzQlpnckhmMk51RWhzeXdLTnQ3SVFrSUtYVE1za0VLYlJDcG01Tzd3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "AG3",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T22:15:13.810917+00:00",
-    "publish_at": "2026-12-24T18:17:00+00:00",
-    "timestamp": "2026-12-24T18:17:00+00:00"
-  },
-  {
-    "id": "6868be02edcc",
-    "text": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNZmZLLTJTMkZpaDQxNjVVYXNhdXFPNWpRMzV3Z0tvUm5wazlRLURFWnZlbVBYazlkMXRFc1NhVHdtc1ZrRHJsel9hQkltRjg3TmdLeEVxWW1tNVd2QXlIeEhFMkV1WS1JdGo2ZThnOUM5YmxJV05jUHpESnVJR1ViV0UzYWhad0pNNlk1SlY4R3I3UlJWcmpyanVrTnJOeThqUHluQV9VYVBnWFFxU0RZM2hBNXM0S1JvMjVFbTlweWpvaHNWSlhzeHVoWURYdGJhc1hxNV80b1JjcGxfR3d4MV9PbG45QklaTWdPUTRHbDh5X3VvUFhhWWZhSVVneWtrSkhqTkdjbkQ1bXNNcE5YeXNCcUFWSEk4N2VCRGpUa3lTMVBsWDJqMlNhZ0plQV9sV005RC11WGxsbkJhVHNOeHRPWG12WXdwN3JQVC1jUDdmbVVTaDV6dzhRM1ZoNFJTcmZKODNLVVhDdkE1bmdmVHl6aXVyMmxVaDJxSzUzSlM0MG54ZnZwWkFLMG5YREUxMXhVZ2cyU0VwZVRvTUdpdC12WjZ2MWJ3WGFxaU5IZUpSWnZFUzJqSV9Pdm9tTnByZjhQd2puQjlIQ0ZGUFc4NDl4d244WnRXQ2JCaFpoNVVKbmNQUWRqNm9TNmxTOWFGQU1ENjJUQ0xpQWZaVjJyMDBKcjFSeG1BQjlOYkFoNGY3VVdtRkFZb19lUGVMcTZsWG5ONzNsbWdGdzg0YTJGZjgxeHdkSmhqbmZTY0xhY0JWcDBVcFV6QmprZDl0YlU?oc=5\nイスラエルのアイゼンコット首相は対イラン新規軍事行動について即時計画はないと表明したという。\n「弱い国家は決断が下手で、熟慮することができぬ。何かを選ぶとしても、それは自らの選択ではなく、必要に迫られてのことである。」\n『リウィウス論 I.38』",
-    "theme": "necessita",
-    "score": 10,
-    "source": "Google News 検索 中東",
-    "source_title": "トランプ氏、イスラエルのアイゼンコット首相と対イラン新規軍事行動の「即時計画はない」と表明 - アラブニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNZmZLLTJTMkZpaDQxNjVVYXNhdXFPNWpRMzV3Z0tvUm5wazlRLURFWnZlbVBYazlkMXRFc1NhVHdtc1ZrRHJsel9hQkltRjg3TmdLeEVxWW1tNVd2QXlIeEhFMkV1WS1JdGo2ZThnOUM5YmxJV05jUHpESnVJR1ViV0UzYWhad0pNNlk1SlY4R3I3UlJWcmpyanVrTnJOeThqUHluQV9VYVBnWFFxU0RZM2hBNXM0S1JvMjVFbTlweWpvaHNWSlhzeHVoWURYdGJhc1hxNV80b1JjcGxfR3d4MV9PbG45QklaTWdPUTRHbDh5X3VvUFhhWWZhSVVneWtrSkhqTkdjbkQ1bXNNcE5YeXNCcUFWSEk4N2VCRGpUa3lTMVBsWDJqMlNhZ0plQV9sV005RC11WGxsbkJhVHNOeHRPWG12WXdwN3JQVC1jUDdmbVVTaDV6dzhRM1ZoNFJTcmZKODNLVVhDdkE1bmdmVHl6aXVyMmxVaDJxSzUzSlM0MG54ZnZwWkFLMG5YREUxMXhVZ2cyU0VwZVRvTUdpdC12WjZ2MWJ3WGFxaU5IZUpSWnZFUzJqSV9Pdm9tTnByZjhQd2puQjlIQ0ZGUFc4NDl4d244WnRXQ2JCaFpoNVVKbmNQUWRqNm9TNmxTOWFGQU1ENjJUQ0xpQWZaVjJyMDBKcjFSeG1BQjlOYkFoNGY3VVdtRkFZb19lUGVMcTZsWG5ONzNsbWdGdzg0YTJGZjgxeHdkSmhqbmZTY0xhY0JWcDBVcFV6QmprZDl0YlU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "D1.38",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T18:55:01.260004+00:00",
-    "publish_at": "2026-12-24T15:17:00+00:00",
-    "timestamp": "2026-12-24T15:17:00+00:00"
   }
 ]
