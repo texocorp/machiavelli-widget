@@ -1,5 +1,77 @@
 [
   {
+    "id": "42d7c149bffd",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xMkh0Rms3akVoaTl5RGxPeFE5UEZMMm9FY3hRWkR1VzVvNTB2SnZCRklwYlhWTWVESjk5Mjl3X01HUUNOT2U3VFRJaFE2MUsyTHFhbzZjczhhOWo1SUZr?oc=5\nELEMOsが概念を覆す新車『e-NEXCAR』を発売し、無駄を削ぎ落としたデザインで高さ43cmにたたんで車輪で引けるという。\n「そこから何を学ぶべきか。二つの説のどちらが正しいかに心を煩わすには及ばぬ、ということではないか。千年後に第三の説が現れて、先の二つを覆さぬと誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 検索 学説・未知",
+    "source_title": "シニアカーの概念を覆す、ELEMOsの「e-NEXCAR」新発売 無駄を削ぎ落としたデザイン、高さ43cmにたたんで車輪で引ける - 千葉テレビ放送株式会社",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xMkh0Rms3akVoaTl5RGxPeFE5UEZMMm9FY3hRWkR1VzVvNTB2SnZCRklwYlhWTWVESjk5Mjl3X01HUUNOT2U3VFRJaFE2MUsyTHFhbzZjczhhOWo1SUZr?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "II.12f",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T19:19:58.458614+00:00",
+    "publish_at": "2026-12-29T19:17:00+00:00",
+    "timestamp": "2026-12-29T19:17:00+00:00"
+  },
+  {
+    "id": "d1b4185a4db0",
+    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wRjZwLU05SG1zYjVVQmJmU1EtSzloM0ViWGdRT3VkTVJnQ21hOEVmNXA2NkJOZEhEUWdUQWUwcXhBZW5lazU2UThSNkg1cmRaZDhyVjVFdHNJOGZmaDkwbA?oc=5\n前西条市長が『パワハラ発信』と問題視され選挙無効提訴したという。\n「真実を語る者も、偽りを語る者と同じくらい愚かでありうる。問題は語る内容ではなく、語り方なのだから。」\n『エセー III.8「談論の術について」』",
+    "theme": "lois",
+    "score": 0,
+    "source": "Google News 検索 職場",
+    "source_title": "前西条市長が選挙無効求め提訴 「パワハラ発信」問題視 高松高裁 - 愛媛新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wRjZwLU05SG1zYjVVQmJmU1EtSzloM0ViWGdRT3VkTVJnQ21hOEVmNXA2NkJOZEhEUWdUQWUwcXhBZW5lazU2UThSNkg1cmRaZDhyVjVFdHNJOGZmaDkwbA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "vanite"
+    ],
+    "quote_id": "III.8d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T19:16:30.283282+00:00",
+    "publish_at": "2026-12-29T16:17:00+00:00",
+    "timestamp": "2026-12-29T16:17:00+00:00"
+  },
+  {
+    "id": "6f97283eaf25",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hTXVaOFh3bGtMWXRtWEo5V2JwTS1LUC1hTEFoU2Rxbm9ZdE52ODlKX2VoRjl6eG9VTWN1M1R4X2p5UHdGeEllTy15YURIS1E?oc=5\nベストな睡眠時間は8時間ではなく、脳も体も若返らせる快眠という新常識があるという。\n「学問の手前にある、いろはの無知があり、学問の後に来る、博士の無知がある、と言ってもよさそうだ。後者は学問そのものが作り出し、生み出す無知である。」\n『エセー I.54「むなしい精緻さについて」』",
+    "theme": "coutume",
+    "score": 0,
+    "source": "Google News 健康",
+    "source_title": "ベストな睡眠時間は｢8時間｣ではない…同志社大教授が解説｢脳も体も若返らせる快眠｣の新常識 - PRESIDENT Online（プレジデントオンライン）",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hTXVaOFh3bGtMWXRtWEo5V2JwTS1LUC1hTEFoU2Rxbm9ZdE52ODlKX2VoRjl6eG9VTWN1M1R4X2p5UHdGeEllTy15YURIS1E?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "coutume"
+    ],
+    "quote_id": "I.54",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T19:12:35.279554+00:00",
+    "publish_at": "2026-12-29T13:17:00+00:00",
+    "timestamp": "2026-12-29T13:17:00+00:00"
+  },
+  {
+    "id": "c39cf0c0bd12",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZl9hOTVkLUZHNi1iVE9TU3RpYW1MdGpWS3o5S1QzemZfSWJHUDlxRjdvRERZU1dQTTVmY2ZZRE1wTDVNbEhWd0l2ZUJPSkxCVlpFZWtyYjhkc0FLbmVVazV1b1pzRFVPQy12Y0NydDBOV3VyeUFLWDNrZ0xrYXl4MmZXaTZWZWFsdW1peVFR?oc=5\nキム・ジャンフンは全国ツアーのチケット不正転売に怒り、『数百万ウォンで人生台無しに』と語ったという。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
+    "theme": "lois",
+    "score": 2,
+    "source": "Google News 検索 世相",
+    "source_title": "キム・ジャンフン、全国ツアーのチケット不正転売に怒り「数百万ウォンで人生台無しに」 - 조선일보",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZl9hOTVkLUZHNi1iVE9TU3RpYW1MdGpWS3o5S1QzemZfSWJHUDlxRjdvRERZU1dQTTVmY2ZZRE1wTDVNbEhWd0l2ZUJPSkxCVlpFZWtyYjhkc0FLbmVVazV1b1pzRFVPQy12Y0NydDBOV3VyeUFLWDNrZ0xrYXl4MmZXaTZWZWFsdW1peVFR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "profit"
+    ],
+    "quote_id": "II.15",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T19:10:04.229673+00:00",
+    "publish_at": "2026-12-29T10:17:00+00:00",
+    "timestamp": "2026-12-29T10:17:00+00:00"
+  },
+  {
     "id": "16005c942cb7",
     "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHVUc1SHo1d2NWUGgyeGlHWXpONDFLenUxdnFQb1VuaERoN0NwRWdOdWxOLWFVUFZUVUU3aWlKelJpY0xEQmtZY3o2Q3NXUmZhdGx1OVRCQy0?oc=5\n過剰忖度による県議の立件に対して、壁となったドン側近らの追及が本格化したという。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
     "theme": "inconstance",
@@ -635,76 +707,5 @@
     "generated_at": "2026-12-24T11:35:38.470230+00:00",
     "publish_at": "2026-12-25T04:17:00+00:00",
     "timestamp": "2026-12-25T04:17:00+00:00"
-  },
-  {
-    "id": "e28c76c15643",
-    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JOEM4VEdIVEFDbGxISjVjNDBsWTBkNGM2UEJnT3B4eWdqYy1TRkV0LXZKQmwtcU83bXFDaWlObDlaTXdHdFlHbmdMV1NhWlpZSGc?oc=5\n『東ベルリン事件』の故ユン・イサン作曲家は、再審で無罪判決を受けると伝えられている。\n「拷問とは危険な発明である。それは真実を試すというより、忍耐を試すもののように思われる。」\n『エセー II.5「良心について」』",
-    "theme": "lois",
-    "score": 8,
-    "source": "Google News 検索 裁き",
-    "source_title": "「東ベルリン事件」の故ユン・イサン作曲家、再審で無罪判決 - 매일경제",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JOEM4VEdIVEFDbGxISjVjNDBsWTBkNGM2UEJnT3B4eWdqYy1TRkV0LXZKQmwtcU83bXFDaWlObDlaTXdHdFlHbmdMV1NhWlpZSGc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois"
-    ],
-    "quote_id": "II.5",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T11:32:53.166167+00:00",
-    "publish_at": "2026-12-25T01:17:00+00:00",
-    "timestamp": "2026-12-25T01:17:00+00:00"
-  },
-  {
-    "id": "e36388029ed6",
-    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSW5EMnkwcHRhcjB4MnE5SWdaZXAxcWNaXzN1aFFIY2VKOWVpMnVwaVRYdmxBMTI4bmdNekJMbGt6SlhyQ0pmb1hSTXNFMDFuSEJzcWdrb3JDcE9leHRJWVQyM0tIeFBpaU1N?oc=5\nカスハラ対応に関わる管理職1,020人を対象にした調査で、対策整備は8割超が前進している一方、約9割が顧客と従業員の『食い違い』を経験しており判断に迷う実態が浮き彫りになった。\n「この考えは、問いのかたちでこそ確かに捉えられる――『私は何を知っているか?』」\n『エセー II.12「レーモン・スボンの弁護」』",
-    "theme": "inconstance",
-    "score": 1,
-    "source": "Google News 検索 職場",
-    "source_title": "【カスハラ対応に関わる管理職1,020人に調査】対策整備は8割超が前進、それでも約9割が顧客と従業員の「食い違い」を経験。判断に迷うの実態が浮き彫りに！ - PR TIMES",
-    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSW5EMnkwcHRhcjB4MnE5SWdaZXAxcWNaXzN1aFFIY2VKOWVpMnVwaVRYdmxBMTI4bmdNekJMbGt6SlhyQ0pmb1hSTXNFMDFuSEJzcWdrb3JDcE9leHRJWVQyM0tIeFBpaU1N?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "II.12a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T23:05:27.372854+00:00",
-    "publish_at": "2026-12-24T22:17:00+00:00",
-    "timestamp": "2026-12-24T22:17:00+00:00"
-  },
-  {
-    "id": "d5ff124bb488",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KQzFsaWZXSTlmSk9oYmx4ZkVyQXg0dGt6OFdkaGFoaWJKZDJWeGFvQld6ck1zMEd5azNUQk4wOUlrWGZtMWk1Um4xOGJVVVlGdWxZM3ZzeDUyWVhXSURKbGdxUG13Y0JGSGNzV2RKZnV6eGd5dDZ2QkFPYlZnQVE?oc=5\n都市部で平日の通勤がコロナ前の水準に戻り、テレワークから出社回帰が進んでいるという。\n「我々はひどく愚かだ。『あの人は無為に一生を過ごした』『今日は何もしなかった』などと言う。何だって、あなたは生きたではないか。それこそあなたの務めのうちで、最も根本的であるばかりか、最も輝かしいものなのだ。」\n『エセー III.13「経験について」』",
-    "theme": "nouveaute",
-    "score": 2,
-    "source": "Google News 検索 職場",
-    "source_title": "テレワークからの「出社回帰」進む 都市部で平日の通勤はコロナ前の水準に 休日の「外出率」は初めて半数を下回る 国交省「全国都市交通特性調査」（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KQzFsaWZXSTlmSk9oYmx4ZkVyQXg0dGt6OFdkaGFoaWJKZDJWeGFvQld6ck1zMEd5azNUQk4wOUlrWGZtMWk1Um4xOGJVVVlGdWxZM3ZzeDUyWVhXSURKbGdxUG13Y0JGSGNzV2RKZnV6eGd5dDZ2QkFPYlZnQVE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "nouveaute"
-    ],
-    "quote_id": "III.13q",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T23:02:48.720700+00:00",
-    "publish_at": "2026-12-24T19:17:00+00:00",
-    "timestamp": "2026-12-24T19:17:00+00:00"
-  },
-  {
-    "id": "d0de553285ba",
-    "text": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXJUa3MxTWxWeXNzX2tEWUNsempPUklFMUFqRlROYUVOcktaWjZBdUVxN3dtNlFyVkwxTzhrSXVDQXhMS1g3TjBCMGZZNlE4RC1XMzZMdzNscldjTmpjMl8zbmpCRG41QVJSRjRhenlVVFk1ckN6SHNTWk54U3RpLQ?oc=5\n孤独死現場が放置される問題に対し、『死後福祉』へ法や制度を整備する動きがあるという。\n「奇跡とは、自然の在り方によるのではなく、自然についての我々の無知によるものである。慣れは、我々の判断の目を眠らせる。」\n『エセー I.23「慣習について」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "放置される孤独死現場…「死後福祉」へ法・制度整備を - 조선일보",
-    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXJUa3MxTWxWeXNzX2tEWUNsempPUklFMUFqRlROYUVOcktaWjZBdUVxN3dtNlFyVkwxTzhrSXVDQXhMS1g3TjBCMGZZNlE4RC1XMzZMdzNscldjTmpjMl8zbmpCRG41QVJSRjRhenlVVFk1ckN6SHNTWk54U3RpLQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "soi"
-    ],
-    "quote_id": "I.23d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T17:28:08.513350+00:00",
-    "publish_at": "2026-12-24T16:17:00+00:00",
-    "timestamp": "2026-12-24T16:17:00+00:00"
   }
 ]
