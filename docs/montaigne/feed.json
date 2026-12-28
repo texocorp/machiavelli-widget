@@ -1,5 +1,40 @@
 [
   {
+    "id": "16005c942cb7",
+    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHVUc1SHo1d2NWUGgyeGlHWXpONDFLenUxdnFQb1VuaERoN0NwRWdOdWxOLWFVUFZUVUU3aWlKelJpY0xEQmtZY3o2Q3NXUmZhdGx1OVRCQy0?oc=5\n過剰忖度による県議の立件に対して、壁となったドン側近らの追及が本格化したという。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 検索 慣習・同調",
+    "source_title": "過剰忖度、県議立件に壁 ドン側近ら追及本格化 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHVUc1SHo1d2NWUGgyeGlHWXpONDFLenUxdnFQb1VuaERoN0NwRWdOdWxOLWFVUFZUVUU3aWlKelJpY0xEQmtZY3o2Q3NXUmZhdGx1OVRCQy0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "I.39b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T08:28:15.629763+00:00",
+    "publish_at": "2026-12-29T07:17:00+00:00",
+    "timestamp": "2026-12-29T07:17:00+00:00"
+  },
+  {
+    "id": "dd4376bbb1d1",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WZWNLTVRDV2l4UkJFcDNWVkJKWHZkRXI3cXZfQ1NUR0RvZVNfdE9la2w4TlJmQ3hMRkc2V3FVRmhEUnZyNkZiWXZ3VnJzVFU2ODlyRWo4VGl4bG9FRmV3UUwxT0pqX0d3Vkw5VExTWXRSQ1hPRWcwTGNGS1FPazA?oc=5\n年金受給開始時期の選択について、損得や健康寿命、税・社会保険料の影響などを巡って議論が行われている。\n「あなたの生のたえまない営みは、死を築くことにほかならない。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "mort",
+    "score": 1,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "「年金繰下げ受給の損得と生活設計」「健康寿命や税・社会保険料の影響に注目」 - 年金受給開始時期の選択を巡る議論 - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WZWNLTVRDV2l4UkJFcDNWVkJKWHZkRXI3cXZfQ1NUR0RvZVNfdE9la2w4TlJmQ3hMRkc2V3FVRmhEUnZyNkZiWXZ3VnJzVFU2ODlyRWo4VGl4bG9FRmV3UUwxT0pqX0d3Vkw5VExTWXRSQ1hPRWcwTGNGS1FPazA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "medecine"
+    ],
+    "quote_id": "I.20c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T08:22:18.875396+00:00",
+    "publish_at": "2026-12-29T04:17:00+00:00",
+    "timestamp": "2026-12-29T04:17:00+00:00"
+  },
+  {
     "id": "85efb2a40b87",
     "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfZ2ZOSHRmTjk2QjlqenRTaWJCVWVYWGlZbXZPTThPa2ZqaEYweUpIOHhmYUpCelNWckdPRUhtZE5jZF80NVBBbm1vN0ZNUjA?oc=5\n真木よう子は、学歴コンプレックスについて語って、今は数学と物理の勉強をしているという。\n「誰がより多く知っているかではなく、誰がよりよく知っているかを問うべきであった。」\n『エセー I.25「衒学について」』",
     "theme": "vanite",
@@ -671,45 +706,5 @@
     "generated_at": "2026-12-23T17:28:08.513350+00:00",
     "publish_at": "2026-12-24T16:17:00+00:00",
     "timestamp": "2026-12-24T16:17:00+00:00"
-  },
-  {
-    "id": "21ff0aa0d644",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGbUNuR050VVEtazdWbTRiLTR6Q1BlLXNHeDZzTzJQM1BQQ0Q5QXJlRU95Nzd6UG12X0Q1djZMaGN4UWxNUERtYkFVU2stRnp4SUZyY1JqVnp0aEItZTlYenpncUlBc2lOSjFOaEJHdmU1V0RKcTdyMHp0ODZlQjQ?oc=5\n町長は職員に対し『5年の時効になるまで黙っているしかない』『行きたければ行けよ、できんかろう』と言ったという。\n「法はしばしば愚か者によって作られる。さらにしばしば、平等を憎むあまり公正を欠く人々によって作られる。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 国内",
-    "source_title": "立山町長の発言をパワハラと認定 未徴収分を徴収すべきと進言した町職員に「5年の時効になるまで黙っているしかない」「 行きたければ行けよ、できんかろう」 自らの給料80％減額条例案を可決（FNNプライムオンライン） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGbUNuR050VVEtazdWbTRiLTR6Q1BlLXNHeDZzTzJQM1BQQ0Q5QXJlRU95Nzd6UG12X0Q1djZMaGN4UWxNUERtYkFVU2stRnp4SUZyY1JqVnp0aEItZTlYenpncUlBc2lOSjFOaEJHdmU1V0RKcTdyMHp0ODZlQjQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "profit",
-      "vanite"
-    ],
-    "quote_id": "III.13b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T17:25:14.133214+00:00",
-    "publish_at": "2026-12-24T13:17:00+00:00",
-    "timestamp": "2026-12-24T13:17:00+00:00"
-  },
-  {
-    "id": "c53815ebd766",
-    "text": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pbS1LN0NLc1ZkWjZ2d0syWG9fM2lUM1plcTdicTJWZVpzNmVlNlpZQ1J3R0FFQjhDYWtVWFEwZHRkT3FvSjN0YnlUbEhWbmI1RHZFamV4RGliRmVGSjFRRVI0MVV3ckV3d0E?oc=5\nキオクシアや星野リゾートが常識を覆す動きを見せる中、AI企業も狙われているという。\n「そこから何を学ぶべきか。二つの説のどちらが正しいかに心を煩わすには及ばぬ、ということではないか。千年後に第三の説が現れて、先の二つを覆さぬと誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
-    "theme": "presomption",
-    "score": 4,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "常識を覆すキオクシア／星野リゾート、訪日客減に先手／狙われるAI企業（2026年12月22日版） - 日経ビジネス電子版",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pbS1LN0NLc1ZkWjZ2d0syWG9fM2lUM1plcTdicTJWZVpzNmVlNlpZQ1J3R0FFQjhDYWtVWFEwZHRkT3FvSjN0YnlUbEhWbmI1RHZFamV4RGliRmVGSjFRRVI0MVV3ckV3d0E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "presomption",
-      "profit",
-      "coutume"
-    ],
-    "quote_id": "II.12f",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T10:18:25.646428+00:00",
-    "publish_at": "2026-12-24T10:17:00+00:00",
-    "timestamp": "2026-12-24T10:17:00+00:00"
   }
 ]
