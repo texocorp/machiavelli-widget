@@ -1,5 +1,66 @@
 [
   {
+    "id": "e1e74a31282f",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZkhfR2xBTFUtYktqUkhid0dGeFFDV3ZmREJXYUtlWVFncnJsQzdOY1YwX2tfY1Z6TFUwR1Uwdk1TQkhoZ1dYNFRhZmU3dVYzNHQ3SE1uMXdnZlZLd3ZSMWl2YmI2aElMY3hzVmtYZHcwdXJqS0wxbmZmX2g2OUU?oc=5\nロシアはクリスマス停戦終了直後、ウクライナ全土を空爆再開したという。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "クリスマス停戦終了直後…ロシアが空爆再開、ウクライナ全土で12人死亡（中央日報日本語版） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZkhfR2xBTFUtYktqUkhid0dGeFFDV3ZmREJXYUtlWVFncnJsQzdOY1YwX2tfY1Z6TFUwR1Uwdk1TQkhoZ1dYNFRhZmU3dVYzNHQ3SE1uMXdnZlZLd3ZSMWl2YmI2aElMY3hzVmtYZHcwdXJqS0wxbmZmX2g2OUU?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "P03c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T00:34:13.724894+00:00",
+    "publish_at": "2026-12-29T00:17:00+00:00",
+    "timestamp": "2026-12-29T00:17:00+00:00"
+  },
+  {
+    "id": "9b29d4b4c07b",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41WFdjYUxWTVEyY1FtU05RNUdOUFFJZ3A0ek90N2RFeUdQVWk5UEo0cGswUjBIRVhQTXBFVXhEU05wc3Q3TlFvLVcxZHhVWmRvUms3UG4wMWxwZG1CYVFqYWs4VFNSZVJWMnlseQ?oc=5\nウクライナはロシア領に自国製弾道ミサイルを撃ち込み、長距離攻撃の応酬が再開されたという。\n「災いが国家の内に、あるいは国家に対して大きく育ってしまったなら、正面からぶつかるより、時間を稼いで凌ぐ方が賢明である。」\n『リウィウス論 I.33』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ウクライナ、ロシア領に自国製弾道ミサイル 長距離攻撃の応酬再開 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41WFdjYUxWTVEyY1FtU05RNUdOUFFJZ3A0ek90N2RFeUdQVWk5UEo0cGswUjBIRVhQTXBFVXhEU05wc3Q3TlFvLVcxZHhVWmRvUms3UG4wMWxwZG1CYVFqYWs4VFNSZVJWMnlseQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "economia"
+    ],
+    "quote_id": "D1.33",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-28T00:22:37.117432+00:00",
+    "publish_at": "2026-12-28T21:17:00+00:00",
+    "timestamp": "2026-12-28T21:17:00+00:00"
+  },
+  {
+    "id": "3ae819782ca2",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RaHBBYklCb0VtYTdRY002TXVVZWt4WFpyZHI5SzFpX2Vac2U3SEVmeWFYNUNXbFFfc2c2Q0NDLTc4aEJuWWZkY1F0cjZoR2o0VHdfYk5Nd3B5SGNGZ0V0X2tYNHNSV0lEcjdJLQ?oc=5\nキューバへの攻撃に対してカリブ海の警戒が強化され、メキシコは武力行使を断固として拒否した。\n「優れた指揮官は、必要に迫られるか好機に招かれぬ限り、決して決戦に臨まぬ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 13,
+    "source": "Google News 国際(World)",
+    "source_title": "キューバ攻撃、カリブ海に強まる警戒 メキシコ「武力行使は断固拒否」 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RaHBBYklCb0VtYTdRY002TXVVZWt4WFpyZHI5SzFpX2Vac2U3SEVmeWFYNUNXbFFfc2c2Q0NDLTc4aEJuWWZkY1F0cjZoR2o0VHdfYk5Nd3B5SGNGZ0V0X2tYNHNSV0lEcjdJLQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "economia"
+    ],
+    "quote_id": "AG11",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-27T23:58:41.408307+00:00",
+    "publish_at": "2026-12-28T18:17:00+00:00",
+    "timestamp": "2026-12-28T18:17:00+00:00"
+  },
+  {
     "id": "9e56104950c5",
     "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93WmlzVWhfYWwtQ21VZWxpRVV4bk5wWE5Ydi1YOVgtXzAtMjRmSFJ2YUQtNDNhcjFNckg5ZnREYVkzZFdmaDJydVAweFpuY1ZIX0tya1lR?oc=5\nプーチンはロシアを追い詰めるウクライナのドローン攻撃に対し、たまらず企業の接収に動くという。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -702,50 +763,5 @@
     "generated_at": "2026-12-23T11:06:02.688455+00:00",
     "publish_at": "2026-12-24T09:17:00+00:00",
     "timestamp": "2026-12-24T09:17:00+00:00"
-  },
-  {
-    "id": "d03ff1d9c594",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xaHVUT2FDd1ZOZnJRdjNHVzllYmk5WkNfSUFsTVVOcm85eHRIQWNqemhpTGhXQzFrcHdITWxJRTdnc09PY2VvcVBwcjNubWlZNkNnOUNsbU1kdGNZdENJSC1wb1Y4WFQ4dE9uOXln0gFzQVVfeXFMTkRvMWJKRkRhWTZLelhoVmVFZC1xUlFNOG05X3hvZWRhMTFyb3VsYjQ4MEhRbUxsN0tBQTRfZFJ3T1pjSWJnWHZIUFA4Zm5KaWluODMwaWhQTElmanZRaHZHdHVhRHpOWnVnaVZDeVZWV3VPYw?oc=5\nイランはドローン攻撃をめぐりアメリカを非難し、報復を示唆する発言をしているという。\n「公に対してであれ私人に対してであれ、加えられた侮辱に報いぬことは、国家にとってかくも危険である。」\n『リウィウス論 II.28』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "イラン イラクでのドローン攻撃めぐりアメリカを非難　報復を示唆 - ｄメニューニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xaHVUT2FDd1ZOZnJRdjNHVzllYmk5WkNfSUFsTVVOcm85eHRIQWNqemhpTGhXQzFrcHdITWxJRTdnc09PY2VvcVBwcjNubWlZNkNnOUNsbU1kdGNZdENJSC1wb1Y4WFQ4dE9uOXln0gFzQVVfeXFMTkRvMWJKRkRhWTZLelhoVmVFZC1xUlFNOG05X3hvZWRhMTFyb3VsYjQ4MEhRbUxsN0tBQTRfZFJ3T1pjSWJnWHZIUFA4Zm5KaWluODMwaWhQTElmanZRaHZHdHVhRHpOWnVnaVZDeVZWV3VPYw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "alleanze_dipendenza",
-      "popolo_principe",
-      "economia"
-    ],
-    "quote_id": "D2.28",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T10:29:20.907777+00:00",
-    "publish_at": "2026-12-24T06:17:00+00:00",
-    "timestamp": "2026-12-24T06:17:00+00:00"
-  },
-  {
-    "id": "5f865a2d8c86",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6bkRKdEwxcG1jVTVzSHBPZlBUVlVrMVVvZGdYUHpKWk5NYi1SWVFfcVR3RUxUdDhzN0pwd2dpN2VFUkdLSFI3XzBlRjdkNFRscjlxUHJkTUhnSzFwUmNVR0EyVHVnLVBjMFEycg?oc=5\nキューバ大統領は米国の侵攻を地獄と呼び、ベネズエラへの急襲が再現される事態に警戒を示しているという。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
-    "theme": "guerra",
-    "score": 18,
-    "source": "Google News 国際(World)",
-    "source_title": "キューバ大統領「米侵攻なら地獄」 ベネズエラ急襲の再現に警戒 - 日本経済新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6bkRKdEwxcG1jVTVzSHBPZlBUVlVrMVVvZGdYUHpKWk5NYi1SWVFfcVR3RUxUdDhzN0pwd2dpN2VFUkdLSFI3XzBlRjdkNFRscjlxUHJkTUhnSzFwUmNVR0EyVHVnLVBjMFEycg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "alleanze_dipendenza",
-      "economia"
-    ],
-    "quote_id": "P19a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-23T09:57:39.837277+00:00",
-    "publish_at": "2026-12-24T03:17:00+00:00",
-    "timestamp": "2026-12-24T03:17:00+00:00"
   }
 ]
