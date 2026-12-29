@@ -1,5 +1,67 @@
 [
   {
+    "id": "c27fb430fd64",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11RHNkVGtzeDZzNmNyR1c3Z2dpbDZkb0xyc2ZFdzJ1T3NrMjdGY2FFZUhvbDJ1amVDR1U3aFhRcFJISnpGY1VuNVZfdkdaOXJIWm1mbEYwWjJScGxHRk9tSFRQQ3N1aWs?oc=5\n嗣江建栄は、耐量子計算機暗号と生成AIが拓く遠隔画像診断の未来について語ったという。\n「しるしの中で、果実から取るしるしほど確かで高貴なものはない。果実と生み出された成果こそが、学説の真実の保証人のようなものだからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム73",
+    "original": "Inter signa, nullum magis certum aut nobile est, quam quod ex fructibus. Fructus enim et opera inventa pro veritate philosophiarum velut sponsores et fidejussores sunt.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 14,
+    "source": "Google News AI利活用・技術",
+    "source_title": "耐量子計算機暗号と生成AIが拓く遠隔画像診断の未来｜嗣江建栄 - mbp-japan.com",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11RHNkVGtzeDZzNmNyR1c3Z2dpbDZkb0xyc2ZFdzJ1T3NrMjdGY2FFZUhvbDJ1amVDR1U3aFhRcFJISnpGY1VuNVZfdkdaOXJIWm1mbEYwWjJScGxHRk9tSFRQQ3N1aWs?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia"
+    ],
+    "quote_id": "NO1.73",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T11:23:58.195610+00:00",
+    "publish_at": "2026-12-30T11:17:00+00:00",
+    "timestamp": "2026-12-30T11:17:00+00:00"
+  },
+  {
+    "id": "d8d6ce19c60b",
+    "text": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Vd1dTNU5mZ0U4VDliYTFEXzU1STdPaDFrWVROLVRxTDRleUtNYXN5OGE2c29UcmhacEZMTzE4SXVCd3AwWHIw?oc=5\n腫瘍学における人工知能の世界市場に関する分析レポートが発表されたという。\n「印刷術、火薬、羅針盤。この三つが、世界における事物の様相と状態を一変させた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "Artis nimirum Imprimendi, Pulveris Tormentarii, et Acus Nauticae. Haec enim tria rerum faciem et statum in orbe terrarum mutaverunt …",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 15,
+    "source": "Google News AI利活用・技術",
+    "source_title": "腫瘍学における人工知能（AI）の世界市場（2026年～2032年）、市場規模（ハードウェア、ソフトウェア、およびサービス）・分析レポートを発表 - Newscast.jp",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Vd1dTNU5mZ0U4VDliYTFEXzU1STdPaDFrWVROLVRxTDRleUtNYXN5OGE2c29UcmhacEZMTzE4SXVCd3AwWHIw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "experientia"
+    ],
+    "quote_id": "NO1.129a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T11:13:32.399354+00:00",
+    "publish_at": "2026-12-30T08:17:00+00:00",
+    "timestamp": "2026-12-30T08:17:00+00:00"
+  },
+  {
+    "id": "7b1448406f9a",
+    "text": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbkJ6ZFNGeHNLOWhpWHpCREpQSXp4Mk1ucnR5b3ZfSzRVUXRrMFN1Z3EzZldVQWdzUVdIaC1Zal9qVHNJZVpVMWRPVEtKakd2S1B1UmhQOXJxWTVOMHdPaWRzYUlIRU52X3g3NUdHRWJ1LXhxRnA1NHdUeUdwWU9oMnprc3pETmRGNmtZUDYzendpSWZQbzl2QzB5bGlkX01MNUxDVVBHZkhEY0xIT0VYbk56dDJSajZB?oc=5\n科学技術情報通信部と教育部が生成AI活用ガイドを配布し、学校での活用方針を示すという。\n「素手も、放任された知性も、大したことはできない。事は道具と補助によって成し遂げられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム2",
+    "original": "Nec manus nuda, nec intellectus sibi permissus, multum valet; instrumentis et auxiliis res perficitur …",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 19,
+    "source": "Google News AI・研究政策",
+    "source_title": "科学技術情報通信部と教育部、学校向け生成AI活用ガイドを配布 - 디지털투데이",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbkJ6ZFNGeHNLOWhpWHpCREpQSXp4Mk1ucnR5b3ZfSzRVUXRrMFN1Z3EzZldVQWdzUVdIaC1Zal9qVHNJZVpVMWRPVEtKakd2S1B1UmhQOXJxWTVOMHdPaWRzYUlIRU52X3g3NUdHRWJ1LXhxRnA1NHdUeUdwWU9oMnprc3pETmRGNmtZUDYzendpSWZQbzl2QzB5bGlkX01MNUxDVVBHZkhEY0xIT0VYbk56dDJSajZB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia"
+    ],
+    "quote_id": "NO1.2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T11:07:30.829907+00:00",
+    "publish_at": "2026-12-30T05:17:00+00:00",
+    "timestamp": "2026-12-30T05:17:00+00:00"
+  },
+  {
     "id": "9e4ce99498e2",
     "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zNmxnelhSUmFjbV8xVklMMFhTMWhxZmR4bzBwNllrZHF1cjJlQXJiM1hfNWJHZTFoclQxUjZ2MEl0WGlaWVBaQWZxTEY0b1p3MzFycU56NTVEQk0?oc=5\n有識者は『活用法を誤れば、誰でも悪用できる』と指摘し、生成AIとの向き合い方が問われているという。\n「最後に、学問や技術が悪意や奢侈などへと堕落させられると異を唱える者がいても、それに心を動かされる必要はない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
     "original": "Postremo, siquis depravationem scientiarum et artium ad malitiam et luxuriam et similia objecerit; id neminem moveat.",
@@ -742,69 +804,5 @@
     "generated_at": "2026-12-24T23:34:46.767586+00:00",
     "publish_at": "2026-12-25T20:17:00+00:00",
     "timestamp": "2026-12-25T20:17:00+00:00"
-  },
-  {
-    "id": "b5bdf72711c1",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVZUU3M5MWZQZ3ZZNEZvY2FzdFc5d1Z1ZHhaMFR5b2V5cVZ0MXM2WWNEcTdMclN5N1lvc2VaMktNemFudlROVFBPRzZ0NHdqeXF5RmtBQVpGNUxHb3BXd19wbVlmdWFlZmY0N1NHdTg2Y0NQUkc5TVZKX0MwdkdFLVZseUFZcnp2eUE5Q2ZB?oc=5\n生成AIはパンフレットの制作などにも活用され、デジタル技術によって教育現場が変わりつつあるという。\n「印刷術、火薬、羅針盤。この三つが、世界における事物の様相と状態を一変させた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
-    "original": "Artis nimirum Imprimendi, Pulveris Tormentarii, et Acus Nauticae. Haec enim tria rerum faciem et statum in orbe terrarum mutaverunt …",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 15,
-    "source": "Google News AI・研究政策",
-    "source_title": "生成AI活用しパンフレット制作も…デジタル技術で変わる教育現場はいま (ＫＹＴ鹿児島読売テレビ) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVZUU3M5MWZQZ3ZZNEZvY2FzdFc5d1Z1ZHhaMFR5b2V5cVZ0MXM2WWNEcTdMclN5N1lvc2VaMktNemFudlROVFBPRzZ0NHdqeXF5RmtBQVpGNUxHb3BXd19wbVlmdWFlZmY0N1NHdTg2Y0NQUkc5TVZKX0MwdkdFLVZseUFZcnp2eUE5Q2ZB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia"
-    ],
-    "quote_id": "NO1.129a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T19:00:43.340974+00:00",
-    "publish_at": "2026-12-25T17:17:00+00:00",
-    "timestamp": "2026-12-25T17:17:00+00:00"
-  },
-  {
-    "id": "5fd23c2b0acc",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yYW5sOUw0Unl1QkdjYUFEazd0SFVRdjFmOWpIRHRsR2EtSVVESG9nWGdkUWptSk04bTB3bWszcmVaTVZPX2hlQ2xpQU84TmFHYlc2a2dHZ2oyb21EanBTWjZCMFBUb2lVOHBDUQ?oc=5\n茨城高専の学生が国際学術会議で最優秀発表賞を受賞するということが報道されたという。\n「最後に、学問や技術が悪意や奢侈などへと堕落させられると異を唱える者がいても、それに心を動かされる必要はない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
-    "original": "Postremo, siquis depravationem scientiarum et artium ad malitiam et luxuriam et similia objecerit; id neminem moveat.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 15,
-    "source": "Google News AI・研究政策",
-    "source_title": "茨城高専の学生が国際学術会議で最優秀発表賞を受賞 - KEK｜高エネルギー加速器研究機構",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yYW5sOUw0Unl1QkdjYUFEazd0SFVRdjFmOWpIRHRsR2EtSVVESG9nWGdkUWptSk04bTB3bWszcmVaTVZPX2hlQ2xpQU84TmFHYlc2a2dHZ2oyb21EanBTWjZCMFBUb2lVOHBDUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia"
-    ],
-    "quote_id": "NO1.129d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T18:49:44.193521+00:00",
-    "publish_at": "2026-12-25T14:17:00+00:00",
-    "timestamp": "2026-12-25T14:17:00+00:00"
-  },
-  {
-    "id": "b3848e4f1383",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MWVJZaUNjZ0d3SF91YUpGYWtBQWVYSmlwSGp6bldwSkRFYTQyUnZ4MHhfdGtfSUN2MXJrNFNQcjRfblg1ZE5GY2FPMXVzUEtVVmJ0YTlfRTgyTko3UW9pbmxKcHotN25rYkNsVnFB?oc=5\nClaudeに著作権歌詞を出力させる検証結果を、AI研究者が公開したという。\n「必要なだけのことを知り、それでもなお自分は十分には知っていないと考えるほうが、十分に知っていると考えながら、必要なことを何一つ知らないよりもよい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム126",
-    "original": "Atque melius est scire quantum opus sit, et tamen nos non penitus scire putare, quam penitus scire nos putare, et tamen nil eorum quae opus est scire.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 16,
-    "source": "Google News 生成AIの論争",
-    "source_title": "Claudeに「？？？」で著作権歌詞を出力、AI研究者が検証結果を公開 - Dosya Haber",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MWVJZaUNjZ0d3SF91YUpGYWtBQWVYSmlwSGp6bldwSkRFYTQyUnZ4MHhfdGtfSUN2MXJrNFNQcjRfblg1ZE5GY2FPMXVzUEtVVmJ0YTlfRTgyTko3UW9pbmxKcHotN25rYkNsVnFB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia",
-      "experientia"
-    ],
-    "quote_id": "NO1.126",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T12:00:13.402778+00:00",
-    "publish_at": "2026-12-25T11:17:00+00:00",
-    "timestamp": "2026-12-25T11:17:00+00:00"
   }
 ]
