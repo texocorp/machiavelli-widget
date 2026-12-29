@@ -1,5 +1,67 @@
 [
   {
+    "id": "9e4ce99498e2",
+    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zNmxnelhSUmFjbV8xVklMMFhTMWhxZmR4bzBwNllrZHF1cjJlQXJiM1hfNWJHZTFoclQxUjZ2MEl0WGlaWVBaQWZxTEY0b1p3MzFycU56NTVEQk0?oc=5\n有識者は『活用法を誤れば、誰でも悪用できる』と指摘し、生成AIとの向き合い方が問われているという。\n「最後に、学問や技術が悪意や奢侈などへと堕落させられると異を唱える者がいても、それに心を動かされる必要はない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "Postremo, siquis depravationem scientiarum et artium ad malitiam et luxuriam et similia objecerit; id neminem moveat.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 13,
+    "source": "Google News AI・研究政策",
+    "source_title": "「AIが、AIを育てる」当たり前になった生成AIとの未来 有識者「活用法を誤れば、誰でも悪用できる」問われる生成AIとの「向き合い方」 | 高知のニュース・天気｜KUTV NEWS | KUTVテレビ高知 - TBS NEWS DIG",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zNmxnelhSUmFjbV8xVklMMFhTMWhxZmR4bzBwNllrZHF1cjJlQXJiM1hfNWJHZTFoclQxUjZ2MEl0WGlaWVBaQWZxTEY0b1p3MzFycU56NTVEQk0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "theatri"
+    ],
+    "quote_id": "NO1.129d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T03:16:21.583401+00:00",
+    "publish_at": "2026-12-30T02:17:00+00:00",
+    "timestamp": "2026-12-30T02:17:00+00:00"
+  },
+  {
+    "id": "ec23e88752bf",
+    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9odnlPSDMtVU5wYWpyN1dNMm5OMTNKSFFfck5EdFlLUEFQNi10VTJucGZhZFFsaGZFZ090M2ZzeE1kWE1CZFJPZ3NUWkNkV0kxcjNoaDVPVGJnZw?oc=5\n北海道新聞デジタルは「生成AIで仕事減の『不安ある』34％ 道民意識調査 『使ったことがない』50％」と報じた。\n「人間の知性は、ひとたび気に入ったもの(受け容れられ信じられているから、あるいは心地よいから)に、ほかのすべてを引き寄せ、それを支持し一致させようとする。」\n『ノヴム・オルガヌム』第1巻 アフォリズム46",
+    "original": "Intellectus humanus in iis quae semel placuerunt (aut quia recepta sunt et credita, aut quia delectant), alia etiam omnia trahit ad suffragationem et consensum cum illis …",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 13,
+    "source": "Google News AI利活用・技術",
+    "source_title": "生成AIで仕事減の「不安ある」34％ 道民意識調査 「使ったことがない」50％ - 北海道新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9odnlPSDMtVU5wYWpyN1dNMm5OMTNKSFFfck5EdFlLUEFQNi10VTJucGZhZFFsaGZFZ090M2ZzeE1kWE1CZFJPZ3NUWkNkV0kxcjNoaDVPVGJnZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "tribus"
+    ],
+    "quote_id": "NO1.46a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T03:04:03.857520+00:00",
+    "publish_at": "2026-12-29T23:17:00+00:00",
+    "timestamp": "2026-12-29T23:17:00+00:00"
+  },
+  {
+    "id": "5ea0f7593d00",
+    "text": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVRHOURDVTNaSXlDa1hKcnZUSjRlYUk3YXJoQVNpUFlMeU1nRGpNNU1pUlUwdGVnd05IZ0lVNDExMzEzTUgwWmVZWjZJTF9kam1hYVhwRzFvMktGY2dhNnNrZGF1ektRUmk5YUptd1BTZ1RlTXhpbUczMzFGSXZWTkZkOXY2V1FOVnVlUTZYU1M2am55N1hZMnQ5OWRZWUk1Ump6YzNJNlBLRU9IcWJRNUp3bW0?oc=5\n科学技術情報通信部は、AI・R&D強化を打ち出したが、サイバー対応についてはなお課題が残っているという。\n「生き物が生まれたばかりのときは不格好であるように、時の産み落とす子であるあらゆる革新もまた、初めは不格好である。」\n『随筆集』第24篇「革新について」",
+    "original": "As the births of living creatures, at first are ill-shapen, so are all innovations, which are the births of time.",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 14,
+    "source": "Google News AI・研究政策",
+    "source_title": "科学技術情報通信部、AI・R&D強化 サイバー対応になお課題 - 디지털투데이",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVRHOURDVTNaSXlDa1hKcnZUSjRlYUk3YXJoQVNpUFlMeU1nRGpNNU1pUlUwdGVnd05IZ0lVNDExMzEzTUgwWmVZWjZJTF9kam1hYVhwRzFvMktGY2dhNnNrZGF1ektRUmk5YUptd1BTZ1RlTXhpbUczMzFGSXZWTkZkOXY2V1FOVnVlUTZYU1M2am55N1hZMnQ5OWRZWUk1Ump6YzNJNlBLRU9IcWJRNUp3bW0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia"
+    ],
+    "quote_id": "E24a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T02:43:08.225905+00:00",
+    "publish_at": "2026-12-29T20:17:00+00:00",
+    "timestamp": "2026-12-29T20:17:00+00:00"
+  },
+  {
     "id": "714a5d42c61c",
     "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wNzVrUlJnQlh3RzhKZ1IzWkhYWk1rVmFCMmJVZkxTNkNmUHRyUnJQaHA1ZGt6SDgwTjd2T1d3RERsMjFTb1gtS2Q1OHBsM1dQVDZweVJLVjVYaG5WUjVDUWxnNnRjbno3ZC1DYmxPVzZvYnFv?oc=5\nClaudeで開発されたエミュレーター『ratnes』が、理論上の限界タイムを数学的に証明したという。\n「彼らは野心と気取りをもってそれを示し、仮面をかぶせたように形を整えて人々の前に出す。あたかもあらゆる点で完全で、完成に至っているかのように。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
     "original": "Illi enim ea ambitione et affectatione eas proponunt, atque in eum modum efformatas ac veluti personatas in hominum conspectum producunt, ac si illae omni ex parte perfectae essent et ad exitum perductae.",
@@ -744,69 +806,5 @@
     "generated_at": "2026-12-24T12:00:13.402778+00:00",
     "publish_at": "2026-12-25T11:17:00+00:00",
     "timestamp": "2026-12-25T11:17:00+00:00"
-  },
-  {
-    "id": "214ed3479a9f",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90eXZVQmhyR1ItbTM4RkdHRFBwUmVqdVowYVpSRnZIVzhXZld1Zm1hZW1IQk5fUE94OWRXUlRmMmlaZTBoWHlkLXNqQ3pfanlqdEZMeGtkOWZySUJRNFYtWm9ubGpxRGM?oc=5\n九州産業大学は「川口俊郎名誉教授の研究成果が国際学術誌に掲載」と報じた。\n「しるしの中で、果実から取るしるしほど確かで高貴なものはない。果実と生み出された成果こそが、学説の真実の保証人のようなものだからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム73",
-    "original": "Inter signa, nullum magis certum aut nobile est, quam quod ex fructibus. Fructus enim et opera inventa pro veritate philosophiarum velut sponsores et fidejussores sunt.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 16,
-    "source": "Google News 学術・研究",
-    "source_title": "川口俊郎名誉教授の研究成果が国際学術誌に掲載 - 九州産業大学",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90eXZVQmhyR1ItbTM4RkdHRFBwUmVqdVowYVpSRnZIVzhXZld1Zm1hZW1IQk5fUE94OWRXUlRmMmlaZTBoWHlkLXNqQ3pfanlqdEZMeGtkOWZySUJRNFYtWm9ubGpxRGM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "theatri"
-    ],
-    "quote_id": "NO1.73",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T11:50:39.307901+00:00",
-    "publish_at": "2026-12-25T08:17:00+00:00",
-    "timestamp": "2026-12-25T08:17:00+00:00"
-  },
-  {
-    "id": "657677bc0c18",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tSEhwdUJpQ1E2aUdEYUd4Y0ltOGl6enczYXo2Mk1rcnY5UjRWQXkteF9NajdEXzhJSFlQVDcxVEdJVGhJVEMxR2liOE1ZMXlzcXF3?oc=5\n京都大学と日立は、材料研究から実用化までのプロセスをAIで加速させるための共同プロジェクトを開始した。\n「物事の始めと着手の時をよく見計らうことほど、大きな知恵はない。」\n『随筆集』第21篇「遅延について」",
-    "original": "There is surely no greater wisdom, than well to time the beginnings, and onsets, of things.",
-    "original_lang": "en",
-    "theme": "studium",
-    "score": 16,
-    "source": "Google News 学術・研究",
-    "source_title": "京都大学と日立、材料研究から実用化までをAIで加速させる共同プロジェクト開始 - ZDNET Japan",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tSEhwdUJpQ1E2aUdEYUd4Y0ltOGl6enczYXo2Mk1rcnY5UjRWQXkteF9NajdEXzhJSFlQVDcxVEdJVGhJVEMxR2liOE1ZMXlzcXF3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "E21b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T11:44:11.814480+00:00",
-    "publish_at": "2026-12-25T05:17:00+00:00",
-    "timestamp": "2026-12-25T05:17:00+00:00"
-  },
-  {
-    "id": "707464330b04",
-    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tNTJobFhGWXdfalJfOWxNRHhtdWlxdnRKSm1oUmpaelY5RTFsSzJsaVdsYXJrWFhiejBYeG45TGFqbFNkTHk5RjdwMy1WQlgyaDZDRnpnWWZjQ1c0dnV6OFNIRl9UWDUwa2liQnhMZ3otaEt2?oc=5\n韓国政府が初めて『リーダー級国家科学技術者』に指定した17人のうち、論文に疑義がある3人を追加検証すると発表した。\n「自然誌の中の多くの実験は、誤って信じられ受け入れられることがありうるが、それらは、原因と公理が見出されると、まもなく容易に消し去られ、退けられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム118",
-    "original": "… multa in historia naturali experimenta falso credi et recipi posse, quae paulo post a causis et axiomatibus inventis facile expunguntur et rejiciuntur.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 18,
-    "source": "Google News AI・研究政策",
-    "source_title": "韓国政府、初の「リーダー級国家科学技術者」17人を指定…論文に疑義の3人は追加検証 - BigGo ファイナンス",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tNTJobFhGWXdfalJfOWxNRHhtdWlxdnRKSm1oUmpaelY5RTFsSzJsaVdsYXJrWFhiejBYeG45TGFqbFNkTHk5RjdwMy1WQlgyaDZDRnpnWWZjQ1c0dnV6OFNIRl9UWDUwa2liQnhMZ3otaEt2?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "experientia"
-    ],
-    "quote_id": "NO1.118",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T11:34:38.648283+00:00",
-    "publish_at": "2026-12-25T02:17:00+00:00",
-    "timestamp": "2026-12-25T02:17:00+00:00"
   }
 ]
