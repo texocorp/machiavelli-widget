@@ -1,5 +1,39 @@
 [
   {
+    "id": "889dec4d3929",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GM2ZiM3hLUVBJT2YzV0JtRTlYcmxVaGtkOWl3aGxsZ21hSVdZNVQwREI3OVdpeHgwTHVMOWFXQS1FTExIa2ZYbDVTem9YRTEyeWo0RlFRODFnM3NHMHhlTERQOFZnRWc?oc=5\n勤務先に望まれるテレワークの制度として、出社と在宅の自己選択を認めるものが最多である。\n「まったく自分だけの、まったく自由な奥の小部屋を取っておかねばならぬ。そこに我々の真の自由と、何よりの隠れ家と孤独を打ち立てるのだ。」\n『エセー I.39「孤独について」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 検索 職場",
+    "source_title": "勤務先に望むテレワークの制度とは？最多は出社・在宅の自己選択を認める制度 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GM2ZiM3hLUVBJT2YzV0JtRTlYcmxVaGtkOWl3aGxsZ21hSVdZNVQwREI3OVdpeHgwTHVMOWFXQS1FTExIa2ZYbDVTem9YRTEyeWo0RlFRODFnM3NHMHhlTERQOFZnRWc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "I.39a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T19:08:01.324334+00:00",
+    "publish_at": "2026-12-30T16:17:00+00:00",
+    "timestamp": "2026-12-30T16:17:00+00:00"
+  },
+  {
+    "id": "d7248664078d",
+    "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CSlFJRzJqQjFrSV9tVW9CcnBDbHpDdW1OR0dxeHZGblpRbnJ3WTBfdkRjZUVqNkxVcExZd3dKVWt3eG1ia09waTljZFZCeTUtZ3VYWEZjX0RZaFlaTTdTOWtrQXg2T25ZaDA4ZXdIdw?oc=5\n大学入試について準備不十分とされた韓国の教育相が辞意を表明したという。\n「(教師には)頭がよく詰まっているより、よく出来ている人を選びたい。」\n『エセー I.26「子供の教育について」』",
+    "theme": "savoir",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "韓国教育相が辞意表明 大学入試「準備不十分」 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CSlFJRzJqQjFrSV9tVW9CcnBDbHpDdW1OR0dxeHZGblpRbnJ3WTBfdkRjZUVqNkxVcExZd3dKVWt3eG1ia09waTljZFZCeTUtZ3VYWEZjX0RZaFlaTTdTOWtrQXg2T25ZaDA4ZXdIdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "I.26a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T18:55:42.518452+00:00",
+    "publish_at": "2026-12-30T13:17:00+00:00",
+    "timestamp": "2026-12-30T13:17:00+00:00"
+  },
+  {
     "id": "d6f4d8643e35",
     "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tWGFmY0FITFZib3FySVM1SnlKRXZySFhCZlN2M3JWNzRjcEtVYUdoS2Iwbl94Q2ZuaUZEVWY4bDRreEFPWHBlOTVHTjctNTI0NnNLU001ekdUdkdfNVE?oc=5\n司法書士山口里美が、創業30周年を迎えて語る『経営者の思い～｜山口里美』という。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
     "theme": "mort",
@@ -669,42 +703,5 @@
     "generated_at": "2026-12-25T06:09:27.757798+00:00",
     "publish_at": "2026-12-26T01:17:00+00:00",
     "timestamp": "2026-12-26T01:17:00+00:00"
-  },
-  {
-    "id": "c1f49c61b070",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGpxQWVra1lqNHppMXZ0bzRNaXlsaDZCN0ZfR1duUDk0TUJDY0dzd0FsQ1A0bWdxaFRjWnA4WWRqRFBpQmpMdTNpZWxScTY3anYtQkFqc21McVFScVViXy01MFhuVk12UWhpSEFjWjFYZ0o1U3k0OWh4SVk3c3lwS21ReGVSZFU3dnBMd3p3?oc=5\n定年後に一気に孤独になる人の特徴やワースト1がまとめられた。\n「他の人々があなたに場所を譲ったように、あなたも他の人々に場所を譲りなさい。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "soi",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "定年後、「一気に孤独になる人」の特徴・ワースト1 (ダイヤモンド・オンライン) - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGpxQWVra1lqNHppMXZ0bzRNaXlsaDZCN0ZfR1duUDk0TUJDY0dzd0FsQ1A0bWdxaFRjWnA4WWRqRFBpQmpMdTNpZWxScTY3anYtQkFqc21McVFScVViXy01MFhuVk12UWhpSEFjWjFYZ0o1U3k0OWh4SVk3c3lwS21ReGVSZFU3dnBMd3p3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "soi"
-    ],
-    "quote_id": "I.20e",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T23:40:27.710912+00:00",
-    "publish_at": "2026-12-25T22:17:00+00:00",
-    "timestamp": "2026-12-25T22:17:00+00:00"
-  },
-  {
-    "id": "ba05dde26d8f",
-    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzWjFVVExmWHY4ODVENUcyZXVnOWZ4eEFPRkNfeHd3LURtSEdWeXNuS0FmZmE3dUVwOHN0dDUyeWNza3luTGtvVmN4emJwcXctT3c?oc=5\n資産1.1億円ある54歳の独身サラリーマンが、富裕層になったにもかかわらず家賃4万円の築38年のアパートに住み、仕事納めのクリスマスに孤独な老後を憂いている。\n「財の貧しさは癒やしやすいが、魂の貧しさは癒やしようがない。」\n『エセー III.10「自分の意志を節約することについて」』",
-    "theme": "vanite",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "「富裕層になったのに…」家賃4万円・築38年のアパートに住む〈資産1.1億円〉54歳独身サラリーマン。仕事納めのクリスマスによぎった「孤独な老後」 - ゴールドオンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzWjFVVExmWHY4ODVENUcyZXVnOWZ4eEFPRkNfeHd3LURtSEdWeXNuS0FmZmE3dUVwOHN0dDUyeWNza3luTGtvVmN4emJwcXctT3c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "vanite",
-      "soi"
-    ],
-    "quote_id": "III.10e",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T23:37:49.276429+00:00",
-    "publish_at": "2026-12-25T19:17:00+00:00",
-    "timestamp": "2026-12-25T19:17:00+00:00"
   }
 ]
