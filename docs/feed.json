@@ -1,5 +1,71 @@
 [
   {
+    "id": "59e57a464409",
+    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MRUNxS3VhenRwZGZIR2o4bU00Q01VTHFYZm9tYnQzYjRoOXhXalpmUDBTelFxX3NVbmNCU25LejJ6Vm9Xd3l4YjJzNzROQ0NjNTBjcFNYU1p4Y0ZH?oc=5\n米国によるキューバへの軍事攻撃に関し、日本政府に速やかな対応を求める動きが示されているという。\n「君主たる者、やむを得ぬ場合を除き、他国を攻めるために己より強大な者と手を組んではならぬ。勝てば、汝はその者の虜囚となるからだ。」\n『君主論 cap.XXI』",
+    "theme": "guerra",
+    "score": 8,
+    "source": "Google News 検索 安全保障",
+    "source_title": "米国によるキューバへの軍事攻撃に関し日本政府に速やかな対応を求める（安保調査会長声明） - 新・国民民主党",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MRUNxS3VhenRwZGZIR2o4bU00Q01VTHFYZm9tYnQzYjRoOXhXalpmUDBTelFxX3NVbmNCU25LejJ6Vm9Xd3l4YjJzNzROQ0NjNTBjcFNYU1p4Y0ZH?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "popolo_principe"
+    ],
+    "quote_id": "AD1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T11:07:45.243426+00:00",
+    "publish_at": "2026-12-30T09:17:00+00:00",
+    "timestamp": "2026-12-30T09:17:00+00:00"
+  },
+  {
+    "id": "9be659c7d4f8",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RU2pXM2xFRnY0VzF0RHphNXMzSG5aeFI0c0NtN1o4TmMtTi1FX180NVctZENjdF9UdFQtd1VHLVJ5cTAxdW5YVVNzdFdNNEN5YW1lS1hpVTBLNXZ5M2tKeEJR?oc=5\n米国によるキューバへの攻撃をめぐる国連安保理の緊急会合開催について、キューバ大使が要請したという。\n「公に対してであれ私人に対してであれ、加えられた侮辱に報いぬことは、国家にとってかくも危険である。」\n『リウィウス論 II.28』",
+    "theme": "guerra",
+    "score": 13,
+    "source": "Google News 国際(World)",
+    "source_title": "国連安保理、米国のキューバ攻撃巡り緊急会合開催へ…キューバの国連大使が要請 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RU2pXM2xFRnY0VzF0RHphNXMzSG5aeFI0c0NtN1o4TmMtTi1FX180NVctZENjdF9UdFQtd1VHLVJ5cTAxdW5YVVNzdFdNNEN5YW1lS1hpVTBLNXZ5M2tKeEJR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "popolo_principe",
+      "economia"
+    ],
+    "quote_id": "D2.28",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T10:18:35.047131+00:00",
+    "publish_at": "2026-12-30T06:17:00+00:00",
+    "timestamp": "2026-12-30T06:17:00+00:00"
+  },
+  {
+    "id": "8404523f61a7",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nZGhrUnY4VmQ3a2U3TmdlY0lOOGJreDRCVy05Z0VWN25lb0hHbW5FTEFIbjB1MGo4OVFRRHl6dmVaOWFWa3U4REI5VVFNbDBVWkRWeGlIeUhWaTFSNnljSVpOZTJ0TmsyZGNnYXUzTi14SExzdjZ6c1hfY2NJeTQ?oc=5\nロシアはインフラ大規模攻撃を準備しており、ゼレンスキー氏がそのことを指摘しているという。\n「秩序が整わず、ローマ人の力量に倣わぬ国家にとって、領土の獲得は栄達ではなく破滅のもととなる。」\n『リウィウス論 II.19』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 国際(World)",
+    "source_title": "ロシアがインフラ大規模攻撃を準備、ゼレンスキー氏指摘（ロイター） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nZGhrUnY4VmQ3a2U3TmdlY0lOOGJreDRCVy05Z0VWN25lb0hHbW5FTEFIbjB1MGo4OVFRRHl6dmVaOWFWa3U4REI5VVFNbDBVWkRWeGlIeUhWaTFSNnljSVpOZTJ0TmsyZGNnYXUzTi14SExzdjZ6c1hfY2NJeTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D2.19",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T10:01:53.240539+00:00",
+    "publish_at": "2026-12-30T03:17:00+00:00",
+    "timestamp": "2026-12-30T03:17:00+00:00"
+  },
+  {
     "id": "17899e508b31",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05dWo5Uk85TGRhV1Ywb1NCYjc2c240Y0ZCQkZUZ3o5SjRJbVl2Xy1ybHo2VnlJSGFaZ0ZsTWtRMlpOUnFFOFVCZkdJTXNWTlpaRlY4aHc0WFpzS0ZYYXlfTjJMajZrMndqZXRzNzh3QUQ0ZGJ4ZWU1cjlkekpRVFE?oc=5\nトランプは台湾を『中国の一部』と表現したが、米国内外から外交上の過失として批判に巻き込まれているという。\n「君主は先に挙げた美徳をすべて実際に備えている必要はない。だが、備えているように見せることは是非とも必要である。」\n『君主論 cap.XVIII』",
     "theme": "inganno_simulazione",
@@ -710,63 +776,5 @@
     "generated_at": "2026-12-24T23:06:12.673910+00:00",
     "publish_at": "2026-12-25T18:17:00+00:00",
     "timestamp": "2026-12-25T18:17:00+00:00"
-  },
-  {
-    "id": "a16c72d061aa",
-    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nWjlHZWVsN281eXdXblRRazNNTVFWbWU5YXRZR01GUldVejFHbFZRSEVCOEg0Z2l3M0xCMmtPUWEyd05YdGVLYVFKbVJvQQ?oc=5\nロシアとウクライナの間で48時間の停戦の第1回目が始まり、停戦継続を求める声が相次ぎ、ロシアは合意違反を346件確認したと主張している。\n「賢慮ある君主は、信義を守ることが己に不利益となるとき、これを守ってはならぬし、守るべきでもない。」\n『君主論 cap.XVIII』",
-    "theme": "inganno_simulazione",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシアとウクライナ48時間停戦の1回目が始まる 停戦継続を求める声相次ぐ ロシアが合意違反346件確認と主張も - FNNプライムオンライン",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nWjlHZWVsN281eXdXblRRazNNTVFWbWU5YXRZR01GUldVejFHbFZRSEVCOEg0Z2l3M0xCMmtPUWEyd05YdGVLYVFKbVJvQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione"
-    ],
-    "quote_id": "IS2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T19:21:56.104261+00:00",
-    "publish_at": "2026-12-25T15:17:00+00:00",
-    "timestamp": "2026-12-25T15:17:00+00:00"
-  },
-  {
-    "id": "653199973457",
-    "text": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2U4SUJZRXVuRFZEWG5jX2N0anhuLTdTcE80S0lUSjJEaHE1dThTS20wWFVpTjZ6ZFluejlYcFRfcVV2UUlEN3A3X0Jwc1gwdEZvSkZXdE1obF9MNlFwYVJrczRhekN5OUl0dHZEdUdnemlRdm1VcXlJMEZva1cwQUR5WldaNFRYSVQ0NlRrcTQzdFNWTGlRaXpXLTVQTjRGRVh4ejd3aVpJeVIwRHBFQUZBSdIBuAFBVV95cUxOZEhtNHJqQzQ0M0lDT0t0WFNhRWFPUDRGcmMxV2JrX2czYVFqbm91bEVueVpxbDFmVFNnVjA1QmtqYl9JcVRYUHF3aTNQTUhRWUozRjdmMmU4dm1sUVlLMlJjRjlUU2lmMHFobHdoR1haTkJXTDlKT0hnajFjVXJqenE3NGZDSUtkbl9DYWhFc2RhTGg4TFUxdXZvTF9PeXh5M3lMdC1XSEtBQ1ZXa0VrSjNfSWJXZks0?oc=5\nロシア軍がウクライナ南部ヘルソンで無人機を使って住民を攻撃した。\n「秩序が整わず、ローマ人の力量に倣わぬ国家にとって、領土の獲得は栄達ではなく破滅のもととなる。」\n『リウィウス論 II.19』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ウクライナ南部ヘルソンでロシア軍、無人機で住民を攻撃 - ウクルインフォルム通信",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2U4SUJZRXVuRFZEWG5jX2N0anhuLTdTcE80S0lUSjJEaHE1dThTS20wWFVpTjZ6ZFluejlYcFRfcVV2UUlEN3A3X0Jwc1gwdEZvSkZXdE1obF9MNlFwYVJrczRhekN5OUl0dHZEdUdnemlRdm1VcXlJMEZva1cwQUR5WldaNFRYSVQ0NlRrcTQzdFNWTGlRaXpXLTVQTjRGRVh4ejd3aVpJeVIwRHBFQUZBSdIBuAFBVV95cUxOZEhtNHJqQzQ0M0lDT0t0WFNhRWFPUDRGcmMxV2JrX2czYVFqbm91bEVueVpxbDFmVFNnVjA1QmtqYl9JcVRYUHF3aTNQTUhRWUozRjdmMmU4dm1sUVlLMlJjRjlUU2lmMHFobHdoR1haTkJXTDlKT0hnajFjVXJqenE3NGZDSUtkbl9DYWhFc2RhTGg4TFUxdXZvTF9PeXh5M3lMdC1XSEtBQ1ZXa0VrSjNfSWJXZks0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D2.19",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T19:03:22.558734+00:00",
-    "publish_at": "2026-12-25T12:17:00+00:00",
-    "timestamp": "2026-12-25T12:17:00+00:00"
-  },
-  {
-    "id": "c4ab865fb28b",
-    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNeUZzSENlc1FQVnlQU2dsZDBaaFFrYjFGTnl0QWhaUU5aMWc4YWFoRTlCZ20wUFo0UE5oczBpWG00eEdYTFNiSEEwWEpUNk9aWXpRZDE4T1d4QzlJRkFoU25B?oc=5\nロシアとウクライナはクリスマスを機に48時間の停戦を始めたが、双方は互いに相手の違反を主張しているという。\n「大物の間では、新たな恩恵が古い恨みを忘れさせると信じる者は、思い違いをしている。」\n『君主論 cap.VII』",
-    "theme": "alleanze_dipendenza",
-    "score": 12,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシアとウクライナが４８時間の「クリスマス停戦」、米軍が履行状況を監視か…双方が「停戦違反」主張 - 読売新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNeUZzSENlc1FQVnlQU2dsZDBaaFFrYjFGTnl0QWhaUU5aMWc4YWFoRTlCZ20wUFo0UE5oczBpWG00eEdYTFNiSEEwWEpUNk9aWXpRZDE4T1d4QzlJRkFoU25B?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "inganno_simulazione"
-    ],
-    "quote_id": "P07",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T17:55:01.348245+00:00",
-    "publish_at": "2026-12-25T09:17:00+00:00",
-    "timestamp": "2026-12-25T09:17:00+00:00"
   }
 ]
