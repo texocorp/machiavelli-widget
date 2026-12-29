@@ -1,5 +1,49 @@
 [
   {
+    "id": "70ee6c5062d0",
+    "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwd05qZTZQX0p4djR2bHIyRFF4ZmNCNGJ3elVoUW93SFJyaVlZdFNyNGlYYlNFeWJha1AtRDI2c1VYNTVXREZuMXNqcG9PRG5EOXliY3A2Yzl6NXoweGMxbmIyM3RlWDFKRkhWS05wZw?oc=5\n数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し、証明の大規模な検証や監査のためのツールを開発した。\n「真理は、移ろいやすいある時代の幸運にではなく、永遠なる自然と経験の光に求められねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム56",
+    "original": "… veritas autem non a felicitate temporis alicujus, quae res varia est; sed a lumine naturae et experientiae, quod aeternum est, petenda est.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 14,
+    "source": "Google News 科学",
+    "source_title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説 - GIGAZINE",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwd05qZTZQX0p4djR2bHIyRFF4ZmNCNGJ3elVoUW93SFJyaVlZdFNyNGlYYlNFeWJha1AtRDI2c1VYNTVXREZuMXNqcG9PRG5EOXliY3A2Yzl6NXoweGMxbmIyM3RlWDFKRkhWS05wZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "experientia",
+      "theatri",
+      "novitas"
+    ],
+    "quote_id": "NO1.56b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T19:07:11.183155+00:00",
+    "publish_at": "2026-12-30T17:17:00+00:00",
+    "timestamp": "2026-12-30T17:17:00+00:00"
+  },
+  {
+    "id": "abbe7995fde5",
+    "text": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HYTZha1lJVlVscC1DRDBIYzBBN3hpdTFhZWpLUjRzZFNCN0xYVGV0T0t1VEdqSWZXNXVNTEZ2aDFFWlNncDRlMF9mdXI5eDRUcnc?oc=5\n4大宗教はAI時代における対立を越え、和解・共生へと向かうという。\n「人は、真であってほしいと願うことを、むしろ信じるものだ。」\n『ノヴム・オルガヌム』第1巻 アフォリズム49",
+    "original": "… quod enim mavult homo verum esse, id potius credit.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 14,
+    "source": "Google News 宗教・思想",
+    "source_title": "AI時代、技術より「心」…4大宗教「対立を越え、和解・共生へ」 - 매일경제",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HYTZha1lJVlVscC1DRDBIYzBBN3hpdTFhZWpLUjRzZFNCN0xYVGV0T0t1VEdqSWZXNXVNTEZ2aDFFWlNncDRlMF9mdXI5eDRUcnc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia"
+    ],
+    "quote_id": "NO1.49b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T19:01:28.738868+00:00",
+    "publish_at": "2026-12-30T14:17:00+00:00",
+    "timestamp": "2026-12-30T14:17:00+00:00"
+  },
+  {
     "id": "c27fb430fd64",
     "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11RHNkVGtzeDZzNmNyR1c3Z2dpbDZkb0xyc2ZFdzJ1T3NrMjdGY2FFZUhvbDJ1amVDR1U3aFhRcFJISnpGY1VuNVZfdkdaOXJIWm1mbEYwWjJScGxHRk9tSFRQQ3N1aWs?oc=5\n嗣江建栄は、耐量子計算機暗号と生成AIが拓く遠隔画像診断の未来について語ったという。\n「しるしの中で、果実から取るしるしほど確かで高貴なものはない。果実と生み出された成果こそが、学説の真実の保証人のようなものだからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム73",
     "original": "Inter signa, nullum magis certum aut nobile est, quam quod ex fructibus. Fructus enim et opera inventa pro veritate philosophiarum velut sponsores et fidejussores sunt.",
@@ -760,49 +804,5 @@
     "generated_at": "2026-12-25T06:09:34.773407+00:00",
     "publish_at": "2026-12-26T02:17:00+00:00",
     "timestamp": "2026-12-26T02:17:00+00:00"
-  },
-  {
-    "id": "86fc571ce11d",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXRUVtVTVyeDVIczl6WV9iNWEwQjMwbGFsWlZrQnpEV3d4d0NiY3Roa3dEY01pY2NTQXp0d05IT0E3VHBiMElxcmhqT19ZV2VRY2NBOERvbzdSb2lIUEhrYzhwYXJCMUJQbWFxWg?oc=5\n大学院生菊池みくりさんが、人工知能学会全国大会優秀賞を受賞したという。\n「人々はこれまで、経験にはわずかしか留まらず、それを軽くかすめただけで、知恵をめぐらす思索と注釈には限りない時間を費やしてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム112",
-    "original": "Homines enim adhuc parvam in Experientia moram fecerunt, et eam leviter perstrinxerunt, sed in meditationibus et commentationibus ingenii infinitum tempus contriverunt.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 14,
-    "source": "Google News AI利活用・技術",
-    "source_title": "大学院生 菊池みくりさんが人工知能学会全国大会優秀賞を受賞！ - 横浜市立大学",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXRUVtVTVyeDVIczl6WV9iNWEwQjMwbGFsWlZrQnpEV3d4d0NiY3Roa3dEY01pY2NTQXp0d05IT0E3VHBiMElxcmhqT19ZV2VRY2NBOERvbzdSb2lIUEhrYzhwYXJCMUJQbWFxWg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia",
-      "theatri"
-    ],
-    "quote_id": "NO1.112",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T23:42:29.715641+00:00",
-    "publish_at": "2026-12-25T23:17:00+00:00",
-    "timestamp": "2026-12-25T23:17:00+00:00"
-  },
-  {
-    "id": "b389f4ee7fa3",
-    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXckhlRFF3NmtWREhfelF3cVVwRWdFNnFvVVNfSHcyMnpBczFPSzFNZVFYeFdRckpfSWVESDF6Q2kxOXgwOWZ1ZDA1aklSQUp0b3pGeU5GczRWUU9zUW5Vdkd3cWNOOXdLemx3cTcya1JnbXA3?oc=5\nAIが捏造した偽論文が、昨年に12万8,000件に及ぶ数で引用された。\n「害をなすのは、心を通り過ぎる嘘ではなく、心に沈み込み、住みつく嘘である。」\n『随筆集』第1篇「真理について」",
-    "original": "But it is not the lie that passeth through the mind, but the lie that sinketh in, and settleth in it, that doth the hurt …",
-    "original_lang": "en",
-    "theme": "studium",
-    "score": 16,
-    "source": "Google News 研究不正・論文",
-    "source_title": "AIが捏造した偽論文、昨年12万8,000件が引用される - BigGo ファイナンス",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXckhlRFF3NmtWREhfelF3cVVwRWdFNnFvVVNfSHcyMnpBczFPSzFNZVFYeFdRckpfSWVESDF6Q2kxOXgwOWZ1ZDA1aklSQUp0b3pGeU5GczRWUU9zUW5Vdkd3cWNOOXdLemx3cTcya1JnbXA3?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia",
-      "simulatio"
-    ],
-    "quote_id": "E1b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T23:34:46.767586+00:00",
-    "publish_at": "2026-12-25T20:17:00+00:00",
-    "timestamp": "2026-12-25T20:17:00+00:00"
   }
 ]
