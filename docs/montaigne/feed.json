@@ -1,5 +1,42 @@
 [
   {
+    "id": "cbcf87254372",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LbjVpYWlKenFTV0NYMDFPVU5NTkdFWms1UUdmdTQ4dHBxRmYwaVBuNHJYLWNLLXpVdTZDZTBLMi1OZ2VkNHJjZXZjUWhXY2pxWlVNT3FyX0ZYMzlWdmlmNUFyMGdiT1FEMVVLZlNUSk9EaTVnanExZVdaekJ1cWs?oc=5\n大学入試に変化の中で、世界で輝く高校生の挑戦が続いているという。\n「世界は探究の学校にすぎない。的を射止めた者ではなく、最も見事な走りを見せた者が勝つのだ。」\n『エセー III.8「談論の術について」』",
+    "theme": "savoir",
+    "score": 0,
+    "source": "Google News 検索 教育",
+    "source_title": "大学入試に変化、世界で輝く高校生の挑戦（リセマム） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LbjVpYWlKenFTV0NYMDFPVU5NTkdFWms1UUdmdTQ4dHBxRmYwaVBuNHJYLWNLLXpVdTZDZTBLMi1OZ2VkNHJjZXZjUWhXY2pxWlVNT3FyX0ZYMzlWdmlmNUFyMGdiT1FEMVVLZlNUSk9EaTVnanExZVdaekJ1cWs?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "savoir"
+    ],
+    "quote_id": "III.8c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T02:31:59.961667+00:00",
+    "publish_at": "2026-12-30T01:17:00+00:00",
+    "timestamp": "2026-12-30T01:17:00+00:00"
+  },
+  {
+    "id": "21b9e6c63663",
+    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE41eWo3T3NPV25waXVaRUZsVUtGckVQNXVLZTAyYUQ4NVQtSkFxQ2ZDdlNac1R5cWZMQnh0YmxPYWlzcXR1OU9xM3UwdjRVeUl6OVZwVDBmTklGeWtCbElWN1JjOENfa0RVeDYxNWlXTHJaQQ?oc=5\n2026年のメガヒット記事で振り返ると、GMOの謝罪会見はなぜここまで炎上したのかという。\n「世の人はいつも正面を見る。私は視線を内側へ折り返し、そこに据え、そこで遊ばせる。誰もが自分の前を見るが、私は自分の内を見る。」\n『エセー II.17「うぬぼれについて」』",
+    "theme": "opinion",
+    "score": 2,
+    "source": "Google News 検索 世相",
+    "source_title": "GMO謝罪会見、なぜここまで炎上？：2026年メガヒット記事を振り返る（1/6 ページ） - ITmedia",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41eWo3T3NPV25waXVaRUZsVUtGckVQNXVLZTAyYUQ4NVQtSkFxQ2ZDdlNac1R5cWZMQnh0YmxPYWlzcXR1OU9xM3UwdjRVeUl6OVZwVDBmTklGeWtCbElWN1JjOENfa0RVeDYxNWlXTHJaQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "opinion",
+      "vanite"
+    ],
+    "quote_id": "II.17",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T02:28:44.378218+00:00",
+    "publish_at": "2026-12-29T22:17:00+00:00",
+    "timestamp": "2026-12-29T22:17:00+00:00"
+  },
+  {
     "id": "42d7c149bffd",
     "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xMkh0Rms3akVoaTl5RGxPeFE5UEZMMm9FY3hRWkR1VzVvNTB2SnZCRklwYlhWTWVESjk5Mjl3X01HUUNOT2U3VFRJaFE2MUsyTHFhbzZjczhhOWo1SUZr?oc=5\nELEMOsが概念を覆す新車『e-NEXCAR』を発売し、無駄を削ぎ落としたデザインで高さ43cmにたたんで車輪で引けるという。\n「そこから何を学ぶべきか。二つの説のどちらが正しいかに心を煩わすには及ばぬ、ということではないか。千年後に第三の説が現れて、先の二つを覆さぬと誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
     "theme": "inconstance",
@@ -668,44 +705,5 @@
     "generated_at": "2026-12-24T11:42:39.151324+00:00",
     "publish_at": "2026-12-25T10:17:00+00:00",
     "timestamp": "2026-12-25T10:17:00+00:00"
-  },
-  {
-    "id": "d9d3329829bf",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jU0FIY1pMMG5Ld2kxQ2o4Q2VCV0FwUl9CbzZVeGtXN3VrcmZaYndHa3BBM0ZTTEtjenYzSXNSOUdYdk9qdllBdDM5TTN6SklsbDV1YmQ1RWZaZw?oc=5\n50代からの何を備えればいいかを、お金や住まい・健康など1冊にまとめた本が発売されたという。\n「我々の道のりの行き着く先は死であり、それは我々が必ず目指す的である。死に怯えていては、熱に浮かされずに一歩でも先へ進めようか。世の人の療法は、それを考えないことだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "50代から何を備えればいい？ お金・住まい・健康・終活・人づきあいを1冊に 『おひとりさまの老後の知りたいことが全部のってる本』発売 - オリコンニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jU0FIY1pMMG5Ld2kxQ2o4Q2VCV0FwUl9CbzZVeGtXN3VrcmZaYndHa3BBM0ZTTEtjenYzSXNSOUdYdk9qdllBdDM5TTN6SklsbDV1YmQ1RWZaZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine",
-      "soi"
-    ],
-    "quote_id": "I.20d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T11:38:14.274406+00:00",
-    "publish_at": "2026-12-25T07:17:00+00:00",
-    "timestamp": "2026-12-25T07:17:00+00:00"
-  },
-  {
-    "id": "749e3b0df577",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wSGVrQS1pLXZkMVoydUdOb3pDMjFsVFRiYWRtV21HQkQ5M3EtMjhGUjNJTWVqYVB1RkhvU0JPWi1XWlZtaDhnNXhQd0RPYmY5LTZjeThKQUhORUpOTm1sYVVtNzV6eTh0ZzRnUzFBVm1YOTFRT3c?oc=5\n仕事も趣味も生涯現役であり、健康寿命を見据えたホリスティック医療を取り入れるという。\n「自然の流れに逆らって来るものは、どれも厭わしいかもしれない。だが自然に従って来るものは、いつも快いはずである。」\n『エセー III.13「経験について」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "仕事も趣味も生涯現役！ 健康寿命を見据えた「ホリスティック医療」 - サンスポ",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wSGVrQS1pLXZkMVoydUdOb3pDMjFsVFRiYWRtV21HQkQ5M3EtMjhGUjNJTWVqYVB1RkhvU0JPWi1XWlZtaDhnNXhQd0RPYmY5LTZjeThKQUhORUpOTm1sYVVtNzV6eTh0ZzRnUzFBVm1YOTFRT3c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine"
-    ],
-    "quote_id": "III.13j",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T11:35:38.470230+00:00",
-    "publish_at": "2026-12-25T04:17:00+00:00",
-    "timestamp": "2026-12-25T04:17:00+00:00"
   }
 ]
