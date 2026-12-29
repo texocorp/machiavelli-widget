@@ -1,5 +1,126 @@
 [
   {
+    "id": "17899e508b31",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05dWo5Uk85TGRhV1Ywb1NCYjc2c240Y0ZCQkZUZ3o5SjRJbVl2Xy1ybHo2VnlJSGFaZ0ZsTWtRMlpOUnFFOFVCZkdJTXNWTlpaRlY4aHc0WFpzS0ZYYXlfTjJMajZrMndqZXRzNzh3QUQ0ZGJ4ZWU1cjlkekpRVFE?oc=5\nトランプは台湾を『中国の一部』と表現したが、米国内外から外交上の過失として批判に巻き込まれているという。\n「君主は先に挙げた美徳をすべて実際に備えている必要はない。だが、備えているように見せることは是非とも必要である。」\n『君主論 cap.XVIII』",
+    "theme": "inganno_simulazione",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプが台湾を「中国の一部」と表現 米国内外から「外交上の過失」と批判 - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05dWo5Uk85TGRhV1Ywb1NCYjc2c240Y0ZCQkZUZ3o5SjRJbVl2Xy1ybHo2VnlJSGFaZ0ZsTWtRMlpOUnFFOFVCZkdJTXNWTlpaRlY4aHc0WFpzS0ZYYXlfTjJMajZrMndqZXRzNzh3QUQ0ZGJ4ZWU1cjlkekpRVFE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "inganno_simulazione",
+      "popolo_principe",
+      "economia"
+    ],
+    "quote_id": "P18a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T02:49:56.719008+00:00",
+    "publish_at": "2026-12-30T00:17:00+00:00",
+    "timestamp": "2026-12-30T00:17:00+00:00"
+  },
+  {
+    "id": "3512ed9df855",
+    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzRXdSNlZNbVRGNldIUFNZanFQbWRlbVNneElxMkVOd1pPQURGaWYxZ3g2VjR5ZmJsa2hLSFZlTkJnWGd0WHJFcW9TUHEtZXlfX3lGMEc0bFBra2o4RXdR?oc=5\nフーシ派はサウジアラビアの首都を攻撃し、迎撃によって外国籍女性の死者が出たという。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "フーシ派がサウジアラビア首都を攻撃 迎撃で外国籍女性2人死亡 | NHKニュース | 中東、サウジアラビア、イエメン - NHKニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzRXdSNlZNbVRGNldIUFNZanFQbWRlbVNneElxMkVOd1pPQURGaWYxZ3g2VjR5ZmJsa2hLSFZlTkJnWGd0WHJFcW9TUHEtZXlfX3lGMEc0bFBra2o4RXdR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG13",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T02:45:26.601055+00:00",
+    "publish_at": "2026-12-29T21:17:00+00:00",
+    "timestamp": "2026-12-29T21:17:00+00:00"
+  },
+  {
+    "id": "61b12d43c8ed",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CcWI0RGl5S1FKNmdYMEtpNUVIbTRwY3gyc2tSUW9pU2lfcmJxOEQ0cGhmUzBHNWItN2ZFYkJ3R1B1XzdyRWJEc3Yta01xTmhqXzZxbmNJcVZGd05QSnlaTHRuNjY0MzBqLUpYRW5vdkM4bnViQkE?oc=5\nトランプ氏はイランへの新たな攻撃を検討すると表明し、別の施設への攻撃検討を示唆しているという。\n「敵に読まれたと気づいたなら、策を変えよ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 国際(World)",
+    "source_title": "「別の施設への攻撃検討」トランプ氏がイラン攻撃検討表明 核施設疑惑のピックアックス山 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CcWI0RGl5S1FKNmdYMEtpNUVIbTRwY3gyc2tSUW9pU2lfcmJxOEQ0cGhmUzBHNWItN2ZFYkJ3R1B1XzdyRWJEc3Yta01xTmhqXzZxbmNJcVZGd05QSnlaTHRuNjY0MzBqLUpYRW5vdkM4bnViQkE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore"
+    ],
+    "quote_id": "AG9",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T02:38:59.158861+00:00",
+    "publish_at": "2026-12-29T18:17:00+00:00",
+    "timestamp": "2026-12-29T18:17:00+00:00"
+  },
+  {
+    "id": "c8d46dda35d3",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pdW4zc1d2VGxkUlJRVFM5VjNKNXpWdVdLRjFibnptX1dQNWYyWVZKSGdMTVFhSm5yeGQ3TXJKdHhUc013bFFHbHBVYUJJckUxZzI4b01WSGsxMzlLX0R1STNsbVphdWM?oc=5\nプーチンはウクライナの戦果を国家機密と定め、国民に戦争の現実を知られたくないという。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "ウクライナの戦果を「国家機密」に...プーチンがロシア国民にどうしても知られたくない「戦争の現実」 - ニューズウィーク日本版",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pdW4zc1d2VGxkUlJRVFM5VjNKNXpWdVdLRjFibnptX1dQNWYyWVZKSGdMTVFhSm5yeGQ3TXJKdHhUc013bFFHbHBVYUJJckUxZzI4b01WSGsxMzlLX0R1STNsbVphdWM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione",
+      "popolo_principe"
+    ],
+    "quote_id": "P19a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T02:19:26.025759+00:00",
+    "publish_at": "2026-12-29T15:17:00+00:00",
+    "timestamp": "2026-12-29T15:17:00+00:00"
+  },
+  {
+    "id": "19eb0eb2a6ec",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xblFNRU00SmFSaHVrLTB2c3V6ZU1yWmlQMUczNDkybEtiN0R5Y21XcDR4QTlLckVGRmJoRUZfalFMa1pJY0UxWDdRMldPREVERmt5WEhrS0VkakxXNWZSSlE2M2hiSXZIelhrVUUyVS1LUVhVQk5kVmZBWEdldms?oc=5\nノーベル平和賞受賞者のマチャド氏は、共産主義政権を西半球の脅威と見なし、米国のキューバ攻撃を支持しているという。\n「敵は剣よりも飢えによって打ち負かす方がよい。剣による勝利には、力量よりも運命の働きがはるかに大きいからである。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 国際(World)",
+    "source_title": "ノーベル平和賞マチャド氏、米国のキューバ攻撃を支持 共産主義政権は「西半球の脅威」（ＡＦＰ＝時事） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xblFNRU00SmFSaHVrLTB2c3V6ZU1yWmlQMUczNDkybEtiN0R5Y21XcDR4QTlLckVGRmJoRUZfalFMa1pJY0UxWDdRMldPREVERmt5WEhrS0VkakxXNWZSSlE2M2hiSXZIelhrVUUyVS1LUVhVQk5kVmZBWEdldms?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "AG2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T01:58:49.639580+00:00",
+    "publish_at": "2026-12-29T12:17:00+00:00",
+    "timestamp": "2026-12-29T12:17:00+00:00"
+  },
+  {
+    "id": "4ecb1317d599",
+    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EZ1JKUnFtUjF6dkktYnQyUE82ODVXd01hTnFXVmdWOEFKeXBFYXFmelRIRW5nQURwSkhIT0JiYWV5SzJzcGp5Q0xsNHItY2FVX2lPSlFLTGZsTERsY0ZpR0ZTdw?oc=5\nウクライナが国産の弾道弾でロシアを初攻撃し、ウクライナ大統領は戦果を誇示した。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 国際(World)",
+    "source_title": "国産弾道弾でロシア初攻撃 ウクライナ大統領、戦果誇示：時事ドットコム - 時事ドットコム",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EZ1JKUnFtUjF6dkktYnQyUE82ODVXd01hTnFXVmdWOEFKeXBFYXFmelRIRW5nQURwSkhIT0JiYWV5SzJzcGp5Q0xsNHItY2FVX2lPSlFLTGZsTERsY0ZpR0ZTdw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "AG7",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-29T01:54:01.963338+00:00",
+    "publish_at": "2026-12-29T09:17:00+00:00",
+    "timestamp": "2026-12-29T09:17:00+00:00"
+  },
+  {
     "id": "895b472a97ad",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ydzhuWTYzZ2theVlHNVpwdWdjcFZqdnFBeXJJV0NMVW05aDJxbUtrZkY5cVRUel8zZENPck1fNUpWd1Z0TVhfRW13al9SMG43eFIwTjRjWkxRbl94dVk4WW9ORVVqV3FsdkJxR3oyaG5scUZIa3hxRjlRTm9qQXM?oc=5\nキューバは外交関係断絶を表明し、自国の防衛権行使として米との関係を切ったという。\n「獣の性を巧みに用いるべき君主は、狐と獅子の両者を範とせねばならぬ。獅子は罠を見破れず、狐は狼を退けられぬ。」\n『君主論 cap.XVIII』",
     "theme": "inganno_simulazione",
@@ -647,44 +768,5 @@
     "generated_at": "2026-12-24T17:55:01.348245+00:00",
     "publish_at": "2026-12-25T09:17:00+00:00",
     "timestamp": "2026-12-25T09:17:00+00:00"
-  },
-  {
-    "id": "ddd2c12dadad",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX1BJMDVlRTluZEVRNlJ6OVdhZlhLRXJRRmtQS0wxOF9CM2d5M1lpVGU4UzdWRWkwU2pWZWV2Rnl3VjZoajFyaVZuTXhOZFRHZExhOXg0WDdfQklTVlRySWNqbUctRk5yLXJMdWlkVzI0ZXJ6LWhTVzZDVFRkRDZwQ2VsMWRoTEp4?oc=5\nロシア軍の拠点は新型弾道ミサイルによって直撃され、着弾の瞬間を捉えた映像も公開されているという。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 国際(World)",
-    "source_title": "ロシア軍の拠点に新型弾道ミサイルが「直撃」 着弾の瞬間を捉えた映像が公開 ドローンにない利点とは - carview!",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX1BJMDVlRTluZEVRNlJ6OVdhZlhLRXJRRmtQS0wxOF9CM2d5M1lpVGU4UzdWRWkwU2pWZWV2Rnl3VjZoajFyaVZuTXhOZFRHZExhOXg0WDdfQklTVlRySWNqbUctRk5yLXJMdWlkVzI0ZXJ6LWhTVzZDVFRkRDZwQ2VsMWRoTEp4?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG7",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T17:48:49.959612+00:00",
-    "publish_at": "2026-12-25T06:17:00+00:00",
-    "timestamp": "2026-12-25T06:17:00+00:00"
-  },
-  {
-    "id": "1cfeb74725b0",
-    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VcXNUZGQ4QmNNT0xBbkhraTdKbGgzOExYc3ZKY1NIbjZFUWFOSjFLTXRwd25GbU5rZDM0N0RuZkQ4RzlySFNCX2lWM1dwTkY4MEJoelIySEpyR2NY0gFiQVVfeXFMT1hFaXhIeWVTelQwQUtlS3ppa0pJcUdDN195R05SWnhuZXY0M3lCQWF6YXY0cHpxRWJoR2lmVkg1RmtTV09saW9KTUdIbkp6WXVIMk5oVDZ4THNYSUxpUklOQlE?oc=5\nクリスマス停戦の直前にロシアが攻撃を行い、キーウでは住宅や幼稚園などに被害が出た。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
-    "theme": "guerra",
-    "score": 10,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害 - BBC",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VcXNUZGQ4QmNNT0xBbkhraTdKbGgzOExYc3ZKY1NIbjZFUWFOSjFLTXRwd25GbU5rZDM0N0RuZkQ4RzlySFNCX2lWM1dwTkY4MEJoelIySEpyR2NY0gFiQVVfeXFMT1hFaXhIeWVTelQwQUtlS3ppa0pJcUdDN195R05SWnhuZXY0M3lCQWF6YXY0cHpxRWJoR2lmVkg1RmtTV09saW9KTUdIbkp6WXVIMk5oVDZ4THNYSUxpUklOQlE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "P03c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-24T11:30:33.452338+00:00",
-    "publish_at": "2026-12-25T03:17:00+00:00",
-    "timestamp": "2026-12-25T03:17:00+00:00"
   }
 ]
