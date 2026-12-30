@@ -1,5 +1,49 @@
 [
   {
+    "id": "58cd6fe0d966",
+    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yLXV3OUx0REZTeFJsYjVkYTdycWEzdEs2R2VtY0JKVml0bTFjb3VrdUgzVV9WM2F2cHJJLTJ4MUU4S0haVmdkaTE1TWd3OHppSTdCbUJXUFJvdVNodWtDNE4wcG1SZmpiZWtXQ0tn?oc=5\n生成AIが出力した型紙でクマのぬいぐるみ作りを検証したが、苦戦の末に完成し、わら人形っぽい姿が話題になったという。\n「物事は、一度目か二度目かに揺さぶられる。助言の議論の上で揉まれなければ、運命の波の上で揉まれることになる。」\n『随筆集』第20篇「助言について」",
+    "original": "Things will have their first, or second agitation: if they be not tossed upon the arguments of counsel, they will be tossed upon the waves of fortune …",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 16,
+    "source": "Google News AI・研究政策",
+    "source_title": "生成AIが出力した型紙でクマのぬいぐるみ作りを検証 苦戦の末に完成も「わら人形っぽい」姿が話題に - au Webポータル",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yLXV3OUx0REZTeFJsYjVkYTdycWEzdEs2R2VtY0JKVml0bTFjb3VrdUgzVV9WM2F2cHJJLTJ4MUU4S0haVmdkaTE1TWd3OHppSTdCbUJXUFJvdVNodWtDNE4wcG1SZmpiZWtXQ0tn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "experientia"
+    ],
+    "quote_id": "E20c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T16:17:15.930183+00:00",
+    "publish_at": "2026-12-31T14:17:00+00:00",
+    "timestamp": "2026-12-31T14:17:00+00:00"
+  },
+  {
+    "id": "ce92e05549b4",
+    "text": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RdlF1WXNjMTV4T0pSNDBxamZ3NElybFNrdE5QczZfbzVwRnpZOTV0WUhQcm5sMkNGaXhKTEdmX2huQ3lTVU1FRW5sWmF1YnRoVGZjcnpzN0Y4R0NOLV80Y0l3TGZyem8yQlhWWmpqWXpFNUN1?oc=5\nAIは900万本の論文から不正疑いデータを検出し、NIHはそれを受けて連邦調査を着手したという。\n「助言者が言葉を濁すとき、書物は率直に語る。」\n『随筆集』第20篇「助言について」",
+    "original": "… books will speak plain, when counsellors blanch.",
+    "original_lang": "en",
+    "theme": "studium",
+    "score": 17,
+    "source": "Google News 研究不正・論文",
+    "source_title": "AIが900万本の論文から検出した不正疑いデータ740件…NIH、連邦調査に着手 - BigGo ファイナンス",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RdlF1WXNjMTV4T0pSNDBxamZ3NElybFNrdE5QczZfbzVwRnpZOTV0WUhQcm5sMkNGaXhKTEdmX2huQ3lTVU1FRW5sWmF1YnRoVGZjcnpzN0Y4R0NOLV80Y0l3TGZyem8yQlhWWmpqWXpFNUN1?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "experientia",
+      "simulatio"
+    ],
+    "quote_id": "E20b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T16:12:32.217480+00:00",
+    "publish_at": "2026-12-31T11:17:00+00:00",
+    "timestamp": "2026-12-31T11:17:00+00:00"
+  },
+  {
     "id": "333186ddf207",
     "text": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNkdLT3lFempkSDBGY2FPOV9yaG81R3BNSExqcjJWSWY0dlpWVE5aYk9JTjRrNjVpdU5lOFNYTFg5VUR5UUpXdFdZeU02WDh2VEFnemV4YVhCUWwxU1NzcGhMWnlnS3J6M0hjM3llTE1FLXVpa1loSFpyT3R5UkwwRnVWOEVVVm90UUpScU9ZUDhfeGJjWEVsTUZEY3hZejgtUDlNalFtVnJWVWZhd3p0dFVvRjBIWG9sY0NxajN2cjVzTk1DTTJsLXJ3X2xmeVp0UmlJ?oc=5\n디지털투데이は「科学技術情報通信部、高影響AI向け信頼性検・認証活用ガイドを刊行」と報じた。\n「そして最後に、新奇なものは、退けはしないまでも、疑わしいものとして扱うこと。」\n『随筆集』第24篇「革新について」",
     "original": "And lastly, that the novelty, though it be not rejected, yet be held for a suspect …",
@@ -762,48 +806,5 @@
     "generated_at": "2026-12-26T00:24:37.554456+00:00",
     "publish_at": "2026-12-26T23:17:00+00:00",
     "timestamp": "2026-12-26T23:17:00+00:00"
-  },
-  {
-    "id": "15ae273e358b",
-    "text": "http://www3.nhk.or.jp/news/html/20260803/k10015195091000.html\nJAXAは、台風の影響を受け、『みちびき7号機』の打ち上げを延期する方針を示したという。\n「自然は、服従することによってでなければ征服されない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム3",
-    "original": "Natura enim non nisi parendo vincitur …",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 13,
-    "source": "NHK科学・医療",
-    "source_title": "「みちびき7号機」7日の打ち上げは延期 台風影響で JAXA",
-    "source_url": "http://www3.nhk.or.jp/news/html/20260803/k10015195091000.html",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "NO1.3b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T00:18:40.391400+00:00",
-    "publish_at": "2026-12-26T20:17:00+00:00",
-    "timestamp": "2026-12-26T20:17:00+00:00"
-  },
-  {
-    "id": "c526675026c1",
-    "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ONXhWZURfcVlpZ2lTanpiNFpiWWlDZXhoTGtoV29sOEpWd3g2eHc4bnhxMVlOSDFYak5fWXlpWW5VeEtyTnFvdE8zYUEtSlYxM1RuUUNVNkl3WGRfNGN3WnYwS2phdkJaSVB4aHJnU2U?oc=5\n長野県民が普段どのくらい生成AIを使っているかを示す県民意識調査で、不安も判明したという。\n「最も危険な不満とは、実際の痛みよりも恐れのほうが大きい不満である。」\n『随筆集』第15篇「騒乱と動揺について」",
-    "original": "… for they are the most dangerous discontentments, where the fear is greater than the feeling.",
-    "original_lang": "en",
-    "theme": "potentia",
-    "score": 13,
-    "source": "Google News AI利活用・技術",
-    "source_title": "「生成AI」長野県民は普段どのくらい使っている？ 県民意識調査で「不安」も判明 - 信濃毎日新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ONXhWZURfcVlpZ2lTanpiNFpiWWlDZXhoTGtoV29sOEpWd3g2eHc4bnhxMVlOSDFYak5fWXlpWW5VeEtyTnFvdE8zYUEtSlYxM1RuUUNVNkl3WGRfNGN3WnYwS2phdkJaSVB4aHJnU2U?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "tribus"
-    ],
-    "quote_id": "E15c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T00:09:21.138105+00:00",
-    "publish_at": "2026-12-26T17:17:00+00:00",
-    "timestamp": "2026-12-26T17:17:00+00:00"
   }
 ]
