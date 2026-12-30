@@ -1,5 +1,45 @@
 [
   {
+    "id": "9d4fa46ee009",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyNWhTVGRNY2FQTmdORDVjZXVMb0RTdnVMYV8zamx3cUFQc3UxVVE2c3UzWnk5aEw0LU1SZWV5eFY4NFdjclZfX2JFYlBhcnJDbjhoWjNqSHF5N1ZyaHRCellR?oc=5\nイスラエルのアイゼンコット首相が、民間施設への攻撃を容認する方針を示している可能性について報道されているという。\n「自由に慣れた都市の主となりながら、それを打ち砕かぬ者は、やがてその都市に打ち砕かれると覚悟せよ。」\n『君主論 cap.V』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 国際(World)",
+    "source_title": "イスラエルのアイゼンコット首相、民間施設攻撃容認か…戦闘指針「ダヒヤ・ドクトリン」確立 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyNWhTVGRNY2FQTmdORDVjZXVMb0RTdnVMYV8zamx3cUFQc3UxVVE2c3UzWnk5aEw0LU1SZWV5eFY4NFdjclZfX2JFYlBhcnJDbjhoWjNqSHF5N1ZyaHRCellR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "armi_proprie"
+    ],
+    "quote_id": "P05",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T22:03:11.766197+00:00",
+    "publish_at": "2026-12-31T21:17:00+00:00",
+    "timestamp": "2026-12-31T21:17:00+00:00"
+  },
+  {
+    "id": "d237c70bc84b",
+    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kVWJxcWhMWXRRY1ZpWnhic2V5bTY0M3dTWjJoWkRITWtTOWRXb1RENWVnMUtLMW9YTFNqWUwySll5OEZmaWg5NHAtMVA5bjVINXB2d2gxeEVtVDA?oc=5\nロシアはウクライナ侵攻のなかで年末の停戦前に攻撃を激化させ、キーウへ弾道ミサイルを撃ち込んだという。\n「戦において、好機を見抜き、それをつかむことほど役立つものはない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 20,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシア、年末停戦前に攻撃激化 キーウに弾道ミサイル ウクライナ侵攻 - 山陰中央新報デジタル",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kVWJxcWhMWXRRY1ZpWnhic2V5bTY0M3dTWjJoWkRITWtTOWRXb1RENWVnMUtLMW9YTFNqWUwySll5OEZmaWg5NHAtMVA5bjVINXB2d2gxeEVtVDA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "AG4",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T21:22:42.751812+00:00",
+    "publish_at": "2026-12-31T18:17:00+00:00",
+    "timestamp": "2026-12-31T18:17:00+00:00"
+  },
+  {
     "id": "f4fb2c9317b9",
     "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iNXFVSkhIa21OUDVlZ0NJT3hLR0lfb1hnVTFjeWU5QjBNODZnTVp2R3ktMmpXY0kzTmlXZDc4VVNPbjhaMWFQb1ZIakdFalY2ckVSckxXTHlSWnNtcGI4QkMwZ1dSLWtJbVd4VVRR?oc=5\n中国は新たな船舶を用いた軍事演習を行い、台湾への揚陸能力を高める可能性があるという。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
     "theme": "paura_amore",
@@ -726,45 +766,5 @@
     "generated_at": "2026-12-26T16:30:42.892774+00:00",
     "publish_at": "2026-12-27T06:17:00+00:00",
     "timestamp": "2026-12-27T06:17:00+00:00"
-  },
-  {
-    "id": "755c6d8db94c",
-    "text": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUmJha0hxLWt1bjBEcmhuV2VtYXpoWVIwdF9zTEk3Y1BUT1Zrd3BXbjkzX1ljSVRBOGtWR01QdkVMaEdiUWh0Qkp1QmphZHpNUzBENDhnUUt3Tm52MVNqc3ZidEJkODl3dGdEZFZYUlhBN2ZaRVBIOHd2eGlvWUoybnJXMlA?oc=5\nロシアはウクライナとの停戦を終了させ、直ちに首都キーウにミサイル攻撃を加えたという。\n「戦争を遂行するうえで詐術を用いるのは、栄誉ある行いである。」\n『リウィウス論 III.40』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシア・ウクライナの「停戦」終了 直後に首都キーウにミサイル攻撃（2026年12月26日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUmJha0hxLWt1bjBEcmhuV2VtYXpoWVIwdF9zTEk3Y1BUT1Zrd3BXbjkzX1ljSVRBOGtWR01QdkVMaEdiUWh0Qkp1QmphZHpNUzBENDhnUUt3Tm52MVNqc3ZidEJkODl3dGdEZFZYUlhBN2ZaRVBIOHd2eGlvWUoybnJXMlA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D3.40",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T16:28:32.230496+00:00",
-    "publish_at": "2026-12-27T03:17:00+00:00",
-    "timestamp": "2026-12-27T03:17:00+00:00"
-  },
-  {
-    "id": "046371ac078b",
-    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDVmLVJNMlU4dC1ReEV4Y0VueGdpdXdoUlFaOHlxN2Uya0FYaVhlMUV3WXlpaUNHYnplaTV0ODU4X0l2eTQwUXRBWE5COTJvOVpNOGRyUkptY29PSDBjZ2JoQW9yOFV2c0lETXh4V3VzYVZCUndkNG9uX2EwR2FkN0pJYWZuNld5Z244OQ?oc=5\nウクライナの首都がクリスマスの停戦終了から1時間後に弾道ミサイル攻撃を受けた。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナの首都に弾道ミサイル攻撃 クリスマス停戦終了の1時間後 - 産経ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDVmLVJNMlU4dC1ReEV4Y0VueGdpdXdoUlFaOHlxN2Uya0FYaVhlMUV3WXlpaUNHYnplaTV0ODU4X0l2eTQwUXRBWE5COTJvOVpNOGRyUkptY29PSDBjZ2JoQW9yOFV2c0lETXh4V3VzYVZCUndkNG9uX2EwR2FkN0pJYWZuNld5Z244OQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "ID2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T09:56:46.935910+00:00",
-    "publish_at": "2026-12-27T00:17:00+00:00",
-    "timestamp": "2026-12-27T00:17:00+00:00"
   }
 ]
