@@ -1,5 +1,69 @@
 [
   {
+    "id": "333186ddf207",
+    "text": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNkdLT3lFempkSDBGY2FPOV9yaG81R3BNSExqcjJWSWY0dlpWVE5aYk9JTjRrNjVpdU5lOFNYTFg5VUR5UUpXdFdZeU02WDh2VEFnemV4YVhCUWwxU1NzcGhMWnlnS3J6M0hjM3llTE1FLXVpa1loSFpyT3R5UkwwRnVWOEVVVm90UUpScU9ZUDhfeGJjWEVsTUZEY3hZejgtUDlNalFtVnJWVWZhd3p0dFVvRjBIWG9sY0NxajN2cjVzTk1DTTJsLXJ3X2xmeVp0UmlJ?oc=5\n디지털투데이は「科学技術情報通信部、高影響AI向け信頼性検・認証活用ガイドを刊行」と報じた。\n「そして最後に、新奇なものは、退けはしないまでも、疑わしいものとして扱うこと。」\n『随筆集』第24篇「革新について」",
+    "original": "And lastly, that the novelty, though it be not rejected, yet be held for a suspect …",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 15,
+    "source": "Google News AI・研究政策",
+    "source_title": "科学技術情報通信部、高影響AI向け信頼性検・認証活用ガイドを刊行 - 디지털투데이",
+    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNkdLT3lFempkSDBGY2FPOV9yaG81R3BNSExqcjJWSWY0dlpWVE5aYk9JTjRrNjVpdU5lOFNYTFg5VUR5UUpXdFdZeU02WDh2VEFnemV4YVhCUWwxU1NzcGhMWnlnS3J6M0hjM3llTE1FLXVpa1loSFpyT3R5UkwwRnVWOEVVVm90UUpScU9ZUDhfeGJjWEVsTUZEY3hZejgtUDlNalFtVnJWVWZhd3p0dFVvRjBIWG9sY0NxajN2cjVzTk1DTTJsLXJ3X2xmeVp0UmlJ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia"
+    ],
+    "quote_id": "E24c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T08:31:16.379752+00:00",
+    "publish_at": "2026-12-31T08:17:00+00:00",
+    "timestamp": "2026-12-31T08:17:00+00:00"
+  },
+  {
+    "id": "36ff4f7c40d1",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWpvZjNmSnBlSDNCT25rR1kyY1V6ZmV2MUF4cVpWMGhsS1lqZUtPdTAyVW13Z2FLYTQzVVdLRzlka1FsNG1iQTdlWng4M2FjR2wwSmYtY0pUeUt1ZmFJQ1ZuUnFaQjAzMHpKeGg0azBDRHk0QjM0MVRvXzRsSHFMbW1yeHRFYURJ?oc=5\n麻布大学が科学技術振興機構（JST）の令和9年度支援プロジェクトに採択され、文科省の実績を基盤に地球規模課題を解決する『One Health次世代リーダー』を育成する。\n「学問の進歩と、そこで新たな課題や領域に取り組むことにとっての最大の障害は、人々の絶望と、不可能だという思い込みのうちに見出される。」\n『ノヴム・オルガヌム』第1巻 アフォリズム92",
+    "original": "… longe maximum progressibus scientiarum, et novis pensis ac provinciis in iisdem suscipiendis, obstaculum deprehenditur in desperatione hominum, et suppositione impossibilis.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 18,
+    "source": "Google News AI・研究政策",
+    "source_title": "麻布大学、科学技術振興機構（JST）「次世代研究者挑戦的研究プログラム（SPRING）」令和9年度支援プロジェクトに採択 ― 文科省「出る杭」事業等の実績を基盤に、地球規模課題を解決する「One Health次世代リーダー」を育成 - 北海道新聞デジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWpvZjNmSnBlSDNCT25rR1kyY1V6ZmV2MUF4cVpWMGhsS1lqZUtPdTAyVW13Z2FLYTQzVVdLRzlka1FsNG1iQTdlWng4M2FjR2wwSmYtY0pUeUt1ZmFJQ1ZuUnFaQjAzMHpKeGg0azBDRHk0QjM0MVRvXzRsSHFMbW1yeHRFYURJ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "novitas",
+      "specus"
+    ],
+    "quote_id": "NO1.92",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T08:08:46.858694+00:00",
+    "publish_at": "2026-12-31T05:17:00+00:00",
+    "timestamp": "2026-12-31T05:17:00+00:00"
+  },
+  {
+    "id": "4d01110bd55f",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVXdxSDUyb0x6d0ZNNVZvS053SVJZN2EwS0tVUmVQTXBzVmlqSVY1SnhLT0dBR0tXNmQ4R0NlRm1Sa2dRRWJRNVZIdzQ1N3dKeTladGdjd1pfdGRjS0U0eWZDS1ZEcEtTajZQSQ?oc=5\n『Inverted Angel』開発者が生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開したという。\n「その区分の一つ一つが中身に乏しく、空の小箱のようであっても、世間の知性の前では、完全な学問の体裁と筋道を見せる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム86",
+    "original": "Atque licet membra illa male impleta et veluti capsulae inanes sint; tamen apud intellectum vulgarem scientiae formam et rationem integrae prae se ferunt.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 21,
+    "source": "Google News AI利活用・技術",
+    "source_title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVXdxSDUyb0x6d0ZNNVZvS053SVJZN2EwS0tVUmVQTXBzVmlqSVY1SnhLT0dBR0tXNmQ4R0NlRm1Sa2dRRWJRNVZIdzQ1N3dKeTladGdjd1pfdGRjS0U0eWZDS1ZEcEtTajZQSQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "NO1.86b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T07:58:19.896069+00:00",
+    "publish_at": "2026-12-31T02:17:00+00:00",
+    "timestamp": "2026-12-31T02:17:00+00:00"
+  },
+  {
     "id": "dd7ed418de8f",
     "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5\nグーグルは不正侵入を受け、生成AI『Gemini』2モデルのコードが流出したという。\n「ある人々はひどく秘密主義で、自分の品物を薄暗い明かりの下でしか見せず、いつも何かを隠し持っているように見せかける。」\n『随筆集』第26篇「賢く見えることについて」",
     "original": "Some are so close and reserved, as they will not show their wares, but by a dark light; and seem always to keep back somewhat …",
@@ -741,67 +805,5 @@
     "generated_at": "2026-12-26T00:09:21.138105+00:00",
     "publish_at": "2026-12-26T17:17:00+00:00",
     "timestamp": "2026-12-26T17:17:00+00:00"
-  },
-  {
-    "id": "bdbd45dcd0ae",
-    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uT1ZjQzVtczNpTWI4bWY4ME1FZFM1SEp4LVhqOWRqR1Ezc2FKSDRraTkxbjZtUWp6UWY2cWc0NWg3aEYzbzRpZFlOVFJfUQ?oc=5\nProductZineが549名の調査結果をまとめた『BtoB UI/UX白書2026』を生成AI時代の設計・開発の判断材料として公開した。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
-    "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 13,
-    "source": "Google News AI利活用・技術",
-    "source_title": "生成AI時代の設計・開発の判断材料に、549名調査の「BtoB UI/UX白書 2026」が公開|ProductZine - CodeZine",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uT1ZjQzVtczNpTWI4bWY4ME1FZFM1SEp4LVhqOWRqR1Ezc2FKSDRraTkxbjZtUWp6UWY2cWc0NWg3aEYzbzRpZFlOVFJfUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "NO1.129b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T14:39:04.292457+00:00",
-    "publish_at": "2026-12-26T14:17:00+00:00",
-    "timestamp": "2026-12-26T14:17:00+00:00"
-  },
-  {
-    "id": "09626f8139da",
-    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KMUVoaldmeWV0RVVPUWRuZnhHdGVFOEdPbXpEWUpJUGRxd0xIQ0JJd3FaazRVdDRiMG1BQThWLXdJUnFvMEhiRS1WREg5M29IR28zdUNMNWVVNDBHQmxWVXhxazFUYkE5QzNV?oc=5\nVincent Cummings氏が、英語で学ぶ日本の仏教と神道についての特別講義を開催したという。\n「ある才は古きものへの賛嘆に、ある才は新しきものへの愛着と抱擁に、溺れている。」\n『ノヴム・オルガヌム』第1巻 アフォリズム56",
-    "original": "Reperiuntur ingenia alia in admirationem antiquitatis, alia in amorem et amplexum novitatis effusa …",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 14,
-    "source": "Google News 宗教・思想",
-    "source_title": "英語で学ぶ日本の仏教と神道 Vincent Cummings氏による特別講義を開催 - 埼玉大学",
-    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KMUVoaldmeWV0RVVPUWRuZnhHdGVFOEdPbXpEWUpJUGRxd0xIQ0JJd3FaazRVdDRiMG1BQThWLXdJUnFvMEhiRS1WREg5M29IR28zdUNMNWVVNDBHQmxWVXhxazFUYkE5QzNV?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium"
-    ],
-    "quote_id": "NO1.56a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T14:18:46.181407+00:00",
-    "publish_at": "2026-12-26T11:17:00+00:00",
-    "timestamp": "2026-12-26T11:17:00+00:00"
-  },
-  {
-    "id": "b226037f11a8",
-    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MZGRrb1Q2bGVqTEY2WkIwSFZQa1kyTlg1aU9EWXF2UlQzSjJtd1VROHgyZHBVdUJUYnVMTm9LTV9YdC1ka1FmQ0JqNS1NQjgtS3o3aUFYR0RYLUpieG5WR25VaUZIZw?oc=5\nAIがでっち上げた参考文献が、1年間で12万8000件以上の学術論文に入り込んだと推計されているという。\n「ところが学者たちは、まことに怠惰で安易にも、経験についての噂、いわばその風評やそよ風を、自説を打ち立て裏づけるために取り込み、しかもそれに正規の証言の重みを与えてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム98",
-    "original": "Sed contra homines docti (supini sane et faciles) rumores quosdam experientiae, et quasi famas et auras ejus, ad philosophiam suam vel constituendam vel confirmandam exceperunt, atque illis nihilominus pondus legitimi testimonii attribuerunt.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 16,
-    "source": "Google News 研究不正・論文",
-    "source_title": "AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計 - GIGAZINE",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MZGRrb1Q2bGVqTEY2WkIwSFZQa1kyTlg1aU9EWXF2UlQzSjJtd1VROHgyZHBVdUJUYnVMTm9LTV9YdC1ka1FmQ0JqNS1NQjgtS3o3aUFYR0RYLUpieG5WR25VaUZIZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia"
-    ],
-    "quote_id": "NO1.98",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T13:59:17.667672+00:00",
-    "publish_at": "2026-12-26T08:17:00+00:00",
-    "timestamp": "2026-12-26T08:17:00+00:00"
   }
 ]
