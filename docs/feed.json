@@ -1,5 +1,86 @@
 [
   {
+    "id": "cc78d47aedad",
+    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZkxUV2hDeU1HLUJvUWFqZmVpeHFCallvR1ZvWVFEeWlJSkRDcmhSNXBlRHMyQlVHSWFnV2FQY0xVMV9Yc2Fta2VHaHBCSmk4Y3FsZDNVbWhJVXNoLVZ2TlNKa0hHYWNVS01YM01rckN5R1FNaFFRVk93RHpDN0JkRy11ZzlUendyLXhYOQ?oc=5\n中国は台湾の統一に向けた能力向上を進め、米国国防総省の軍事報告書では脅威の増大を認めたものの対立を望まない旨が述べられた。\n「新旧を問わず、あらゆる国家の主たる土台は、良き法と良き軍備である。」\n『君主論 cap.XII』",
+    "theme": "armi_proprie",
+    "score": 13,
+    "source": "Google News 国際(World)",
+    "source_title": "中国が台湾統一に向け「能力向上」 米国防総省が軍事報告書 脅威増大も「対立望まず」 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZkxUV2hDeU1HLUJvUWFqZmVpeHFCallvR1ZvWVFEeWlJSkRDcmhSNXBlRHMyQlVHSWFnV2FQY0xVMV9Yc2Fta2VHaHBCSmk4Y3FsZDNVbWhJVXNoLVZ2TlNKa0hHYWNVS01YM01rckN5R1FNaFFRVk93RHpDN0JkRy11ZzlUendyLXhYOQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "armi_proprie"
+    ],
+    "quote_id": "P12a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T06:46:14.054731+00:00",
+    "publish_at": "2026-12-31T06:17:00+00:00",
+    "timestamp": "2026-12-31T06:17:00+00:00"
+  },
+  {
+    "id": "7d2bc9422095",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NkdCYnhGa0dfWFRLZk5JekltdGZfaFpBa3RTTTc0ZXE3WGZSNmhXcDBYVnJ6THdIVHR5TTZoT3djZmR0ZTRwMndQQmwyVW5BUnF1enJ1NDNKbkRYcFlZcDBuUEV3OTcwZllONUJwZW43M1pWMy11dVEzaDF6SnM?oc=5\nロシアはウクライナへの攻撃準備を進め、ゼレンスキー氏がそれを愚かだと批判しているという。\n「人は一つの野心から次の野心へと上っていく。初めは害されまいとし、やがて他者を害するようになる。」\n『リウィウス論 I.46』",
+    "theme": "guerra",
+    "score": 13,
+    "source": "Google News 国際(World)",
+    "source_title": "キューバを支持するロシア、ゼレンスキー氏が「愚か」と批判 ウクライナへの攻撃準備理由に（CNN.co.jp） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NkdCYnhGa0dfWFRLZk5JekltdGZfaFpBa3RTTTc0ZXE3WGZSNmhXcDBYVnJ6THdIVHR5TTZoT3djZmR0ZTRwMndQQmwyVW5BUnF1enJ1NDNKbkRYcFlZcDBuUEV3OTcwZllONUJwZW43M1pWMy11dVEzaDF6SnM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D1.46",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T06:40:20.373507+00:00",
+    "publish_at": "2026-12-31T03:17:00+00:00",
+    "timestamp": "2026-12-31T03:17:00+00:00"
+  },
+  {
+    "id": "e201526dd6fe",
+    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85TlIzN2FGWTIxdnhBVVU4VEdWeWZZY0dqQnVQQjJhT1BfZDZKT3B0LVZmbWNPdE1YcGFzV3B5RmV4S3RkZ2V2WDVDbEZKVnNlRFo2dFFVYk5fVUpFME5NQzZycW1GWTY5bERReEx0X29DeGFycmxsNVRR?oc=5\n米軍はホルムズ海峡で革命防衛隊の海上ドローンを破壊したという。\n「祖国は、恥辱をもってであれ栄光をもってであれ守らねばならぬ。いかなる仕方であれ、守られればそれでよい。」\n『リウィウス論 III.41』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 検索 中東",
+    "source_title": "米軍 キューバ攻撃後もイラン攻撃 「ホルムズ海峡で革命防衛隊の海上ドローン破壊」 - テレ朝NEWS",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85TlIzN2FGWTIxdnhBVVU4VEdWeWZZY0dqQnVQQjJhT1BfZDZKT3B0LVZmbWNPdE1YcGFzV3B5RmV4S3RkZ2V2WDVDbEZKVnNlRFo2dFFVYk5fVUpFME5NQzZycW1GWTY5bERReEx0X29DeGFycmxsNVRR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza"
+    ],
+    "quote_id": "NE1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T06:34:33.397066+00:00",
+    "publish_at": "2026-12-31T00:17:00+00:00",
+    "timestamp": "2026-12-31T00:17:00+00:00"
+  },
+  {
+    "id": "9aac782abd87",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wLVN3VHdZQVV6MUpyaDY1N1BMcjRnbDJNQlI2Sm40UENGLVVGR3I2TWFjcy1iLVNUM29yUy11eWYtSF84d1FvSmgyWTNRNHhRWTEtZDhsT08wNGRPM1IyQ0laT2hGbWMyUE9NOXRNZkx4MkN4bnJvd1hQc2FrVU0?oc=5\nゼレンスキー氏はロシアが停戦前に大規模ミサイル攻撃を準備していると警告し、プーチン氏は破壊に快感を見出すと非難したという。\n「人が害をなすのは、恐怖からか、憎悪からかのいずれかである。」\n『君主論 cap.VII』",
+    "theme": "guerra",
+    "score": 18,
+    "source": "Google News 国際(World)",
+    "source_title": "ゼレンスキー氏、ロシアが停戦前に大規模ミサイル攻撃を準備と警告 プーチン氏は「破壊に快感」と非難（ＡＦＰ＝時事） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wLVN3VHdZQVV6MUpyaDY1N1BMcjRnbDJNQlI2Sm40UENGLVVGR3I2TWFjcy1iLVNUM29yUy11eWYtSF84d1FvSmgyWTNRNHhRWTEtZDhsT08wNGRPM1IyQ0laT2hGbWMyUE9NOXRNZkx4MkN4bnJvd1hQc2FrVU0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "ID2",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T06:22:55.109596+00:00",
+    "publish_at": "2026-12-30T21:17:00+00:00",
+    "timestamp": "2026-12-30T21:17:00+00:00"
+  },
+  {
     "id": "935f1312146e",
     "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSG15UHUwOWdsenloUHVXYUdQNkNaUFFNZnBMTm16d3Rwbl96ajV4ZFdLNEE5TUhBSUpoQTJRaHRGWlJEblVSZlVmSlpHaUlGaWZ0aEpza2E4ZWk0ZkVDNTJseDRjY1dsMFB0ZF9SYmxiSUpLbEZVVGRNZTlnbkhMWFRjcmktb2c?oc=5\nイラン外相が、イラクとの間にある誤解や親イラン勢力の武装解除について言及した。\n「敵が大きな誤りを犯すのを見たら、その裏に罠が潜んでいると考えるべきである。」\n『リウィウス論 III.48』",
     "theme": "guerra",
@@ -690,87 +771,5 @@
     "generated_at": "2026-12-25T18:56:55.693860+00:00",
     "publish_at": "2026-12-26T15:17:00+00:00",
     "timestamp": "2026-12-26T15:17:00+00:00"
-  },
-  {
-    "id": "c53e65e742f0",
-    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4eEwxb1lJZFN6WGc3ajZZMGdoRDR0R2ZyM1NfUUxuNFlKcVRjcUpxNTBlaUIwbHhkWXBQZ0NBdktLOXBGSlRPTzRaRXN4a3hicFhEamRva0M5TTlueXQxOTFtdTJncTJTTVI3Qg?oc=5\nイスラエル大統領は欧州との関係改善に乗り出し、孤立からの脱却を目指してインタビューに応じているという。\n「戦において、好機を見抜き、それをつかむことほど役立つものはない。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "イスラエル大統領、孤立脱却へ「欧州と関係改善」 単独インタビュー - 日本経済新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4eEwxb1lJZFN6WGc3ajZZMGdoRDR0R2ZyM1NfUUxuNFlKcVRjcUpxNTBlaUIwbHhkWXBQZ0NBdktLOXBGSlRPTzRaRXN4a3hicFhEamRva0M5TTlueXQxOTFtdTJncTJTTVI3Qg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza",
-      "economia",
-      "fortuna_virtu"
-    ],
-    "quote_id": "AG4",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T17:57:16.699765+00:00",
-    "publish_at": "2026-12-26T12:17:00+00:00",
-    "timestamp": "2026-12-26T12:17:00+00:00"
-  },
-  {
-    "id": "9b36af0e7082",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85cmdDVnZURGNHMFgtcG1FSUZzbGpVUFJRZm1JVjI2c0NxaTUza2RNWl9FNEMzcFR1Ymg4WXBkMWtFQXFqeHFLVlV0T2poWmNRRW1YRHRpbzMxdFpPVjMw?oc=5\nプーチンの歴史認識に基づく思考回路から、なぜロシアがウクライナとの戦争を終わらせないのかという問いがなされた。\n「必要から戦う理由がなくなれば、人は野心のために戦う。」\n『リウィウス論 I.37』",
-    "theme": "guerra",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "なぜ、ロシアはウクライナとの戦争をやめないのか？プーチンの「歴史認識」から見える思考回路 - Wedge ONLINE(ウェッジ・オンライン)",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85cmdDVnZURGNHMFgtcG1FSUZzbGpVUFJRZm1JVjI2c0NxaTUza2RNWl9FNEMzcFR1Ymg4WXBkMWtFQXFqeHFLVlV0T2poWmNRRW1YRHRpbzMxdFpPVjMw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D1.37b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T11:14:02.642555+00:00",
-    "publish_at": "2026-12-26T09:17:00+00:00",
-    "timestamp": "2026-12-26T09:17:00+00:00"
-  },
-  {
-    "id": "c65fb7eeea92",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xX2M3MzN6X2tHTWJwc3hYdjBSeFJ2aTZrQzJjRGpJcTV5SDhTeTJjUmlTbDFkby1DZmd0SUZORW9XX3BlZ2hhNks5OXMwZHU3aUpDRXRLN2J5V2R4SXNXM2N5TWdxcklFb2Y3SzZiYmpQUFZZU0NRVWtRb1I3N2c?oc=5\nイラン革命防衛隊は、ホルムズ海峡で米軍の無人艇を破壊したと主張しているという。\n「勝者は、苦難を共にせぬ疑わしき友を欲せず、敗者もまた、剣を執って運命を共にせぬ者を迎え入れはしない。」\n『君主論 cap.XXI』",
-    "theme": "alleanze_dipendenza",
-    "score": 10,
-    "source": "Google News 検索 中東",
-    "source_title": "イラン革命防衛隊「ホルムズ海峡で米軍の無人艇を破壊」と主張（中央日報日本語版） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xX2M3MzN6X2tHTWJwc3hYdjBSeFJ2aTZrQzJjRGpJcTV5SDhTeTJjUmlTbDFkby1DZmd0SUZORW9XX3BlZ2hhNks5OXMwZHU3aUpDRXRLN2J5V2R4SXNXM2N5TWdxcklFb2Y3SzZiYmpQUFZZU0NRVWtRb1I3N2c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "NT2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T10:58:03.189931+00:00",
-    "publish_at": "2026-12-26T06:17:00+00:00",
-    "timestamp": "2026-12-26T06:17:00+00:00"
-  },
-  {
-    "id": "5fd7b57542a6",
-    "text": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVZnRHR6eW9faU9TZlBNVFFZMHdiRWJNbFp2LXpkcm54UXRuOEdZRmM5U2FELW9nb2ZEVkVnRUlqLUhqWFRiNXhld0FoWjRlTl9wR3NkTFFLdWNYOWhqMW8zejFqNlNycUYyNVRFaXhfbWF3d3Rud21UV2k5V1ZoX0pzbHl2TUVIM09Cc2hfYnk0bF9YNzFjbklaTlBqZllGb2dz0gGoAUFVX3lxTE9iWlVpMU5xNnNuMm0tUHdGcHB0b0VocmJoV3pBbU13MXA4QjZfOHY2TjJScmlmU3BCUVhiYVl5MjZoQmlXZUsxdUtUVU9KX0N5VGJsODBtSkNNazNfNDdGdTFnUXFCN3pzWm94OHc5aHEwSFJ5QWxjTFlGVWJsOTFFRzhMaGdNc0U4Z1ZfRWhpN29JSGNQNDBCckVaM1dxRHY3WnpuZmtFSg?oc=5\n米国防総省はサイバー戦略を発表し、中国を最も困難な標的に挙げながら、AIの実戦配備を含めた任務全般の強化を図った。\n「新旧を問わず、あらゆる国家の主たる土台は、良き法と良き軍備である。」\n『君主論 cap.XII』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 国際(World)",
-    "source_title": "米国防総省がサイバー戦略発表　中国が「最も困難な標的」　任務全般でAIの実戦配備 - ｄメニューニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVZnRHR6eW9faU9TZlBNVFFZMHdiRWJNbFp2LXpkcm54UXRuOEdZRmM5U2FELW9nb2ZEVkVnRUlqLUhqWFRiNXhld0FoWjRlTl9wR3NkTFFLdWNYOWhqMW8zejFqNlNycUYyNVRFaXhfbWF3d3Rud21UV2k5V1ZoX0pzbHl2TUVIM09Cc2hfYnk0bF9YNzFjbklaTlBqZllGb2dz0gGoAUFVX3lxTE9iWlVpMU5xNnNuMm0tUHdGcHB0b0VocmJoV3pBbU13MXA4QjZfOHY2TjJScmlmU3BCUVhiYVl5MjZoQmlXZUsxdUtUVU9KX0N5VGJsODBtSkNNazNfNDdGdTFnUXFCN3pzWm94OHc5aHEwSFJ5QWxjTFlGVWJsOTFFRzhMaGdNc0U4Z1ZfRWhpN29JSGNQNDBCckVaM1dxRHY3WnpuZmtFSg?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "paura_amore",
-      "economia",
-      "armi_proprie"
-    ],
-    "quote_id": "P12a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T10:34:24.025808+00:00",
-    "publish_at": "2026-12-26T03:17:00+00:00",
-    "timestamp": "2026-12-26T03:17:00+00:00"
   }
 ]
