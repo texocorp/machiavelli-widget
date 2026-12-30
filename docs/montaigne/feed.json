@@ -1,5 +1,59 @@
 [
   {
+    "id": "0a44998352c6",
+    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CZ2w4N2hESEppcUpUZzFPczc0dzE5anhlLVpWaFV5d1Nub0xhWU9WbzNqZGt1RWt6UklUdWlMZHlUT3NKcmw5SEtXUnM4OEpJdzRCeUgteFVOUQ?oc=5\n『普通』に迫られた学生時代の本音を共有できない孤独感について、西村宏堂さんが講演で人生の葛藤と留学・修行での気づきを語った。\n「かくも多様な気質、宗派、判断、意見、法、慣習が、我々に自分たちのそれを健全に判断することを教え、我々の判断に、その不完全さと生まれつきの弱さを認めることを教える。」\n『エセー I.26「子供の教育について」』",
+    "theme": "soi",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "「普通」迫られた学生時代 本音を共有できない孤独感 \"ハイヒールをはいたお坊さん\"西村宏堂さんが講演で語った人生の葛藤と留学・修行での気づき | RCC NEWS | 広島ニュース | RCC中国放送 - TBS NEWS DIG",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CZ2w4N2hESEppcUpUZzFPczc0dzE5anhlLVpWaFV5d1Nub0xhWU9WbzNqZGt1RWt6UklUdWlMZHlUT3NKcmw5SEtXUnM4OEpJdzRCeUgteFVOUQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "I.26d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T16:20:34.678355+00:00",
+    "publish_at": "2026-12-31T16:17:00+00:00",
+    "timestamp": "2026-12-31T16:17:00+00:00"
+  },
+  {
+    "id": "d7299e435b33",
+    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vRmlPekhZSUc5UzYtTE5ESEhsLWhTak5XNE9sNnVZcEVoRnMxZ3U3dzlYWTVWTXZVOVRZTVgxMXZ2NGduVkpUS3VzRQ?oc=5\n第9話で最強バディの事件が進み、篠田の冤罪晴らせるかもしれないという。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 裁き",
+    "source_title": "第9話 最強バディ最後の事件へ…篠田の冤罪晴らせる！？港町に隠された悪意 - TVer",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vRmlPekhZSUc5UzYtTE5ESEhsLWhTak5XNE9sNnVZcEVoRnMxZ3U3dzlYWTVWTXZVOVRZTVgxMXZ2NGduVkpUS3VzRQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "III.11a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T16:16:38.956585+00:00",
+    "publish_at": "2026-12-31T13:17:00+00:00",
+    "timestamp": "2026-12-31T13:17:00+00:00"
+  },
+  {
+    "id": "6c384c8c74d8",
+    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrUC0yNXZHNEZxblhHVjBob3E1Q3hXMmpFWEdIc0JwbHRURExFdGNrWTZKRW12YUx3Wlp1UHJoUm41aWk5S2FKU2xaMDg3T2hrNXMzbEE4T3ROQnFSeVZtamx2TXpUcm9RcEFB?oc=5\nAIツールに対する苛立ちをぶつけてしまう理由について、496人のアンケート調査が行われたという。\n「人間の理性は、両刃の危険な剣である。」\n『エセー II.17「うぬぼれについて」』",
+    "theme": "presomption",
+    "score": 5,
+    "source": "Google News 検索 職場",
+    "source_title": "AIツールに苛立ちをぶつけてしまう理由を496人アンケート調査 - PR TIMES",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrUC0yNXZHNEZxblhHVjBob3E1Q3hXMmpFWEdIc0JwbHRURExFdGNrWTZKRW12YUx3Wlp1UHJoUm41aWk5S2FKU2xaMDg3T2hrNXMzbEE4T3ROQnFSeVZtamx2TXpUcm9RcEFB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "presomption"
+    ],
+    "quote_id": "II.17d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T16:13:00.613405+00:00",
+    "publish_at": "2026-12-31T10:17:00+00:00",
+    "timestamp": "2026-12-31T10:17:00+00:00"
+  },
+  {
     "id": "dd9d927713d8",
     "text": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBuOFlzWExKdzA2RWpwU1pWQ2ZpNDBEaW5fOFFZeHJiS2VpS2F0eWQ5LVdzT19xY0x0Ql9wc0kxcGh5ZWM?oc=5\n移民局の元長官は、ロケット・クリックの現金慣行を知らないと述べているという。\n「まことに慣習とは、荒々しく、しかも裏切りに満ちた教師である。」\n『エセー I.23「慣習について」』",
     "theme": "presomption",
@@ -645,63 +699,5 @@
     "generated_at": "2026-12-26T06:04:21.518085+00:00",
     "publish_at": "2026-12-27T01:17:00+00:00",
     "timestamp": "2026-12-27T01:17:00+00:00"
-  },
-  {
-    "id": "873b4cef7908",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pUUVuN1FKdGRsYUVGclliVzNrUklVWkZuSVRscVZWYl9PeUlob1l6VDU2WUx3T1ViM1MxLUdCU0JBMExNM1RMNWNkcDhqRkp6MlVVSkUyMG1Ha19Ic2pJZXVvQWYyTFFUZFFLZlZUN1pidjVHY001d1NBWGx6bW8?oc=5\n逮捕から58年後に再審無罪となった事件について、袴田ひで子さんは『巌だけ助かればいいのか』と問いかけながら死刑制度の廃止を訴え、神戸で講演を行った。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
-    "theme": "lois",
-    "score": 10,
-    "source": "Google News 検索 裁き",
-    "source_title": "逮捕から58年、再審無罪「巌だけ助かればいいのか？」袴田ひで子さん、死刑制度廃止訴え 神戸で講演 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pUUVuN1FKdGRsYUVGclliVzNrUklVWkZuSVRscVZWYl9PeUlob1l6VDU2WUx3T1ViM1MxLUdCU0JBMExNM1RMNWNkcDhqRkp6MlVVSkUyMG1Ha19Ic2pJZXVvQWYyTFFUZFFLZlZUN1pidjVHY001d1NBWGx6bW8?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "nouveaute"
-    ],
-    "quote_id": "II.11b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T05:58:49.461420+00:00",
-    "publish_at": "2026-12-26T22:17:00+00:00",
-    "timestamp": "2026-12-26T22:17:00+00:00"
-  },
-  {
-    "id": "8b88ded24669",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EZzA4OHRBaVJiUzZqNzdnaVQzUnpEWkhRTmJtMWhQMEtRc3FBM21MUkVHTG9fQTZfVGZxM0dUZUYzcFphYUl5YmRsU2NJMEFDS29ETXFKYlNseTdBc3lYTGprM25uMVgwQ1BodVhLRHFudDhiWlE?oc=5\nFRUITS ZIPPERは事務所でのいじめ等の憶測否定を明らかにしたという。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
-    "theme": "cruaute",
-    "score": 4,
-    "source": "Google News 検索 教育",
-    "source_title": "FRUITS ZIPPER、事務所がいじめ等の憶測否定 誹謗中傷に法的措置へ - サンスポ",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EZzA4OHRBaVJiUzZqNzdnaVQzUnpEWkhRTmJtMWhQMEtRc3FBM21MUkVHTG9fQTZfVGZxM0dUZUYzcFphYUl5YmRsU2NJMEFDS29ETXFKYlNseTdBc3lYTGprM25uMVgwQ1BodVhLRHFudDhiWlE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "opinion"
-    ],
-    "quote_id": "III.8a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T20:00:46.289096+00:00",
-    "publish_at": "2026-12-26T19:17:00+00:00",
-    "timestamp": "2026-12-26T19:17:00+00:00"
-  },
-  {
-    "id": "aa410d7dcb11",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnduTU1qai1zWEh1NnlIVW9zUUJ1d2cycUVycHNfNDgtZ1NSMm5sN1puM1RzZzlUY2c3VjNlOFpQa3h4TjNGay1MWnJTUmF5eFhtRFRPYnVWb1E0MkpCWnc1YlYxdEtQX0RuRGZKbFVWNXRjMTZSZXFRbmJYSUE?oc=5\nハンセン病患者の家族が受けた差別や偏見は、家族訴訟の原告団副団長が三重・津市で講演したという。\n「人はみな、自分の習慣にないものを野蛮と呼ぶ。」\n『エセー I.31「人食い人種について」』",
-    "theme": "medecine",
-    "score": 8,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "ハンセン病患者の家族が受けた差別や偏見 家族訴訟の原告団副団長が講演 三重・津市（三重テレビ放送） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnduTU1qai1zWEh1NnlIVW9zUUJ1d2cycUVycHNfNDgtZ1NSMm5sN1puM1RzZzlUY2c3VjNlOFpQa3h4TjNGay1MWnJTUmF5eFhtRFRPYnVWb1E0MkpCWnc1YlYxdEtQX0RuRGZKbFVWNXRjMTZSZXFRbmJYSUE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine",
-      "autrui",
-      "soi"
-    ],
-    "quote_id": "I.31a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T19:53:24.561275+00:00",
-    "publish_at": "2026-12-26T16:17:00+00:00",
-    "timestamp": "2026-12-26T16:17:00+00:00"
   }
 ]
