@@ -1,5 +1,47 @@
 [
   {
+    "id": "dd7ed418de8f",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5\nグーグルは不正侵入を受け、生成AI『Gemini』2モデルのコードが流出したという。\n「ある人々はひどく秘密主義で、自分の品物を薄暗い明かりの下でしか見せず、いつも何かを隠し持っているように見せかける。」\n『随筆集』第26篇「賢く見えることについて」",
+    "original": "Some are so close and reserved, as they will not show their wares, but by a dark light; and seem always to keep back somewhat …",
+    "original_lang": "en",
+    "theme": "potentia",
+    "score": 12,
+    "source": "Google News AI利活用・技術",
+    "source_title": "グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出 - Reuters",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "simulatio"
+    ],
+    "quote_id": "E26b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T01:01:19.239726+00:00",
+    "publish_at": "2026-12-30T23:17:00+00:00",
+    "timestamp": "2026-12-30T23:17:00+00:00"
+  },
+  {
+    "id": "be26e4885860",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmbVZxTGlUY3JWN1Q5ZFl3bkxraVcwS0RLYXVsLU9DcThhV0hTNVpIQnVnZFRGQjIxZHQxcGNubjdhWU43WTdTTlhTTlZKWDU4aXcxRWYtdzVrdHBuZVc1SEtCOGhKNGhOTjJFTg?oc=5\n小田原市は、職員採用にAIを活用する本腰を入れ、面接などの試験事務負担軽減を検証する方針だ。\n「だが、およそ最良の論証は経験である。ただし、それが実験そのものに即している限りにおいてである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム70",
+    "original": "Sed demonstratio longe optima est experientia; modo haereat in ipso experimento.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 13,
+    "source": "Google News AI利活用・技術",
+    "source_title": "小田原市、職員採用にＡＩ活用へ本腰 面接など試験事務の負担軽減を検証 - カナロコ",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmbVZxTGlUY3JWN1Q5ZFl3bkxraVcwS0RLYXVsLU9DcThhV0hTNVpIQnVnZFRGQjIxZHQxcGNubjdhWU43WTdTTlhTTlZKWDU4aXcxRWYtdzVrdHBuZVc1SEtCOGhKNGhOTjJFTg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "experientia"
+    ],
+    "quote_id": "NO1.70",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T00:51:09.777444+00:00",
+    "publish_at": "2026-12-30T20:17:00+00:00",
+    "timestamp": "2026-12-30T20:17:00+00:00"
+  },
+  {
     "id": "70ee6c5062d0",
     "text": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwd05qZTZQX0p4djR2bHIyRFF4ZmNCNGJ3elVoUW93SFJyaVlZdFNyNGlYYlNFeWJha1AtRDI2c1VYNTVXREZuMXNqcG9PRG5EOXliY3A2Yzl6NXoweGMxbmIyM3RlWDFKRkhWS05wZw?oc=5\n数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し、証明の大規模な検証や監査のためのツールを開発した。\n「真理は、移ろいやすいある時代の幸運にではなく、永遠なる自然と経験の光に求められねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム56",
     "original": "… veritas autem non a felicitate temporis alicujus, quae res varia est; sed a lumine naturae et experientiae, quod aeternum est, petenda est.",
@@ -761,48 +803,5 @@
     "generated_at": "2026-12-25T13:59:17.667672+00:00",
     "publish_at": "2026-12-26T08:17:00+00:00",
     "timestamp": "2026-12-26T08:17:00+00:00"
-  },
-  {
-    "id": "10e5495a7492",
-    "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wdTBsU3F1QlVjWTJHQmZONjBjeEEzVVo2ZTFSU3NYanJqYTY2ZEJsOTRrdGF1dXA3Zm5aVnZ3bTNtbW54RXdzTTc1R1o?oc=5\n宗教者や研究者から子どもたちへ、AI時代を“生きる”というテーマでメッセージが伝えられるという。\n「多く問う者は、多く学び、そして多く人を満足させる。」\n『随筆集』第32篇「談論について」",
-    "original": "… he that questioneth much, shall learn much, and content much …",
-    "original_lang": "en",
-    "theme": "studium",
-    "score": 18,
-    "source": "Google News 宗教・思想",
-    "source_title": "AI時代を“生きる” 〜宗教者・研究者から子どもたちへ〜(ドキュメンタリー／教養) - WEBザテレビジョン",
-    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wdTBsU3F1QlVjWTJHQmZONjBjeEEzVVo2ZTFSU3NYanJqYTY2ZEJsOTRrdGF1dXA3Zm5aVnZ3bTNtbW54RXdzTTc1R1o?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia"
-    ],
-    "quote_id": "E32c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T06:13:47.394289+00:00",
-    "publish_at": "2026-12-26T05:17:00+00:00",
-    "timestamp": "2026-12-26T05:17:00+00:00"
-  },
-  {
-    "id": "47951dc5fa1a",
-    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc2ZJMkJCZ0trWFpQUzVqVEY2RUdmOGVaYlFMdjlGSWJLeXRqYmhSNVVCdEc3SUNZSWpJMUZIRzR0bHJpRWFTMWtwZmxOYnhOUTZOenRDYl9QOUkxVjVhN3VCbW4xbmY0dlRYRTk1U096YVoyUEFMUU5OeWl6ZzllVGk5VFl4ZGvSAYwBQVVfeXFMTmdlcXptTFFoNXNheWp6dTdWdkFidlRnbU5NOVZqdFI3YVRiY3p0UFlRa1phZ1JFb1JVLUowMGxmQnAxUS1Hbk1EdXRkUGo4TUhTYzNQWUlPa0steWd2RElUOGt5RVM0eExJYkhNS0tVa1hfOG1WZGtMRk83R3lneThxRXdIclQwT19ncFA?oc=5\nLib Workは生成AIを活用する間取り自動生成システムの2027年春の実用化に向け、実証検証を開始したという。\n「素手も、放任された知性も、大したことはできない。事は道具と補助によって成し遂げられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム2",
-    "original": "Nec manus nuda, nec intellectus sibi permissus, multum valet; instrumentis et auxiliis res perficitur …",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 21,
-    "source": "Google News AI・研究政策",
-    "source_title": "Lib Work---生成AI活用の間取り自動生成システム、2027年春の実用化に向け実証検証を開始 - ｄメニューニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc2ZJMkJCZ0trWFpQUzVqVEY2RUdmOGVaYlFMdjlGSWJLeXRqYmhSNVVCdEc3SUNZSWpJMUZIRzR0bHJpRWFTMWtwZmxOYnhOUTZOenRDYl9QOUkxVjVhN3VCbW4xbmY0dlRYRTk1U096YVoyUEFMUU5OeWl6ZzllVGk5VFl4ZGvSAYwBQVVfeXFMTmdlcXptTFFoNXNheWp6dTdWdkFidlRnbU5NOVZqdFI3YVRiY3p0UFlRa1phZ1JFb1JVLUowMGxmQnAxUS1Hbk1EdXRkUGo4TUhTYzNQWUlPa0steWd2RElUOGt5RVM0eExJYkhNS0tVa1hfOG1WZGtMRk83R3lneThxRXdIclQwT19ncFA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "experientia",
-      "novitas"
-    ],
-    "quote_id": "NO1.2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T06:09:34.773407+00:00",
-    "publish_at": "2026-12-26T02:17:00+00:00",
-    "timestamp": "2026-12-26T02:17:00+00:00"
   }
 ]
