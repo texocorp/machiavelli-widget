@@ -1,5 +1,46 @@
 [
   {
+    "id": "6bc70416481c",
+    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1WlI1eWtQQTRGdEZxSmpkTkFSbWM2NmlmNW04ODNETllpbGFNcUM0UmZ0d1BqR2Y2eUFYM0JlN3hJdzBsYUpFNEZqUFlzZkg2LXNXRXBEYlF4WVRDU1MwenJVOG5WQQ?oc=5\nTradingViewは「ＮＥＣ---大幅続伸、AI活用の工場不具合早期発見サービスを本格化と」と報じた。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 13,
+    "source": "Google News AI利活用・技術",
+    "source_title": "ＮＥＣ---大幅続伸、AI活用の工場不具合早期発見サービスを本格化と - TradingView",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1WlI1eWtQQTRGdEZxSmpkTkFSbWM2NmlmNW04ODNETllpbGFNcUM0UmZ0d1BqR2Y2eUFYM0JlN3hJdzBsYUpFNEZqUFlzZkg2LXNXRXBEYlF4WVRDU1MwenJVOG5WQQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "novitas"
+    ],
+    "quote_id": "NO1.129b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T22:17:52.182971+00:00",
+    "publish_at": "2026-12-31T20:17:00+00:00",
+    "timestamp": "2026-12-31T20:17:00+00:00"
+  },
+  {
+    "id": "d957109f9648",
+    "text": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONm8xd01seEV1ek1pMXF1ekd0NlltT2RyNUpCTkJsdXNuMF8wZWdPbi1RN3lmSTVDUjhfcEdJZDU4blJvMFZNODFLTXd6NHRWOExBRVBVQTU2MGhCTGtNUU5aYlNhQ1Joak5fRm0tSVFxS0t5RWNOZmVpUk80QnU2cGVIaUdFS1VTM3BDNmhpRXZEUUxaT2l6djF5SlpjS2w4Uzl0aUlKaGxUdURYdm1UNDA1TnVsZG9QaEJhN1Y5LU1RQkpERXNBRlNXdnAtaklwYVdzMkVxX2lKX0hfZHJOcTFSSllfQ0xNNXdtR3NfcWlPMm1qY1NXbWstdERyeUViZlpFc2pDZjFqbFNKRTNtcjl6aXdNUGJLLUJ4MDVJWmFNaU5kYVJCcUxMTFJGR2ltdEE?oc=5\n韓国で2026年の科学技術10大ニュースとして国産ロケット『ヌリ号』の打ち上げ成功やAI基本法の施行などが選ばれた。\n「事物に対する人間の支配は、ひとえに技術と学問のうちにある。自然は服従することによってでなければ支配されないからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
+    "original": "Hominis autem imperium in res, in solis artibus et scientiis ponitur. Naturae enim non imperatur, nisi parendo.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 16,
+    "source": "Google News AI・研究政策",
+    "source_title": "韓国の2026年科学技術10大ニュース…国産ロケット「ヌリ号」打ち上げ成功、AI基本法施行など選出 - KOREA WAVE",
+    "source_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONm8xd01seEV1ek1pMXF1ekd0NlltT2RyNUpCTkJsdXNuMF8wZWdPbi1RN3lmSTVDUjhfcEdJZDU4blJvMFZNODFLTXd6NHRWOExBRVBVQTU2MGhCTGtNUU5aYlNhQ1Joak5fRm0tSVFxS0t5RWNOZmVpUk80QnU2cGVIaUdFS1VTM3BDNmhpRXZEUUxaT2l6djF5SlpjS2w4Uzl0aUlKaGxUdURYdm1UNDA1TnVsZG9QaEJhN1Y5LU1RQkpERXNBRlNXdnAtaklwYVdzMkVxX2lKX0hfZHJOcTFSSllfQ0xNNXdtR3NfcWlPMm1qY1NXbWstdERyeUViZlpFc2pDZjFqbFNKRTNtcjl6aXdNUGJLLUJ4MDVJWmFNaU5kYVJCcUxMTFJGR2ltdEE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia"
+    ],
+    "quote_id": "NO1.129c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T22:10:53.973731+00:00",
+    "publish_at": "2026-12-31T17:17:00+00:00",
+    "timestamp": "2026-12-31T17:17:00+00:00"
+  },
+  {
     "id": "58cd6fe0d966",
     "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yLXV3OUx0REZTeFJsYjVkYTdycWEzdEs2R2VtY0JKVml0bTFjb3VrdUgzVV9WM2F2cHJJLTJ4MUU4S0haVmdkaTE1TWd3OHppSTdCbUJXUFJvdVNodWtDNE4wcG1SZmpiZWtXQ0tn?oc=5\n生成AIが出力した型紙でクマのぬいぐるみ作りを検証したが、苦戦の末に完成し、わら人形っぽい姿が話題になったという。\n「物事は、一度目か二度目かに揺さぶられる。助言の議論の上で揉まれなければ、運命の波の上で揉まれることになる。」\n『随筆集』第20篇「助言について」",
     "original": "Things will have their first, or second agitation: if they be not tossed upon the arguments of counsel, they will be tossed upon the waves of fortune …",
@@ -765,46 +806,5 @@
     "generated_at": "2026-12-26T06:19:06.136773+00:00",
     "publish_at": "2026-12-27T05:17:00+00:00",
     "timestamp": "2026-12-27T05:17:00+00:00"
-  },
-  {
-    "id": "98f706988aec",
-    "text": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JRnNoNU01UTVWZWlRWDlRVm9vVzdkMWNURUhfdlZLV0l6RDM4MWZIRHVyXzVNOXBzalBmZTJrRmE2LUJMUG4ySXJrS3pwcVBKcGJFX0pUWldFVVZwVTJPcGd3a3g?oc=5\n読売新聞は「ノーベル賞の硤合憲三さん、結果が出なくても『３年間は我慢。その上で考えて』…学生向け講演で」と報じた。\n「それゆえ知性は、探究に堪えきれずに難しいものを退け、希望を狭めるがゆえに醒めたものを退ける。」\n『ノヴム・オルガヌム』第1巻 アフォリズム49",
-    "original": "Rejicit itaque difficilia, ob inquirendi impatientiam; sobria, quia coarctant spem …",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 14,
-    "source": "Google News 国内",
-    "source_title": "ノーベル賞の硤合憲三さん、結果が出なくても「３年間は我慢。その上で考えて」…学生向け講演で - 読売新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JRnNoNU01UTVWZWlRWDlRVm9vVzdkMWNURUhfdlZLV0l6RDM4MWZIRHVyXzVNOXBzalBmZTJrRmE2LUJMUG4ySXJrS3pwcVBKcGJFX0pUWldFVVZwVTJPcGd3a3g?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "experientia"
-    ],
-    "quote_id": "NO1.49c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T06:05:11.079649+00:00",
-    "publish_at": "2026-12-27T02:17:00+00:00",
-    "timestamp": "2026-12-27T02:17:00+00:00"
-  },
-  {
-    "id": "404dff70466b",
-    "text": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPTi1GTXhLZElzYVIxMHZQT3c1bmlfY3M0MWcwUXV3Z01FakVZcjNzM0ZvOGdiRVYteDRqMFBTNXJ3Rl8za0FhcUs4U05vMXhWSEd6bWMxWkFESEhCZFhkZXQwQVFoMm0waEdUZmxJS2xZT2NtZU9rWWhvZjVoNXZKTDM1YTBRc3g2a3d4Q0h3bklCME9XUDFJYm5lX1J0VHdWeERZQzM5cWhJMmd2TTJZRmhHaXdMT09la2pFMTd6ZDhYWHgyZ0xIaUZGZmNQTXYzODZwTlJwMmJpYlJUclBMS1JiX2czejNlMmJrODNOSnM1Ql9vc2oxem9IYmdDZWNQZEhLdTZqMnRieTZnQVMzYlZ1TzV1WE9aeVZMR1d5dm9OdHlEbzd6cDQ2Q2dQMDZGc01Pcm9tSUtDVjJFbE9QRFNlX28yanpjM2tlVDVJNnMxdGZqdGNiLWdoNXZYYkJtUjB0WUcxcDgxSS1CXzRUVWV2T3NTOHVHRXJzcXY5b3IxWU5OYjE1cXliZ3lUbDZvN3dBZDJTa3RjR2YzQkNHLXFic3gwLUY2QTFPX0FCOHREZGI2LVNrVFA5TDdJRHp5OFJDOVlLU05GYmhUcXpBYzhqVmlkVW5VSGJPRFRrSkFZNGxPbXc?oc=5\nSmartNewsは「米FBI長官の生成AI動画に批判殺到 クリスマスイブの民家突入称揚で物議 | スマートニュース」と報じた。\n「失敗したときの恥辱が、やり遂げたときの名誉より大きいような企てに乗り出す者は、自分の名誉の下手な管理者である。」\n『随筆集』第55篇「名誉と名声について」",
-    "original": "A man is an ill husband of his honor, that entereth into any action, the failing wherein may disgrace him, more than the carrying of it through, can honor him.",
-    "original_lang": "en",
-    "theme": "potentia",
-    "score": 13,
-    "source": "Google News AI・研究政策",
-    "source_title": "米FBI長官の生成AI動画に批判殺到 クリスマスイブの民家突入称揚で物議 | スマートニュース - SmartNews",
-    "source_url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPTi1GTXhLZElzYVIxMHZQT3c1bmlfY3M0MWcwUXV3Z01FakVZcjNzM0ZvOGdiRVYteDRqMFBTNXJ3Rl8za0FhcUs4U05vMXhWSEd6bWMxWkFESEhCZFhkZXQwQVFoMm0waEdUZmxJS2xZT2NtZU9rWWhvZjVoNXZKTDM1YTBRc3g2a3d4Q0h3bklCME9XUDFJYm5lX1J0VHdWeERZQzM5cWhJMmd2TTJZRmhHaXdMT09la2pFMTd6ZDhYWHgyZ0xIaUZGZmNQTXYzODZwTlJwMmJpYlJUclBMS1JiX2czejNlMmJrODNOSnM1Ql9vc2oxem9IYmdDZWNQZEhLdTZqMnRieTZnQVMzYlZ1TzV1WE9aeVZMR1d5dm9OdHlEbzd6cDQ2Q2dQMDZGc01Pcm9tSUtDVjJFbE9QRFNlX28yanpjM2tlVDVJNnMxdGZqdGNiLWdoNXZYYkJtUjB0WUcxcDgxSS1CXzRUVWV2T3NTOHVHRXJzcXY5b3IxWU5OYjE1cXliZ3lUbDZvN3dBZDJTa3RjR2YzQkNHLXFic3gwLUY2QTFPX0FCOHREZGI2LVNrVFA5TDdJRHp5OFJDOVlLU05GYmhUcXpBYzhqVmlkVW5VSGJPRFRrSkFZNGxPbXc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia"
-    ],
-    "quote_id": "E55",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T00:24:37.554456+00:00",
-    "publish_at": "2026-12-26T23:17:00+00:00",
-    "timestamp": "2026-12-26T23:17:00+00:00"
   }
 ]
