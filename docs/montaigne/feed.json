@@ -1,5 +1,42 @@
 [
   {
+    "id": "f12999f08b72",
+    "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFb3dnUV9kMnlKNUVnN0JyZ1hWUDZiTS00d3ZtZDhTdjV0SXRoOXBKaXJaNDdqalQxTmt6YTZVNHNqbjdjRmNkZjRVaFFfZWt0MDc5blpCeElmZTlXN3FTMktfc0o4dVZI?oc=5\n『Leanで証明済み』というラベルが重大な不備を隠蔽したという。\n「公益は、裏切り、偽り、殺戮することを求める。そんな役目は、もっと従順で融通のきく人々に任せておこう。」\n『エセー III.1「有益と誠実について」』",
+    "theme": "lois",
+    "score": 0,
+    "source": "Google News 科学",
+    "source_title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに - GIGAZINE",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFb3dnUV9kMnlKNUVnN0JyZ1hWUDZiTS00d3ZtZDhTdjV0SXRoOXBKaXJaNDdqalQxTmt6YTZVNHNqbjdjRmNkZjRVaFFfZWt0MDc5blpCeElmZTlXN3FTMktfc0o4dVZI?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois"
+    ],
+    "quote_id": "III.1",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T00:50:57.566268+00:00",
+    "publish_at": "2026-12-30T22:17:00+00:00",
+    "timestamp": "2026-12-30T22:17:00+00:00"
+  },
+  {
+    "id": "3581cd723894",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWWEI1alpzU1RKaTBMdFFBOTgxUlBIS2x6YnNtUVZEUUlDRGNGVl9iaVczYi1ZRWtxdFAtVkpTUHVfa3I5RE9sVUxCOWcxbVdlWkNDQjljbHVWeWlJbnN6V2RNXzNjc0drU0Y2eA?oc=5\n正月は寝転びながら終活という、家族と話すきっかけが見つかる動画と音声の計5本である。\n「踊るときは踊り、眠るときは眠る。」\n『エセー III.13「経験について」』",
+    "theme": "mort",
+    "score": 6,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "正月は寝転びながら終活 家族と話すきっかけ見つかる動画&音声5本 - 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWWEI1alpzU1RKaTBMdFFBOTgxUlBIS2x6YnNtUVZEUUlDRGNGVl9iaVczYi1ZRWtxdFAtVkpTUHVfa3I5RE9sVUxCOWcxbVdlWkNDQjljbHVWeWlJbnN6V2RNXzNjc0drU0Y2eA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "soi"
+    ],
+    "quote_id": "III.13r",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T00:43:13.842472+00:00",
+    "publish_at": "2026-12-30T19:17:00+00:00",
+    "timestamp": "2026-12-30T19:17:00+00:00"
+  },
+  {
     "id": "889dec4d3929",
     "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GM2ZiM3hLUVBJT2YzV0JtRTlYcmxVaGtkOWl3aGxsZ21hSVdZNVQwREI3OVdpeHgwTHVMOWFXQS1FTExIa2ZYbDVTem9YRTEyeWo0RlFRODFnM3NHMHhlTERQOFZnRWc?oc=5\n勤務先に望まれるテレワークの制度として、出社と在宅の自己選択を認めるものが最多である。\n「まったく自分だけの、まったく自由な奥の小部屋を取っておかねばならぬ。そこに我々の真の自由と、何よりの隠れ家と孤独を打ち立てるのだ。」\n『エセー I.39「孤独について」』",
     "theme": "inconstance",
@@ -665,43 +702,5 @@
     "generated_at": "2026-12-25T13:54:13.003718+00:00",
     "publish_at": "2026-12-26T07:17:00+00:00",
     "timestamp": "2026-12-26T07:17:00+00:00"
-  },
-  {
-    "id": "c0099442118e",
-    "text": "https://news.google.com/rss/articles/CBMiowZBVV95cUxQbmROcUt3UjRfVjJJclNLbEJ3M3llenhhNGVIVlB1ZUNDRWtERkxZUHlKRXJ6T05fR0loZGtHSFNCU0VRbzZaYkprQXNzelVpWXZFRFVDb0JZR1FKTHBHZG9VSDdFQlNSZk4wdmhSX3VlMy1vNHdFcDN5TVo3bVJ4ckE2Nm1mQVg1MlB3QlQyNFhkajk3NjE5RXNoVjRwM3NDd09fZzBYX1owejJuS3F6c2Q2NEE4b0JoZ1doWmppSzE1R0VsZTlEcy14WnNsZmRGVVJ6OHpfU0paQnBLNFlhMDZkZkN2Y0lMa3JVX0psSjZGQ3lCanNMTXZxNE51R2tETGhwc0l5ZVhucktudmF1V2F4bXRJYXI2amlwRngwc0lYSUdfUXFuQTlJazRlR1VrRk56bHlCa3Yyc3YySUpnNFZyaUF0U2xxdHF6Y25FWkRrZmphRXM2aks2Z2xHSERrd3NPY2haR1JGM3hHNktFNDdfZ25TUzh6Q2pScGFJSTBHclAyQmEyWE9nNEhVcEMxSlk3S2cyY0F4QnMtWXpFdHRIalFqWk5CUURVbEFpV2RfZlJDeGZUMXJWME0tVVZlaFdBRm9LQk9CWlp0Mm5DQ1V2eE5vdE5scDllMnlKYzlid0dXM21UbURBejQzeXcwYUJjYWRfOURDbGZyQ1hFWHN3TXBabHFoa1pGVy1ldC13eUlndGpMUGFRZGhMcldmVlFpdmxhZzNfVy1Ndm55QVA4M3hDeF8xZEhMMjlzazZVbmZsbFlxUXhuQ3hRbENSU21MaTlMWFdld1JaZ19MNmlOYnM2TFM2d3ViTlowdXlrSFNTRmlCTEYwVzhrWTVjcGZTS1J4c1NzelN4cjFTV1hpVkhYaXJJWHpuYVB1YnFLdFRGU0FPRVpNTUo5Ym8zTDhoWjdqZnlxbE02ajNlMmNURENVajIyUW5uWDEtQ0ZQakFSa2UtejVTZVdfbkhHanFGel9SUmN5UEVnOE5FZHRSQk1tV0VwdUdjSWpFRnVCa3NjazdlSlFpV0JzZTdiN3pLSkI5VDhheGUwVHFrcGRUSQ?oc=5\n長女の胸ぐらをつかみ現行犯逮捕された巨人の監督阿部慎之助は辞任し、テレビ出演に対して『娘より世間体を気にしている』と冷ややかな声が寄せられた。\n「自然から生まれると我々が言う良心の掟は、実は慣習から生まれる。」\n『エセー I.23「慣習について」』",
-    "theme": "lois",
-    "score": 2,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "長女の胸ぐらをつかみ現行犯逮捕→巨人の監督を辞任…阿部慎之助、テレビ出演に冷ややかな声「娘より世間体を気にしている」 | スマートニュース - SmartNews",
-    "source_url": "https://news.google.com/rss/articles/CBMiowZBVV95cUxQbmROcUt3UjRfVjJJclNLbEJ3M3llenhhNGVIVlB1ZUNDRWtERkxZUHlKRXJ6T05fR0loZGtHSFNCU0VRbzZaYkprQXNzelVpWXZFRFVDb0JZR1FKTHBHZG9VSDdFQlNSZk4wdmhSX3VlMy1vNHdFcDN5TVo3bVJ4ckE2Nm1mQVg1MlB3QlQyNFhkajk3NjE5RXNoVjRwM3NDd09fZzBYX1owejJuS3F6c2Q2NEE4b0JoZ1doWmppSzE1R0VsZTlEcy14WnNsZmRGVVJ6OHpfU0paQnBLNFlhMDZkZkN2Y0lMa3JVX0psSjZGQ3lCanNMTXZxNE51R2tETGhwc0l5ZVhucktudmF1V2F4bXRJYXI2amlwRngwc0lYSUdfUXFuQTlJazRlR1VrRk56bHlCa3Yyc3YySUpnNFZyaUF0U2xxdHF6Y25FWkRrZmphRXM2aks2Z2xHSERrd3NPY2haR1JGM3hHNktFNDdfZ25TUzh6Q2pScGFJSTBHclAyQmEyWE9nNEhVcEMxSlk3S2cyY0F4QnMtWXpFdHRIalFqWk5CUURVbEFpV2RfZlJDeGZUMXJWME0tVVZlaFdBRm9LQk9CWlp0Mm5DQ1V2eE5vdE5scDllMnlKYzlid0dXM21UbURBejQzeXcwYUJjYWRfOURDbGZyQ1hFWHN3TXBabHFoa1pGVy1ldC13eUlndGpMUGFRZGhMcldmVlFpdmxhZzNfVy1Ndm55QVA4M3hDeF8xZEhMMjlzazZVbmZsbFlxUXhuQ3hRbENSU21MaTlMWFdld1JaZ19MNmlOYnM2TFM2d3ViTlowdXlrSFNTRmlCTEYwVzhrWTVjcGZTS1J4c1NzelN4cjFTV1hpVkhYaXJJWHpuYVB1YnFLdFRGU0FPRVpNTUo5Ym8zTDhoWjdqZnlxbE02ajNlMmNURENVajIyUW5uWDEtQ0ZQakFSa2UtejVTZVdfbkhHanFGel9SUmN5UEVnOE5FZHRSQk1tV0VwdUdjSWpFRnVCa3NjazdlSlFpV0JzZTdiN3pLSkI5VDhheGUwVHFrcGRUSQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "vanite"
-    ],
-    "quote_id": "I.23b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T06:11:44.999790+00:00",
-    "publish_at": "2026-12-26T04:17:00+00:00",
-    "timestamp": "2026-12-26T04:17:00+00:00"
-  },
-  {
-    "id": "3aa4c730ee47",
-    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CMUI3bThzVjR1UjFBakRNMlhmWmtXWlFJLW5IZWZ0T1VRS25Ibk5DNGtoUXdQeHNjQVV0bVJ6dmM3M2hpRXRsVWZ4cElBcXdJdllPdHJzMEY2eDhXX1Q0QU83UXlMeDBmcTMwczVTbm5JNjZVa3c?oc=5\n関西の府県警でも失効免許証を不正に流用したずさんな運用は、あしき前例踏襲だという。\n「まことに慣習とは、荒々しく、しかも裏切りに満ちた教師である。」\n『エセー I.23「慣習について」』",
-    "theme": "lois",
-    "score": 2,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "「あしき前例踏襲だ」関西5府県警でも失効免許証不正流用 ずさん運用なぜ続く - 産経ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CMUI3bThzVjR1UjFBakRNMlhmWmtXWlFJLW5IZWZ0T1VRS25Ibk5DNGtoUXdQeHNjQVV0bVJ6dmM3M2hpRXRsVWZ4cElBcXdJdllPdHJzMEY2eDhXX1Q0QU83UXlMeDBmcTMwczVTbm5JNjZVa3c?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "coutume"
-    ],
-    "quote_id": "I.23a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T06:09:27.757798+00:00",
-    "publish_at": "2026-12-26T01:17:00+00:00",
-    "timestamp": "2026-12-26T01:17:00+00:00"
   }
 ]
