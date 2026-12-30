@@ -1,5 +1,62 @@
 [
   {
+    "id": "dd9d927713d8",
+    "text": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBuOFlzWExKdzA2RWpwU1pWQ2ZpNDBEaW5fOFFZeHJiS2VpS2F0eWQ5LVdzT19xY0x0Ql9wc0kxcGh5ZWM?oc=5\n移民局の元長官は、ロケット・クリックの現金慣行を知らないと述べているという。\n「まことに慣習とは、荒々しく、しかも裏切りに満ちた教師である。」\n『エセー I.23「慣習について」』",
+    "theme": "presomption",
+    "score": 0,
+    "source": "Google News 検索 慣習・同調",
+    "source_title": "移民局の元長官、シルミー・カリムがロケット・ クリックの現金慣行を知らないと述べる - VOI.ID",
+    "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBuOFlzWExKdzA2RWpwU1pWQ2ZpNDBEaW5fOFFZeHJiS2VpS2F0eWQ5LVdzT19xY0x0Ql9wc0kxcGh5ZWM?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "presomption",
+      "autrui",
+      "coutume"
+    ],
+    "quote_id": "I.23a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T08:05:19.603889+00:00",
+    "publish_at": "2026-12-31T07:17:00+00:00",
+    "timestamp": "2026-12-31T07:17:00+00:00"
+  },
+  {
+    "id": "5351a31d08fe",
+    "text": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODd4S0JWVmJpUnI3My1DWFlmZmFkSEZlb2lGSXJCZjVRYzRPN1NGaElxZ0ZYeV9zb1BTRmlWUlh6Sk5uUGFCNzktVy1SMzZfdXBaUlpjbzdTeDc4cjRGMlFzOUJIeTBGMlIxVTllU1RlV0d4UUtkQkJTUHQwMGwxVUdHV2dSUjhsUjZtQWluWF94SWppeXhRRVR3?oc=5\n少子化による部員不足や先生たちの長時間労働解消など負担軽減を背景に、部活動が変わっているという。\n「人は自分を賃貸しする。その能力は自分のためではなく、仕える相手のためにある。」\n『エセー III.10「自分の意志を節約することについて」』",
+    "theme": "soi",
+    "score": 4,
+    "source": "Google News 検索 職場",
+    "source_title": "変わる部活動 少子化による部員不足、先生たちの長時間労働解消など負担軽減が背景に - 産経ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODd4S0JWVmJpUnI3My1DWFlmZmFkSEZlb2lGSXJCZjVRYzRPN1NGaElxZ0ZYeV9zb1BTRmlWUlh6Sk5uUGFCNzktVy1SMzZfdXBaUlpjbzdTeDc4cjRGMlFzOUJIeTBGMlIxVTllU1RlV0d4UUtkQkJTUHQwMGwxVUdHV2dSUjhsUjZtQWluWF94SWppeXhRRVR3?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "III.10c",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T08:01:04.861651+00:00",
+    "publish_at": "2026-12-31T04:17:00+00:00",
+    "timestamp": "2026-12-31T04:17:00+00:00"
+  },
+  {
+    "id": "959b381d11c8",
+    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVJhR0prRjNTbGN3OTlpUGxjTGJHbUQzSVlDQ2JtUEpYTS1KcEd0Vm9zRGRaTF84M3Q1amM3UUJLdU5oSVM3MzFuUTZWblNpYnRrWjZqUU16VzIyWWVYbEY5M3pMRkFRS0NxaVpRZFdHYzNjQXdQbW5DX0QtLWhPM1g5TW16RHIzZ0g3bjhR?oc=5\n『地震が来たら机の下』という丸暗記教育の弊害で、校庭のサイレンを聞いた小学生が、とんでもない場所へ逃げたという。\n「暗記していることは、知っていることではない。記憶に預けたものを抱えているにすぎない。」\n『エセー I.26「子供の教育について」』",
+    "theme": "mort",
+    "score": 8,
+    "source": "Google News 検索 教育",
+    "source_title": "「地震が来たら机の下」丸暗記教育の弊害。校庭でサイレンを聞いた小学生が、とんでもない場所へ逃げたワケ (with online) - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVJhR0prRjNTbGN3OTlpUGxjTGJHbUQzSVlDQ2JtUEpYTS1KcEd0Vm9zRGRaTF84M3Q1amM3UUJLdU5oSVM3MzFuUTZWblNpYnRrWjZqUU16VzIyWWVYbEY5M3pMRkFRS0NxaVpRZFdHYzNjQXdQbW5DX0QtLWhPM1g5TW16RHIzZ0g3bjhR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "savoir"
+    ],
+    "quote_id": "I.26b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-30T07:58:01.005746+00:00",
+    "publish_at": "2026-12-31T01:17:00+00:00",
+    "timestamp": "2026-12-31T01:17:00+00:00"
+  },
+  {
     "id": "f12999f08b72",
     "text": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFb3dnUV9kMnlKNUVnN0JyZ1hWUDZiTS00d3ZtZDhTdjV0SXRoOXBKaXJaNDdqalQxTmt6YTZVNHNqbjdjRmNkZjRVaFFfZWt0MDc5blpCeElmZTlXN3FTMktfc0o4dVZI?oc=5\n『Leanで証明済み』というラベルが重大な不備を隠蔽したという。\n「公益は、裏切り、偽り、殺戮することを求める。そんな役目は、もっと従順で融通のきく人々に任せておこう。」\n『エセー III.1「有益と誠実について」』",
     "theme": "lois",
@@ -646,61 +703,5 @@
     "generated_at": "2026-12-25T19:53:24.561275+00:00",
     "publish_at": "2026-12-26T16:17:00+00:00",
     "timestamp": "2026-12-26T16:17:00+00:00"
-  },
-  {
-    "id": "cc5c0392ea92",
-    "text": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ3FHMkUxY19RQVFkUnVQZkFNeUlqT0N2dGdGRDIxWV9xNld4SFFic19zMGUtMnNDSm9ISkp4NmlRc1A1RHEweDU5eWpNb3VJeDRDdC12aFJPT1NYMVdGSHZzd1JGM1NBcnptQ2VDSzBkUTdWRVhNN0FGbVBmTzJXZm8zYllwbWw1QWkyc04xRVFNTWRIMk1ZcTRQNUNqYkhSUzh0VA?oc=5\n警備担当者が人種差別発言を主張してアメックスCEOを提訴しているという。\n「理性の規則に照らせば、彼らを野蛮と呼ぶこともできよう。だが我々に照らしてではない。我々はあらゆる種類の野蛮において彼らを凌いでいるのだから。」\n『エセー I.31「人食い人種について」』",
-    "theme": "autrui",
-    "score": 4,
-    "source": "Google News 検索 偏見・摩擦",
-    "source_title": "アメックスCEOを提訴、警備担当者が人種差別発言を主張 - WSJ",
-    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ3FHMkUxY19RQVFkUnVQZkFNeUlqT0N2dGdGRDIxWV9xNld4SFFic19zMGUtMnNDSm9ISkp4NmlRc1A1RHEweDU5eWpNb3VJeDRDdC12aFJPT1NYMVdGSHZzd1JGM1NBcnptQ2VDSzBkUTdWRVhNN0FGbVBmTzJXZm8zYllwbWw1QWkyc04xRVFNTWRIMk1ZcTRQNUNqYkhSUzh0VA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "autrui"
-    ],
-    "quote_id": "I.31b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T14:08:53.374162+00:00",
-    "publish_at": "2026-12-26T13:17:00+00:00",
-    "timestamp": "2026-12-26T13:17:00+00:00"
-  },
-  {
-    "id": "203b682ef13e",
-    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGek5SOGdWYVVBRGxBMEpHSDl2VmNIU2pEWml1LUxXUC1HeXR2YTk0aUJleTg3QllkVTMwX18wMzBuLURKWHhOY2Fsd0pHWnFvV1hkcHNidlprajJKNVQ2Qk95Zm0wdw?oc=5\n東京西徳洲会病院は臨床研修病院の指定を取り消され、研修医の臨床研修が偽装されていたという。\n「もし嘘が真実と同じく一つの顔しか持たないなら、事はもっと楽であろう。嘘つきの言うことの反対を確かなものと受け取ればよいのだから。だが真実の裏側には十万の姿があり、果てしない広がりがある。」\n『エセー I.9「嘘つきについて」』",
-    "theme": "medecine",
-    "score": 4,
-    "source": "Google News 国内",
-    "source_title": "研修医の臨床研修を偽装し修了認定、東京西徳洲会病院が全国初の「臨床研修病院」指定取り消し - 読売新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGek5SOGdWYVVBRGxBMEpHSDl2VmNIU2pEWml1LUxXUC1HeXR2YTk0aUJleTg3QllkVTMwX18wMzBuLURKWHhOY2Fsd0pHWnFvV1hkcHNidlprajJKNVQ2Qk95Zm0wdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "medecine"
-    ],
-    "quote_id": "I.9",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T14:04:18.316065+00:00",
-    "publish_at": "2026-12-26T10:17:00+00:00",
-    "timestamp": "2026-12-26T10:17:00+00:00"
-  },
-  {
-    "id": "fc9482ca9766",
-    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRDA2ZjRPTTQ4SUNkTjluWVhWc1pTRno3UjhmWndMemJDQ1JrRGZ0REJKbl9BanlnX0hJOEZqdFF4VmpCNjBFZ0RYbnNjLXJWWU1lSmF0aXI?oc=5\n日野町事件や湖東病院の患者死亡、そして冤罪事件の救済に21年間取り組んできた男性が、『人の弱みにつけ込んだ捜査』を許せないと訴えている。\n「結局のところ、自分の推測のために人ひとりを生きたまま焼くとは、推測にずいぶん高い値をつけるものだ。」\n『エセー III.11「足の不自由な人々について」』",
-    "theme": "lois",
-    "score": 12,
-    "source": "Google News 検索 裁き",
-    "source_title": "「人の弱みにつけ込んだ捜査許せない」 日野町事件・湖東病院患者死亡 冤罪事件救済に21年取り組んだ男性 - 京都新聞デジタル",
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRDA2ZjRPTTQ4SUNkTjluWVhWc1pTRno3UjhmWndMemJDQ1JrRGZ0REJKbl9BanlnX0hJOEZqdFF4VmpCNjBFZ0RYbnNjLXJWWU1lSmF0aXI?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "mort",
-      "medecine"
-    ],
-    "quote_id": "III.11a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-25T13:54:13.003718+00:00",
-    "publish_at": "2026-12-26T07:17:00+00:00",
-    "timestamp": "2026-12-26T07:17:00+00:00"
   }
 ]
