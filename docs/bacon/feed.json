@@ -1,5 +1,46 @@
 [
   {
+    "id": "228787e92388",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mdkVkY2lSU3d5RzQ4WWJRRXRYQnY4QzhqX3B4VV9tQmxrTjJTWHc4V2hzRHdRQTFVMG5EU2lrNXpWNEdzdUYySzlMNkJQa3NtNERJZWdiY0NRaUdhZGQ1RWxlNFJ1YzQ?oc=5\n宗教学者の柳澤田実さんが、『推し疲れ』の根本的な問題について展望を示しているという。\n「人間の知性は乾いた光ではなく、意志と感情が染み込んだものである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム49",
+    "original": "Intellectus humanus luminis sicci non est; sed recipit infusionem a voluntate et affectibus …",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 12,
+    "source": "Google News 宗教・思想",
+    "source_title": "「推し疲れ」の根本的な問題は何？ 宗教学者・柳澤田実さんの展望 - 朝日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mdkVkY2lSU3d5RzQ4WWJRRXRYQnY4QzhqX3B4VV9tQmxrTjJTWHc4V2hzRHdRQTFVMG5EU2lrNXpWNEdzdUYySzlMNkJQa3NtNERJZWdiY0NRaUdhZGQ1RWxlNFJ1YzQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium"
+    ],
+    "quote_id": "NO1.49a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T19:07:23.107882+00:00",
+    "publish_at": "2027-01-01T17:17:00+00:00",
+    "timestamp": "2027-01-01T17:17:00+00:00"
+  },
+  {
+    "id": "4195ccbfaa52",
+    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2Mjd5cmQxRjdWNTlQbVJjejhNLWJNOGtWN2VjSDNGVGwwS2Y1Wko5c0JaM0g5VG8xZ0N5czZiZE4zb2ZVUWcyRHdkWmRNT2FETnpVb2xHTnBHTWs?oc=5\n消防と大学が施設利用などで連携協定を結び、救急搬送データの分析も進めるという。\n「経験派は蟻のように、ただ集めて使うだけである。理論派は蜘蛛のように、自分の中から網を紡ぐ。だが蜜蜂のやり方はその中間にあり、庭や野の花から材料を集めながら、それを自らの力で変え、消化する。」\n『ノヴム・オルガヌム』第1巻 アフォリズム95",
+    "original": "Empirici, formicae more, congerunt tantum, et utuntur: rationales, aranearum more, telas ex se conficiunt: apis vero ratio media est, quae materiam ex floribus horti et agri elicit; sed tamen eam propria facultate vertit et digerit.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 12,
+    "source": "Google News 学術・研究",
+    "source_title": "消防と大学が施設利用などで連携協定 研究生かし救急搬送のデータ分析も - UX新潟テレビ21",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2Mjd5cmQxRjdWNTlQbVJjejhNLWJNOGtWN2VjSDNGVGwwS2Y1Wko5c0JaM0g5VG8xZ0N5czZiZE4zb2ZVUWcyRHdkWmRNT2FETnpVb2xHTnBHTWs?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "experientia"
+    ],
+    "quote_id": "NO1.95",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T18:59:46.648108+00:00",
+    "publish_at": "2027-01-01T14:17:00+00:00",
+    "timestamp": "2027-01-01T14:17:00+00:00"
+  },
+  {
     "id": "2eefc8e59b1d",
     "text": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xN1MyLUNMaWhBT29CYmpXTmVuczJldzFvcUpaQWVodTJXOFNzbDZCeGpjeE1zSzBJS0k3MEF2RDRSWFFFcl84?oc=5\n九州工業大学などがAIを用いて卵を傷つけずに雌雄判別する技術を開発し、農林水産省のニュースに選ばれたという。\n「学問の真の正当な目標は、人間の生活に新たな発明と富を授けること以外にない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム81",
     "original": "Meta autem scientiarum vera et legitima non alia est quam ut dotetur vita humana novis inventis et copiis.",
@@ -762,47 +803,5 @@
     "generated_at": "2026-12-27T08:55:00.910587+00:00",
     "publish_at": "2026-12-28T02:17:00+00:00",
     "timestamp": "2026-12-28T02:17:00+00:00"
-  },
-  {
-    "id": "a7e807ce09ce",
-    "text": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mekkyS3hrYUF5c1JFdHJEOUZVOVN5d1VpQjFPWEMyZ2Z1NzU3cjA0SEVmMVBkM0ZORUtrQktualVTUC1FMExHdWtzVThsZw?oc=5\n『AIは人間のための技術となるのか』という問いで3時間議論し、静かな熱気に包まれたという。\n「洞窟のイドラは、各人に固有の心と体の性質から、また教育と習慣と偶然から生じる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム53",
-    "original": "Idola specus ortum habent ex propria cujusque natura et animi et corporis; atque etiam ex educatione, et consuetudine, et fortuitis.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 15,
-    "source": "Google News 宗教・思想",
-    "source_title": "「AIは人間のための技術となるのか？」高岡の哲学カフェが100回目 3時間の議論に静かな熱気 - FNNプライムオンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mekkyS3hrYUF5c1JFdHJEOUZVOVN5d1VpQjFPWEMyZ2Z1NzU3cjA0SEVmMVBkM0ZORUtrQktualVTUC1FMExHdWtzVThsZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia"
-    ],
-    "quote_id": "NO1.53",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T01:39:15.977189+00:00",
-    "publish_at": "2026-12-27T23:17:00+00:00",
-    "timestamp": "2026-12-27T23:17:00+00:00"
-  },
-  {
-    "id": "0cf77fb0e83d",
-    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wMlpmNElUYXBBeVlka1Fwc2VZWjFxb1FFdGtZcDhlSnk2N1kyTG1zQWoxSm11S0s5YjlTU3VfVnBkZWRzdFcyZllhUmlaaTYtZ091LWRJc0dLUlY5MDdjZkktNGtYUjFJU3d0WUtn?oc=5\nAIが偽引用を学術論文に紛れ込ませたが、査読でも約半数が見逃されていたという。\n「人は特定の学問や考察に惚れ込む。自分がその創始者・発見者だと信じているからか、そこに最も多くの労力を注ぎ、最も慣れ親しんできたからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム54",
-    "original": "Adamant homines scientias et contemplationes particulares; aut quia authores et inventores se earum credunt; aut quia plurimum in illis operae posuerunt, iisque maxime assueverunt.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 16,
-    "source": "Google News 学術・研究",
-    "source_title": "AIが学術論文に紛れ込ませた偽引用が年間10万件超 — 査読でも約半数が見逃されていた - ai.freelance-job.com",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wMlpmNElUYXBBeVlka1Fwc2VZWjFxb1FFdGtZcDhlSnk2N1kyTG1zQWoxSm11S0s5YjlTU3VfVnBkZWRzdFcyZllhUmlaaTYtZ091LWRJc0dLUlY5MDdjZkktNGtYUjFJU3d0WUtn?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia"
-    ],
-    "quote_id": "NO1.54",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T01:34:56.127679+00:00",
-    "publish_at": "2026-12-27T20:17:00+00:00",
-    "timestamp": "2026-12-27T20:17:00+00:00"
   }
 ]
