@@ -1,5 +1,45 @@
 [
   {
+    "id": "ad68aa767037",
+    "text": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBPYlQ5SzcwUmlmbFVRZllBT1paVUY2dXBMRE9MM3JmUkk3c2RqTVpWM3JsRkM1ZjZqdkR1OFBIdV9Dd2M?oc=5\nCoinPostは「ブラックロック、2027年はAI活用企業に注目 ビットコインと金の分散効果に疑問符」と報じた。\n「総じて、事物の本性を考察する者は誰でも、自分の知性を最も強く捉えて離さないものを、何であれ疑わしいものとみなすべきである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム58",
+    "original": "Generaliter autem pro suspecto habendum unicuique rerum naturam contemplanti quicquid intellectum suum potissimum capit et detinet …",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 13,
+    "source": "Google News AI利活用・技術",
+    "source_title": "ブラックロック、2027年はAI活用企業に注目 ビットコインと金の分散効果に疑問符 - CoinPost",
+    "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBPYlQ5SzcwUmlmbFVRZllBT1paVUY2dXBMRE9MM3JmUkk3c2RqTVpWM3JsRkM1ZjZqdkR1OFBIdV9Dd2M?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia"
+    ],
+    "quote_id": "NO1.58",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T03:08:50.943344+00:00",
+    "publish_at": "2027-01-01T02:17:00+00:00",
+    "timestamp": "2027-01-01T02:17:00+00:00"
+  },
+  {
+    "id": "b252cafe8be6",
+    "text": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80RE00YTBGX3B4Qkc4NDlFNm9yNVhIYzczSTNhUVFuMm9pRy1rellzWTlZSDVTSXBUdzRnX2lkRTJ1b3A0U2dj?oc=5\n科学技術・学術政策研究所がナイスステップな研究者2026を選出し、10人の研究者を選出したという。\n「自然に根ざしたものは成長し、増大する。だが意見に根ざしたものは、移り変わりはしても増大はしない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム74",
+    "original": "Quae enim in natura fundata sunt, crescunt et augentur: quae autem in opinione, variantur, non augentur.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 22,
+    "source": "Google News 学術・研究",
+    "source_title": "ナイスステップな研究者2026 10人の研究者を選出 科学技術・学術政策研究所 - 大学ジャーナルオンライン",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80RE00YTBGX3B4Qkc4NDlFNm9yNVhIYzczSTNhUVFuMm9pRy1rellzWTlZSDVTSXBUdzRnX2lkRTJ1b3A0U2dj?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium"
+    ],
+    "quote_id": "NO1.74",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T02:47:23.065243+00:00",
+    "publish_at": "2026-12-31T23:17:00+00:00",
+    "timestamp": "2026-12-31T23:17:00+00:00"
+  },
+  {
     "id": "6bc70416481c",
     "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1WlI1eWtQQTRGdEZxSmpkTkFSbWM2NmlmNW04ODNETllpbGFNcUM0UmZ0d1BqR2Y2eUFYM0JlN3hJdzBsYUpFNEZqUFlzZkg2LXNXRXBEYlF4WVRDU1MwenJVOG5WQQ?oc=5\nTradingViewは「ＮＥＣ---大幅続伸、AI活用の工場不具合早期発見サービスを本格化と」と報じた。\n「いかなる帝国も、いかなる宗派も、いかなる星も、これらの機械的発明以上の力と、いわば影響を、人間の事柄に及ぼしたとは思われないほどである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム129",
     "original": "… ut non imperium aliquod, non secta, non stella, majorem efficaciam et quasi influxum super res humanas exercuisse videatur, quam ista mechanica exercuerunt.",
@@ -765,46 +805,5 @@
     "generated_at": "2026-12-26T13:21:08.082894+00:00",
     "publish_at": "2026-12-27T11:17:00+00:00",
     "timestamp": "2026-12-27T11:17:00+00:00"
-  },
-  {
-    "id": "7e6cd36ce565",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gd3lhQUdTc0FyQWpPaHFFUDB5al9nVC1KdTE2d3RYVndpV0N1bF9YR09HOU1JQUZ3X1FEUjkwaVMwd3NUa29kRVpPdUZJT2V5alZJ?oc=5\n研究成果を事業化するための六つの仕事（技術評価、顧客検証、事業への引き継ぎなど）について解説している。\n「学問の真の正当な目標は、人間の生活に新たな発明と富を授けること以外にない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム81",
-    "original": "Meta autem scientiarum vera et legitima non alia est quam ut dotetur vita humana novis inventis et copiis.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 16,
-    "source": "Google News 学術・研究",
-    "source_title": "研究成果を事業にする六つの仕事――技術評価、顧客検証から事業への引き継ぎまで｜ZERO ─ 科学と事業のあいだ で - note",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gd3lhQUdTc0FyQWpPaHFFUDB5al9nVC1KdTE2d3RYVndpV0N1bF9YR09HOU1JQUZ3X1FEUjkwaVMwd3NUa29kRVpPdUZJT2V5alZJ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "experientia"
-    ],
-    "quote_id": "NO1.81",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T13:14:33.019024+00:00",
-    "publish_at": "2026-12-27T08:17:00+00:00",
-    "timestamp": "2026-12-27T08:17:00+00:00"
-  },
-  {
-    "id": "5eddfd9c636b",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEaU9vZ2NPU0NndGNnZUNVLWpSb19zNmdCYm5IMkxGRWlRTW1wWkh3RUxDY1JSUHNJUXN6bFZBUm1Da3VSMG43OHNzcS1kRlVreFg4MW5mMThFTFhWRDAwSVdiek5ibWRlUTNkSzBEZUZMOHFnNVVGb0FnSmpyRXM?oc=5\nAIや量子コンピュータによる暗号解読に対応できるかが問われ、金融システムやビットコインの安全性が脅かされている。\n「確かなことは、物質は絶えず流転し、決して留まらないということである。」\n『随筆集』第58篇「事物の転変について」",
-    "original": "Certain it is, that the matter is in a perpetual flux, and never at a stay.",
-    "original_lang": "en",
-    "theme": "potentia",
-    "score": 12,
-    "source": "Google News AI利活用・技術",
-    "source_title": "AIや量子コンピュータの「暗号解読」に対応できるか？脅かされる金融システムやビットコインの安全性（ダイヤモンド・オンライン） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEaU9vZ2NPU0NndGNnZUNVLWpSb19zNmdCYm5IMkxGRWlRTW1wWkh3RUxDY1JSUHNJUXN6bFZBUm1Da3VSMG43OHNzcS1kRlVreFg4MW5mMThFTFhWRDAwSVdiek5ibWRlUTNkSzBEZUZMOHFnNVVGb0FnSmpyRXM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia"
-    ],
-    "quote_id": "E58",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T06:19:06.136773+00:00",
-    "publish_at": "2026-12-27T05:17:00+00:00",
-    "timestamp": "2026-12-27T05:17:00+00:00"
   }
 ]
