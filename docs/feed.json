@@ -1,5 +1,66 @@
 [
   {
+    "id": "4525666dbdbc",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50eHplZWxiU2l4LVlhNTNEOGVzU2QxY1llbXdFT1p3bmkyaUhTck1nY09VS1hDc2h1WDBIdjFzR01fMkVGY044T2J4a0FfT0p0TGhyWmNWSm9yV3lfX0xNczBYSjc3d2M4SkhrZlhfZ3lFZHR6emY2ZFlrUnB4bTQ?oc=5\nイラン外相は戦争への準備が整ったと表明し、米国は軍事行動再開を含む対応について協議を進めているという。\n「優れた指揮官は、必要に迫られるか好機に招かれぬ限り、決して決戦に臨まぬ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 中東",
+    "source_title": "イラン外相「戦争への準備整う」、米は軍事行動再開含め対応協議（ロイター） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50eHplZWxiU2l4LVlhNTNEOGVzU2QxY1llbXdFT1p3bmkyaUhTck1nY09VS1hDc2h1WDBIdjFzR01fMkVGY044T2J4a0FfT0p0TGhyWmNWSm9yV3lfX0xNczBYSjc3d2M4SkhrZlhfZ3lFZHR6emY2ZFlrUnB4bTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "AG11",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T19:45:04.855239+00:00",
+    "publish_at": "2027-01-01T18:17:00+00:00",
+    "timestamp": "2027-01-01T18:17:00+00:00"
+  },
+  {
+    "id": "c550ebc2127b",
+    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NekY2Mm1pS1NrcVZGbjM1NmZuODl4R0xrTERnR28zVk5tRTM5bk5qczN4STROYVNBZ0ZZQmFCc0hIWThiNlV3WjBrT3loOE90bzA4OTdB?oc=5\nウクライナ軍はロシア西部への攻撃を行い、その結果として23人が死亡したというニュースだ。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシア西部に攻撃、２３人死亡 ウクライナ軍、一時停戦前と知事 | | 全国のニュース - 佐賀新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NekY2Mm1pS1NrcVZGbjM1NmZuODl4R0xrTERnR28zVk5tRTM5bk5qczN4STROYVNBZ0ZZQmFCc0hIWThiNlV3WjBrT3loOE90bzA4OTdB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D2.27",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T19:35:32.611461+00:00",
+    "publish_at": "2027-01-01T15:17:00+00:00",
+    "timestamp": "2027-01-01T15:17:00+00:00"
+  },
+  {
+    "id": "7dab22f6d304",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oRk9XYlRxM2Rab0hPdjBWYWF1cWZmWHpSX0pOd2lGWlltU3FXaEtnQUtjaTI0YzZZeW0waXZmRTJ4ODBXaHhVb0RaWS1uN3JhU1hldGZsdkFKS2Z1R1ZoZXR1Y1lNVVlScFhYXzR3Ny0wYWVyZ2FFSGdXNnBySUE?oc=5\nロシアはウクライナのエネルギー施設に向けミサイル55発を打ち込み、停戦数時間前に大規模空爆を実行した。\n「実行し終えるまで敵に隠し通した策ほど、優れた策はない。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "停戦数時間前にミサイル55発…ロシア、ウクライナのエネルギー施設を大規模空爆（中央日報日本語版） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oRk9XYlRxM2Rab0hPdjBWYWF1cWZmWHpSX0pOd2lGWlltU3FXaEtnQUtjaTI0YzZZeW0waXZmRTJ4ODBXaHhVb0RaWS1uN3JhU1hldGZsdkFKS2Z1R1ZoZXR1Y1lNVVlScFhYXzR3Ny0wYWVyZ2FFSGdXNnBySUE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "AG3",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T19:07:04.548544+00:00",
+    "publish_at": "2027-01-01T12:17:00+00:00",
+    "timestamp": "2027-01-01T12:17:00+00:00"
+  },
+  {
     "id": "c74d52f9986e",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkeV9UbXZwR0c5WnhQVk0zRDBnZkNzZ1JxS25zNVFfYUdmWm1zSXVPQWtsd2xOZVJMdjZUNHVIU2F4YUlpQ0JFWFpyRlJxNUNLUE9JX3RjX2o3NmJ5TWVETnJ5dHNhZWswV3VvUXJkTWs3R0RHWW1RVGRBTzN2Rnc?oc=5\nロシアは新年に停戦が発効したが、直前まで攻撃応酬を続けたという。\n「あらゆる人間の行い、とりわけ訴え出る法廷のない君主の行いにおいては、人は結果を見る。」\n『君主論 cap.XVIII』",
     "theme": "guerra",
@@ -708,44 +769,5 @@
     "generated_at": "2026-12-27T15:26:50.646607+00:00",
     "publish_at": "2026-12-28T03:17:00+00:00",
     "timestamp": "2026-12-28T03:17:00+00:00"
-  },
-  {
-    "id": "087fea8e73f2",
-    "text": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUTFLc202T2IwX0R0U2hadFNlSFpZT2dhOWE0RFM2Sks1dVhNR1JFZHhoRXd5YWxDOWVNUXVjSy0wSUIxNlJxWXI5bnR3NlRpdnBXZ0M0V2Fsb0M0aGZnanBObm11OE9DSFAzbkpfaWN0d003SU9fYXo2SG9XenhYSmhrWGtfdw?oc=5\nイスラエル軍は新政権下で初めてヒズボラ軍事部門トップを攻撃し、その安否は不明と報じられているという。\n「賢明な君主や国家は、勝つことで満足すべきである。満足しなければ、たいていは負けることになる。」\n『リウィウス論 II.27』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 中東",
-    "source_title": "イスラエル軍がヒズボラ軍事部門トップを攻撃、新政権下で初 安否は「不明」 - Reuters",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUTFLc202T2IwX0R0U2hadFNlSFpZT2dhOWE0RFM2Sks1dVhNR1JFZHhoRXd5YWxDOWVNUXVjSy0wSUIxNlJxWXI5bnR3NlRpdnBXZ0M0V2Fsb0M0aGZnanBObm11OE9DSFAzbkpfaWN0d003SU9fYXo2SG9XenhYSmhrWGtfdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D2.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T01:32:21.819577+00:00",
-    "publish_at": "2026-12-28T00:17:00+00:00",
-    "timestamp": "2026-12-28T00:17:00+00:00"
-  },
-  {
-    "id": "81611a1700fb",
-    "text": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0s5OFZmeTZmWEkwaWp4ZGlPVlhrOUtSTkd5bUVWdXByMDRneFNrUFl2MWhnamRsQkFpcHd0RDJjdjc1Ym4yQ0N5UUVPM3A1ODc2Ylllc3YwR3V2d2wwQUpQUFctQk5hTGFrbG9NSXkxenR6bW1UOTZxNFVubmxEVWN6RHE?oc=5\nロシア軍がウクライナ全土への攻撃を再開し、各地で死傷者が発生した。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "クリスマス「停戦」が終了 ロシア軍、ウクライナ全土への攻撃再開 各地で死傷者（2026年12月26日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0s5OFZmeTZmWEkwaWp4ZGlPVlhrOUtSTkd5bUVWdXByMDRneFNrUFl2MWhnamRsQkFpcHd0RDJjdjc1Ym4yQ0N5UUVPM3A1ODc2Ylllc3YwR3V2d2wwQUpQUFctQk5hTGFrbG9NSXkxenR6bW1UOTZxNFVubmxEVWN6RHE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "FV2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T01:25:08.235492+00:00",
-    "publish_at": "2026-12-27T21:17:00+00:00",
-    "timestamp": "2026-12-27T21:17:00+00:00"
   }
 ]
