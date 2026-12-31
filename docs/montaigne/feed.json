@@ -1,5 +1,60 @@
 [
   {
+    "id": "90488c794241",
+    "text": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53Tzg5S3k5UUdsbTVjeTlwYzk2N19LazlPQVlDVHRrNkJWdUpNV2Mxcjh6Wnl1c3FzYnRtWC1ILXZqczVXdEcyRkRKbjJTVkhNSkN4SEpWSGFnNTJN?oc=5\n豊橋地区日中友好協会は設立40周年を迎え、偏見持たず自分の目で見て次世代へ進む。\n「人はみな、自分の習慣にないものを野蛮と呼ぶ。」\n『エセー I.31「人食い人種について」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "偏見持たず自分の目で見て次世代へ 豊橋地区日中友好協会が設立40周年 - 東愛知新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53Tzg5S3k5UUdsbTVjeTlwYzk2N19LazlPQVlDVHRrNkJWdUpNV2Mxcjh6Wnl1c3FzYnRtWC1ILXZqczVXdEcyRkRKbjJTVkhNSkN4SEpWSGFnNTJN?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "I.31a",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T03:05:13.945842+00:00",
+    "publish_at": "2027-01-01T01:17:00+00:00",
+    "timestamp": "2027-01-01T01:17:00+00:00"
+  },
+  {
+    "id": "cd90c6753fdc",
+    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQdHhqaWdic0tHdXR1YVJQeV8zUzQydTFRcDEyWWJHMmdlYmVPTEVLbkctZGV2Q2xmRFh6cmtxbEJGMlNVbWQxSllNbw?oc=5\n本日で地上波初放送となる『ロボット・ドリームズ』は、孤独な犬とロボットの友情物語を描いているという。\n「なぜ彼を愛したのかと問い詰められても、それは『彼だったから、私だったから』と答えるほかに言い表せないと感じる。」\n『エセー I.28「友情について」』",
+    "theme": "presomption",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "「ロボット・ドリームズ」本日地上波初放送、孤独な犬とロボットの友情物語を大みそかに - ナタリー",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQdHhqaWdic0tHdXR1YVJQeV8zUzQydTFRcDEyWWJHMmdlYmVPTEVLbkctZGV2Q2xmRFh6cmtxbEJGMlNVbWQxSllNbw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "presomption",
+      "soi"
+    ],
+    "quote_id": "I.28",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T02:53:19.673370+00:00",
+    "publish_at": "2026-12-31T22:17:00+00:00",
+    "timestamp": "2026-12-31T22:17:00+00:00"
+  },
+  {
+    "id": "6dd7eca7c39b",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5LXhtVVNKMGZNWjl2amlCNGlmSDYxbEZwZ2dSS1JPYzFtOExNemRrTUZaU3VzclVPZkdma2tXOS13Y2UwbTJwOXlWNzRHVDdrcW1KS3FlZ3NBZkcyQzhxNnBZWlhWcFE?oc=5\n最高裁は『犬笛型ヘイト』を違法とし、泉南市議に賠償命令を下したが、それは時代の正体を浮き彫りにしているという。\n「理性の規則に照らせば、彼らを野蛮と呼ぶこともできよう。だが我々に照らしてではない。我々はあらゆる種類の野蛮において彼らを凌いでいるのだから。」\n『エセー I.31「人食い人種について」』",
+    "theme": "lois",
+    "score": 4,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "「犬笛型ヘイト」投稿、違法認定 最高裁、大阪・泉南市議に賠償命令 時代の正体 差別禁止法を求めて - カナロコ",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5LXhtVVNKMGZNWjl2amlCNGlmSDYxbEZwZ2dSS1JPYzFtOExNemRrTUZaU3VzclVPZkdma2tXOS13Y2UwbTJwOXlWNzRHVDdrcW1KS3FlZ3NBZkcyQzhxNnBZWlhWcFE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "opinion",
+      "autrui"
+    ],
+    "quote_id": "I.31b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T02:49:17.226536+00:00",
+    "publish_at": "2026-12-31T19:17:00+00:00",
+    "timestamp": "2026-12-31T19:17:00+00:00"
+  },
+  {
     "id": "0a44998352c6",
     "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CZ2w4N2hESEppcUpUZzFPczc0dzE5anhlLVpWaFV5d1Nub0xhWU9WbzNqZGt1RWt6UklUdWlMZHlUT3NKcmw5SEtXUnM4OEpJdzRCeUgteFVOUQ?oc=5\n『普通』に迫られた学生時代の本音を共有できない孤独感について、西村宏堂さんが講演で人生の葛藤と留学・修行での気づきを語った。\n「かくも多様な気質、宗派、判断、意見、法、慣習が、我々に自分たちのそれを健全に判断することを教え、我々の判断に、その不完全さと生まれつきの弱さを認めることを教える。」\n『エセー I.26「子供の教育について」』",
     "theme": "soi",
@@ -641,63 +696,5 @@
     "generated_at": "2026-12-26T13:17:24.994193+00:00",
     "publish_at": "2026-12-27T10:17:00+00:00",
     "timestamp": "2026-12-27T10:17:00+00:00"
-  },
-  {
-    "id": "872d384b535a",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Bek1KSGxWUzQ3bkxyVk5GMkNpSF9BWVhjVjBQT3l2dzJSZ1Q2b0tjTk9qenc5dlVYMm5peE90WlRHTGFIb1EtdTNxVjF4eE1xRGVIa1oxbE5GQUQweTBaUHdnV2xYc2hNU2xLc0s5ZmVUcDNvaEJrOVpGQkpzLTA?oc=5\n国の審議委員だった弁護士が、78年ぶりの再審法改正で起きている『検察主導』の問題を明かしたという。\n「受け容れられてきた法を改めることに、それがどんな法であれ、揺り動かす害を上回るほどの明白な益があるかは、大いに疑わしい。」\n『エセー I.23「慣習について」』",
-    "theme": "lois",
-    "score": 6,
-    "source": "Google News 検索 裁き",
-    "source_title": "裏で何が起きていたのか…78年ぶりに“山”が動いた再審法改正に多くの問題 国の審議委員だった弁護士が明かす『検察主導』 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Bek1KSGxWUzQ3bkxyVk5GMkNpSF9BWVhjVjBQT3l2dzJSZ1Q2b0tjTk9qenc5dlVYMm5peE90WlRHTGFIb1EtdTNxVjF4eE1xRGVIa1oxbE5GQUQweTBaUHdnV2xYc2hNU2xLc0s5ZmVUcDNvaEJrOVpGQkpzLTA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "nouveaute"
-    ],
-    "quote_id": "I.23c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T13:13:14.332346+00:00",
-    "publish_at": "2026-12-27T07:17:00+00:00",
-    "timestamp": "2026-12-27T07:17:00+00:00"
-  },
-  {
-    "id": "762c81aae57b",
-    "text": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WUlpDYmtLZnctS2dnOFRKblBES3FZMDBJSDhaQWxmUVJMMWdrMDVpZzFWZ3FrbmV1NlRsdmdQYkhvYkZQV1pibFZROEVvS2ZEaVY5Zw?oc=5\n記者に『どうやって分かったの？言え』と問われた北名古屋市前教育長が辞職し、市長は就任の経緯を語ったという。\n「役はきちんと演じねばならぬ。だが借り物の人物の役としてだ。仮面や外見を真の本質としてはならず、借り物を自分のものとしてはならぬ。」\n『エセー III.10「自分の意志を節約することについて」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 検索 職場",
-    "source_title": "「どうやって分かったの？言え」記者を詮索、パワハラ辞職の北名古屋市前教育長 市長が語った就任の経緯 - 中日新聞Web",
-    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WUlpDYmtLZnctS2dnOFRKblBES3FZMDBJSDhaQWxmUVJMMWdrMDVpZzFWZ3FrbmV1NlRsdmdQYkhvYkZQV1pibFZROEVvS2ZEaVY5Zw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "vanite"
-    ],
-    "quote_id": "III.10b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T06:12:40.284186+00:00",
-    "publish_at": "2026-12-27T04:17:00+00:00",
-    "timestamp": "2026-12-27T04:17:00+00:00"
-  },
-  {
-    "id": "b465048877d2",
-    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tc1ZsNjQzUjA4VFk2LWZ2UmdVbERFeS0zdl83UWtZRkVfcVB3NXNHRHQ2UHptRUh5MXo4M3RhU3ZkZ1FCcmxZVUhxZkt6V0Z1M3VN?oc=5\n保護者会では、まともに生活している子たちを守ってという強い声が噴出したという。\n「病には通り道を与えてやるべきだ。好きにさせておく私のところでは、病はあまり長居しないように思う。」\n『エセー III.13「経験について」』",
-    "theme": "cruaute",
-    "score": 4,
-    "source": "Google News 国内",
-    "source_title": "〈京都・教員7人が退職・長期休養の中学校〉「回し蹴りをされ、内出血をつくって帰ってきた」生徒への暴力被害の訴えも…保護者会で噴出した「まともに生活している子たちを守って」の声 - 集英社オンライン",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tc1ZsNjQzUjA4VFk2LWZ2UmdVbERFeS0zdl83UWtZRkVfcVB3NXNHRHQ2UHptRUh5MXo4M3RhU3ZkZ1FCcmxZVUhxZkt6V0Z1M3VN?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "savoir",
-      "peur"
-    ],
-    "quote_id": "III.13i",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T06:04:21.518085+00:00",
-    "publish_at": "2026-12-27T01:17:00+00:00",
-    "timestamp": "2026-12-27T01:17:00+00:00"
   }
 ]
