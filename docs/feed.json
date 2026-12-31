@@ -1,5 +1,86 @@
 [
   {
+    "id": "c74d52f9986e",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkeV9UbXZwR0c5WnhQVk0zRDBnZkNzZ1JxS25zNVFfYUdmWm1zSXVPQWtsd2xOZVJMdjZUNHVIU2F4YUlpQ0JFWFpyRlJxNUNLUE9JX3RjX2o3NmJ5TWVETnJ5dHNhZWswV3VvUXJkTWs3R0RHWW1RVGRBTzN2Rnc?oc=5\nロシアは新年に停戦が発効したが、直前まで攻撃応酬を続けたという。\n「あらゆる人間の行い、とりわけ訴え出る法廷のない君主の行いにおいては、人は結果を見る。」\n『君主論 cap.XVIII』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシア・ウクライナ、新年の停戦発効 直前まで攻撃応酬（ロイター） - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkeV9UbXZwR0c5WnhQVk0zRDBnZkNzZ1JxS25zNVFfYUdmWm1zSXVPQWtsd2xOZVJMdjZUNHVIU2F4YUlpQ0JFWFpyRlJxNUNLUE9JX3RjX2o3NmJ5TWVETnJ5dHNhZWswV3VvUXJkTWs3R0RHWW1RVGRBTzN2Rnc?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "P18d",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T12:26:38.949120+00:00",
+    "publish_at": "2027-01-01T09:17:00+00:00",
+    "timestamp": "2027-01-01T09:17:00+00:00"
+  },
+  {
+    "id": "4c930fd0a153",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PdjRyQVQyMnd1ZWQ3aS1nV3VURVZQTElIU2lhdlh0NUk4MWhZbW9DUXp4NmlsNDdncm1wRHcyT2swcHk5TUJaYVcxMzRZaVcteXJQbG45ejdWaFl4blJUNnBn?oc=5\n直前の捕虜交換があったにも関わらず、ロシアは48時間以内の大規模攻撃を実施したという。\n「必要から戦う理由がなくなれば、人は野心のために戦う。」\n『リウィウス論 I.37』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシアとウクライナ、４８時間の一時停戦…直前に捕虜交換・ロシアは大規模攻撃実施 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PdjRyQVQyMnd1ZWQ3aS1nV3VURVZQTElIU2lhdlh0NUk4MWhZbW9DUXp4NmlsNDdncm1wRHcyT2swcHk5TUJaYVcxMzRZaVcteXJQbG45ejdWaFl4blJUNnBn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "D1.37b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T12:21:01.654503+00:00",
+    "publish_at": "2027-01-01T06:17:00+00:00",
+    "timestamp": "2027-01-01T06:17:00+00:00"
+  },
+  {
+    "id": "c12c15cd144b",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLbnBnWW5VakdFYmhPZWY3NHVtX1VaVlYxRkF6WndTOXE1al8zTUIzX05pNzNBUkRzdUNWQWYyVWhZbHJoU1NhcDBHWm1pemh6NVp4a2g4WkF5MEVnWl9vYThPRS15SzhTRHhDTQ?oc=5\nプーチン氏がトランプ氏にキューバに関する考えを伝え、米ロ間で電話協議が行われた。\n「尋常な手段では決して得られぬものも、勢いと大胆さによってしばしば得られる。」\n『リウィウス論 III.44』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "プーチン氏、トランプ氏にキューバの考え伝達 米ロ電話協議 - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLbnBnWW5VakdFYmhPZWY3NHVtX1VaVlYxRkF6WndTOXE1al8zTUIzX05pNzNBUkRzdUNWQWYyVWhZbHJoU1NhcDBHWm1pemh6NVp4a2g4WkF5MEVnWl9vYThPRS15SzhTRHhDTQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione",
+      "economia"
+    ],
+    "quote_id": "D3.44",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T11:54:02.804878+00:00",
+    "publish_at": "2027-01-01T03:17:00+00:00",
+    "timestamp": "2027-01-01T03:17:00+00:00"
+  },
+  {
+    "id": "e07e4714af5a",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PMW00b243b2RyeGtvY0hqQndEOG1lb0twb0Z1eTNwUkVjaXFOQkp0MUxrZlhseGlIWklFZDhOdmFSZC05ZUNkLXNiMW9GZ3g3UlgzRnBHbw?oc=5\nロシアとウクライナは年末年始に合わせて48時間の一時停戦を開始し、開始直前にキーウなどへの弾道ミサイル攻撃で大規模停電が発生したが、捕虜350人ずつを交換した。\n「必要とする者にとって戦は正しく、武器のほかに望みなき者にとって武器は神聖である。」\n『君主論 cap.XXVI』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 検索 ロシア・ウクライナ",
+    "source_title": "ロシア・ウクライナ 年末年始にあわせ48時間の一時停戦始まる 開始直前にはキーウなどへ弾道ミサイル攻撃で大規模停電 捕虜350人ずつ交換 - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PMW00b243b2RyeGtvY0hqQndEOG1lb0twb0Z1eTNwUkVjaXFOQkp0MUxrZlhseGlIWklFZDhOdmFSZC05ZUNkLXNiMW9GZ3g3UlgzRnBHbw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "P26",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T11:24:57.003580+00:00",
+    "publish_at": "2027-01-01T00:17:00+00:00",
+    "timestamp": "2027-01-01T00:17:00+00:00"
+  },
+  {
     "id": "9d4fa46ee009",
     "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyNWhTVGRNY2FQTmdORDVjZXVMb0RTdnVMYV8zamx3cUFQc3UxVVE2c3UzWnk5aEw0LU1SZWV5eFY4NFdjclZfX2JFYlBhcnJDbjhoWjNqSHF5N1ZyaHRCellR?oc=5\nイスラエルのアイゼンコット首相が、民間施設への攻撃を容認する方針を示している可能性について報道されているという。\n「自由に慣れた都市の主となりながら、それを打ち砕かぬ者は、やがてその都市に打ち砕かれると覚悟せよ。」\n『君主論 cap.V』",
     "theme": "guerra",
@@ -666,105 +747,5 @@
     "generated_at": "2026-12-27T01:25:08.235492+00:00",
     "publish_at": "2026-12-27T21:17:00+00:00",
     "timestamp": "2026-12-27T21:17:00+00:00"
-  },
-  {
-    "id": "8f8c5c42ca1e",
-    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFbGhibm1jZENyOUlkckh2SklocU5zRWRWOExaMDUwd3NIY2I5SEhLbDY4QWdkeFh0RXVHX1BjWUt5OEpESktlWlRpNnlEM3lyUHVRZm5lTQ?oc=5\nウクライナはキーウでロシアのミサイル攻撃を受け、停戦終了直後に戦闘が再開したという。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシアのミサイル攻撃を受けた建物の前に立つ救急隊員ら＝26日、ウクライナ・キーウ（ロイター＝共同） - Xマス停戦終了、ウクライナとロシアすぐ戦闘再開 キーウに弾道ミサイル、ロシア各地には無人機 - 写真・画像(1/2) - 西日本新聞me",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFbGhibm1jZENyOUlkckh2SklocU5zRWRWOExaMDUwd3NIY2I5SEhLbDY4QWdkeFh0RXVHX1BjWUt5OEpESktlWlRpNnlEM3lyUHVRZm5lTQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "AG8",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T00:46:37.533019+00:00",
-    "publish_at": "2026-12-27T18:17:00+00:00",
-    "timestamp": "2026-12-27T18:17:00+00:00"
-  },
-  {
-    "id": "5efe45a5bf51",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fUnBqbllpUzhjU3djaHVTZkxVcTBXZjZqa0RyOXZOeEE2bEJHeXJtRElkcEtzdS1PSVB3SUxibks1ZjhPREdYSXIwdnh6TDNvaFJvbFRYaE9ZcVFmb2NhcjNPZw?oc=5\nロシア・ウクライナ間の停戦期間が終了し、露軍が発電所などを攻撃した。\n「尋常な手段では決して得られぬものも、勢いと大胆さによってしばしば得られる。」\n『リウィウス論 III.44』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシア・ウクライナ停戦期間終了 露軍が発電所などを攻撃 - テレ東BIZ",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fUnBqbllpUzhjU3djaHVTZkxVcTBXZjZqa0RyOXZOeEE2bEJHeXJtRElkcEtzdS1PSVB3SUxibks1ZjhPREdYSXIwdnh6TDNvaFJvbFRYaE9ZcVFmb2NhcjNPZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "D3.44",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T16:50:47.269817+00:00",
-    "publish_at": "2026-12-27T15:17:00+00:00",
-    "timestamp": "2026-12-27T15:17:00+00:00"
-  },
-  {
-    "id": "5355e8588ff5",
-    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQNHhyUVpJTEhxNldEbnRGc2NfaXpGdk5IVFJEcWVoNzAtLVZpbkVOczhFeXFOemtjakVMNUFiODl5NlRHQ0dYZmRmRQ?oc=5\nロシアとウクライナ間の停戦が終了し、首都キーウへのミサイル攻撃が行われた可能性がある。\n「君主たる者、戦争とその組織・規律以外に、目的も思考の対象も持ってはならぬ。」\n『君主論 cap.XIV』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシアとウクライナの「停戦」終了 首都キーウにミサイル攻撃か - TVer",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQNHhyUVpJTEhxNldEbnRGc2NfaXpGdk5IVFJEcWVoNzAtLVZpbkVOczhFeXFOemtjakVMNUFiODl5NlRHQ0dYZmRmRQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "AP2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T16:38:51.909365+00:00",
-    "publish_at": "2026-12-27T12:17:00+00:00",
-    "timestamp": "2026-12-27T12:17:00+00:00"
-  },
-  {
-    "id": "a9b4a94ddaa1",
-    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYzVNbWZZdy0zQTh4US1XVXo0b1U5XzZHT3hiUG1vSTc3M3l1NGR6R1F5a2Z1S2xIdEh0dFZzWW9XUWVWeWFTXzlwVExoREVBbmF4dVh5ajJUWjl4aUFaWGFIT3NZaE13UmRYaWxDaVVuUk9WaXA2ZWZKcVV0RmdqclR3UnJxOXMxc0pmNA?oc=5\nロシアとウクライナの『クリスマス停戦』期間が終了し、キーウ市長は直後に弾道ミサイル攻撃が行われたことを発表した。\n「必要とする者にとって戦は正しく、武器のほかに望みなき者にとって武器は神聖である。」\n『君主論 cap.XXVI』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "ロシアとウクライナ「クリスマス停戦」期間終了 キーウ市長 直後に「弾道ミサイル攻撃」 - TBS NEWS DIG",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYzVNbWZZdy0zQTh4US1XVXo0b1U5XzZHT3hiUG1vSTc3M3l1NGR6R1F5a2Z1S2xIdEh0dFZzWW9XUWVWeWFTXzlwVExoREVBbmF4dVh5ajJUWjl4aUFaWGFIT3NZaE13UmRYaWxDaVVuUk9WaXA2ZWZKcVV0RmdqclR3UnJxOXMxc0pmNA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "P26",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T16:34:26.541859+00:00",
-    "publish_at": "2026-12-27T09:17:00+00:00",
-    "timestamp": "2026-12-27T09:17:00+00:00"
-  },
-  {
-    "id": "fb121ed42d89",
-    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTF9pb1l4Q2RGRWhqcVNxdHY2ZkswcVBta1pRaDFNRFEwYTZvelpBOF9DQkpKN1V5QnU3WGZOYXo5MjJQaDNpSVhWTVB1elJWOXY4YzJVeDhfaks1b3o3Tk9jQThOcTdvalNZOXBrMDRsY0JlV0hwbmNmUldRNXYwbDZjZm5xdnhz?oc=5\n2026年12月26日、ウクライナ迎撃戦闘で弾道ミサイルが11発飛来し、ロシアは停戦終了1時間後に攻撃を開始した。\n「自由に慣れた都市の主となりながら、それを打ち砕かぬ者は、やがてその都市に打ち砕かれると覚悟せよ。」\n『君主論 cap.V』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "2026年12月26日のウクライナ迎撃戦闘は弾道ミサイル11飛来、ロシアが停戦終了1時間後に攻撃開始（JSF） - エキスパート - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTF9pb1l4Q2RGRWhqcVNxdHY2ZkswcVBta1pRaDFNRFEwYTZvelpBOF9DQkpKN1V5QnU3WGZOYXo5MjJQaDNpSVhWTVB1elJWOXY4YzJVeDhfaks1b3o3Tk9jQThOcTdvalNZOXBrMDRsY0JlV0hwbmNmUldRNXYwbDZjZm5xdnhz?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "P05",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T16:30:42.892774+00:00",
-    "publish_at": "2026-12-27T06:17:00+00:00",
-    "timestamp": "2026-12-27T06:17:00+00:00"
   }
 ]
