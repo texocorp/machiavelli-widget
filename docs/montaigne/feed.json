@@ -1,5 +1,42 @@
 [
   {
+    "id": "d69b62630081",
+    "text": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yUS1IbTViSTRLMDF0MS0yaTFvMEpjY0pyZ1BkalZVREs2VGszMEQ2MU9naDdWekJRaXJqWDFXblFMY2RpeTJlZHhtX3Z3Z2VCaTJBaWJfTzlVdnE0VkZUNlM2VUVfV3REc3RQYjFncUxkaVZ2SHpZYWxCNA?oc=5\n東京の落軌事件が排外感情を呼ぶ中、在日華人は中国語の使用を避けるよう注意を促されているという。\n「私はすべての人間を同胞と思い、フランス人を抱擁するようにポーランド人をも抱擁する。国民としての絆を、普遍的で共通の絆より後に置くのだ。」\n『エセー III.9「むなしさについて」』",
+    "theme": "peur",
+    "score": 0,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "東京落軌事件が排外感情を呼ぶ 在日華人が中国語の使用を避けるよう注意、永住許可の条件厳格化を懸念 - VOCO News",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yUS1IbTViSTRLMDF0MS0yaTFvMEpjY0pyZ1BkalZVREs2VGszMEQ2MU9naDdWekJRaXJqWDFXblFMY2RpeTJlZHhtX3Z3Z2VCaTJBaWJfTzlVdnE0VkZUNlM2VUVfV3REc3RQYjFncUxkaVZ2SHpZYWxCNA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "peur"
+    ],
+    "quote_id": "III.9b",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T18:53:27.381509+00:00",
+    "publish_at": "2027-01-01T16:17:00+00:00",
+    "timestamp": "2027-01-01T16:17:00+00:00"
+  },
+  {
+    "id": "1742adf26dce",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxQUs1VllxT0NCT0NUdVF4eFhiSzVMY0tLSlZabjJHR1ItM0RkbHRYaGhvOFpfSG01elpEYnYtaXppenpLN3pWVkUwZk9XMFB6akdfeF9IMzNTdjF4Qy10dmcyUEJSRzg?oc=5\n再審請求と証拠開示のあり様がどう進めるべきか、最高裁の研究会で裁判官は議論に入ったという。\n「罪そのものより罪深い有罪判決を、私はいくつ見てきたことか。」\n『エセー III.13「経験について」』",
+    "theme": "lois",
+    "score": 13,
+    "source": "Google News 検索 裁き",
+    "source_title": "再審請求、証拠開示はどう進める？ 最高裁の研究会で裁判官が議論へ - 朝日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxQUs1VllxT0NCT0NUdVF4eFhiSzVMY0tLSlZabjJHR1ItM0RkbHRYaGhvOFpfSG01elpEYnYtaXppenpLN3pWVkUwZk9XMFB6akdfeF9IMzNTdjF4Qy10dmcyUEJSRzg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "lois",
+      "savoir"
+    ],
+    "quote_id": "III.13n",
+    "quote_choice": "llm",
+    "generated_at": "2026-12-31T18:51:02.637554+00:00",
+    "publish_at": "2027-01-01T13:17:00+00:00",
+    "timestamp": "2027-01-01T13:17:00+00:00"
+  },
+  {
     "id": "3ee7ab526de2",
     "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0talZFSnNFam1CRF9uek14eHVxNDd4SE81dTBaalFBSFZvdlA2djhRZlE5WXAyY3NyMzEySHFveDYwcFNNMVZ3M1hQX1hickxLcmFnNk14MzFYUnFlMWFhb1RkZU54UzQ?oc=5\n警備や巡回、カスハラ対策のために小型ボディカメラが発売された。\n「愚かさは悪い性質だ。だがそれに耐えられず、腹を立てて苛立つのも――私がまさにそうなのだが――また別種の病である。」\n『エセー III.8「談論の術について」』",
     "theme": "inconstance",
@@ -652,43 +689,5 @@
     "generated_at": "2026-12-27T01:43:33.888885+00:00",
     "publish_at": "2026-12-28T01:17:00+00:00",
     "timestamp": "2026-12-28T01:17:00+00:00"
-  },
-  {
-    "id": "3985ac385166",
-    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zcmtDUXJkd3NhUWdSLVFYLVZNSDdFUlpmVVpIQ3paZXZjTXVGYVdqeVk3dDcwSl9sVGxQUDJObDhBSzBTUlN3UVAtdw?oc=5\n静岡市の公立中学校に通っていた兄妹がいじめを受けて不登校となり、『重大事態』に認定された問題で、保護者が第三者による調査を依頼していたことが明らかになったという。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
-    "theme": "cruaute",
-    "score": 9,
-    "source": "Google News 検索 教育",
-    "source_title": "日テレNEWS NNN 12月25日(金) 0:00 静岡市の公立中学校に通っていた兄妹がいじめを受けて不登校となり、「重大事態」に認定された問題で、保護者が第三者による調査を依頼していたことが明らかになりました。｜報道／ドキュメンタリー｜見逃し無料配信はTVer！ - TVer",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zcmtDUXJkd3NhUWdSLVFYLVZNSDdFUlpmVVpIQ3paZXZjTXVGYVdqeVk3dDcwSl9sVGxQUDJObDhBSzBTUlN3UVAtdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute",
-      "opinion",
-      "savoir"
-    ],
-    "quote_id": "II.11",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T01:35:27.180449+00:00",
-    "publish_at": "2026-12-27T22:17:00+00:00",
-    "timestamp": "2026-12-27T22:17:00+00:00"
-  },
-  {
-    "id": "92d48bab1943",
-    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NU1Z4Sk9kbE5iODJYelF4bFh6RDMtSlBQVmNxVXppb0MxTzQyWVNmMkItWmRqQjk1ZE1FdUJ4SGRBeEU4Tnl0S1JfT2RpYUhmMl9NTVJXQjMzb2hSSWkwOFBkcC1nUjZEWTRBY0hwOTl0SjZrMGxvZVNB?oc=5\n福山市が『終活』に活用する同市版エンディングノートを無料で市民に配布した。\n「死をあらかじめ思うことは、自由をあらかじめ思うことである。死ぬことを学んだ者は、隷従することを忘れたのだ。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 4,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "福山市版エンディングノート作製 「終活」に活用 市民に無料配布 - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NU1Z4Sk9kbE5iODJYelF4bFh6RDMtSlBQVmNxVXppb0MxTzQyWVNmMkItWmRqQjk1ZE1FdUJ4SGRBeEU4Tnl0S1JfT2RpYUhmMl9NTVJXQjMzb2hSSWkwOFBkcC1nUjZEWTRBY0hwOTl0SjZrMGxvZVNB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort"
-    ],
-    "quote_id": "I.20b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-26T21:57:38.141849+00:00",
-    "publish_at": "2026-12-27T19:17:00+00:00",
-    "timestamp": "2026-12-27T19:17:00+00:00"
   }
 ]
