@@ -1,5 +1,43 @@
 [
   {
+    "id": "9cdf7e414031",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BWVJxUjh5c192TnlaUENzeWNJdVJ3RzFmVWxJQ1F3amk3LVIwa09tQ2tIT2RubWFCNEVVelA4dWZaSXRwRk5qVWJyVU5LS3l0enFoLTRhdDZ4akZKcFFvWDVtMkJUdFE?oc=5\n中国軍の統合作戦能力が向上しており、米国報告書は27年の台湾侵攻能力については言及しなかった。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "中国軍の統合作戦能力向上と米報告書－27年の台湾侵攻能力に言及せず - TBS NEWS DIG",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BWVJxUjh5c192TnlaUENzeWNJdVJ3RzFmVWxJQ1F3amk3LVIwa09tQ2tIT2RubWFCNEVVelA4dWZaSXRwRk5qVWJyVU5LS3l0enFoLTRhdDZ4akZKcFFvWDVtMkJUdFE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG6",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T00:58:52.709314+00:00",
+    "publish_at": "2027-01-02T00:17:00+00:00",
+    "timestamp": "2027-01-02T00:17:00+00:00"
+  },
+  {
+    "id": "0681b2c5a01d",
+    "text": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Kbml1RnNRdjRnU1ExbmY4UF8tZnlHZ2lJQkQwZnBaamxsYmdNWHFMbEdGX0NhTUF6QzRFamNxZXZydlg3ZUstOXJ2dTM4dkJDRkl4ZDhiU3RzRlg5X3lxcFljbmVTMzN0M2dSQWREdVpjVklvQ2c?oc=5\n中国による尖閣周辺での海警船航行は年間最多並みとなり、計357日続いたが、領海侵入は24日に留まったという。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
+    "theme": "guerra",
+    "score": 10,
+    "source": "Google News 検索 中国・台湾",
+    "source_title": "尖閣周辺での中国海警船の航行が年間最多並ぶ、計357日 領海侵入は計24日 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Kbml1RnNRdjRnU1ExbmY4UF8tZnlHZ2lJQkQwZnBaamxsYmdNWHFMbEdGX0NhTUF6QzRFamNxZXZydlg3ZUstOXJ2dTM4dkJDRkl4ZDhiU3RzRlg5X3lxcFljbmVTMzN0M2dSQWREdVpjVklvQ2c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "P03c",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T00:53:12.190174+00:00",
+    "publish_at": "2027-01-01T21:17:00+00:00",
+    "timestamp": "2027-01-01T21:17:00+00:00"
+  },
+  {
     "id": "4525666dbdbc",
     "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50eHplZWxiU2l4LVlhNTNEOGVzU2QxY1llbXdFT1p3bmkyaUhTck1nY09VS1hDc2h1WDBIdjFzR01fMkVGY044T2J4a0FfT0p0TGhyWmNWSm9yV3lfX0xNczBYSjc3d2M4SkhrZlhfZ3lFZHR6emY2ZFlrUnB4bTQ?oc=5\nイラン外相は戦争への準備が整ったと表明し、米国は軍事行動再開を含む対応について協議を進めているという。\n「優れた指揮官は、必要に迫られるか好機に招かれぬ限り、決して決戦に臨まぬ。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -731,43 +769,5 @@
     "generated_at": "2026-12-27T16:16:32.531058+00:00",
     "publish_at": "2026-12-28T09:17:00+00:00",
     "timestamp": "2026-12-28T09:17:00+00:00"
-  },
-  {
-    "id": "22bc652d2104",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFBrUU5zMmJ2TTlBOFhwOURPWUVMdldhWFUzR19RaVFfbEZydlFxeDVLSWR4bDVCQWpWcHlQR3c0bFM0eEVOa1RZbzlwZHVGX3J3OC1ReVVrQUo4QmQzRVAtQ2d1VGZKZkFyS1JHNmFCbGQzM0FMZVJIbzZLTzYzYzFxV1Z2RjZZRXl3ZF9n?oc=5\nイスラエルはヒズボラ軍事部門トップを殺害し、中東各地で緊張が激化しているという。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 9,
-    "source": "Google News 検索 中東",
-    "source_title": "イスラエル、ヒズボラ軍事部門トップ殺害－中東各地で緊張激化 - Bloomberg.com",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFBrUU5zMmJ2TTlBOFhwOURPWUVMdldhWFUzR19RaVFfbEZydlFxeDVLSWR4bDVCQWpWcHlQR3c0bFM0eEVOa1RZbzlwZHVGX3J3OC1ReVVrQUo4QmQzRVAtQ2d1VGZKZkFyS1JHNmFCbGQzM0FMZVJIbzZLTzYzYzFxV1Z2RjZZRXl3ZF9n?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "AG6",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T16:10:23.057969+00:00",
-    "publish_at": "2026-12-28T06:17:00+00:00",
-    "timestamp": "2026-12-28T06:17:00+00:00"
-  },
-  {
-    "id": "9732e828a3d2",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByZE9EM01Id1NkNjZQZTRyYVFSTEFpdEZ1YUdWV2NSTXRwaFN4OWg3aTdDMmh6ZGlaZWY5SWNlNlBZc3N4SGFpdEFXOUpiZlBhOWFFUUoxQzMwTEsxTDBWUF9QUnZsdEE?oc=5\nイスラエルはヒズボラ軍事部門トップを殺害するとともに、新政権においても攻撃を継続しているという。\n「賢明な指揮官は、味方の兵には戦わざるを得ぬ必要を課し、敵の兵からはそれを取り除くべきである。」\n『リウィウス論 III.12』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 中東",
-    "source_title": "ヒズボラ軍事部門トップを殺害 イスラエル、新政権でも攻撃を継続 - 朝日新聞",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByZE9EM01Id1NkNjZQZTRyYVFSTEFpdEZ1YUdWV2NSTXRwaFN4OWg3aTdDMmh6ZGlaZWY5SWNlNlBZc3N4SGFpdEFXOUpiZlBhOWFFUUoxQzMwTEsxTDBWUF9QUnZsdEE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "D3.12",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T15:26:50.646607+00:00",
-    "publish_at": "2026-12-28T03:17:00+00:00",
-    "timestamp": "2026-12-28T03:17:00+00:00"
   }
 ]
