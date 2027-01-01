@@ -1,5 +1,60 @@
 [
   {
+    "id": "7e09246c2814",
+    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zZUQ3OFY4anU2RVFTOWhnTVVVTURQQk01SjVGbHotdlNxbjFHOGN2ZDAtUjRLN0hWc3N6V25pVWprdmRwTnlMQkg0UHZwOXk4bkpGd09XSHlmOG5EcUE?oc=5\n同窓会で過去を暴露しようとした元いじめっ子が、婚約者の前でそのことを語った。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "同窓会で過去を暴露しようとした元いじめっ子 婚約者の前で起きたこと (2027年1月1日掲載) - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zZUQ3OFY4anU2RVFTOWhnTVVVTURQQk01SjVGbHotdlNxbjFHOGN2ZDAtUjRLN0hWc3N6V25pVWprdmRwTnlMQkg0UHZwOXk4bkpGd09XSHlmOG5EcUE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute"
+    ],
+    "quote_id": "II.27",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T08:52:44.212301+00:00",
+    "publish_at": "2027-01-02T07:17:00+00:00",
+    "timestamp": "2027-01-02T07:17:00+00:00"
+  },
+  {
+    "id": "2cf861f6ad13",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tVGJ1bHEwa2puQmlqbXpWbU1majQ2aktsdmZRSFdvNVBrYmxILVIwQ21lVGh3NUVxQ1lrZndlYXg5QXZiaE5IR1JzWFVwUTg?oc=5\n担任は『いい子』の嘘を鵜呑みにして保護者に告げたが、それは事実確認ゼロだったという。\n「何事も篩にかけさせ、権威や受け売りだけで頭に入れさせてはならぬ。」\n『エセー I.26「子供の教育について」』",
+    "theme": "cruaute",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "「いい子」の嘘を鵜呑みにした担任！事実確認ゼロで保護者に告げたのは？＜いじめはありません - TRILL",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tVGJ1bHEwa2puQmlqbXpWbU1majQ2aktsdmZRSFdvNVBrYmxILVIwQ21lVGh3NUVxQ1lrZndlYXg5QXZiaE5IR1JzWFVwUTg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute"
+    ],
+    "quote_id": "I.26c",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T08:33:23.367858+00:00",
+    "publish_at": "2027-01-02T04:17:00+00:00",
+    "timestamp": "2027-01-02T04:17:00+00:00"
+  },
+  {
+    "id": "71a74ab7d3fa",
+    "text": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTHhkUkRjbHZKVjJXX1FtRF9HNldWeGI4cmdBMG9DcXZqYmFQNzFyVEJ2S1FlT1NERVY5M3hTcGhsMGVySC1GeVp4cHkxODh5M2ZSMWtwM0ZEamU4WjM4c3NoMzI4anhCcHh3a3NlVk5QVFdXRXlJdW1jajF4azRwNWx4RngwT2RR?oc=5\n私的訓練が『いじめのようだった』と言われる事件は、医療機関の検視要請によって発覚したという。\n「私は数ある悪徳の中でも、残酷さをこそ残酷なまでに憎む。生まれつきにおいても判断においても、あらゆる悪徳の極みとして。」\n『エセー II.11「残酷さについて」』",
+    "theme": "cruaute",
+    "score": 8,
+    "source": "Google News 検索 教育",
+    "source_title": "私的訓練「いじめのようだった」 医療機関の検視要請で事件発覚 - 山陽新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTHhkUkRjbHZKVjJXX1FtRF9HNldWeGI4cmdBMG9DcXZqYmFQNzFyVEJ2S1FlT1NERVY5M3hTcGhsMGVySC1GeVp4cHkxODh5M2ZSMWtwM0ZEamU4WjM4c3NoMzI4anhCcHh3a3NlVk5QVFdXRXlJdW1jajF4azRwNWx4RngwT2RR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "cruaute",
+      "medecine"
+    ],
+    "quote_id": "II.11",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T08:27:31.170264+00:00",
+    "publish_at": "2027-01-02T01:17:00+00:00",
+    "timestamp": "2027-01-02T01:17:00+00:00"
+  },
+  {
     "id": "cd57e3a5c6f8",
     "text": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONmgtejdHV3hWeGJiODZmMXdna3FPM3hkYnUwUm1vZmZBN0VOTWx6dVlHU2xyTEVULXlWUkt6eUxRanRENlRScndWaGk3R09IS0FPNWZBVWxZeWd5ZzVsM1NQNjBTTThOaUduZ1YwM2hRVWtpMWhLek9ieDNES2gtemUtMVZiRW0tbmxJcmxuX3dWRzFG?oc=5\n植松聖の極刑執行と獄中結婚という事件に対し、元警視庁刑事が解説する。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
     "theme": "soi",
@@ -634,59 +689,5 @@
     "generated_at": "2026-12-27T16:31:54.321520+00:00",
     "publish_at": "2026-12-28T16:17:00+00:00",
     "timestamp": "2026-12-28T16:17:00+00:00"
-  },
-  {
-    "id": "5836781eaac2",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4MWt5T2txb0pZT3BtX2tvbk82WXhTY2EyXzhFRUstSWpNZXJqRjhwLTFnSlduQWZfZk4yMWR5dHoxQjY3UFVuZEhZUXdIdTV0UGpROEdxR0R4OUotbmsyekwzRWU4WVlQc3RmOHVnR2NKaVVuWTd6d0htSklNUEE?oc=5\n心理士は、放置子とそうでない子の線引きは？という問いに親が持つべき1つの目安を語るという。\n「(古い見解に言う)大きく正しくあろうとする者は細部で不正をなさざるをえず、大事で正義を貫こうとする者は小事で不公正をなさざるをえない。」\n『エセー III.13「経験について」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 科学",
-    "source_title": "放置子とそうでない子の線引きは？ 心理士が語る「親が持つべき1つの目安」（ダ・ヴィンチWeb） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4MWt5T2txb0pZT3BtX2tvbk82WXhTY2EyXzhFRUstSWpNZXJqRjhwLTFnSlduQWZfZk4yMWR5dHoxQjY3UFVuZEhZUXdIdTV0UGpROEdxR0R4OUotbmsyekwzRWU4WVlQc3RmOHVnR2NKaVVuWTd6d0htSklNUEE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "III.13o",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T16:20:38.310379+00:00",
-    "publish_at": "2026-12-28T13:17:00+00:00",
-    "timestamp": "2026-12-28T13:17:00+00:00"
-  },
-  {
-    "id": "b5afa05fc324",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxZFBRNWpHMVcwS3B6bEZvMEN4enFDV2trenNpSWF4dTJfaHNaSzVhaVVocDg5LUNJT3RpNmdNUW4xV2g5QWJXOF9rQV96VERjOWoyS0owdUhZQm8yQTBrWTBKdmxzSjNKUXVVRHA1QmVaUU40RVFKZVRXcVN4MHc?oc=5\n最高裁が死刑の当日告知事件で国と死刑囚側の上告を退けた後、1審の門前払いから一転して大阪地裁で改めて審理が始まったという。\n「さて、法が信用を保っているのは、それが正しいからではなく、法であるからだ。それがその権威の神秘の基礎であって、ほかには何もない。」\n『エセー III.13「経験について」』",
-    "theme": "lois",
-    "score": 4,
-    "source": "Google News 検索 世相",
-    "source_title": "死刑の「当日告知」は違憲か 1審「門前払い」から一転し大阪地裁で改めて審理へ 最高裁が国・死刑囚側の上告など退ける - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxZFBRNWpHMVcwS3B6bEZvMEN4enFDV2trenNpSWF4dTJfaHNaSzVhaVVocDg5LUNJT3RpNmdNUW4xV2g5QWJXOF9rQV96VERjOWoyS0owdUhZQm8yQTBrWTBKdmxzSjNKUXVVRHA1QmVaUU40RVFKZVRXcVN4MHc?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "inconstance"
-    ],
-    "quote_id": "III.13a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T16:17:12.288598+00:00",
-    "publish_at": "2026-12-28T10:17:00+00:00",
-    "timestamp": "2026-12-28T10:17:00+00:00"
-  },
-  {
-    "id": "aa683f37140a",
-    "text": "https://news.google.com/rss/articles/CBMickFVX3lxTE16YlFLRlI4TTlLd0ROVjRLdjJSZEVneWZHbFFfM3RrUjlnOGFvVENQSGFXRzgzdVc0cGZtUF9nalFOcl9YQzk3Qm9vTkxaMlRpWUlOTFZ3bHhSdEtaRWlTay02eEVnYVpETnhRYmNiT19zQQ?oc=5\n授業料は無償化された私立高校でも、体操服や修学旅行といった＜想定外＞の『隠れ教育費』がかかっているという。\n「自分に理解できないものを軽んじるのは、愚かな無謀さを伴うばかりか、重大な結果を招く危険な大胆さである。」\n『エセー I.27「真偽を己の力量で測る愚かさ」』",
-    "theme": "savoir",
-    "score": 4,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "授業料は無償化でも体操服や修学旅行など＜想定外＞の「隠れ教育費」…私立高校の学費滞納率、大阪が全国ワースト２ - 読売新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16YlFLRlI4TTlLd0ROVjRLdjJSZEVneWZHbFFfM3RrUjlnOGFvVENQSGFXRzgzdVc0cGZtUF9nalFOcl9YQzk3Qm9vTkxaMlRpWUlOTFZ3bHhSdEtaRWlTay02eEVnYVpETnhRYmNiT19zQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "savoir",
-      "presomption"
-    ],
-    "quote_id": "I.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T08:59:10.238023+00:00",
-    "publish_at": "2026-12-28T07:17:00+00:00",
-    "timestamp": "2026-12-28T07:17:00+00:00"
   }
 ]
