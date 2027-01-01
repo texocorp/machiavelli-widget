@@ -1,5 +1,70 @@
 [
   {
+    "id": "501fc6ca6f42",
+    "text": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQRHRWUVJiWmtESWdpR0puTTBTSnQ0MjNKMm9rOHJHRFp1XzRvOUFHNVFLSEVVMW1YRWV1dEM2c0tLajdkUFhNWWFySzN0Q19rY3BaRlFIWlNUQkN1bGMtQjhVTW5YcW0wVkpmZ3dEQTFpLXFYakREYVg5b3JsbXB3LUVVZDdQcWFNR21JYTRiMnlELVJRYVVnbkdGRFA3cmw2SUFVbEl1cTJqbGtmVW1sY2VzYXdzYVVpSHFCRFZ6WUxnRTJVRWJFLXFyWDVNQTl6X0E0eGV5eXJhWGhrZkVsbmE2SzRiT2JyQjRzSVNQeW1heEg5Nm42aVBlNEFPVHNsbE9reU9Gc0hpbDltZGRidEw1aTNldGxjU0tzVHNiTlZfQ1daWWFqZmFsOXpVdzlpdEdVLXNKR05RaXpWMjhjZDQybFB6M2oxcndaM3JFV2VTLXZYMEc2YmdxQXhlSzktSGxzTDBGQTZqUF9t?oc=5\n企業が人工知能（AI）と企業の責任について議論を呼んでいるという。\n「どの技術においても、その担い手たちは自分の技術の非力を自然のせいにし、自分の技術が達しえないことを、その技術の名において自然界では不可能だと宣告する。」\n『ノヴム・オルガヌム』第1巻 アフォリズム88",
+    "original": "… ut in qualibet arte authores artis suae infirmitatem in naturae calumniam vertant; et quod ars ipsorum non assequitur, id ex eadem arte impossibile in natura pronunciant.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 12,
+    "source": "Google News AI利活用・技術",
+    "source_title": "人工知能（AI）と企業の責任 - Business and Human Rights Centre",
+    "source_url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQRHRWUVJiWmtESWdpR0puTTBTSnQ0MjNKMm9rOHJHRFp1XzRvOUFHNVFLSEVVMW1YRWV1dEM2c0tLajdkUFhNWWFySzN0Q19rY3BaRlFIWlNUQkN1bGMtQjhVTW5YcW0wVkpmZ3dEQTFpLXFYakREYVg5b3JsbXB3LUVVZDdQcWFNR21JYTRiMnlELVJRYVVnbkdGRFA3cmw2SUFVbEl1cTJqbGtmVW1sY2VzYXdzYVVpSHFCRFZ6WUxnRTJVRWJFLXFyWDVNQTl6X0E0eGV5eXJhWGhrZkVsbmE2SzRiT2JyQjRzSVNQeW1heEg5Nm42aVBlNEFPVHNsbE9reU9Gc0hpbDltZGRidEw1aTNldGxjU0tzVHNiTlZfQ1daWWFqZmFsOXpVdzlpdEdVLXNKR05RaXpWMjhjZDQybFB6M2oxcndaM3JFV2VTLXZYMEc2YmdxQXhlSzktSGxzTDBGQTZqUF9t?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia"
+    ],
+    "quote_id": "NO1.88",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T09:00:06.642265+00:00",
+    "publish_at": "2027-01-02T08:17:00+00:00",
+    "timestamp": "2027-01-02T08:17:00+00:00"
+  },
+  {
+    "id": "3c0258a8e121",
+    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BVE9ITm1CVmNIVjdHY2g3ZUFTOC1QUUNhVUhtRzFCTlE0eDVfTjA4WGJJZHZiQ0VheVJtd0ZETUlYLXdlSmNNX09ZbUhyUkdtbVhMRzc4QUk2NHhnQ1JkRHpJWEdNRkE?oc=5\nデータが誰かが世界に引いた境界線であり、それは『偏見のコレクション』とされることでAI倫理の問題となっている。\n「人間の知性は、事物の光を受ける歪んだ鏡のようなものであり、自らの性質を事物の性質に混ぜ合わせて、それを歪め、染めてしまう。」\n『ノヴム・オルガヌム』第1巻 アフォリズム41",
+    "original": "Estque intellectus humanus instar speculi inaequalis ad radios rerum, qui suam naturam naturae rerum immiscet, eamque distorquet et inficit.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 14,
+    "source": "Google News 検索 偏見・摩擦",
+    "source_title": "データは誰かが世界に引いた境界線「偏見のコレクション」とAI倫理 - 朝日新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BVE9ITm1CVmNIVjdHY2g3ZUFTOC1QUUNhVUhtRzFCTlE0eDVfTjA4WGJJZHZiQ0VheVJtd0ZETUlYLXdlSmNNX09ZbUhyUkdtbVhMRzc4QUk2NHhnQ1JkRHpJWEdNRkE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "experientia",
+      "tribus"
+    ],
+    "quote_id": "NO1.41b",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T08:48:18.850788+00:00",
+    "publish_at": "2027-01-02T05:17:00+00:00",
+    "timestamp": "2027-01-02T05:17:00+00:00"
+  },
+  {
+    "id": "6d5ed5f0f3e1",
+    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cEE4c2lYNkdScVNRQkhQZGhKWFktaUtzTU13U3dIbkZreVJPOHBTeGJ3MmR3M0tQVUtHd2NhU0JlU2pGSHRJbUczRjY5MzI3RnlTeDJtNllvaDA?oc=5\nアゴラ 言論プラットフォームは「Natureが見逃した不正をAIが見つける時代：学術誌受難の幕開けか」と報じた。\n「自然誌の中の多くの実験は、誤って信じられ受け入れられることがありうるが、それらは、原因と公理が見出されると、まもなく容易に消し去られ、退けられる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム118",
+    "original": "… multa in historia naturali experimenta falso credi et recipi posse, quae paulo post a causis et axiomatibus inventis facile expunguntur et rejiciuntur.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 14,
+    "source": "Google News 科学",
+    "source_title": "Natureが見逃した不正をAIが見つける時代：学術誌受難の幕開けか - アゴラ 言論プラットフォーム",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cEE4c2lYNkdScVNRQkhQZGhKWFktaUtzTU13U3dIbkZreVJPOHBTeGJ3MmR3M0tQVUtHd2NhU0JlU2pGSHRJbUczRjY5MzI3RnlTeDJtNllvaDA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "simulatio"
+    ],
+    "quote_id": "NO1.118",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T08:34:47.379910+00:00",
+    "publish_at": "2027-01-02T02:17:00+00:00",
+    "timestamp": "2027-01-02T02:17:00+00:00"
+  },
+  {
     "id": "405d9516cf79",
     "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Q2NtWElJREoxdGhIRmhkQktzVVlCOGwxbnB3dE9aaGwwdkM1eTNLZWNFZE9tSTY3cEFPVVFRTmdaY0MxRUttakRVdHJtT2c1b1FONE9rcjVEQXk1NXNBTmhmaTZIQnl1d0wwcg?oc=5\n日本経済新聞は「『神の座』脅かすAI、バチカンの逆襲 宗教が巨大テックの番人に」と報じた。\n「人間の感覚が事物の尺度であるという主張は誤りである。むしろ感覚のものであれ心のものであれ、知覚はすべて人間に照らしてのものであって、宇宙に照らしてのものではない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム41",
     "original": "Falso enim asseritur, sensum humanum esse mensuram rerum; quin contra, omnes perceptiones, tam sensus quam mentis, sunt ex analogia hominis, non ex analogia universi.",
@@ -736,71 +801,5 @@
     "generated_at": "2026-12-27T20:51:27.338527+00:00",
     "publish_at": "2026-12-28T17:17:00+00:00",
     "timestamp": "2026-12-28T17:17:00+00:00"
-  },
-  {
-    "id": "c538cf7e4e16",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZnUxUzg4X0RLMzVWYndzTktsTzNYSmtsYWFjREZjMEhDSE5Tc1ZweDVMTlZ6b3FfU25Mc0txQ090bFZVdXdUVXNTUFAwRzFWa2Q4Rl9Dbk04aWcwYlVzRjR5SEh0Zm9TNl9vbXY3bGQ1QlNTR3FMMDNCZzBteUE?oc=5\nClaudeの研究制限に潜む『知の独占』リスクについて、AIを開発した企業が賢くなる可能性を問うている。\n「人間の知識と力とは一つに重なる。原因を知らなければ、結果を生み出すことはできないからである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム3",
-    "original": "Scientia et potentia humana in idem coincidunt, quia ignoratio causae destituit effectum.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 12,
-    "source": "Google News 科学",
-    "source_title": "AIを開発した企業だけが賢くなる？ Claudeの研究制限に潜む「知の独占」リスク（アスキー） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZnUxUzg4X0RLMzVWYndzTktsTzNYSmtsYWFjREZjMEhDSE5Tc1ZweDVMTlZ6b3FfU25Mc0txQ090bFZVdXdUVXNTUFAwRzFWa2Q4Rl9Dbk04aWcwYlVzRjR5SEh0Zm9TNl9vbXY3bGQ1QlNTR3FMMDNCZzBteUE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "NO1.3a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T16:48:10.165572+00:00",
-    "publish_at": "2026-12-28T14:17:00+00:00",
-    "timestamp": "2026-12-28T14:17:00+00:00"
-  },
-  {
-    "id": "ea1e28980be1",
-    "text": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94dnZqc25yTmJmWUtJMjIzVGd2dzlGUUhvWGZJQjJGNWZVWUxpMTA5TFlNekpKaTA0T291dHJBQUJvVU1mWW91YV91NkpsS1VCRWhtUkhDWHhmTFdZaFE?oc=5\nライブドアニュースは「J.Y. Park 陰謀論者との噂に言及 宗教団体を率い議論に (2026年12月27日掲載)」と報じた。\n「受け容れられ、あるいは考え出された哲学の数だけ芝居が作られ上演されてきたのであり、それらは作り物の、舞台の上の世界をこしらえたと我々は見る。」\n『ノヴム・オルガヌム』第1巻 アフォリズム44",
-    "original": "… quia quot philosophiae receptae aut inventae sunt, tot fabulas productas et actas censemus, quae mundos effecerunt fictitios et scenicos.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 15,
-    "source": "Google News 宗教・思想",
-    "source_title": "J.Y. Park 陰謀論者との噂に言及 宗教団体を率い議論に (2026年12月27日掲載) - ライブドアニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94dnZqc25yTmJmWUtJMjIzVGd2dzlGUUhvWGZJQjJGNWZVWUxpMTA5TFlNekpKaTA0T291dHJBQUJvVU1mWW91YV91NkpsS1VCRWhtUkhDWHhmTFdZaFE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "superstitio",
-      "fama"
-    ],
-    "quote_id": "NO1.44",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T16:28:23.008780+00:00",
-    "publish_at": "2026-12-28T11:17:00+00:00",
-    "timestamp": "2026-12-28T11:17:00+00:00"
-  },
-  {
-    "id": "55f3c284f8af",
-    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81ZkxwZmNxaVBmYlBMRWduNTNNTjVQZWpqU0xqQ1NENGJEcUNieVdfQUVBSHB6ZExWLVZXb3BORmg0aWxfaXZKeVVrWQ?oc=5\n47NEWSは「韓国大学入試に見直し議論 導入30年、『AI時代へ』」と報じた。\n「古いものの上に新しいものを継ぎ足し、接ぎ木しても、学問の大きな進展は空しく待たれるだけである。根底からの建て直しがなされねばならない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム31",
-    "original": "Frustra magnum expectatur augmentum in scientiis ex superinductione et insitione novorum super vetera; sed instauratio facienda est ab imis fundamentis …",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 12,
-    "source": "Google News 学術・研究",
-    "source_title": "韓国大学入試に見直し議論 導入30年、「AI時代へ」 - 47NEWS",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81ZkxwZmNxaVBmYlBMRWduNTNNTjVQZWpqU0xqQ1NENGJEcUNieVdfQUVBSHB6ZExWLVZXb3BORmg0aWxfaXZKeVVrWQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia",
-      "novitas"
-    ],
-    "quote_id": "NO1.31",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T09:20:29.917711+00:00",
-    "publish_at": "2026-12-28T08:17:00+00:00",
-    "timestamp": "2026-12-28T08:17:00+00:00"
   }
 ]
