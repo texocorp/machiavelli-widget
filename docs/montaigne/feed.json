@@ -1,5 +1,42 @@
 [
   {
+    "id": "cd57e3a5c6f8",
+    "text": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONmgtejdHV3hWeGJiODZmMXdna3FPM3hkYnUwUm1vZmZBN0VOTWx6dVlHU2xyTEVULXlWUkt6eUxRanRENlRScndWaGk3R09IS0FPNWZBVWxZeWd5ZzVsM1NQNjBTTThOaUduZ1YwM2hRVWtpMWhLek9ieDNES2gtemUtMVZiRW0tbmxJcmxuX3dWRzFG?oc=5\n植松聖の極刑執行と獄中結婚という事件に対し、元警視庁刑事が解説する。\n「私としては、裁きにおいてさえ、単なる死を越えるものはすべて、まったくの残酷さに思われる。」\n『エセー II.11「残酷さについて」』",
+    "theme": "soi",
+    "score": 2,
+    "source": "Google News 検索 裁き",
+    "source_title": "植松聖の極刑執行と獄中結婚。元警視庁刑事が解説 - ライブドアニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONmgtejdHV3hWeGJiODZmMXdna3FPM3hkYnUwUm1vZmZBN0VOTWx6dVlHU2xyTEVULXlWUkt6eUxRanRENlRScndWaGk3R09IS0FPNWZBVWxZeWd5ZzVsM1NQNjBTTThOaUduZ1YwM2hRVWtpMWhLek9ieDNES2gtemUtMVZiRW0tbmxJcmxuX3dWRzFG?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "soi"
+    ],
+    "quote_id": "II.11b",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T01:04:14.240788+00:00",
+    "publish_at": "2027-01-01T22:17:00+00:00",
+    "timestamp": "2027-01-01T22:17:00+00:00"
+  },
+  {
+    "id": "2ffcf6ee417c",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90NUo3ejVKY3ZvQkRURUI0MWJYN3VoR25lUHc5V191bEo5QnZjUWFJVG42X09FQnFhVkI1bTdYajZqM3E2c0pla0U4RUhVRWR0TTljbndPbnpIamJpYmN3c1pHN0kydWsyaXVrVg?oc=5\n能登地震から3年が経ち仮設生活はなお1.2万人にのこるが、孤立を防ぐために交流の場が広がっているという。\n「人間ほど人づきあいを損ない、しかも人づきあいを求めるものはない。前者はその悪徳により、後者はその本性による。」\n『エセー I.39「孤独について」』",
+    "theme": "mort",
+    "score": 8,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "能登地震3年、仮設生活なお1.2万人 孤立防止へ交流の場広がる - 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90NUo3ejVKY3ZvQkRURUI0MWJYN3VoR25lUHc5V191bEo5QnZjUWFJVG42X09FQnFhVkI1bTdYajZqM3E2c0pla0U4RUhVRWR0TTljbndPbnpIamJpYmN3c1pHN0kydWsyaXVrVg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "mort",
+      "soi"
+    ],
+    "quote_id": "I.39c",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T00:43:16.427122+00:00",
+    "publish_at": "2027-01-01T19:17:00+00:00",
+    "timestamp": "2027-01-01T19:17:00+00:00"
+  },
+  {
     "id": "d69b62630081",
     "text": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yUS1IbTViSTRLMDF0MS0yaTFvMEpjY0pyZ1BkalZVREs2VGszMEQ2MU9naDdWekJRaXJqWDFXblFMY2RpeTJlZHhtX3Z3Z2VCaTJBaWJfTzlVdnE0VkZUNlM2VUVfV3REc3RQYjFncUxkaVZ2SHpZYWxCNA?oc=5\n東京の落軌事件が排外感情を呼ぶ中、在日華人は中国語の使用を避けるよう注意を促されているという。\n「私はすべての人間を同胞と思い、フランス人を抱擁するようにポーランド人をも抱擁する。国民としての絆を、普遍的で共通の絆より後に置くのだ。」\n『エセー III.9「むなしさについて」』",
     "theme": "peur",
@@ -651,43 +688,5 @@
     "generated_at": "2026-12-27T08:59:10.238023+00:00",
     "publish_at": "2026-12-28T07:17:00+00:00",
     "timestamp": "2026-12-28T07:17:00+00:00"
-  },
-  {
-    "id": "5030f31e5bdc",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42dUJsbjh6MTZnWEVDZm52NmdmQ3RvaHdxWWpXOFo5ZzdQekVBTVpwb2NOOTFOVTZJNEZ0ZzdjcUwyY1phSHZxSEI3dGlSdnlqc2NNVUFBRjBMeVlIQmlPcnNiQ3YzX1k?oc=5\n静岡市立中の兄妹いじめ問題で、教委が誤った説明を行い、第三者調査もできないという。\n「臆病は残酷の母である、と私はしばしば耳にしてきた。」\n『エセー II.27「臆病は残酷の母」』",
-    "theme": "cruaute",
-    "score": 5,
-    "source": "Google News 検索 教育",
-    "source_title": "静岡市立中の兄妹いじめ 教委が誤った説明 第三者調査「できない」 - 朝日新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42dUJsbjh6MTZnWEVDZm52NmdmQ3RvaHdxWWpXOFo5ZzdQekVBTVpwb2NOOTFOVTZJNEZ0ZzdjcUwyY1phSHZxSEI3dGlSdnlqc2NNVUFBRjBMeVlIQmlPcnNiQ3YzX1k?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "cruaute"
-    ],
-    "quote_id": "II.27",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T08:53:55.227980+00:00",
-    "publish_at": "2026-12-28T04:17:00+00:00",
-    "timestamp": "2026-12-28T04:17:00+00:00"
-  },
-  {
-    "id": "9289060a9f89",
-    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYcUVURlBoWFdyN01EMW5zdHd4dGJDZEpFUUllVUFOUmE4cUN2SHpoSndoTzVVVDlZU1ppVEktYmdMRk1tNjBoT0taN1BPWHBEdmRxZjVqUExaS0p0a3BsMlZXQ3dyQQ?oc=5\n出生率の目標値が相次いで廃止され、女性転出による上昇が実態を反映していないとされた。\n「民にその古い慣わしを侮らせるのはたやすい。それを企てて成し遂げなかった者はいない。だが壊したものの代わりに、より良い状態を打ち立てることとなると、企てた者の多くが徒労に終わった。」\n『エセー II.17「うぬぼれについて」』",
-    "theme": "nouveaute",
-    "score": 5,
-    "source": "Google News 国内",
-    "source_title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」 - 読売新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYcUVURlBoWFdyN01EMW5zdHd4dGJDZEpFUUllVUFOUmE4cUN2SHpoSndoTzVVVDlZU1ppVEktYmdMRk1tNjBoT0taN1BPWHBEdmRxZjVqUExaS0p0a3BsMlZXQ3dyQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "nouveaute",
-      "soi",
-      "inconstance"
-    ],
-    "quote_id": "II.17c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T01:43:33.888885+00:00",
-    "publish_at": "2026-12-28T01:17:00+00:00",
-    "timestamp": "2026-12-28T01:17:00+00:00"
   }
 ]
