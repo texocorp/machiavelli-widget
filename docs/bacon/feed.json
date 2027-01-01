@@ -1,5 +1,71 @@
 [
   {
+    "id": "faf56f41f885",
+    "text": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xTUs1bGVPUG9DLWkxN1BFMUpPZFRqTGJBbTJ3UUVyR0ZDRDFHV1NadnM1bVBZYmJzaDI0V1ZPUjhUZw?oc=5\nshiritomoは「日本の生成AI有料利用、7.7%に上昇――『国際最下位の15.5%』は2025年9月時点のデータ」と報じた。\n「否定的な事例よりも肯定的な事例によっていっそう動かされ、かき立てられること、これは人間の知性に固有の、絶えることのない誤りである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム46",
+    "original": "… is tamen humano intellectui error est proprius et perpetuus, ut magis moveatur et excitetur affirmativis, quam negativis …",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 12,
+    "source": "Google News AI利活用・技術",
+    "source_title": "日本の生成AI有料利用、7.7%に上昇――「国際最下位の15.5%」は2025年9月時点のデータ - shiritomo",
+    "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xTUs1bGVPUG9DLWkxN1BFMUpPZFRqTGJBbTJ3UUVyR0ZDRDFHV1NadnM1bVBZYmJzaDI0V1ZPUjhUZw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia",
+      "experientia"
+    ],
+    "quote_id": "NO1.46c",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T18:05:42.762784+00:00",
+    "publish_at": "2027-01-02T17:17:00+00:00",
+    "timestamp": "2027-01-02T17:17:00+00:00"
+  },
+  {
+    "id": "362a36ddfa9b",
+    "text": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX004Vy1sbHViYlMzYVlacmlaUGl4M2Zla2xFRVdGM3Z6MzRjQ3lJWWFpRE5FdWFiUVNsTmpUSmZWdmJDN3FrZE5rSlpIZGxKZGtHU3FwaWg0SVBraGtONGRHQU8zaFY4RHYzcmlBRElmVHljZm9FZXFqOWNzWFl2U19kN0NiWGZOZVRBUlB4YWNYbXBTUDg4?oc=5\nHarvard Dataverseがオフラインになった理由としてAI研究不正説が挙がるが、その真偽は不明という。\n「ところが学者たちは、まことに怠惰で安易にも、経験についての噂、いわばその風評やそよ風を、自説を打ち立て裏づけるために取り込み、しかもそれに正規の証言の重みを与えてきた。」\n『ノヴム・オルガヌム』第1巻 アフォリズム98",
+    "original": "Sed contra homines docti (supini sane et faciles) rumores quosdam experientiae, et quasi famas et auras ejus, ad philosophiam suam vel constituendam vel confirmandam exceperunt, atque illis nihilominus pondus legitimi testimonii attribuerunt.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 16,
+    "source": "Google News 研究不正・論文",
+    "source_title": "Harvard Dataverseがオフラインになった理由とAI研究不正説の真偽 - Pasquale Pillitteri",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX004Vy1sbHViYlMzYVlacmlaUGl4M2Zla2xFRVdGM3Z6MzRjQ3lJWWFpRE5FdWFiUVNsTmpUSmZWdmJDN3FrZE5rSlpIZGxKZGtHU3FwaWg0SVBraGtONGRHQU8zaFY4RHYzcmlBRElmVHljZm9FZXFqOWNzWFl2U19kN0NiWGZOZVRBUlB4YWNYbXBTUDg4?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "simulatio"
+    ],
+    "quote_id": "NO1.98",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T17:40:58.472655+00:00",
+    "publish_at": "2027-01-02T14:17:00+00:00",
+    "timestamp": "2027-01-02T14:17:00+00:00"
+  },
+  {
+    "id": "9c32603b727d",
+    "text": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yOVMySEpmLUR1djF4eXNGZkIyMFlFSmFUUjdiUzlhOFZEV3JDdy1ISHZkaGRNQTBoemlrZXJUamRPRU5oSUdCWW4tWDQta1JvOHV2cnB2aw?oc=5\n研究者が『旧石器捏造事件』から25年を経て歴史の空白に挑み、中央アジアの冠遺跡へつなげたという。\n「思考の中の疑惑は、鳥の中の蝙蝠のようなもので、いつも薄明かりの中を飛ぶ。」\n『随筆集』第31篇「疑惑について」",
+    "original": "Suspicions amongst thoughts, are like bats amongst birds, they ever fly by twilight.",
+    "original_lang": "en",
+    "theme": "studium",
+    "score": 20,
+    "source": "Google News 国内",
+    "source_title": "「旧石器捏造事件」から25年 “歴史の空白”に挑んだ研究者 中央アジアから冠遺跡へ つながった点と線 - TBS NEWS DIG",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yOVMySEpmLUR1djF4eXNGZkIyMFlFSmFUUjdiUzlhOFZEV3JDdy1ISHZkaGRNQTBoemlrZXJUamRPRU5oSUdCWW4tWDQta1JvOHV2cnB2aw?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia",
+      "novitas",
+      "simulatio"
+    ],
+    "quote_id": "E31a",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T17:30:34.021693+00:00",
+    "publish_at": "2027-01-02T11:17:00+00:00",
+    "timestamp": "2027-01-02T11:17:00+00:00"
+  },
+  {
     "id": "501fc6ca6f42",
     "text": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQRHRWUVJiWmtESWdpR0puTTBTSnQ0MjNKMm9rOHJHRFp1XzRvOUFHNVFLSEVVMW1YRWV1dEM2c0tLajdkUFhNWWFySzN0Q19rY3BaRlFIWlNUQkN1bGMtQjhVTW5YcW0wVkpmZ3dEQTFpLXFYakREYVg5b3JsbXB3LUVVZDdQcWFNR21JYTRiMnlELVJRYVVnbkdGRFA3cmw2SUFVbEl1cTJqbGtmVW1sY2VzYXdzYVVpSHFCRFZ6WUxnRTJVRWJFLXFyWDVNQTl6X0E0eGV5eXJhWGhrZkVsbmE2SzRiT2JyQjRzSVNQeW1heEg5Nm42aVBlNEFPVHNsbE9reU9Gc0hpbDltZGRidEw1aTNldGxjU0tzVHNiTlZfQ1daWWFqZmFsOXpVdzlpdEdVLXNKR05RaXpWMjhjZDQybFB6M2oxcndaM3JFV2VTLXZYMEc2YmdxQXhlSzktSGxzTDBGQTZqUF9t?oc=5\n企業が人工知能（AI）と企業の責任について議論を呼んでいるという。\n「どの技術においても、その担い手たちは自分の技術の非力を自然のせいにし、自分の技術が達しえないことを、その技術の名において自然界では不可能だと宣告する。」\n『ノヴム・オルガヌム』第1巻 アフォリズム88",
     "original": "… ut in qualibet arte authores artis suae infirmitatem in naturae calumniam vertant; et quod ars ipsorum non assequitur, id ex eadem arte impossibile in natura pronunciant.",
@@ -739,67 +805,5 @@
     "generated_at": "2026-12-28T08:26:31.057968+00:00",
     "publish_at": "2026-12-29T02:17:00+00:00",
     "timestamp": "2026-12-29T02:17:00+00:00"
-  },
-  {
-    "id": "45415dfbb331",
-    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LWUM4alF0YWRiM1VDMTJKcmg5UG9sWmthcmdUYTUyR1VPRlpYNmxWQkk3TkYtbXBTXzk3bEhVa2EwcElkYUo1aWNzb2JoVFdoMnZhVlR3YWltRE0?oc=5\n一般社団法人全国専門学校教育研究会は、専修学校における生成ＡＩ活用におけるガイドラインを教員向けに開催したという。\n「反駁し論破するために読むな。信じ込み、鵜呑みにするためでもなく、話の種を見つけるためでもなく、量り、考えるために読め。」\n『随筆集』第50篇「学問について」",
-    "original": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
-    "original_lang": "en",
-    "theme": "studium",
-    "score": 15,
-    "source": "Google News AI利活用・技術",
-    "source_title": "専修学校における生成ＡＩ活用におけるガイドラインについて、一般社団法人 全国専門学校教育研究会の教員向けに開催しました - valuepress",
-    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LWUM4alF0YWRiM1VDMTJKcmg5UG9sWmthcmdUYTUyR1VPRlpYNmxWQkk3TkYtbXBTXzk3bEhVa2EwcElkYUo1aWNzb2JoVFdoMnZhVlR3YWltRE0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia"
-    ],
-    "quote_id": "E50a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T08:19:48.092500+00:00",
-    "publish_at": "2026-12-28T23:17:00+00:00",
-    "timestamp": "2026-12-28T23:17:00+00:00"
-  },
-  {
-    "id": "d41df168ad87",
-    "text": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JWVhZcUtlVFY1aHpUdm5Nc05tYURUcjNRTmlhWld4MFlGWWtzb25xb0pUeUc0TGsyblI5SVF0Y3VHQXo1ZWRwZmhKTVR6WGRNdFF0SUs4WUFxZw?oc=5\n山陽新聞は「苦手分野、生成ＡＩで分析し解決 瀬戸高１年がアプリ作成」と報じた。\n「人間は自然の下僕にして解釈者であり、自然の秩序について、事実によってであれ精神によってであれ観察しただけのことを為し、理解する。それ以上は知らず、為し得ない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム1",
-    "original": "Homo, naturae minister et interpres, tantum facit et intelligit quantum de naturae ordine re vel mente observaverit: nec amplius scit, aut potest.",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 12,
-    "source": "Google News AI利活用・技術",
-    "source_title": "苦手分野、生成ＡＩで分析し解決 瀬戸高１年がアプリ作成 - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JWVhZcUtlVFY1aHpUdm5Nc05tYURUcjNRTmlhWld4MFlGWWtzb25xb0pUeUc0TGsyblI5SVF0Y3VHQXo1ZWRwZmhKTVR6WGRNdFF0SUs4WUFxZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "experientia"
-    ],
-    "quote_id": "NO1.1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T20:56:52.148933+00:00",
-    "publish_at": "2026-12-28T20:17:00+00:00",
-    "timestamp": "2026-12-28T20:17:00+00:00"
-  },
-  {
-    "id": "e2b22ac4d905",
-    "text": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1leTRmbDRqSTJJQzlWOGN1MFFSem40NkdHVEg1V0c3aWx2aGJGM0ZXV1pFYnRzb2ZUbEJLY20wOWdHQmZvcnpkQkRYZS1OLS1Pazl3Uy1ERUU0M00?oc=5\nAI（人工知能）が今年を『AI（人工知能）暴走元年』と名付けたいと示唆しているという。\n「人間には、意志の野心に劣らぬ、知性の野心とでもいうべきものが宿っている。高く秀でた才においては、ことにそうである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム65",
-    "original": "Inest enim homini quaedam intellectus ambitio, non minor quam voluntatis; praesertim in ingeniis altis et elevatis.",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 12,
-    "source": "Google News AI利活用・技術",
-    "source_title": "［四季］今年を「ＡＩ（人工知能）暴走元年」と名付けたい - 日本農業新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1leTRmbDRqSTJJQzlWOGN1MFFSem40NkdHVEg1V0c3aWx2aGJGM0ZXV1pFYnRzb2ZUbEJLY20wOWdHQmZvcnpkQkRYZS1OLS1Pazl3Uy1ERUU0M00?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia"
-    ],
-    "quote_id": "NO1.65",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T20:51:27.338527+00:00",
-    "publish_at": "2026-12-28T17:17:00+00:00",
-    "timestamp": "2026-12-28T17:17:00+00:00"
   }
 ]
