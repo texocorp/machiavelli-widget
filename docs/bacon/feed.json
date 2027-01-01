@@ -1,5 +1,47 @@
 [
   {
+    "id": "405d9516cf79",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Q2NtWElJREoxdGhIRmhkQktzVVlCOGwxbnB3dE9aaGwwdkM1eTNLZWNFZE9tSTY3cEFPVVFRTmdaY0MxRUttakRVdHJtT2c1b1FONE9rcjVEQXk1NXNBTmhmaTZIQnl1d0wwcg?oc=5\n日本経済新聞は「『神の座』脅かすAI、バチカンの逆襲 宗教が巨大テックの番人に」と報じた。\n「人間の感覚が事物の尺度であるという主張は誤りである。むしろ感覚のものであれ心のものであれ、知覚はすべて人間に照らしてのものであって、宇宙に照らしてのものではない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム41",
+    "original": "Falso enim asseritur, sensum humanum esse mensuram rerum; quin contra, omnes perceptiones, tam sensus quam mentis, sunt ex analogia hominis, non ex analogia universi.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 12,
+    "source": "Google News 宗教・思想",
+    "source_title": "「神の座」脅かすAI、バチカンの逆襲 宗教が巨大テックの番人に - 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Q2NtWElJREoxdGhIRmhkQktzVVlCOGwxbnB3dE9aaGwwdkM1eTNLZWNFZE9tSTY3cEFPVVFRTmdaY0MxRUttakRVdHJtT2c1b1FONE9rcjVEQXk1NXNBTmhmaTZIQnl1d0wwcg?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia"
+    ],
+    "quote_id": "NO1.41a",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T01:00:52.680362+00:00",
+    "publish_at": "2027-01-01T23:17:00+00:00",
+    "timestamp": "2027-01-01T23:17:00+00:00"
+  },
+  {
+    "id": "54131c6c0f49",
+    "text": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQnRhaHlHWHlFaXRobVJJd0RoV2hHMEtFMU1MaGI3NHJZalJ6MHctTDctTXUwZzlCa0dQSlRCMjQzWDdKa3ltRm1iWUpxYWpRVjNQRExTeE9IVmNyVDRGOXA0OGxRcVZ6SGlINXhzN2c?oc=5\nタンパク質の構造予測においてAIに先を越された研究者が、抗っても意味がないと語る理由について触れるという。\n「人間は自然の下僕にして解釈者であり、自然の秩序について、事実によってであれ精神によってであれ観察しただけのことを為し、理解する。それ以上は知らず、為し得ない。」\n『ノヴム・オルガヌム』第1巻 アフォリズム1",
+    "original": "Homo, naturae minister et interpres, tantum facit et intelligit quantum de naturae ordine re vel mente observaverit: nec amplius scit, aut potest.",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 14,
+    "source": "Google News 科学",
+    "source_title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由 - GIGAZINE",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQnRhaHlHWHlFaXRobVJJd0RoV2hHMEtFMU1MaGI3NHJZalJ6MHctTDctTXUwZzlCa0dQSlRCMjQzWDdKa3ltRm1iWUpxYWpRVjNQRExTeE9IVmNyVDRGOXA0OGxRcVZ6SGlINXhzN2c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia"
+    ],
+    "quote_id": "NO1.1",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T00:51:55.874840+00:00",
+    "publish_at": "2027-01-01T20:17:00+00:00",
+    "timestamp": "2027-01-01T20:17:00+00:00"
+  },
+  {
     "id": "228787e92388",
     "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mdkVkY2lSU3d5RzQ4WWJRRXRYQnY4QzhqX3B4VV9tQmxrTjJTWHc4V2hzRHdRQTFVMG5EU2lrNXpWNEdzdUYySzlMNkJQa3NtNERJZWdiY0NRaUdhZGQ1RWxlNFJ1YzQ?oc=5\n宗教学者の柳澤田実さんが、『推し疲れ』の根本的な問題について展望を示しているという。\n「人間の知性は乾いた光ではなく、意志と感情が染み込んだものである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム49",
     "original": "Intellectus humanus luminis sicci non est; sed recipit infusionem a voluntate et affectibus …",
@@ -760,48 +802,5 @@
     "generated_at": "2026-12-27T09:20:29.917711+00:00",
     "publish_at": "2026-12-28T08:17:00+00:00",
     "timestamp": "2026-12-28T08:17:00+00:00"
-  },
-  {
-    "id": "5f96ebaf294d",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YUTRfRHpQY0RHVnJQREx4QzRXb1RYajdNLVVJN0gwUUg3cTY4aHNva3RSa1N2V3hGT1dPMlRUTGdVWmtmLTlvWnlyTHV6aERrX3dnRHg5aTUzOVVUNVBsaG5aOTBzQzREbjlvMEpycVhRZ0RoZ1RrTTVOTE5LUzA?oc=5\n朝日新聞は「AI活用した生物学の『新予想』270件公開 米大手が検証呼びかけ」と報じた。\n「自然の精妙さは、感覚と知性の精妙さを幾倍にも凌いでいる。」\n『ノヴム・オルガヌム』第1巻 アフォリズム10",
-    "original": "Subtilitas naturae subtilitatem sensus et intellectus multis partibus superat …",
-    "original_lang": "la",
-    "theme": "potentia",
-    "score": 13,
-    "source": "Google News 科学",
-    "source_title": "AI活用した生物学の「新予想」270件公開 米大手が検証呼びかけ（朝日新聞） - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YUTRfRHpQY0RHVnJQREx4QzRXb1RYajdNLVVJN0gwUUg3cTY4aHNva3RSa1N2V3hGT1dPMlRUTGdVWmtmLTlvWnlyTHV6aERrX3dnRHg5aTUzOVVUNVBsaG5aOTBzQzREbjlvMEpycVhRZ0RoZ1RrTTVOTE5LUzA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "potentia",
-      "experientia"
-    ],
-    "quote_id": "NO1.10",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T09:14:18.923141+00:00",
-    "publish_at": "2026-12-28T05:17:00+00:00",
-    "timestamp": "2026-12-28T05:17:00+00:00"
-  },
-  {
-    "id": "2a04b0ace5e0",
-    "text": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KaG1PNFlqZHp6TUR3c2c2ZVMxYmo2dEthb2E4bkx3aE5hTHFGOVRsSDNRMGRGdHB1d1ZxQVJPNHV0Vml4ZEd3Z25aQQ?oc=5\n매일경제は「蔚山大学校の学部生、世界3大AI学会で論文発表へ」と報じた。\n「真理は権威の娘ではなく、時の娘であると言われるのはもっともである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム84",
-    "original": "Recte enim Veritas Temporis filia dicitur, non Authoritatis.",
-    "original_lang": "la",
-    "theme": "studium",
-    "score": 19,
-    "source": "Google News 学術・研究",
-    "source_title": "蔚山大学校の学部生、世界3大AI学会で論文発表へ - 매일경제",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KaG1PNFlqZHp6TUR3c2c2ZVMxYmo2dEthb2E4bkx3aE5hTHFGOVRsSDNRMGRGdHB1d1ZxQVJPNHV0Vml4ZEd3Z25aQQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia",
-      "theatri"
-    ],
-    "quote_id": "NO1.84b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T08:55:00.910587+00:00",
-    "publish_at": "2026-12-28T02:17:00+00:00",
-    "timestamp": "2026-12-28T02:17:00+00:00"
   }
 ]
