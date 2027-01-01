@@ -1,5 +1,37 @@
 [
   {
+    "id": "28a882a57674",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uTngwMUxmZVlvUmIxdkROWEpVZU5ZZUZHaWxfQXpZZE9qZFNPNFJWUEFyNDZwdmllU2VPS0dvbE04UjNkTmdMWXpoY1lhcUY2dTFkTDVObHY0ZWFObFpVWWtiUV9nUUJLdDJGbQ?oc=5\n不確実な世界において、次なる時代に向かうために、自らの殻を破ろうとしているという。\n「この考えは、問いのかたちでこそ確かに捉えられる――『私は何を知っているか?』」\n『エセー II.12「レーモン・スボンの弁護」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 国内",
+    "source_title": "［社説］不確実性の世界で 次なる時代へ自らの殻を破ろう - 日本経済新聞",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uTngwMUxmZVlvUmIxdkROWEpVZU5ZZUZHaWxfQXpZZE9qZFNPNFJWUEFyNDZwdmllU2VPS0dvbE04UjNkTmdMWXpoY1lhcUY2dTFkTDVObHY0ZWFObFpVWWtiUV9nUUJLdDJGbQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "II.12a",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T23:47:03.434927+00:00",
+    "publish_at": "2027-01-02T22:17:00+00:00",
+    "timestamp": "2027-01-02T22:17:00+00:00"
+  },
+  {
+    "id": "f86f0dec1259",
+    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WbTNoekVfUFBFQ1d5bXZUVnFsWUlVNWdHbkVzZUpMRktQUXhzSTZ3M1hmUjk4YTMzdkJLT2tOSzhzNkd1OWZzWXI2X0pjaDA?oc=5\n冬の絶景を楽しむ観光スポットで『絶対に立ち入らないでください』という異様な事態が起きたという。\n「もっともらしいことでも、絶対確実だと押しつけられると、私はそれが嫌いになる。」\n『エセー III.11「足の不自由な人々について」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 国内",
+    "source_title": "「絶対に立ち入らないでください」冬の絶景を楽しめる観光スポットで…例年にない“異様な事態”に「残念」「一度見てみたかった」 - TRILL",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WbTNoekVfUFBFQ1d5bXZUVnFsWUlVNWdHbkVzZUpMRktQUXhzSTZ3M1hmUjk4YTMzdkJLT2tOSzhzNkd1OWZzWXI2X0pjaDA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "III.11d",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T23:45:01.220526+00:00",
+    "publish_at": "2027-01-02T19:17:00+00:00",
+    "timestamp": "2027-01-02T19:17:00+00:00"
+  },
+  {
     "id": "8991b65cd2a0",
     "text": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeGtJWUpYcmlVNUcwbVhFZ09Dd2haMlN0ZDFPMklqMVFHWVRnYTV6MF8wd0ZlT3owcWNnNllJRF9NcDQzUjA1ZEZPRm1XRkhKVTcxLVdfZENSek5qUUt5cXdTRVlIbHlzLWRudHFQd0tyYjJUYnFrcEt5UDhNZkFIcXdFZDlQd2dfSjRtU2RxV3FsdlFKVFZB?oc=5\n2027年の賃上げについて中小企業への波及が焦点となっている中、経済界は投資と価格転嫁を訴えたという。\n「他人の損失なくして生まれる利益など、一つもない。」\n『エセー I.22「一方の得は他方の損」』",
     "theme": "profit",
@@ -655,42 +687,5 @@
     "generated_at": "2026-12-28T08:28:15.629763+00:00",
     "publish_at": "2026-12-29T07:17:00+00:00",
     "timestamp": "2026-12-29T07:17:00+00:00"
-  },
-  {
-    "id": "dd4376bbb1d1",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WZWNLTVRDV2l4UkJFcDNWVkJKWHZkRXI3cXZfQ1NUR0RvZVNfdE9la2w4TlJmQ3hMRkc2V3FVRmhEUnZyNkZiWXZ3VnJzVFU2ODlyRWo4VGl4bG9FRmV3UUwxT0pqX0d3Vkw5VExTWXRSQ1hPRWcwTGNGS1FPazA?oc=5\n年金受給開始時期の選択について、損得や健康寿命、税・社会保険料の影響などを巡って議論が行われている。\n「あなたの生のたえまない営みは、死を築くことにほかならない。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
-    "theme": "mort",
-    "score": 1,
-    "source": "Google News 検索 老い・終末期",
-    "source_title": "「年金繰下げ受給の損得と生活設計」「健康寿命や税・社会保険料の影響に注目」 - 年金受給開始時期の選択を巡る議論 - Yahoo!ニュース",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WZWNLTVRDV2l4UkJFcDNWVkJKWHZkRXI3cXZfQ1NUR0RvZVNfdE9la2w4TlJmQ3hMRkc2V3FVRmhEUnZyNkZiWXZ3VnJzVFU2ODlyRWo4VGl4bG9FRmV3UUwxT0pqX0d3Vkw5VExTWXRSQ1hPRWcwTGNGS1FPazA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "mort",
-      "medecine"
-    ],
-    "quote_id": "I.20c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T08:22:18.875396+00:00",
-    "publish_at": "2026-12-29T04:17:00+00:00",
-    "timestamp": "2026-12-29T04:17:00+00:00"
-  },
-  {
-    "id": "85efb2a40b87",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfZ2ZOSHRmTjk2QjlqenRTaWJCVWVYWGlZbXZPTThPa2ZqaEYweUpIOHhmYUpCelNWckdPRUhtZE5jZF80NVBBbm1vN0ZNUjA?oc=5\n真木よう子は、学歴コンプレックスについて語って、今は数学と物理の勉強をしているという。\n「誰がより多く知っているかではなく、誰がよりよく知っているかを問うべきであった。」\n『エセー I.25「衒学について」』",
-    "theme": "vanite",
-    "score": 0,
-    "source": "Google News 科学",
-    "source_title": "真木よう子、学歴コンプレックスを明かす「今は数学と物理を勉強してる」 - TRILL",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfZ2ZOSHRmTjk2QjlqenRTaWJCVWVYWGlZbXZPTThPa2ZqaEYweUpIOHhmYUpCelNWckdPRUhtZE5jZF80NVBBbm1vN0ZNUjA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "vanite"
-    ],
-    "quote_id": "I.25b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T01:20:29.043919+00:00",
-    "publish_at": "2026-12-29T01:17:00+00:00",
-    "timestamp": "2026-12-29T01:17:00+00:00"
   }
 ]
