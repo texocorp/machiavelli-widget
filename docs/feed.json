@@ -1,5 +1,46 @@
 [
   {
+    "id": "a4c23a6b9b2a",
+    "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFdLV3JuWU9pMWx5YWM2Skg1RWxwZ1kxNlZqSS1aeDdmOEhRVmUyOHNNbXdlbU1lbzVUOF9RdlQyY1ZxMWNscWFJcmdSa2JvckctRmZrUkZaTnNfTTFZaDlHeVNzaDZDV3FIb0cwMTdjYW9EckZHbU1JOVZqOEhiSHpuc1hNSWVQbVFQZQ?oc=5\nポトマック通信が、米国の大統領が2027年に引き受けるべきことを問うている。\n「大物の間では、新たな恩恵が古い恨みを忘れさせると信じる者は、思い違いをしている。」\n『君主論 cap.VII』",
+    "theme": "alleanze_dipendenza",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "＜初空や大悪人トランプの頭上に＞ 米国の大統領は2027年に何を引き受けるのか ポトマック通信 - 産経ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFdLV3JuWU9pMWx5YWM2Skg1RWxwZ1kxNlZqSS1aeDdmOEhRVmUyOHNNbXdlbU1lbzVUOF9RdlQyY1ZxMWNscWFJcmdSa2JvckctRmZrUkZaTnNfTTFZaDlHeVNzaDZDV3FIb0cwMTdjYW9EckZHbU1JOVZqOEhiSHpuc1hNSWVQbVFQZQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "alleanze_dipendenza",
+      "inganno_simulazione",
+      "popolo_principe"
+    ],
+    "quote_id": "P07",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T22:59:16.758979+00:00",
+    "publish_at": "2027-01-02T21:17:00+00:00",
+    "timestamp": "2027-01-02T21:17:00+00:00"
+  },
+  {
+    "id": "14a1e35f30c9",
+    "text": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2o4ajdpZkVUYXFaR1VsX3ZLckg3ckZfUUJUQ1NhTW9NVHdkWGNLNWZfRng0cUltQVFwMFZWUEdpNkdUcDBkU1Ryck5tRk5hcEQ4Sm5IZU9Cc1JFakZpdHpqaGtNRkVLbDI4ekhhdDBLZ2ZuZXMzZFE3d2N4UjFHUjdmSDQ4ODA?oc=5\nイラン外相が戦争への準備を整えたと述べ、外交努力も模索している一方、米国は攻撃の再開も含めて検討している。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 検索 中東",
+    "source_title": "イラン外相「戦争への準備整う」、外交努力も模索 米は攻撃再開含め検討 - Reuters",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2o4ajdpZkVUYXFaR1VsX3ZLckg3ckZfUUJUQ1NhTW9NVHdkWGNLNWZfRng0cUltQVFwMFZWUEdpNkdUcDBkU1Ryck5tRk5hcEQ4Sm5IZU9Cc1JFakZpdHpqaGtNRkVLbDI4ekhhdDBLZ2ZuZXMzZFE3d2N4UjFHUjdmSDQ4ODA?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "inganno_simulazione"
+    ],
+    "quote_id": "AG1",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T22:54:35.457788+00:00",
+    "publish_at": "2027-01-02T18:17:00+00:00",
+    "timestamp": "2027-01-02T18:17:00+00:00"
+  },
+  {
     "id": "3875bbc97285",
     "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMczBCZk1zYUJJRm1XTGZReU1nLUtmdThzNmVFLUJiTnA5Tm1RbXRRVmhheUJpdWNubEQ5d09JR2paWUd3Q0xQdjNZYXRONEpVVEt2dDJHbmJXY3E4OVdiTVJtTGJEUmlUOERkRm1BQUpQNnV3LUJN0gF8QVVfeXFMUF9FVFQ4aGZIZmNDWUkwMTRHbG1vUk1ObVZIeFF6WkEzZHRPS1lYLWx2bk5Mb1RPeEhVRV94by1BUXQxVU51aTZhajJCdEw3MHpzbU40MFBwNGF2QWdYRkozMHk4bTJVdXZCVGpvaHJNaDJjejJMeU5Lb1RnQQ?oc=5\nロシアとウクライナは年末年始の停戦に入ったが、直前に攻撃が行われたためその実効性は不透明だ。\n「新しく突然の事態は、軍を動揺させる。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -730,45 +771,5 @@
     "generated_at": "2026-12-28T18:53:49.080741+00:00",
     "publish_at": "2026-12-29T06:17:00+00:00",
     "timestamp": "2026-12-29T06:17:00+00:00"
-  },
-  {
-    "id": "c48bd3cd96d3",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIaFVjb1pDRnRqNC1aejFUZXNtdVZwMHRyeThjNUttS3NaekVlQWdxa2lxN3Z1UExfMUduazdoQ25NQlo0VzF4NHZma2NJNmoxWk9kVUduRzJSa3ZuMWRMZlJEbUFqZjNlX1JodnptWkVGVEEyaU5fY1ZERGM4bFE?oc=5\nロシアは恒久停戦に応じず、ウクライナの目的が軍再編にあると外相が述べたという。\n「敵の利となることは汝を害し、汝の利となることは敵を害する。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 18,
-    "source": "Google News 国際(World)",
-    "source_title": "ロシア、恒久停戦に応じず ウクライナの目的は軍再編＝外相（ロイター） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIaFVjb1pDRnRqNC1aejFUZXNtdVZwMHRyeThjNUttS3NaekVlQWdxa2lxN3Z1UExfMUduazdoQ25NQlo0VzF4NHZma2NJNmoxWk9kVUduRzJSa3ZuMWRMZlJEbUFqZjNlX1JodnptWkVGVEEyaU5fY1ZERGM4bFE?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "AG1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T06:38:38.916105+00:00",
-    "publish_at": "2026-12-29T03:17:00+00:00",
-    "timestamp": "2026-12-29T03:17:00+00:00"
-  },
-  {
-    "id": "e1e74a31282f",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZkhfR2xBTFUtYktqUkhid0dGeFFDV3ZmREJXYUtlWVFncnJsQzdOY1YwX2tfY1Z6TFUwR1Uwdk1TQkhoZ1dYNFRhZmU3dVYzNHQ3SE1uMXdnZlZLd3ZSMWl2YmI2aElMY3hzVmtYZHcwdXJqS0wxbmZmX2g2OUU?oc=5\nロシアはクリスマス停戦終了直後、ウクライナ全土を空爆再開したという。\n「領土を手に入れたいと望むのは、まことに自然でありふれたことである。」\n『君主論 cap.III』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 ロシア・ウクライナ",
-    "source_title": "クリスマス停戦終了直後…ロシアが空爆再開、ウクライナ全土で12人死亡（中央日報日本語版） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZkhfR2xBTFUtYktqUkhid0dGeFFDV3ZmREJXYUtlWVFncnJsQzdOY1YwX2tfY1Z6TFUwR1Uwdk1TQkhoZ1dYNFRhZmU3dVYzNHQ3SE1uMXdnZlZLd3ZSMWl2YmI2aElMY3hzVmtYZHcwdXJqS0wxbmZmX2g2OUU?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "P03c",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T00:34:13.724894+00:00",
-    "publish_at": "2026-12-29T00:17:00+00:00",
-    "timestamp": "2026-12-29T00:17:00+00:00"
   }
 ]
