@@ -1,5 +1,48 @@
 [
   {
+    "id": "b094cd18a191",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81eUE2MlpfMk5oelRkNE1CNFhBRjE5aXlSOGpSNEpRVEFrU1g3dUxPazZDRDByck1fR0JZaGc0U1hlTU8xZ0hkWkxnZjl2dGV3d0NwUDlNSXZtNFBmeXZKc0ViVjMtWGJtZzVYVXY1ZTFuUjNNbGVvQ25pZjV2ZG8?oc=5\nトランプ大統領の私邸に向けられたキューバからのドローン攻撃の可能性について、防衛体制は万全だと報告されたという。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ大統領の私邸「マールアラーゴ」にキューバのドローン攻撃の可能性 イスラエル情報機関から報告 「防衛体制は万全」 - Yahoo!ニュース",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81eUE2MlpfMk5oelRkNE1CNFhBRjE5aXlSOGpSNEpRVEFrU1g3dUxPazZDRDByck1fR0JZaGc0U1hlTU8xZ0hkWkxnZjl2dGV3d0NwUDlNSXZtNFBmeXZKc0ViVjMtWGJtZzVYVXY1ZTFuUjNNbGVvQ25pZjV2ZG8?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "imperi_declino",
+      "consiglio"
+    ],
+    "quote_id": "AG7",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T08:45:52.895107+00:00",
+    "publish_at": "2027-01-02T06:17:00+00:00",
+    "timestamp": "2027-01-02T06:17:00+00:00"
+  },
+  {
+    "id": "370f56aa35fe",
+    "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UUFZpMzZZLVc3eG5OVzdGc3FFNzNkd0FXZ09ndzd5UWc4NnVSX0ZMTXhyRmVIX0NrYkZCZkdZa0pkejd4Sm9oZ2V5M3B1NmJmZlFtTzRLS2NGVGlsR3RMZFViSXZlMmpBLXpvdQ?oc=5\nトランプ氏がイランへの攻撃が差し迫っていないと述べ、カタールが対話を求める可能性があると報じられた。\n「災いが国家の内に、あるいは国家に対して大きく育ってしまったなら、正面からぶつかるより、時間を稼いで凌ぐ方が賢明である。」\n『リウィウス論 I.33』",
+    "theme": "guerra",
+    "score": 18,
+    "source": "Google News 国際(World)",
+    "source_title": "トランプ氏、イラン攻撃「差し迫ってない」 カタールは対話要求か - 日本経済新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UUFZpMzZZLVc3eG5OVzdGc3FFNzNkd0FXZ09ndzd5UWc4NnVSX0ZMTXhyRmVIX0NrYkZCZkdZa0pkejd4Sm9oZ2V5M3B1NmJmZlFtTzRLS2NGVGlsR3RMZFViSXZlMmpBLXpvdQ?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "paura_amore",
+      "economia"
+    ],
+    "quote_id": "D1.33",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T08:35:51.523107+00:00",
+    "publish_at": "2027-01-02T03:17:00+00:00",
+    "timestamp": "2027-01-02T03:17:00+00:00"
+  },
+  {
     "id": "9cdf7e414031",
     "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BWVJxUjh5c192TnlaUENzeWNJdVJ3RzFmVWxJQ1F3amk3LVIwa09tQ2tIT2RubWFCNEVVelA4dWZaSXRwRk5qVWJyVU5LS3l0enFoLTRhdDZ4akZKcFFvWDVtMkJUdFE?oc=5\n中国軍の統合作戦能力が向上しており、米国報告書は27年の台湾侵攻能力については言及しなかった。\n「己の力と敵の力を知る者は、容易には敗れぬ。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -730,44 +773,5 @@
     "generated_at": "2026-12-27T20:12:34.593348+00:00",
     "publish_at": "2026-12-28T15:17:00+00:00",
     "timestamp": "2026-12-28T15:17:00+00:00"
-  },
-  {
-    "id": "20df37d2de36",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NWJYelV3X2xQVTgtazQzdlJpQkRZNkk4aHJfZWxaVUYwbE16Nnk5YWN4UklqVjRvTzJPR1NBTnVjaFZ3MVpRYUVEMDU1N01EWFJqdm1yX1NkRDQ1LWR4ajQ4WQ?oc=5\nイスラエルがレバノン首都近郊を攻撃し、ヒズボラの軍事部門トップが死亡した。\n「あらゆる人間の行い、とりわけ訴え出る法廷のない君主の行いにおいては、人は結果を見る。」\n『君主論 cap.XVIII』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 検索 中東",
-    "source_title": "イスラエルがレバノン首都近郊攻撃 ヒズボラの軍事部門トップが死亡 新政権下で初 - テレ東BIZ",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NWJYelV3X2xQVTgtazQzdlJpQkRZNkk4aHJfZWxaVUYwbE16Nnk5YWN4UklqVjRvTzJPR1NBTnVjaFZ3MVpRYUVEMDU1N01EWFJqdm1yX1NkRDQ1LWR4ajQ4WQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra"
-    ],
-    "quote_id": "P18d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T19:52:07.125858+00:00",
-    "publish_at": "2026-12-28T12:17:00+00:00",
-    "timestamp": "2026-12-28T12:17:00+00:00"
-  },
-  {
-    "id": "33481c02d5f2",
-    "text": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQWC1wOTlUcFVRSEFwZ0tFbTFrZTgtZVU0R3VUNGpSRHByNzlOVFhFeDZJMk1ibG5TWGlXejZnUzRaWWI3YjJvUnowNjkxS0lRT1p3SExB?oc=5\nトランプから在韓米軍撤退という脅しを受けた韓国が本当に恐れるべきは、その撤退のみではないという。\n「傭兵と援軍は、無用であるだけでなく危険である。」\n『君主論 cap.XII』",
-    "theme": "alleanze_dipendenza",
-    "score": 8,
-    "source": "Google News 国際(World)",
-    "source_title": "トランプが李在明に突きつけた「在韓米軍撤退」の脅し、だが韓国が本当に恐れるべきは米軍撤退だけではない(1/4) - JBpress",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQWC1wOTlUcFVRSEFwZ0tFbTFrZTgtZVU0R3VUNGpSRHByNzlOVFhFeDZJMk1ibG5TWGlXejZnUzRaWWI3YjJvUnowNjkxS0lRT1p3SExB?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "alleanze_dipendenza",
-      "armi_proprie"
-    ],
-    "quote_id": "AP1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-27T16:16:32.531058+00:00",
-    "publish_at": "2026-12-28T09:17:00+00:00",
-    "timestamp": "2026-12-28T09:17:00+00:00"
   }
 ]
