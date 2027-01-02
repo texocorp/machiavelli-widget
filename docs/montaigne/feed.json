@@ -1,5 +1,44 @@
 [
   {
+    "id": "afa80a7146c9",
+    "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqODN3Vzkya1JLaDhXaWF2R214TnUybWpha25CMERhODdSU1k4Q0toMkVOVHlNNFFOOEw3dHJWeTFnZUFERTlrTUs0WTcxcXhYMHpXZ25kbEF3WmMyOGdLbU5QZmk4U0xqbl9WX3JB?oc=5\n定年後も働いたほうがいいという問いに対して、仕事をする考え方を示すという。\n「他の人々があなたに場所を譲ったように、あなたも他の人々に場所を譲りなさい。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
+    "theme": "medecine",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "定年後も働いたほうがいい？「お金・健康・孤独」3つの不安を減らす、60歳からの仕事の考え方 - au Webポータル",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqODN3Vzkya1JLaDhXaWF2R214TnUybWpha25CMERhODdSU1k4Q0toMkVOVHlNNFFOOEw3dHJWeTFnZUFERTlrTUs0WTcxcXhYMHpXZ25kbEF3WmMyOGdLbU5QZmk4U0xqbl9WX3JB?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "soi",
+      "peur"
+    ],
+    "quote_id": "I.20e",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-02T06:32:31.248516+00:00",
+    "publish_at": "2027-01-03T04:17:00+00:00",
+    "timestamp": "2027-01-03T04:17:00+00:00"
+  },
+  {
+    "id": "be9fe4e6f599",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OYUswa29xaUhSNVRaZHBfc0ZYWDE4Zl9feW02Ny00dmZFR0JuT1ZYMk5oNXZmQUlvSTBIY1BSaXhvWjRNODJ1bVNLZWo1cDduc3ZqWHBhS3RkMlJKQzMtRHUxYzZNRnB2ZkZUT0pkbFFfazhKZW9wb2tLYU8tUVE?oc=5\n母親の遺品整理を通じて見えてきたのは、物やお金、健康、孤独と向き合う自分の老後という。\n「我々は決して自分の家にいない。いつもその先にいる。恐れ、欲望、希望が、我々を未来へと駆り立てる。」\n『エセー I.3「我々の情念は我々の先へ運ばれる」』",
+    "theme": "medecine",
+    "score": 4,
+    "source": "Google News 検索 老い・終末期",
+    "source_title": "母親の遺品整理で見えてきたのは自分の老後。物、お金、健康、孤独…今からできる「人生を軽くする」準備とは？ - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OYUswa29xaUhSNVRaZHBfc0ZYWDE4Zl9feW02Ny00dmZFR0JuT1ZYMk5oNXZmQUlvSTBIY1BSaXhvWjRNODJ1bVNLZWo1cDduc3ZqWHBhS3RkMlJKQzMtRHUxYzZNRnB2ZkZUT0pkbFFfazhKZW9wb2tLYU8tUVE?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "soi"
+    ],
+    "quote_id": "I.3",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-02T06:28:02.979038+00:00",
+    "publish_at": "2027-01-03T01:17:00+00:00",
+    "timestamp": "2027-01-03T01:17:00+00:00"
+  },
+  {
     "id": "28a882a57674",
     "text": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uTngwMUxmZVlvUmIxdkROWEpVZU5ZZUZHaWxfQXpZZE9qZFNPNFJWUEFyNDZwdmllU2VPS0dvbE04UjNkTmdMWXpoY1lhcUY2dTFkTDVObHY0ZWFObFpVWWtiUV9nUUJLdDJGbQ?oc=5\n不確実な世界において、次なる時代に向かうために、自らの殻を破ろうとしているという。\n「この考えは、問いのかたちでこそ確かに捉えられる――『私は何を知っているか?』」\n『エセー II.12「レーモン・スボンの弁護」』",
     "theme": "inconstance",
@@ -652,40 +691,5 @@
     "generated_at": "2026-12-28T19:12:35.279554+00:00",
     "publish_at": "2026-12-29T13:17:00+00:00",
     "timestamp": "2026-12-29T13:17:00+00:00"
-  },
-  {
-    "id": "c39cf0c0bd12",
-    "text": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZl9hOTVkLUZHNi1iVE9TU3RpYW1MdGpWS3o5S1QzemZfSWJHUDlxRjdvRERZU1dQTTVmY2ZZRE1wTDVNbEhWd0l2ZUJPSkxCVlpFZWtyYjhkc0FLbmVVazV1b1pzRFVPQy12Y0NydDBOV3VyeUFLWDNrZ0xrYXl4MmZXaTZWZWFsdW1peVFR?oc=5\nキム・ジャンフンは全国ツアーのチケット不正転売に怒り、『数百万ウォンで人生台無しに』と語ったという。\n「容易さから来る飽満ほど、生来我々の好みに反するものはなく、希少さと困難ほど、好みを研ぎ澄ますものはない。」\n『エセー II.15「我々の欲望は困難によって募る」』",
-    "theme": "lois",
-    "score": 2,
-    "source": "Google News 検索 世相",
-    "source_title": "キム・ジャンフン、全国ツアーのチケット不正転売に怒り「数百万ウォンで人生台無しに」 - 조선일보",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZl9hOTVkLUZHNi1iVE9TU3RpYW1MdGpWS3o5S1QzemZfSWJHUDlxRjdvRERZU1dQTTVmY2ZZRE1wTDVNbEhWd0l2ZUJPSkxCVlpFZWtyYjhkc0FLbmVVazV1b1pzRFVPQy12Y0NydDBOV3VyeUFLWDNrZ0xrYXl4MmZXaTZWZWFsdW1peVFR?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "profit"
-    ],
-    "quote_id": "II.15",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T19:10:04.229673+00:00",
-    "publish_at": "2026-12-29T10:17:00+00:00",
-    "timestamp": "2026-12-29T10:17:00+00:00"
-  },
-  {
-    "id": "16005c942cb7",
-    "text": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHVUc1SHo1d2NWUGgyeGlHWXpONDFLenUxdnFQb1VuaERoN0NwRWdOdWxOLWFVUFZUVUU3aWlKelJpY0xEQmtZY3o2Q3NXUmZhdGx1OVRCQy0?oc=5\n過剰忖度による県議の立件に対して、壁となったドン側近らの追及が本格化したという。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 検索 慣習・同調",
-    "source_title": "過剰忖度、県議立件に壁 ドン側近ら追及本格化 - 山陽新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHVUc1SHo1d2NWUGgyeGlHWXpONDFLenUxdnFQb1VuaERoN0NwRWdOdWxOLWFVUFZUVUU3aWlKelJpY0xEQmtZY3o2Q3NXUmZhdGx1OVRCQy0?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "I.39b",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T08:28:15.629763+00:00",
-    "publish_at": "2026-12-29T07:17:00+00:00",
-    "timestamp": "2026-12-29T07:17:00+00:00"
   }
 ]
