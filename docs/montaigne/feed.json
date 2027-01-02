@@ -1,5 +1,60 @@
 [
   {
+    "id": "ace6f9dd06bc",
+    "text": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xQlZjcWR1MDVDT05SOWxWOHZhNTdUWTBEVnlrQmhSeHFLUnRiUEsyWk91QVdsbFc3TDlVeHZxNlZsZHFmb1F2RXBCQ3hiWnZkRzBmQ3UzNm1OVmxISUlWd0ttR0RfYkxTaktF?oc=5\n宮根誠司が、残りの人生を世間体を気にせず過ごしたいと語った。\n「自然から生まれると我々が言う良心の掟は、実は慣習から生まれる。」\n『エセー I.23「慣習について」』",
+    "theme": "inconstance",
+    "score": 0,
+    "source": "Google News 検索 慣習・同調",
+    "source_title": "フォトギャラリー1枚目 宮根誠司「残りの人生は 世間体を気にせずにやりたい」 - FRIDAYデジタル",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xQlZjcWR1MDVDT05SOWxWOHZhNTdUWTBEVnlrQmhSeHFLUnRiUEsyWk91QVdsbFc3TDlVeHZxNlZsZHFmb1F2RXBCQ3hiWnZkRzBmQ3UzNm1OVmxISUlWd0ttR0RfYkxTaktF?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [],
+    "quote_id": "I.23b",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-02T14:43:40.158512+00:00",
+    "publish_at": "2027-01-03T13:17:00+00:00",
+    "timestamp": "2027-01-03T13:17:00+00:00"
+  },
+  {
+    "id": "a842f0b19781",
+    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yYktWcUVYWWgyNk1fc21FVDBfNUFSWmRUaHlhX29ad0M1ODE1T041Tk9UcE4wMkV6MldtT0laQzFQYlFpNzBZcTQ3ZmY2aWc0SmwyaHZCQ2lDTFRyRENyU0dqY0djNTlNczdpZHNSX1FiSEQ5WTN4b3RuVl9ZTE0?oc=5\n服部・福岡県知事は新年のインタビューで『蔵内前議長への忖度は否定できない』と明言したという。\n「世の中で最も大事なことは、自分が自分自身のものであるすべを知ることだ。」\n『エセー I.39「孤独について」』",
+    "theme": "vanite",
+    "score": 0,
+    "source": "Google News 検索 慣習・同調",
+    "source_title": "「蔵内前議長への忖度は否定できない」 服部・福岡県知事が新年インタビューで明言 辞職否定（西日本新聞me） - Yahoo!ニュース",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yYktWcUVYWWgyNk1fc21FVDBfNUFSWmRUaHlhX29ad0M1ODE1T041Tk9UcE4wMkV6MldtT0laQzFQYlFpNzBZcTQ3ZmY2aWc0SmwyaHZCQ2lDTFRyRENyU0dqY0djNTlNczdpZHNSX1FiSEQ5WTN4b3RuVl9ZTE0?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "vanite"
+    ],
+    "quote_id": "I.39b",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-02T14:41:28.201222+00:00",
+    "publish_at": "2027-01-03T10:17:00+00:00",
+    "timestamp": "2027-01-03T10:17:00+00:00"
+  },
+  {
+    "id": "7c2c9c0cc07e",
+    "text": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGeGUtOHJVZTdTTUpZM01GWXlGXzNacEM4SWVMVEJhTjJPbGNVdWM4SVVNeThpNDNtUktPdGlkV3RxS0d6cjZlM2FyYUY?oc=5\n医学部入試の難化で最も入りやすい大学の偏差値が『早慶理工レベル』になったという。\n「誰がより多く知っているかではなく、誰がよりよく知っているかを問うべきであった。」\n『エセー I.25「衒学について」』",
+    "theme": "medecine",
+    "score": 4,
+    "source": "Google News 検索 教育",
+    "source_title": "医学部入試の難化で“町の病院”に廃業の懸念…最も入りやすい大学でも「早慶理工レベル」の偏差値 予備校代表が語る“医師養成制度改革”の必要性 - 弁護士JP",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGeGUtOHJVZTdTTUpZM01GWXlGXzNacEM4SWVMVEJhTjJPbGNVdWM4SVVNeThpNDNtUktPdGlkV3RxS0d6cjZlM2FyYUY?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "medecine",
+      "savoir",
+      "nouveaute",
+      "peur"
+    ],
+    "quote_id": "I.25b",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-02T14:34:21.479400+00:00",
+    "publish_at": "2027-01-03T07:17:00+00:00",
+    "timestamp": "2027-01-03T07:17:00+00:00"
+  },
+  {
     "id": "afa80a7146c9",
     "text": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqODN3Vzkya1JLaDhXaWF2R214TnUybWpha25CMERhODdSU1k4Q0toMkVOVHlNNFFOOEw3dHJWeTFnZUFERTlrTUs0WTcxcXhYMHpXZ25kbEF3WmMyOGdLbU5QZmk4U0xqbl9WX3JB?oc=5\n定年後も働いたほうがいいという問いに対して、仕事をする考え方を示すという。\n「他の人々があなたに場所を譲ったように、あなたも他の人々に場所を譲りなさい。」\n『エセー I.20「哲学するとは死ぬことを学ぶこと」』",
     "theme": "medecine",
@@ -638,58 +693,5 @@
     "generated_at": "2026-12-29T02:28:44.378218+00:00",
     "publish_at": "2026-12-29T22:17:00+00:00",
     "timestamp": "2026-12-29T22:17:00+00:00"
-  },
-  {
-    "id": "42d7c149bffd",
-    "text": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xMkh0Rms3akVoaTl5RGxPeFE5UEZMMm9FY3hRWkR1VzVvNTB2SnZCRklwYlhWTWVESjk5Mjl3X01HUUNOT2U3VFRJaFE2MUsyTHFhbzZjczhhOWo1SUZr?oc=5\nELEMOsが概念を覆す新車『e-NEXCAR』を発売し、無駄を削ぎ落としたデザインで高さ43cmにたたんで車輪で引けるという。\n「そこから何を学ぶべきか。二つの説のどちらが正しいかに心を煩わすには及ばぬ、ということではないか。千年後に第三の説が現れて、先の二つを覆さぬと誰に分かろう。」\n『エセー II.12「レーモン・スボンの弁護」』",
-    "theme": "inconstance",
-    "score": 0,
-    "source": "Google News 検索 学説・未知",
-    "source_title": "シニアカーの概念を覆す、ELEMOsの「e-NEXCAR」新発売 無駄を削ぎ落としたデザイン、高さ43cmにたたんで車輪で引ける - 千葉テレビ放送株式会社",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xMkh0Rms3akVoaTl5RGxPeFE5UEZMMm9FY3hRWkR1VzVvNTB2SnZCRklwYlhWTWVESjk5Mjl3X01HUUNOT2U3VFRJaFE2MUsyTHFhbzZjczhhOWo1SUZr?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [],
-    "quote_id": "II.12f",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T19:19:58.458614+00:00",
-    "publish_at": "2026-12-29T19:17:00+00:00",
-    "timestamp": "2026-12-29T19:17:00+00:00"
-  },
-  {
-    "id": "d1b4185a4db0",
-    "text": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wRjZwLU05SG1zYjVVQmJmU1EtSzloM0ViWGdRT3VkTVJnQ21hOEVmNXA2NkJOZEhEUWdUQWUwcXhBZW5lazU2UThSNkg1cmRaZDhyVjVFdHNJOGZmaDkwbA?oc=5\n前西条市長が『パワハラ発信』と問題視され選挙無効提訴したという。\n「真実を語る者も、偽りを語る者と同じくらい愚かでありうる。問題は語る内容ではなく、語り方なのだから。」\n『エセー III.8「談論の術について」』",
-    "theme": "lois",
-    "score": 0,
-    "source": "Google News 検索 職場",
-    "source_title": "前西条市長が選挙無効求め提訴 「パワハラ発信」問題視 高松高裁 - 愛媛新聞",
-    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wRjZwLU05SG1zYjVVQmJmU1EtSzloM0ViWGdRT3VkTVJnQ21hOEVmNXA2NkJOZEhEUWdUQWUwcXhBZW5lazU2UThSNkg1cmRaZDhyVjVFdHNJOGZmaDkwbA?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "lois",
-      "vanite"
-    ],
-    "quote_id": "III.8d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T19:16:30.283282+00:00",
-    "publish_at": "2026-12-29T16:17:00+00:00",
-    "timestamp": "2026-12-29T16:17:00+00:00"
-  },
-  {
-    "id": "6f97283eaf25",
-    "text": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hTXVaOFh3bGtMWXRtWEo5V2JwTS1LUC1hTEFoU2Rxbm9ZdE52ODlKX2VoRjl6eG9VTWN1M1R4X2p5UHdGeEllTy15YURIS1E?oc=5\nベストな睡眠時間は8時間ではなく、脳も体も若返らせる快眠という新常識があるという。\n「学問の手前にある、いろはの無知があり、学問の後に来る、博士の無知がある、と言ってもよさそうだ。後者は学問そのものが作り出し、生み出す無知である。」\n『エセー I.54「むなしい精緻さについて」』",
-    "theme": "coutume",
-    "score": 0,
-    "source": "Google News 健康",
-    "source_title": "ベストな睡眠時間は｢8時間｣ではない…同志社大教授が解説｢脳も体も若返らせる快眠｣の新常識 - PRESIDENT Online（プレジデントオンライン）",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hTXVaOFh3bGtMWXRtWEo5V2JwTS1LUC1hTEFoU2Rxbm9ZdE52ODlKX2VoRjl6eG9VTWN1M1R4X2p5UHdGeEllTy15YURIS1E?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "coutume"
-    ],
-    "quote_id": "I.54",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T19:12:35.279554+00:00",
-    "publish_at": "2026-12-29T13:17:00+00:00",
-    "timestamp": "2026-12-29T13:17:00+00:00"
   }
 ]
