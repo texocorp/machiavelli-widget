@@ -1,5 +1,46 @@
 [
   {
+    "id": "16b866c2b0d5",
+    "text": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VSWRsN05xdDdpeU5CLTJ0Z2IwbTVQT2IxTEh2Xy11YmttYmZHcklIVFNfYzRFSVQxa1dfT24yZXlna19MWXNWV3M3MDFsV2hoZDVQclEtUXBreWpwTFdoUWI2VDZVR1I2TDJRNU9nb0JOTGtqbTRr?oc=5\n企業と個人がAIと量子コンピュータに備えるべきことについて議論されているという。\n「必要なだけのことを知り、それでもなお自分は十分には知っていないと考えるほうが、十分に知っていると考えながら、必要なことを何一つ知らないよりもよい。」\n『ノヴム・オルガヌム』第1巻 アフォリズム126",
+    "original": "Atque melius est scire quantum opus sit, et tamen nos non penitus scire putare, quam penitus scire nos putare, et tamen nil eorum quae opus est scire.",
+    "original_lang": "la",
+    "theme": "potentia",
+    "score": 12,
+    "source": "Google News AI利活用・技術",
+    "source_title": "AIと量子コンピュータに備える 企業と個人がすべきこと｜a16z Frontier - CoinPost",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VSWRsN05xdDdpeU5CLTJ0Z2IwbTVQT2IxTEh2Xy11YmttYmZHcklIVFNfYzRFSVQxa1dfT24yZXlna19MWXNWV3M3MDFsV2hoZDVQclEtUXBreWpwTFdoUWI2VDZVR1I2TDJRNU9nb0JOTGtqbTRr?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "potentia"
+    ],
+    "quote_id": "NO1.126",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-02T00:08:27.661933+00:00",
+    "publish_at": "2027-01-02T23:17:00+00:00",
+    "timestamp": "2027-01-02T23:17:00+00:00"
+  },
+  {
+    "id": "9f5a83aa58fb",
+    "text": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBVbm51WlYza0ZoTzVEeThQWjhIWFhwazh3aW9rUlp3THZXamZoNTN2NXZIQVowNkptUW5kZUJYR0x4c3c?oc=5\nCoinPostは「イーサリアム財団研究者、一部の楕円曲線暗号をAI活用で従来より効率的に解読できると推計」と報じた。\n「自分自身や自分の師が知らず、手を付けなかったことは何であれ、彼らはそれを可能なことの範囲の外に置く。」\n『ノヴム・オルガヌム』第1巻 アフォリズム75",
+    "original": "… quicquid sibi ipsis aut magistris suis incognitum aut intactum fuerit id extra terminos possibilis ponunt …",
+    "original_lang": "la",
+    "theme": "studium",
+    "score": 15,
+    "source": "Google News AI利活用・技術",
+    "source_title": "イーサリアム財団研究者、一部の楕円曲線暗号をAI活用で従来より効率的に解読できると推計 - CoinPost",
+    "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBVbm51WlYza0ZoTzVEeThQWjhIWFhwazh3aW9rUlp3THZXamZoNTN2NXZIQVowNkptUW5kZUJYR0x4c3c?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "studium",
+      "potentia"
+    ],
+    "quote_id": "NO1.75",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-01T23:44:45.734825+00:00",
+    "publish_at": "2027-01-02T20:17:00+00:00",
+    "timestamp": "2027-01-02T20:17:00+00:00"
+  },
+  {
     "id": "faf56f41f885",
     "text": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xTUs1bGVPUG9DLWkxN1BFMUpPZFRqTGJBbTJ3UUVyR0ZDRDFHV1NadnM1bVBZYmJzaDI0V1ZPUjhUZw?oc=5\nshiritomoは「日本の生成AI有料利用、7.7%に上昇――『国際最下位の15.5%』は2025年9月時点のデータ」と報じた。\n「否定的な事例よりも肯定的な事例によっていっそう動かされ、かき立てられること、これは人間の知性に固有の、絶えることのない誤りである。」\n『ノヴム・オルガヌム』第1巻 アフォリズム46",
     "original": "… is tamen humano intellectui error est proprius et perpetuus, ut magis moveatur et excitetur affirmativis, quam negativis …",
@@ -761,49 +802,5 @@
     "generated_at": "2026-12-28T08:46:58.083197+00:00",
     "publish_at": "2026-12-29T08:17:00+00:00",
     "timestamp": "2026-12-29T08:17:00+00:00"
-  },
-  {
-    "id": "550c1dda9b95",
-    "text": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzSktvUk9ncExqMC0zaFhnd1p2NG9CVWliTEpVRFQ4NDFpcy1meDh5WE1zT2NheGJZYUdheEY3dDFtWkpISWNNTXNmbzRzMDAyVjRQUXQzV0tXbFhndXNGczdzUXRvZw?oc=5\n内田洋行が1月16日の座談会で生成AIの活用や教育のDXを議論したという。\n「読むことは充実した人をつくり、語り合うことは機敏な人をつくり、書くことは正確な人をつくる。」\n『随筆集』第50篇「学問について」",
-    "original": "Reading maketh a full man; conference a ready man; and writing an exact man.",
-    "original_lang": "en",
-    "theme": "studium",
-    "score": 14,
-    "source": "Google News AI利活用・技術",
-    "source_title": "生成AI活用や教育DXを議論、内田洋行が1/16座談会 - リセマム",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzSktvUk9ncExqMC0zaFhnd1p2NG9CVWliTEpVRFQ4NDFpcy1meDh5WE1zT2NheGJZYUdheEY3dDFtWkpISWNNTXNmbzRzMDAyVjRQUXQzV0tXbFhndXNGczdzUXRvZw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia"
-    ],
-    "quote_id": "E50d",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T08:40:00.856260+00:00",
-    "publish_at": "2026-12-29T05:17:00+00:00",
-    "timestamp": "2026-12-29T05:17:00+00:00"
-  },
-  {
-    "id": "574c2e98facf",
-    "text": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPenFraGFkWW5jb0hsOHFkMEJxcUthVlZEQzZBb2VRelZWN1RwdFpLS0R6QS0zUnMtOUxua0RSc290MldwT0FCOThsM0FuVmRLZ0FuTHMtUlF2eUxYclU3dUZFR1ItM3ppWDVTcGVDNk9jcW9oUUY0d21JczAzOUx0bWdzYlR0Um0zWVFtUVlUR1Z6QkZjQ2VpdUlYRUI4anJkS01BeWJjQ0JPaG5Fb1h0ZlFmMW9CaXE1TGJPUQ?oc=5\nOpenAIやAnthropicでAI安全検証に遅れ懸念があり、研究者が相次いで離職するという。\n「見せかけの迅速さは、仕事にとってありうる最も危険なものの一つである。」\n『随筆集』第25篇「迅速について」",
-    "original": "Affected dispatch is one of the most dangerous things to business that can be.",
-    "original_lang": "en",
-    "theme": "studium",
-    "score": 15,
-    "source": "Google News 生成AIの論争",
-    "source_title": "OpenAIやAnthropicで研究者の離職相次ぐ AI安全検証に遅れ懸念 - 디지털투데이",
-    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPenFraGFkWW5jb0hsOHFkMEJxcUthVlZEQzZBb2VRelZWN1RwdFpLS0R6QS0zUnMtOUxua0RSc290MldwT0FCOThsM0FuVmRLZ0FuTHMtUlF2eUxYclU3dUZFR1ItM3ppWDVTcGVDNk9jcW9oUUY0d21JczAzOUx0bWdzYlR0Um0zWVFtUVlUR1Z6QkZjQ2VpdUlYRUI4anJkS01BeWJjQ0JPaG5Fb1h0ZlFmMW9CaXE1TGJPUQ?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "studium",
-      "potentia",
-      "experientia",
-      "tribus"
-    ],
-    "quote_id": "E25a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T08:26:31.057968+00:00",
-    "publish_at": "2026-12-29T02:17:00+00:00",
-    "timestamp": "2026-12-29T02:17:00+00:00"
   }
 ]
