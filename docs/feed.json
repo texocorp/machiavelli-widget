@@ -1,5 +1,46 @@
 [
   {
+    "id": "fc1439f519c3",
+    "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZZFJiQVBSbHpJSWFUQV9QZnVncHRqckZNRnk4VkdDOWtFUnFtVTBTblRha19IVy1fQnNub1ltOG8tcGNkcHlNUXdzbTNVZkJ2dWJUcV80SGFvQTlkWjFXRzln?oc=5\nイラン最高安全保障委員会は国民に戦いを呼びかけ、革命防衛隊はミサイルと無人機で反撃したという。\n「敵に読まれたと気づいたなら、策を変えよ。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 14,
+    "source": "Google News 検索 安全保障",
+    "source_title": "イラン最高安全保障委員会、国民に「戦え」と呼びかけ…革命防衛隊はミサイルと無人機で反撃 - 読売新聞",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZZFJiQVBSbHpJSWFUQV9QZnVncHRqckZNRnk4VkdDOWtFUnFtVTBTblRha19IVy1fQnNub1ltOG8tcGNkcHlNUXdzbTNVZkJ2dWJUcV80SGFvQTlkWjFXRzln?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "popolo_principe"
+    ],
+    "quote_id": "AG9",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-02T03:32:37.297586+00:00",
+    "publish_at": "2027-01-03T03:17:00+00:00",
+    "timestamp": "2027-01-03T03:17:00+00:00"
+  },
+  {
+    "id": "ca3268e93ce2",
+    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xYUpCRldBb1hVeENfcnZUNUlWamxKVklHQzdMVVpKVDZyaEVxeE5MMUlrekU0ZnpnR294MjVCT1pFcjVSU1VnSHNCMC0wUmdlWFh3NEEwVG1KNWJXZXNDYmY2Q2FROGIwWEJUZVJfRFpfRHFsQlBFS09n?oc=5\nイスラエル軍は、米軍と共にイラン全土の軍事関連施設を攻撃したという声明を発表した。\n「慎重であるより果断である方がよい。運命は女であり、これを制するには力ずくで打ち据える必要がある。」\n『君主論 cap.XXV』",
+    "theme": "guerra",
+    "score": 16,
+    "source": "Google News 検索 中東",
+    "source_title": "イスラエル軍が声明 米軍とともにイラン全土の軍事関連施設を攻撃 - テレ朝NEWS",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xYUpCRldBb1hVeENfcnZUNUlWamxKVklHQzdMVVpKVDZyaEVxeE5MMUlrekU0ZnpnR294MjVCT1pFcjVSU1VnSHNCMC0wUmdlWFh3NEEwVG1KNWJXZXNDYmY2Q2FROGIwWEJUZVJfRFpfRHFsQlBFS09n?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "inganno_simulazione"
+    ],
+    "quote_id": "FV2",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-02T03:29:37.600418+00:00",
+    "publish_at": "2027-01-03T00:17:00+00:00",
+    "timestamp": "2027-01-03T00:17:00+00:00"
+  },
+  {
     "id": "a4c23a6b9b2a",
     "text": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFdLV3JuWU9pMWx5YWM2Skg1RWxwZ1kxNlZqSS1aeDdmOEhRVmUyOHNNbXdlbU1lbzVUOF9RdlQyY1ZxMWNscWFJcmdSa2JvckctRmZrUkZaTnNfTTFZaDlHeVNzaDZDV3FIb0cwMTdjYW9EckZHbU1JOVZqOEhiSHpuc1hNSWVQbVFQZQ?oc=5\nポトマック通信が、米国の大統領が2027年に引き受けるべきことを問うている。\n「大物の間では、新たな恩恵が古い恨みを忘れさせると信じる者は、思い違いをしている。」\n『君主論 cap.VII』",
     "theme": "alleanze_dipendenza",
@@ -731,45 +772,5 @@
     "generated_at": "2026-12-29T01:58:49.639580+00:00",
     "publish_at": "2026-12-29T12:17:00+00:00",
     "timestamp": "2026-12-29T12:17:00+00:00"
-  },
-  {
-    "id": "4ecb1317d599",
-    "text": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EZ1JKUnFtUjF6dkktYnQyUE82ODVXd01hTnFXVmdWOEFKeXBFYXFmelRIRW5nQURwSkhIT0JiYWV5SzJzcGp5Q0xsNHItY2FVX2lPSlFLTGZsTERsY0ZpR0ZTdw?oc=5\nウクライナが国産の弾道弾でロシアを初攻撃し、ウクライナ大統領は戦果を誇示した。\n「兵の数より兵の力量がものを言い、時には力量よりも地の利が役に立つ。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 16,
-    "source": "Google News 国際(World)",
-    "source_title": "国産弾道弾でロシア初攻撃 ウクライナ大統領、戦果誇示：時事ドットコム - 時事ドットコム",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EZ1JKUnFtUjF6dkktYnQyUE82ODVXd01hTnFXVmdWOEFKeXBFYXFmelRIRW5nQURwSkhIT0JiYWV5SzJzcGp5Q0xsNHItY2FVX2lPSlFLTGZsTERsY0ZpR0ZTdw?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione"
-    ],
-    "quote_id": "AG7",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-29T01:54:01.963338+00:00",
-    "publish_at": "2026-12-29T09:17:00+00:00",
-    "timestamp": "2026-12-29T09:17:00+00:00"
-  },
-  {
-    "id": "895b472a97ad",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ydzhuWTYzZ2theVlHNVpwdWdjcFZqdnFBeXJJV0NMVW05aDJxbUtrZkY5cVRUel8zZENPck1fNUpWd1Z0TVhfRW13al9SMG43eFIwTjRjWkxRbl94dVk4WW9ORVVqV3FsdkJxR3oyaG5scUZIa3hxRjlRTm9qQXM?oc=5\nキューバは外交関係断絶を表明し、自国の防衛権行使として米との関係を切ったという。\n「獣の性を巧みに用いるべき君主は、狐と獅子の両者を範とせねばならぬ。獅子は罠を見破れず、狐は狼を退けられぬ。」\n『君主論 cap.XVIII』",
-    "theme": "inganno_simulazione",
-    "score": 10,
-    "source": "Google News 検索 安全保障",
-    "source_title": "キューバ外相、米との外交関係断絶を表明 「自国防衛の権利ある」（ロイター） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ydzhuWTYzZ2theVlHNVpwdWdjcFZqdnFBeXJJV0NMVW05aDJxbUtrZkY5cVRUel8zZENPck1fNUpWd1Z0TVhfRW13al9SMG43eFIwTjRjWkxRbl94dVk4WW9ORVVqV3FsdkJxR3oyaG5scUZIa3hxRjlRTm9qQXM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "inganno_simulazione",
-      "armi_proprie"
-    ],
-    "quote_id": "IS1",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-28T18:53:49.080741+00:00",
-    "publish_at": "2026-12-29T06:17:00+00:00",
-    "timestamp": "2026-12-29T06:17:00+00:00"
   }
 ]
