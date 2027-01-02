@@ -1,5 +1,47 @@
 [
   {
+    "id": "8b4f5871c62c",
+    "text": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mdlZETEhrbzg5WWkyeEFIanQyTjR5OUZKeXJpVWUxLWZtTWhZb3FvekMtb0Zya0N3UUUwS3o2MG9HZy1GSkdOeHpkVkRBSmkyUTZn?oc=5\nイラン革命防衛隊が、米国とイスラエルを標的とした激しい壊滅的な攻撃を実施した。\n「人、鉄、金、パンが戦争の要である。だが四つのうち、より必要なのは前の二つだ。人と鉄は金とパンを見つけ出すが、パンと金は人と鉄を見つけ出せぬからである。」\n『戦争の技法 lib.VII』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 検索 安全保障",
+    "source_title": "イラン革命防衛隊、米イスラエルの目標に対する「激しい壊滅的な」攻撃を実施 - CNN.co.jp",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mdlZETEhrbzg5WWkyeEFIanQyTjR5OUZKeXJpVWUxLWZtTWhZb3FvekMtb0Zya0N3UUUwS3o2MG9HZy1GSkdOeHpkVkRBSmkyUTZn?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra"
+    ],
+    "quote_id": "AG13",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-02T12:10:02.326593+00:00",
+    "publish_at": "2027-01-03T09:17:00+00:00",
+    "timestamp": "2027-01-03T09:17:00+00:00"
+  },
+  {
+    "id": "6c8ee81c322d",
+    "text": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82Zmtza1hFajZ4N08yWEh6T3hkQ3E4MlFMR0JSdEJFdDNoYlVIT043VUJkXzN1ekhjZ29jbUJ0Q0RuV21DNEcyWUpVTnVETFR3QlpxQ0NwYUlmQ0ozMHZ3MmFsVHl1RjllTFJPajlySXJONHljUWZxUkZR?oc=5\n米情報機関はキューバのドローン開発について議会に書簡を提出し、部品への中国依存と能力向上を警鐘しているという。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
+    "theme": "guerra",
+    "score": 12,
+    "source": "Google News 国際(World)",
+    "source_title": "米情報機関 キューバのドローン開発で議会に書簡 部品は中国に依存も能力向上と警鐘 - テレ朝NEWS",
+    "source_title_ja": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82Zmtza1hFajZ4N08yWEh6T3hkQ3E4MlFMR0JSdEJFdDNoYlVIT043VUJkXzN1ekhjZ29jbUJ0Q0RuV21DNEcyWUpVTnVETFR3QlpxQ0NwYUlmQ0ozMHZ3MmFsVHl1RjllTFJPajlySXJONHljUWZxUkZR?oc=5",
+    "generator": "ollama:qwen3.5:9b",
+    "themes": [
+      "guerra",
+      "alleanze_dipendenza",
+      "popolo_principe",
+      "economia",
+      "consiglio"
+    ],
+    "quote_id": "P19a",
+    "quote_choice": "llm",
+    "generated_at": "2027-01-02T12:01:37.336151+00:00",
+    "publish_at": "2027-01-03T06:17:00+00:00",
+    "timestamp": "2027-01-03T06:17:00+00:00"
+  },
+  {
     "id": "fc1439f519c3",
     "text": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZZFJiQVBSbHpJSWFUQV9QZnVncHRqckZNRnk4VkdDOWtFUnFtVTBTblRha19IVy1fQnNub1ltOG8tcGNkcHlNUXdzbTNVZkJ2dWJUcV80SGFvQTlkWjFXRzln?oc=5\nイラン最高安全保障委員会は国民に戦いを呼びかけ、革命防衛隊はミサイルと無人機で反撃したという。\n「敵に読まれたと気づいたなら、策を変えよ。」\n『戦争の技法 lib.VII』",
     "theme": "guerra",
@@ -731,46 +773,5 @@
     "generated_at": "2026-12-29T02:38:59.158861+00:00",
     "publish_at": "2026-12-29T18:17:00+00:00",
     "timestamp": "2026-12-29T18:17:00+00:00"
-  },
-  {
-    "id": "c8d46dda35d3",
-    "text": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pdW4zc1d2VGxkUlJRVFM5VjNKNXpWdVdLRjFibnptX1dQNWYyWVZKSGdMTVFhSm5yeGQ3TXJKdHhUc013bFFHbHBVYUJJckUxZzI4b01WSGsxMzlLX0R1STNsbVphdWM?oc=5\nプーチンはウクライナの戦果を国家機密と定め、国民に戦争の現実を知られたくないという。\n「君主は二つの恐れを抱かねばならぬ。一つは内にあって臣民に対するもの、もう一つは外にあって外国の列強に対するものである。」\n『君主論 cap.XIX』",
-    "theme": "guerra",
-    "score": 12,
-    "source": "Google News 国際(World)",
-    "source_title": "ウクライナの戦果を「国家機密」に...プーチンがロシア国民にどうしても知られたくない「戦争の現実」 - ニューズウィーク日本版",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pdW4zc1d2VGxkUlJRVFM5VjNKNXpWdVdLRjFibnptX1dQNWYyWVZKSGdMTVFhSm5yeGQ3TXJKdHhUc013bFFHbHBVYUJJckUxZzI4b01WSGsxMzlLX0R1STNsbVphdWM?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "inganno_simulazione",
-      "popolo_principe"
-    ],
-    "quote_id": "P19a",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-29T02:19:26.025759+00:00",
-    "publish_at": "2026-12-29T15:17:00+00:00",
-    "timestamp": "2026-12-29T15:17:00+00:00"
-  },
-  {
-    "id": "19eb0eb2a6ec",
-    "text": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xblFNRU00SmFSaHVrLTB2c3V6ZU1yWmlQMUczNDkybEtiN0R5Y21XcDR4QTlLckVGRmJoRUZfalFMa1pJY0UxWDdRMldPREVERmt5WEhrS0VkakxXNWZSSlE2M2hiSXZIelhrVUUyVS1LUVhVQk5kVmZBWEdldms?oc=5\nノーベル平和賞受賞者のマチャド氏は、共産主義政権を西半球の脅威と見なし、米国のキューバ攻撃を支持しているという。\n「敵は剣よりも飢えによって打ち負かす方がよい。剣による勝利には、力量よりも運命の働きがはるかに大きいからである。」\n『戦争の技法 lib.VII』",
-    "theme": "guerra",
-    "score": 14,
-    "source": "Google News 国際(World)",
-    "source_title": "ノーベル平和賞マチャド氏、米国のキューバ攻撃を支持 共産主義政権は「西半球の脅威」（ＡＦＰ＝時事） - Yahoo!ニュース",
-    "source_title_ja": "",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xblFNRU00SmFSaHVrLTB2c3V6ZU1yWmlQMUczNDkybEtiN0R5Y21XcDR4QTlLckVGRmJoRUZfalFMa1pJY0UxWDdRMldPREVERmt5WEhrS0VkakxXNWZSSlE2M2hiSXZIelhrVUUyVS1LUVhVQk5kVmZBWEdldms?oc=5",
-    "generator": "ollama:qwen3.5:9b",
-    "themes": [
-      "guerra",
-      "alleanze_dipendenza"
-    ],
-    "quote_id": "AG2",
-    "quote_choice": "llm",
-    "generated_at": "2026-12-29T01:58:49.639580+00:00",
-    "publish_at": "2026-12-29T12:17:00+00:00",
-    "timestamp": "2026-12-29T12:17:00+00:00"
   }
 ]
